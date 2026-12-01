@@ -68,3 +68,8 @@ jobs:
             -- 'static/downloads/*/rcos-core-v0-1.md' static/downloads/standard \
             ':(exclude)static/downloads/standard/manifest-standard.json' \
             || { echo "::error::Committed downloads are stale. Run pnpm build:downloads and commit the result."; exit 1; }
+
+      # The template ZIPs must hold the same bytes as the single template files
+      # next to them (regenerating those needs pandoc, comparing them does not).
+      - name: Template ZIPs match the template files
+        run: node scripts/check-template-zips.mjs

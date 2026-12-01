@@ -27,7 +27,8 @@
 		"content:check": "node scripts/content/check.mjs",
 		"content:pdf": "node scripts/content/build-pdf.mjs",
 		"content:og": "node scripts/content/build-og.mjs",
-		"check:links": "node scripts/check-links.mjs"
+		"check:links": "node scripts/check-links.mjs",
+		"check:template-zips": "node scripts/check-template-zips.mjs"
 	},
 	"devDependencies": {
 		"@anthropic-ai/sdk": "^0.91.1",
