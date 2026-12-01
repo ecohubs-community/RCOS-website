@@ -127,6 +127,10 @@ files are numbered per layer by their `order` (`layer-0/01_purpose-charter.docx`
 The download box on the site has an "Include explanations & instructions"
 checkbox, off by default.
 
+Every rebuild re-stamps the date in all of these files. If you revert files
+whose only change is the date, a ZIP must still hold the same bytes as the
+files you keep: `pnpm check:template-zips` (also in CI) fails otherwise.
+
 ### 4.1 The Compass contract
 
 RCOS Compass (`ecohubs-community/RCOS-compass`) vendors the published data by
@@ -146,20 +150,21 @@ or removing one breaks Compass, so change both repos together.
 
 ## 5. Checks and CI
 
-| Command                   | Checks                                                                                                               |
-| ------------------------- | -------------------------------------------------------------------------------------------------------------------- |
-| `pnpm content:check`      | Content (see §1.3)                                                                                                   |
-| `pnpm test:unit`          | Vitest: loaders, tokenizer, routes, redirects, search, JSON-LD, published schema                                     |
-| `pnpm check`              | svelte-check / TypeScript                                                                                            |
-| `pnpm check:links`        | After `pnpm build`: every link and anchor resolves; every page has a unique title, a description and a canonical URL |
-| `pnpm test:e2e`           | Playwright smoke tests and axe (WCAG 2.1 A/AA, light and dark) on port 4371                                          |
-| `pnpm check:translations` | Which translations are missing or outdated                                                                           |
-| `pnpm check:i18n`         | Missing or untranslated keys in `messages/<locale>.json`                                                             |
+| Command                    | Checks                                                                                                               |
+| -------------------------- | -------------------------------------------------------------------------------------------------------------------- |
+| `pnpm content:check`       | Content (see §1.3)                                                                                                   |
+| `pnpm test:unit`           | Vitest: loaders, tokenizer, routes, redirects, search, JSON-LD, published schema                                     |
+| `pnpm check`               | svelte-check / TypeScript                                                                                            |
+| `pnpm check:links`         | After `pnpm build`: every link and anchor resolves; every page has a unique title, a description and a canonical URL |
+| `pnpm check:template-zips` | Every template ZIP holds exactly the single template files next to it, byte for byte                                 |
+| `pnpm test:e2e`            | Playwright smoke tests and axe (WCAG 2.1 A/AA, light and dark) on port 4371                                          |
+| `pnpm check:translations`  | Which translations are missing or outdated                                                                           |
+| `pnpm check:i18n`          | Missing or untranslated keys in `messages/<locale>.json`                                                             |
 
 GitHub workflows:
 
 - `site.yml`: type check, lint, unit tests, build, link check, e2e and axe.
-- `content.yml`: content check, unit tests, and generated downloads are current.
+- `content.yml`: content check, unit tests, generated downloads are current, and the template ZIPs match the template files.
 - `check-translations.yml`: posts translation coverage on PRs (never blocks).
 
 ## 6. Deployment
