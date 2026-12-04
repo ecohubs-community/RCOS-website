@@ -1,5 +1,5 @@
 lang: pt-br
-sourceHash: 'bbc04224'
+sourceHash: 'f2bd2af3'
 title: Apêndice C — Resumo da Implementação de Referência
 intro: Este apêndice define uma **estrutura de documentação recomendada** para comunidades que desejam se apresentar como Implementações de Referência do RCOS. O objetivo é tornar a adoção auditável, comparável e passível de aprendizado, sem implicar endosso.
 sections:
@@ -41,7 +41,7 @@ sections:
         md: |-
           | Camada | Artefatos obrigatórios implementados | Link(s) público(s) | Versão/data | Notas |
           |---:|---|---|---|---|
-          | 0 | Carta de Propósito; Declaração de Escopo; Registro de Invariantes | [placeholder] | v0.3 / 2026-01-01 | Propósito estável; invariantes revisadas trimestralmente |
+          | 0 | Carta de Propósito; Declaração de Escopo; Registro de Invariantes; Registro de Restrições de Identidade | [placeholder] | v0.3 / 2026-01-01 | Propósito estável; invariantes revisadas trimestralmente |
           | 1 | Acordo de Associação; Protocolo de Integração; Protocolo de Saída e Separação; Registro de Estado de Associação | [placeholder] | v1.1 / 2026-02-15 | Período de experiência é de 3 meses |
           | 2 | Matriz de Decisão; Protocolo de Governança; Registro de Autoridade | [placeholder] | v0.8 / 2026-03-10 | Consentimento para operações, votação para estratégico |
           | 3 | Protocolo de Economia Interna; Regulamento da Tesouraria | [placeholder] | v0.5 / 2026-03-20 | Relatórios mensais de tesouraria publicados |

@@ -378,4 +378,6 @@ sections:
     blocks:
       - id: b1
         kind: md
-        md: '- [v0.1](/standard/core/0.1) — Initial version'
+        md: |-
+          - [v0.1](/standard/core/0.1) — Initial version
+            - 2026-12-04 (editorial, non-normative; no clause changed): Appendix B adds examples for the ten remaining mandatory artifacts, so every mandatory artifact now has one, and orders all examples by layer (B.1–B.22 renumbered). The Appendix C.3 Layer 0 row now lists the Identity Constraints Register.

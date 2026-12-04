@@ -1,5 +1,5 @@
 lang: fr
-sourceHash: 'bbc04224'
+sourceHash: 'f2bd2af3'
 title: Annexe C — Résumé de l'implémentation de référence
 intro: Cette annexe définit une **structure de documentation recommandée** pour les communautés qui souhaitent se présenter comme des implémentations de référence RCOS. L'objectif est de rendre l'adoption auditable, comparable et instructive sans impliquer une approbation.
 sections:
@@ -41,7 +41,7 @@ sections:
         md: |-
           | Couche | Artefacts requis implémentés | Lien(s) public(s) | Version/date | Notes |
           |---:|---|---|---|---|
-          | 0 | Charte de raison d'être ; Déclaration de périmètre ; Registre des invariants | [placeholder] | v0.3 / 2026-01-01 | Raison d'être stable ; invariants révisés trimestriellement |
+          | 0 | Charte de raison d'être ; Déclaration de périmètre ; Registre des invariants ; Registre des contraintes d'identité | [placeholder] | v0.3 / 2026-01-01 | Raison d'être stable ; invariants révisés trimestriellement |
           | 1 | Accord d'adhésion ; Protocole d'intégration ; Protocole de sortie et de séparation ; Registre des statuts d'adhésion | [placeholder] | v1.1 / 2026-02-15 | La période d'essai est de 3 mois |
           | 2 | Matrice de décision ; Protocole de gouvernance ; Registre des autorités | [placeholder] | v0.8 / 2026-03-10 | Consentement pour les opérations, vote pour le stratégique |
           | 3 | Protocole d'économie interne ; Règlement de trésorerie | [placeholder] | v0.5 / 2026-03-20 | Rapports de trésorerie mensuels publiés |

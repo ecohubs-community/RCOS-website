@@ -50,7 +50,7 @@ sections:
         md: |-
           | Layer | Required artifacts implemented | Public link(s) | Version/date | Notes |
           |---:|---|---|---|---|
-          | 0 | Purpose Charter; Scope Declaration; Invariants Register | [placeholder] | v0.3 / 2026-01-01 | Purpose stable; invariants reviewed quarterly |
+          | 0 | Purpose Charter; Scope Declaration; Invariants Register; Identity Constraints Register | [placeholder] | v0.3 / 2026-01-01 | Purpose stable; invariants reviewed quarterly |
           | 1 | Membership Agreement; Onboarding Protocol; Exit & Separation Protocol; Membership State Registry | [placeholder] | v1.1 / 2026-02-15 | Trial period is 3 months |
           | 2 | Decision Matrix; Governance Protocol; Authority Registry | [placeholder] | v0.8 / 2026-03-10 | Consent for ops, vote for strategic |
           | 3 | Internal Economy Protocol; Treasury Ruleset | [placeholder] | v0.5 / 2026-03-20 | Monthly treasury reports published |

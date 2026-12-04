@@ -2,7 +2,7 @@
 
 # Especificación RCOS Core — v0.1
 
-- **Generado:** 2026-10-03
+- **Generado:** 2026-12-04
 - **Fuente (versión más reciente):** [https://rcos.ecohubs.community/es/articles/rcos-core/v0-1](https://rcos.ecohubs.community/es/articles/rcos-core/v0-1)
 
 - Estado: Borrador
@@ -288,6 +288,7 @@ para que el cuidado, la autonomía y la regeneración tengan algo sólido sobre 
 ## Registro de cambios
 
 - [v0.1](https://rcos.ecohubs.community/es/standard/core/0.1) — Versión inicial
+  - 2026-12-04 (editorial, no normativo; ninguna cláusula cambió): el Apéndice B añade ejemplos para los diez artefactos obligatorios restantes, de modo que ahora cada artefacto obligatorio tiene uno, y ordena todos los ejemplos por capa (B.1–B.22 renumerados). La fila de la Capa 0 en el Apéndice C.3 ahora incluye el Registro de Restricciones de Identidad.
 
 
 ---
@@ -1557,7 +1558,89 @@ Los ejemplos son solo informativos y no deben tratarse como formatos o implement
   - Relaciones privadas y espacios de vida privados (excepto condiciones críticas de seguridad)
   - Negocios fuera del sitio que no utilicen activos comunitarios
 
-## B.3 Ejemplo de Matriz de Decisiones (Extracto)
+## B.3 Ejemplo de Registro de Invariantes (Extracto)
+
+| ID | Invariante | Añadida | Registro de decisión |
+|---|---|---|---|
+| INV-001 | "El propósito primario no puede ser anulado por ninguna decisión operativa o estratégica, rol ni medida de emergencia." | 2026-01-01 | [placeholder] |
+| INV-002 | "Toda autoridad se remonta al Registro de Autoridades y a la Matriz de Decisiones; nadie tiene autoridad no declarada." | 2026-01-01 | [placeholder] |
+| INV-003 | "La salida voluntaria siempre es posible y nunca se bloquea, se penaliza ni se condiciona más allá del Protocolo de Salida y Separación." | 2026-01-01 | [placeholder] |
+| INV-004 | "La seguridad física, psicológica e infantil prevalece sobre los derechos de participación, la continuidad de los roles y la conveniencia operativa." | 2026-01-01 | [placeholder] |
+| INV-005 | "La tierra y los edificios de la comunidad nunca se venden, hipotecan ni dan en garantía para beneficio privado." | 2026-01-01 | [placeholder] |
+
+- Regla de cambio:
+  - Añadir, cambiar o eliminar una invariante es una decisión constitucional (Matriz de Decisiones: Círculo General, supermayoría del 80 %), seguida de la re-ratificación de este registro
+- Registro de ratificación:
+  - Versión: 0.3
+  - Enlace al registro de decisión: [placeholder]
+
+## B.4 Ejemplo de Registro de Restricciones de Identidad (Extracto)
+
+| ID | Categoría | Restricción | Cómo se verifica |
+|---|---|---|---|
+| IC-1 | Límite de conducta | "Ningún miembro usa violencia, amenazas o intimidación contra nadie en la comunidad." | Un incidente reportado se revisa conforme al Protocolo de Rendición de Cuentas |
+| IC-2 | Requisito de participación | "Cada miembro completa la orientación sobre seguridad y procesos de conflicto antes de recibir llaves de los edificios compartidos." | La finalización se registra en el Registro de Estados de Membresía |
+| IC-3 | Restricción ecológica | "No se usan pesticidas ni herbicidas sintéticos en la tierra de la comunidad." | El Círculo de Operaciones revisa cada trimestre los comprobantes de compra y los registros de campo |
+| IC-4 | Restricción cultural | "La membresía nunca depende de la religión, la espiritualidad ni la afiliación política." | Los criterios de admisión no contienen ningún criterio basado en creencias; un solicitante rechazado puede pedir revisión al Círculo de Gobernanza |
+
+- Aplicación:
+  - Las infracciones siguen la Escalera de Resolución de Conflictos y el Protocolo de Rendición de Cuentas, nunca la exclusión informal
+- Regla de cambio:
+  - Decisión constitucional, igual que para las invariantes
+
+## B.5 Ejemplo de Acuerdo de Membresía (Extracto)
+
+- Estado de membresía al firmar: Prueba / Plena
+- Derechos de los miembros (ejemplos):
+  - Acceso a los registros de decisiones definidos como transparentes
+  - Derechos de participación según el tipo de decisión
+  - Una ruta de salida definida en todo momento
+- Obligaciones de los miembros (ejemplos):
+  - Expectativas de contribución según el rol y el estado de membresía
+  - Adhesión a los invariantes declarados y las reglas de seguridad
+  - Participación en los procesos mínimos de incorporación y revisión
+- Referencia al debido proceso:
+  - "Cualquier salida forzada o restricción de acceso sigue el debido proceso de la Capa 4 y el protocolo de salida."
+
+## B.6 Ejemplo de Protocolo de Incorporación (Extracto)
+
+1. Proporcionar acceso a los artefactos RCOS (Capas 0–6) y módulos locales
+2. Confirmar consentimiento explícito a los artefactos de la Capa 0 y la Capa 1
+3. Asignar estado de membresía inicial y compañero/a de incorporación
+4. Completar la orientación sobre seguridad y procesos de conflicto
+5. Revisar los límites de alcance y lo que está fuera del alcance
+6. Registrar la finalización de la incorporación en el registro de membresía
+
+## B.7 Ejemplo de Protocolo de Salida y Separación (Extracto)
+
+- Salida voluntaria:
+  - Aviso por escrito a la persona responsable de membresía; la salida es efectiva 30 días después, o antes por acuerdo
+  - No se requiere justificación; sin cuota de salida ni penalización
+- Separación (completada antes de la fecha de salida):
+  - Roles: traspasados según lo descrito en el Registro de Roles; tareas abiertas reasignadas
+  - Acceso: llaves, cuentas y herramientas compartidas devueltas o revocadas en la fecha de salida
+  - Bienes: pertenencias privadas retiradas en un plazo de 60 días; los bienes compartidos permanecen en la comunidad
+  - Finanzas: los créditos de tiempo caducan al salir (sin valor monetario); reembolsos pendientes liquidados en un plazo de 90 días
+- Salida forzada:
+  - Solo después de completar la revisión de rendición de cuentas y cualquier apelación (Escalera de Resolución de Conflictos, pasos 4–6)
+  - Decidida por el Círculo General según la Matriz de Decisiones; el miembro recibe la decisión y sus motivos por escrito
+- Después de la salida:
+  - Estado registrado como Miembro Retirado; los derechos no vinculados a la membresía (registros propios, pagos pendientes) se mantienen
+
+## B.8 Ejemplo de Registro de Estados de Membresía (Extracto)
+
+| Estado | Derechos | Obligaciones | Condición de entrada | Condición de salida |
+|---|---|---|---|---|
+| Solicitante | Asistir a reuniones abiertas; leer todos los artefactos de la Capa 0 y la Capa 1 | Completar los pasos 1–2 de la incorporación | Solicitud escrita aceptada para revisión | Admitido como Miembro en Prueba, solicitud retirada o rechazada con motivos |
+| Miembro en Prueba | Usar los espacios compartidos; unirse a círculos operativos; hablar en el Círculo General, sin voto en decisiones estratégicas o constitucionales | 8 horas de contribución al mes; completar la incorporación | Incorporación completada y decisión de admisión registrada | Decisión de transición a los 3 meses: Miembro Pleno, una extensión de hasta 3 meses, o salida |
+| Miembro Pleno | Todos los derechos de participación de la Matriz de Decisiones; puede ocupar cualquier rol | 12 horas de contribución al mes; respetar las invariantes y las restricciones de identidad | Decisión de transición positiva registrada | Salida voluntaria, o salida forzada según el Protocolo de Salida y Separación |
+| Miembro Suspendido (opcional) | Conserva los derechos de vivienda y de salida; sin roles ni votos | Participar en el plan de reparación acordado | Decisión de la revisión de rendición de cuentas, por un máximo de 3 meses | Fecha de revisión: derechos restablecidos, o inicia el proceso de salida forzada |
+| Miembro Retirado | Acceso a sus propios registros; liquidación de pagos pendientes | Devolver llaves y bienes compartidos | Fecha de salida registrada | Ninguna; el reingreso empieza de nuevo como Solicitante |
+
+- Entrada del registro (por persona): nombre, estado actual, desde (fecha), enlace al registro de decisión
+- Cada persona tiene exactamente un estado en todo momento
+
+## B.9 Ejemplo de Matriz de Decisiones (Extracto)
 
 | Dominio de Decisión | Tipo de Decisión | Órgano Autorizado | Mecanismo | Umbral | Escalamiento |
 |----------------|--------------|-----------------|-----------|-----------|------------|
@@ -1567,7 +1650,30 @@ Los ejemplos son solo informativos y no deben tratarse como formatos o implement
 | Agregar/eliminar un invariante central | Constitucional | Círculo General | Votación | Supermayoría (80%) | Revisión constitucional |
 | Nombramiento de rol | Operacional | Líder de Círculo | Consentimiento | Sin objeciones | Círculo de Gobernanza |
 
-## B.4 Ejemplo de Protocolo de Economía Interna (Extracto)
+## B.10 Ejemplo de Protocolo de Gobernanza (Extracto)
+
+1. Propuesta: cualquier Miembro Pleno presenta una propuesta escrita que indica su tipo de decisión y la fila de la Matriz de Decisiones que le corresponde
+2. Revisión: publicada para todos los miembros al menos 7 días antes de la decisión (30 días para decisiones constitucionales); preguntas y objeciones se recogen por escrito
+3. Decisión: tomada por el órgano, el mecanismo y el umbral de la Matriz de Decisiones
+4. Ejecución: el rol designado ejecuta la decisión antes de su fecha de vigencia e informa de vuelta
+5. Documentación: el registro de decisión (tipo, autoridad, mecanismo y umbral, resultado, fecha de vigencia) se publica en el registro de decisiones en un plazo de 3 días
+6. Apelación: cualquier miembro puede solicitar una revisión en un plazo de 14 días; la revisión la hace un órgano distinto del que decidió
+
+- Decisiones en conflicto:
+  - Prevalece la decisión de tipo superior (constitucional sobre estratégica sobre operativa)
+  - Entre decisiones del mismo tipo prevalece la más reciente, salvo que se haya tomado fuera de su autoridad
+  - El Círculo de Gobernanza registra qué decisión se aplica y por qué
+
+## B.11 Ejemplo de Registro de Autoridades (Extracto)
+
+| Rol / Órgano | Alcance de autoridad | Límites | Mandato | Base |
+|---|---|---|---|---|
+| Círculo General (todos los Miembros Plenos) | Decisiones constitucionales; gastos > 5.000; escalamientos de otros círculos | No puede anular invariantes; actúa solo a través de la Matriz de Decisiones | Permanente | Estado de Miembro Pleno |
+| Círculo de Finanzas | Presupuesto anual; gastos de 501–5.000 | Sin deuda ni obligaciones a largo plazo; no puede cambiar las reglas de transparencia | 1 año por miembro | Delegado por el Círculo General (registro de decisión [placeholder]) |
+| Tesorero/a | Pagos ≤ 500 dentro de categorías aprobadas | Sin aprobación de presupuestos; no puede aprobar sus propias solicitudes | 6 meses, renovable una vez | Nombrado/a por el Círculo de Finanzas |
+| Contacto de Seguridad | Acciones de protección inmediatas en casos críticos para la seguridad | Máximo 7 días por medida; revisión por el Círculo de Gobernanza en 72 horas | Por incidente | Protocolo de Rendición de Cuentas |
+
+## B.12 Ejemplo de Protocolo de Economía Interna (Extracto)
 
 - Categorías de contribución reconocidas:
   - Trabajo (mantenimiento, construcción, producción de alimentos)
@@ -1586,68 +1692,7 @@ Los ejemplos son solo informativos y no deben tratarse como formatos o implement
   - Cualquier miembro puede solicitar la revisión de un registro dentro de los 30 días
   - Las correcciones requieren justificación documentada y se registran en un historial de cambios
 
-## B.5 Ejemplo de Escalera de Resolución de Conflictos (Extracto)
-
-1. Conversación directa (reparación informal)  
-2. Mediación facilitada (facilitador/a neutral seleccionado/a de una lista aprobada)  
-3. Recepción de rendición de cuentas (recepción documentada; salvaguardas contra represalias activadas)  
-4. Revisión de rendición de cuentas (hallazgos, plan de reparación y respuestas proporcionales)  
-5. Decisión de gobernanza (si deben cambiar autoridad, acceso o roles)  
-6. Proceso de separación (si es necesario; coordinado con el protocolo de salida y separación de la Capa 1)
-
-## B.6 Ejemplo de Plantilla de Propuesta de Cambio (Extracto)
-
-- Título del cambio:
-- Resumen (1–3 oraciones):
-- Capas y artefactos afectados (enlaces):
-- Tipo de cambio:
-  - Cambio permanente / Experimento
-- Tipo de decisión y ruta de decisión autorizada (referencia a la Matriz de Decisiones):
-- Justificación:
-- Riesgos y mitigaciones:
-- Plan de transición y migración:
-- Plan de reversión y disparadores de reversión:
-- Fecha de vigencia y fecha de revisión:
-
-## B.7 Ejemplo de Acuerdo de Membresía (Extracto)
-
-- Estado de membresía al firmar: Prueba / Plena
-- Derechos de los miembros (ejemplos):
-  - Acceso a los registros de decisiones definidos como transparentes
-  - Derechos de participación según el tipo de decisión
-  - Una ruta de salida definida en todo momento
-- Obligaciones de los miembros (ejemplos):
-  - Expectativas de contribución según el rol y el estado de membresía
-  - Adhesión a los invariantes declarados y las reglas de seguridad
-  - Participación en los procesos mínimos de incorporación y revisión
-- Referencia al debido proceso:
-  - "Cualquier salida forzada o restricción de acceso sigue el debido proceso de la Capa 4 y el protocolo de salida."
-
-## B.8 Ejemplo de Protocolo de Incorporación (Extracto)
-
-1. Proporcionar acceso a los artefactos RCOS (Capas 0–6) y módulos locales
-2. Confirmar consentimiento explícito a los artefactos de la Capa 0 y la Capa 1
-3. Asignar estado de membresía inicial y compañero/a de incorporación
-4. Completar la orientación sobre seguridad y procesos de conflicto
-5. Revisar los límites de alcance y lo que está fuera del alcance
-6. Registrar la finalización de la incorporación en el registro de membresía
-
-## B.9 Ejemplo de Entrada en el Registro de Roles (Extracto)
-
-- Nombre del rol: Tesorero/a
-- Propósito: Mantener los registros de tesorería y ejecutar pagos autorizados
-- Alcance de autoridad:
-  - Ejecutar pagos ≤ 500 dentro de categorías aprobadas
-- Límites:
-  - Sin autoridad para aprobar presupuestos ni alterar reglas de transparencia
-- Mandato:
-  - 6 meses, renovable una vez sin revisión
-- Rendición de cuentas:
-  - Informe de tesorería publicado mensualmente; verificación de auditoría trimestral
-- Nombramiento/remoción:
-  - Nombrado/a por el Círculo de Finanzas; removible mediante revisión del Círculo de Gobernanza
-
-## B.10 Ejemplo de Conjunto de Reglas de Tesorería (Extracto)
+## B.13 Ejemplo de Conjunto de Reglas de Tesorería (Extracto)
 
 - Transparencia:
   - Balance mensual y resumen de flujo de caja publicados para todos los miembros
@@ -1663,7 +1708,72 @@ Los ejemplos son solo informativos y no deben tratarse como formatos o implement
 - Conflicto de intereses:
   - Un solicitante no puede aprobar su propia solicitud de gasto
 
-## B.11 Ejemplo de Plantilla de Reunión (Extracto)
+## B.14 Ejemplo de Escalera de Resolución de Conflictos (Extracto)
+
+1. Conversación directa (reparación informal)  
+2. Mediación facilitada (facilitador/a neutral seleccionado/a de una lista aprobada)  
+3. Recepción de rendición de cuentas (recepción documentada; salvaguardas contra represalias activadas)  
+4. Revisión de rendición de cuentas (hallazgos, plan de reparación y respuestas proporcionales)  
+5. Decisión de gobernanza (si deben cambiar autoridad, acceso o roles)  
+6. Proceso de separación (si es necesario; coordinado con el protocolo de salida y separación de la Capa 1)
+
+## B.15 Ejemplo de Protocolo de Rendición de Cuentas (Extracto)
+
+- Disparadores:
+  - Una inquietud planteada en el paso 3 de la Escalera de Resolución de Conflictos
+  - Incumplimiento repetido de una obligación de miembro o de una restricción de identidad
+  - Contribución por debajo de lo esperado durante 3 meses consecutivos
+- Recepción y notificación:
+  - Recepción por escrito a cargo de dos responsables de rendición de cuentas
+  - La persona afectada recibe notificación en un plazo de 7 días, salvo que la notificación ponga a alguien en riesgo
+- Debido proceso:
+  - Derecho a conocer las inquietudes, responder por escrito y en persona, y llevar una persona de apoyo
+  - Quienes revisan no tienen conflicto de intereses con ninguna de las partes
+- Salvaguardas:
+  - Ninguna acción adversa contra quien plantea una inquietud, testifica o apela; las represalias abren un nuevo caso
+  - Si interviene la persona titular de un rol: facilitación externa, y su autoridad de rol sobre las partes queda en pausa durante el caso
+- Respuestas (primero la reparación):
+  - Acuerdo de reparación o enmienda mediada
+  - Retiro temporal de un rol
+  - Suspensión por un máximo de 3 meses
+  - Salida forzada, solo mediante el Protocolo de Salida y Separación
+- Apelación y restablecimiento:
+  - Apelación ante el Círculo de Gobernanza en un plazo de 14 días
+  - Los derechos se restablecen cuando el plan de reparación se completa y se revisa
+
+## B.16 Ejemplo de Manual de Operaciones (Extracto)
+
+- Proceso central: revisión semanal del sistema de agua
+  - Responsable: Custodio/a de Infraestructura; respaldo: rotación del Círculo de Operaciones
+  - Procedimiento: lista de verificación [placeholder]; resultados anotados en el registro de operaciones
+  - Traspaso: lista y registro guardados en la carpeta compartida, para que cualquier miembro capacitado pueda asumirlo
+- Límites de carga de trabajo:
+  - Reuniones: máximo 4 horas por miembro por semana
+  - Roles: máximo 2 roles por miembro a la vez
+  - Alivio: los miembros pueden pedir al Círculo de Operaciones que redistribuya el trabajo; respuesta en un plazo de 7 días
+- Tareas temporales:
+  - Limitadas a 3 meses; después se registran como rol en el Registro de Roles o terminan
+- Flujo de información:
+  - Todos los registros operativos son legibles por cada miembro en la carpeta compartida, excepto los registros restringidos de rendición de cuentas
+- Continuidad:
+  - Cada proceso central tiene un respaldo designado; revisión cada 6 meses
+
+## B.17 Ejemplo de Entrada en el Registro de Roles (Extracto)
+
+- Nombre del rol: Tesorero/a
+- Propósito: Mantener los registros de tesorería y ejecutar pagos autorizados
+- Alcance de autoridad:
+  - Ejecutar pagos ≤ 500 dentro de categorías aprobadas
+- Límites:
+  - Sin autoridad para aprobar presupuestos ni alterar reglas de transparencia
+- Mandato:
+  - 6 meses, renovable una vez sin revisión
+- Rendición de cuentas:
+  - Informe de tesorería publicado mensualmente; verificación de auditoría trimestral
+- Nombramiento/remoción:
+  - Nombrado/a por el Círculo de Finanzas; removible mediante revisión del Círculo de Gobernanza
+
+## B.18 Ejemplo de Plantilla de Reunión (Extracto)
 
 - Tipo de reunión: Operaciones
 - Fecha/hora:
@@ -1682,7 +1792,54 @@ Los ejemplos son solo informativos y no deben tratarse como formatos o implement
   - Resultado:
   - Fecha de vigencia:
 
-## B.12 Ejemplo de Entrada en el Registro de Aprendizaje (Extracto)
+## B.19 Ejemplo de Protocolo de Cambios (Extracto)
+
+- Propuesta:
+  - Presentada con la plantilla de propuesta de cambio (ver B.20)
+- Clasificación:
+  - El Círculo de Gobernanza confirma el tipo de decisión; cualquier cambio al propósito, alcance, invariantes o restricciones de identidad de la Capa 0 es constitucional
+- Plazos de revisión:
+  - Operativa: 3 días; estratégica: 7 días; constitucional: 30 días con dos lecturas
+- Adopción y publicación:
+  - Decidido según la Matriz de Decisiones; registrado en el Historial de Versiones antes de entrar en vigor
+- Experimentos:
+  - Marcados como "Experimento" en cada artefacto afectado; duran como máximo 6 meses; caducan salvo renovación por decisión
+- Reversión:
+  - El órgano que adoptó un cambio puede revertirlo; una condición de reversión activada inicia una revisión en un plazo de 14 días
+- Cambios de emergencia:
+  - Solo para condiciones críticas para la seguridad; decididos por el Círculo de Gobernanza; válidos por un máximo de 30 días; nunca afectan invariantes; después se ratifican o se revierten
+
+## B.20 Ejemplo de Plantilla de Propuesta de Cambio (Extracto)
+
+- Título del cambio:
+- Resumen (1–3 oraciones):
+- Capas y artefactos afectados (enlaces):
+- Tipo de cambio:
+  - Cambio permanente / Experimento
+- Tipo de decisión y ruta de decisión autorizada (referencia a la Matriz de Decisiones):
+- Justificación:
+- Riesgos y mitigaciones:
+- Plan de transición y migración:
+- Plan de reversión y disparadores de reversión:
+- Fecha de vigencia y fecha de revisión:
+
+## B.21 Ejemplo de Entrada en el Historial de Versiones (Extracto)
+
+- Versión: 0.8 — "Consentimiento para decisiones operativas"
+- Adoptada: 2026-03-10; vigente: 2026-04-01
+- Registro de decisión:
+  - Tipo de decisión: Estratégica
+  - Autoridad: Círculo General
+  - Mecanismo/umbral: Votación, mayoría
+  - Enlace: [placeholder]
+- Resumen de cambios:
+  - Matriz de Decisiones: las decisiones operativas pasan de votación por mayoría a consentimiento
+- Notas de migración:
+  - Las propuestas presentadas antes del 2026-04-01 se deciden con la regla anterior
+- Reemplaza a:
+  - 0.7, vigente del 2026-01-15 al 2026-03-31 (archivada en [placeholder])
+
+## B.22 Ejemplo de Entrada en el Registro de Aprendizaje (Extracto)
 
 - Fecha:
 - Evento desencadenante:
@@ -1730,7 +1887,7 @@ Formato recomendado:
 
 | Capa | Artefactos requeridos implementados | Enlace(s) público(s) | Versión/fecha | Notas |
 |---:|---|---|---|---|
-| 0 | Carta de Propósito; Declaración de Alcance; Registro de Invariantes | [placeholder] | v0.3 / 2026-01-01 | Propósito estable; invariantes revisadas trimestralmente |
+| 0 | Carta de Propósito; Declaración de Alcance; Registro de Invariantes; Registro de Restricciones de Identidad | [placeholder] | v0.3 / 2026-01-01 | Propósito estable; invariantes revisadas trimestralmente |
 | 1 | Acuerdo de Membresía; Protocolo de Incorporación; Protocolo de Salida y Separación; Registro de Estado de Membresía | [placeholder] | v1.1 / 2026-02-15 | Período de prueba de 3 meses |
 | 2 | Matriz de Decisiones; Protocolo de Gobernanza; Registro de Autoridad | [placeholder] | v0.8 / 2026-03-10 | Consentimiento para operaciones, votación para estrategia |
 | 3 | Protocolo de Economía Interna; Reglamento de Tesorería | [placeholder] | v0.5 / 2026-03-20 | Informes mensuales de tesorería publicados |

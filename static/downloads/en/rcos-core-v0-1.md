@@ -2,7 +2,7 @@
 
 # RCOS Core Specification — v0.1
 
-- **Generated:** 2026-10-03
+- **Generated:** 2026-12-04
 - **Source (latest version):** [https://rcos.ecohubs.community/articles/rcos-core/v0-1](https://rcos.ecohubs.community/articles/rcos-core/v0-1)
 
 - Status: Draft
@@ -289,6 +289,7 @@ so that care, autonomy, and regeneration have something solid to stand on.
 ## Change Log
 
 - [v0.1](https://rcos.ecohubs.community/standard/core/0.1) — Initial version
+  - 2026-12-04 (editorial, non-normative; no clause changed): Appendix B adds examples for the ten remaining mandatory artifacts, so every mandatory artifact now has one, and orders all examples by layer (B.1–B.22 renumbered). The Appendix C.3 Layer 0 row now lists the Identity Constraints Register.
 
 
 ---
@@ -1558,7 +1559,89 @@ Examples are informative only and should not be treated as required formats or i
   - Private relationships and private living spaces (except safety-critical conditions)
   - Off-site businesses not using community assets
 
-## B.3 Example Decision Matrix (Excerpt)
+## B.3 Example Invariants Register (Excerpt)
+
+| ID | Invariant | Added | Decision record |
+|---|---|---|---|
+| INV-001 | “The primary purpose may not be overridden by any operational or strategic decision, role, or emergency measure.” | 2026-01-01 | [placeholder] |
+| INV-002 | “All authority traces to the Authority Registry and the Decision Matrix; no one holds undeclared authority.” | 2026-01-01 | [placeholder] |
+| INV-003 | “Voluntary exit is always possible and is never blocked, penalized, or made conditional beyond the Exit & Separation Protocol.” | 2026-01-01 | [placeholder] |
+| INV-004 | “Physical, psychological, and child safety override participation rights, role continuity, and operational convenience.” | 2026-01-01 | [placeholder] |
+| INV-005 | “Community land and buildings are never sold, mortgaged, or pledged for private gain.” | 2026-01-01 | [placeholder] |
+
+- Change rule:
+  - Adding, changing, or removing an invariant is a constitutional decision (Decision Matrix: General Circle, supermajority of 80%), followed by re-ratification of this register
+- Ratification record:
+  - Version: 0.3
+  - Decision record link: [placeholder]
+
+## B.4 Example Identity Constraints Register (Excerpt)
+
+| ID | Category | Constraint | How it is tested |
+|---|---|---|---|
+| IC-1 | Behavioral boundary | “No member uses violence, threats, or intimidation against anyone in the community.” | A reported incident is reviewed under the Accountability Protocol |
+| IC-2 | Participation prerequisite | “Every member completes the safety and conflict orientation before receiving keys to shared buildings.” | Completion is recorded in the Membership State Registry |
+| IC-3 | Ecological constraint | “No synthetic pesticides or herbicides are used on community land.” | The Operations Circle checks purchase records and field logs each quarter |
+| IC-4 | Cultural constraint | “Membership never depends on religion, spirituality, or political affiliation.” | Admission criteria contain no belief-based criterion; a declined applicant may ask the Governance Circle for review |
+
+- Enforcement:
+  - Breaches follow the Conflict Resolution Ladder and the Accountability Protocol, never informal exclusion
+- Change rule:
+  - Constitutional decision, as for invariants
+
+## B.5 Example Membership Agreement (Excerpt)
+
+- Membership state on signing: Trial / Full
+- Member rights (examples):
+  - Access to the decision records defined as transparent
+  - Participation rights according to decision type
+  - A defined exit pathway at all times
+- Member obligations (examples):
+  - Contribution expectations as defined by role and membership state
+  - Adherence to declared invariants and safety rules
+  - Participation in minimum onboarding and review processes
+- Due process reference:
+  - “Any forced exit or access restriction follows Layer 4 due process and the exit protocol.”
+
+## B.6 Example Onboarding Protocol (Excerpt)
+
+1. Provide access to RCOS artifacts (Layers 0–6) and local modules
+2. Confirm explicit consent to Layer 0 and Layer 1 artifacts
+3. Assign initial membership state and onboarding buddy
+4. Complete safety and conflict process orientation
+5. Review scope boundaries and what is out of scope
+6. Record onboarding completion in the membership registry
+
+## B.7 Example Exit & Separation Protocol (Excerpt)
+
+- Voluntary exit:
+  - Written notice to the Membership Steward; exit takes effect 30 days later, or earlier by agreement
+  - No reason required; no exit fee or penalty
+- Separation (completed before the exit date):
+  - Roles: handed over as described in the Role Registry; open tasks reassigned
+  - Access: keys, accounts, and shared tools returned or revoked on the exit date
+  - Assets: private belongings removed within 60 days; shared assets stay with the community
+  - Finances: time credits expire on exit (no cash value); open reimbursements settled within 90 days
+- Forced exit:
+  - Only after the accountability review and any appeal are complete (Conflict Resolution Ladder, steps 4–6)
+  - Decided by the General Circle as set out in the Decision Matrix; the member receives the decision and reasons in writing
+- After exit:
+  - State recorded as Exited Member; rights not tied to membership (own records, outstanding payments) remain
+
+## B.8 Example Membership State Registry (Excerpt)
+
+| State | Rights | Obligations | Entry condition | Exit condition |
+|---|---|---|---|---|
+| Applicant | Attend open meetings; read all Layer 0 and Layer 1 artifacts | Complete onboarding steps 1–2 | Written application accepted for review | Admitted as Trial Member, withdrawn, or declined with reasons |
+| Trial Member | Use shared spaces; join operational circles; speak in the General Circle, no strategic or constitutional vote | 8 contribution hours per month; complete onboarding | Onboarding completed and admission decision recorded | Transition decision after 3 months: Full Member, one extension of up to 3 months, or exit |
+| Full Member | All participation rights in the Decision Matrix; may hold any role | 12 contribution hours per month; uphold invariants and identity constraints | Positive transition decision recorded | Voluntary exit, or forced exit under the Exit & Separation Protocol |
+| Suspended Member (optional) | Housing and exit rights kept; no roles or votes | Take part in the agreed repair plan | Accountability review decision, for at most 3 months | Review date: rights restored, or forced exit process starts |
+| Exited Member | Access to own records; settlement of outstanding payments | Return keys and shared property | Exit date recorded | None; re-entry starts again as Applicant |
+
+- Registry entry (per person): name, current state, since (date), decision record link
+- Each person holds exactly one state at any time
+
+## B.9 Example Decision Matrix (Excerpt)
 
 | Decision Domain | Decision Type | Authorized Body | Mechanism | Threshold | Escalation |
 |----------------|--------------|-----------------|-----------|-----------|------------|
@@ -1568,7 +1651,30 @@ Examples are informative only and should not be treated as required formats or i
 | Add/remove a core invariant | Constitutional | General Circle | Vote | Supermajority (80%) | Constitutional review |
 | Role appointment | Operational | Circle Lead | Consent | No objections | Governance Circle |
 
-## B.4 Example Internal Economy Protocol (Excerpt)
+## B.10 Example Governance Protocol (Excerpt)
+
+1. Proposal: any Full Member submits a written proposal that names its decision type and the Decision Matrix row it falls under
+2. Review: published to all members at least 7 days before the decision (30 days for constitutional decisions); questions and objections collected in writing
+3. Decision: made by the body, mechanism, and threshold in the Decision Matrix
+4. Execution: the named role carries out the decision by its effective date and reports back
+5. Documentation: the decision record (type, authority, mechanism and threshold, outcome, effective date) is published in the decision log within 3 days
+6. Appeal: any member may request review within 14 days; the review is done by a body other than the one that decided
+
+- Conflicting decisions:
+  - A decision of a higher type prevails (constitutional over strategic over operational)
+  - Between decisions of the same type, the later one prevails, unless it was made outside its authority
+  - The Governance Circle records which decision applies and why
+
+## B.11 Example Authority Registry (Excerpt)
+
+| Role / Body | Scope of authority | Limits | Term | Basis |
+|---|---|---|---|---|
+| General Circle (all Full Members) | Constitutional decisions; spending > 5,000; escalations from other circles | Cannot override invariants; acts only through the Decision Matrix | Standing | Full Member state |
+| Finance Circle | Annual budget; spending 501–5,000 | No debt or long-term obligations; cannot change transparency rules | 1 year per member | Delegated by the General Circle (decision record [placeholder]) |
+| Treasurer | Payments ≤ 500 within approved categories | No budget approval; cannot approve own requests | 6 months, renewable once | Appointed by the Finance Circle |
+| Safety Contact | Immediate protective actions in safety-critical cases | At most 7 days per measure; reviewed by the Governance Circle within 72 hours | Per incident | Accountability Protocol |
+
+## B.12 Example Internal Economy Protocol (Excerpt)
 
 - Recognized contribution categories:
   - Labor (maintenance, construction, food production)
@@ -1587,68 +1693,7 @@ Examples are informative only and should not be treated as required formats or i
   - Any member may request review of a record within 30 days
   - Corrections require documented rationale and are logged in a change history
 
-## B.5 Example Conflict Resolution Ladder (Excerpt)
-
-1. Direct conversation (informal repair)  
-2. Facilitated mediation (neutral facilitator selected from an approved list)  
-3. Accountability intake (documented intake; anti-retaliation safeguards activated)  
-4. Accountability review (findings, repair plan, and proportional responses)  
-5. Governance decision (if authority, access, or roles must change)  
-6. Separation process (if required; coordinated with Layer 1 exit and separation protocol)
-
-## B.6 Example Change Proposal Template (Excerpt)
-
-- Change title:
-- Summary (1–3 sentences):
-- Affected layers and artifacts (links):
-- Change type:
-  - Permanent change / Experiment
-- Decision type and authorized decision path (Decision Matrix reference):
-- Rationale:
-- Risks and mitigations:
-- Transition and migration plan:
-- Rollback plan and rollback triggers:
-- Effective date and review date:
-
-## B.7 Example Membership Agreement (Excerpt)
-
-- Membership state on signing: Trial / Full
-- Member rights (examples):
-  - Access to the decision records defined as transparent
-  - Participation rights according to decision type
-  - A defined exit pathway at all times
-- Member obligations (examples):
-  - Contribution expectations as defined by role and membership state
-  - Adherence to declared invariants and safety rules
-  - Participation in minimum onboarding and review processes
-- Due process reference:
-  - “Any forced exit or access restriction follows Layer 4 due process and the exit protocol.”
-
-## B.8 Example Onboarding Protocol (Excerpt)
-
-1. Provide access to RCOS artifacts (Layers 0–6) and local modules
-2. Confirm explicit consent to Layer 0 and Layer 1 artifacts
-3. Assign initial membership state and onboarding buddy
-4. Complete safety and conflict process orientation
-5. Review scope boundaries and what is out of scope
-6. Record onboarding completion in the membership registry
-
-## B.9 Example Role Registry Entry (Excerpt)
-
-- Role name: Treasurer
-- Purpose: Maintain treasury records and execute authorized payments
-- Authority scope:
-  - Execute payments ≤ 500 within approved categories
-- Limits:
-  - No authority to approve budgets or alter transparency rules
-- Term:
-  - 6 months, renewable once without review
-- Accountability:
-  - Monthly published treasury report; quarterly audit check
-- Appointment/removal:
-  - Appointed by Finance Circle; removable by Governance Circle review
-
-## B.10 Example Treasury Ruleset (Excerpt)
+## B.13 Example Treasury Ruleset (Excerpt)
 
 - Transparency:
   - Monthly balance sheet and cash-flow summary published to all members
@@ -1664,7 +1709,72 @@ Examples are informative only and should not be treated as required formats or i
 - Conflict-of-interest:
   - A requester may not approve their own spending request
 
-## B.11 Example Meeting Template (Excerpt)
+## B.14 Example Conflict Resolution Ladder (Excerpt)
+
+1. Direct conversation (informal repair)  
+2. Facilitated mediation (neutral facilitator selected from an approved list)  
+3. Accountability intake (documented intake; anti-retaliation safeguards activated)  
+4. Accountability review (findings, repair plan, and proportional responses)  
+5. Governance decision (if authority, access, or roles must change)  
+6. Separation process (if required; coordinated with Layer 1 exit and separation protocol)
+
+## B.15 Example Accountability Protocol (Excerpt)
+
+- Triggers:
+  - A concern raised at step 3 of the Conflict Resolution Ladder
+  - Repeated breach of a member obligation or identity constraint
+  - Contribution below expectations for 3 consecutive months
+- Intake and notice:
+  - Written intake by two Accountability Stewards
+  - The person concerned is notified within 7 days, unless notice would put someone at risk
+- Due process:
+  - Right to see the concerns, respond in writing and in person, and bring a support person
+  - Reviewers have no conflict of interest with either party
+- Safeguards:
+  - No adverse action against anyone who raises a concern, testifies, or appeals; retaliation opens a new case
+  - If a role holder is involved: external facilitator, and their role authority over the parties is paused for the case
+- Responses (repair first):
+  - Repair agreement or mediated amends
+  - Temporary removal from a role
+  - Suspension for at most 3 months
+  - Forced exit, only through the Exit & Separation Protocol
+- Appeal and restoration:
+  - Appeal to the Governance Circle within 14 days
+  - Rights are restored when the repair plan is completed and reviewed
+
+## B.16 Example Operations Manual (Excerpt)
+
+- Core process: weekly water system check
+  - Owner: Infrastructure Steward; backup: Operations Circle rotation
+  - Procedure: checklist [placeholder]; results logged in the operations log
+  - Handover: checklist and log kept in the shared drive, so any trained member can take over
+- Workload boundaries:
+  - Meetings: at most 4 hours per member per week
+  - Roles: at most 2 roles per member at a time
+  - Relief: members can ask the Operations Circle to redistribute work; answer within 7 days
+- Temporary tasks:
+  - Time-bounded to 3 months; then either registered as a role in the Role Registry or ended
+- Information flow:
+  - All operational records are readable by every member in the shared drive, except restricted accountability records
+- Continuity:
+  - Every core process has a named backup; reviewed every 6 months
+
+## B.17 Example Role Registry Entry (Excerpt)
+
+- Role name: Treasurer
+- Purpose: Maintain treasury records and execute authorized payments
+- Authority scope:
+  - Execute payments ≤ 500 within approved categories
+- Limits:
+  - No authority to approve budgets or alter transparency rules
+- Term:
+  - 6 months, renewable once without review
+- Accountability:
+  - Monthly published treasury report; quarterly audit check
+- Appointment/removal:
+  - Appointed by Finance Circle; removable by Governance Circle review
+
+## B.18 Example Meeting Template (Excerpt)
 
 - Meeting type: Operations
 - Date/time:
@@ -1683,7 +1793,54 @@ Examples are informative only and should not be treated as required formats or i
   - Outcome:
   - Effective date:
 
-## B.12 Example Learning Log Entry (Excerpt)
+## B.19 Example Change Protocol (Excerpt)
+
+- Proposal:
+  - Submitted with the change proposal template (see B.20)
+- Classification:
+  - The Governance Circle confirms the decision type; any change to Layer 0 purpose, scope, invariants, or identity constraints is constitutional
+- Review periods:
+  - Operational: 3 days; strategic: 7 days; constitutional: 30 days with two readings
+- Adoption and publication:
+  - Decided as set out in the Decision Matrix; recorded in the Version History before it takes effect
+- Experiments:
+  - Labeled “Experiment” in every affected artifact; run for at most 6 months; expire unless renewed by decision
+- Rollback:
+  - The body that adopted a change may roll it back; a triggered rollback condition starts a review within 14 days
+- Emergency changes:
+  - Only for safety-critical conditions; decided by the Governance Circle; valid for at most 30 days; never touch invariants; ratified or rolled back afterward
+
+## B.20 Example Change Proposal Template (Excerpt)
+
+- Change title:
+- Summary (1–3 sentences):
+- Affected layers and artifacts (links):
+- Change type:
+  - Permanent change / Experiment
+- Decision type and authorized decision path (Decision Matrix reference):
+- Rationale:
+- Risks and mitigations:
+- Transition and migration plan:
+- Rollback plan and rollback triggers:
+- Effective date and review date:
+
+## B.21 Example Version History Entry (Excerpt)
+
+- Version: 0.8 — “Consent for operational decisions”
+- Adopted: 2026-03-10; effective: 2026-04-01
+- Decision record:
+  - Decision type: Strategic
+  - Authority: General Circle
+  - Mechanism/threshold: Vote, majority
+  - Link: [placeholder]
+- Summary of changes:
+  - Decision Matrix: operational decisions move from majority vote to consent
+- Migration notes:
+  - Proposals submitted before 2026-04-01 are decided under the old rule
+- Supersedes:
+  - 0.7, in force 2026-01-15 to 2026-03-31 (archived at [placeholder])
+
+## B.22 Example Learning Log Entry (Excerpt)
 
 - Date:
 - Trigger event:
@@ -1731,7 +1888,7 @@ Recommended format:
 
 | Layer | Required artifacts implemented | Public link(s) | Version/date | Notes |
 |---:|---|---|---|---|
-| 0 | Purpose Charter; Scope Declaration; Invariants Register | [placeholder] | v0.3 / 2026-01-01 | Purpose stable; invariants reviewed quarterly |
+| 0 | Purpose Charter; Scope Declaration; Invariants Register; Identity Constraints Register | [placeholder] | v0.3 / 2026-01-01 | Purpose stable; invariants reviewed quarterly |
 | 1 | Membership Agreement; Onboarding Protocol; Exit & Separation Protocol; Membership State Registry | [placeholder] | v1.1 / 2026-02-15 | Trial period is 3 months |
 | 2 | Decision Matrix; Governance Protocol; Authority Registry | [placeholder] | v0.8 / 2026-03-10 | Consent for ops, vote for strategic |
 | 3 | Internal Economy Protocol; Treasury Ruleset | [placeholder] | v0.5 / 2026-03-20 | Monthly treasury reports published |

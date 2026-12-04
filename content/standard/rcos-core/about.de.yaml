@@ -1,5 +1,5 @@
 lang: de
-sourceHash: '1d8b3e41'
+sourceHash: 'c146bb53'
 title: RCOS-Kern
 intro: ''
 sections:
@@ -294,4 +294,6 @@ sections:
     title: Änderungsprotokoll
     blocks:
       b1:
-        md: '- [v0.1](/standard/core/0.1) — Erste Version'
+        md: |-
+          - [v0.1](/standard/core/0.1) — Erste Version
+            - 2026-12-04 (redaktionell, nicht normativ; keine Klausel geändert): Anhang B ergänzt Beispiele für die zehn übrigen verpflichtenden Artefakte, sodass nun jedes verpflichtende Artefakt eines hat, und ordnet alle Beispiele nach Schicht (B.1–B.22 neu nummeriert). Die Zeile zu Schicht 0 in Anhang C.3 nennt nun das Register der Identitätsbeschränkungen.

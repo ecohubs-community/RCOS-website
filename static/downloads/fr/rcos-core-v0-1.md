@@ -2,7 +2,7 @@
 
 # Spécification RCOS Core — v0.1
 
-- **Généré:** 2026-10-03
+- **Généré:** 2026-12-04
 - **Source (version la plus récente):** [https://rcos.ecohubs.community/fr/articles/rcos-core/v0-1](https://rcos.ecohubs.community/fr/articles/rcos-core/v0-1)
 
 - Statut : Brouillon
@@ -288,6 +288,7 @@ afin que le soin, l'autonomie et la régénération aient quelque chose de solid
 ## Journal des modifications
 
 - [v0.1](https://rcos.ecohubs.community/fr/standard/core/0.1) — Version initiale
+  - 2026-12-04 (éditorial, non normatif ; aucune clause modifiée) : l'annexe B ajoute des exemples pour les dix artefacts obligatoires restants, de sorte que chaque artefact obligatoire en a désormais un, et classe tous les exemples par couche (B.1 à B.22 renumérotés). La ligne de la Couche 0 de l'annexe C.3 mentionne désormais le registre des contraintes d'identité.
 
 
 ---
@@ -1557,7 +1558,89 @@ Les exemples sont donnés à titre informatif uniquement et ne doivent pas être
   - Relations privées et espaces de vie privés (sauf conditions critiques pour la sécurité)
   - Entreprises hors site n'utilisant pas les actifs de la communauté
 
-## B.3 Exemple de matrice de décision (extrait)
+## B.3 Exemple de registre des invariants (extrait)
+
+| ID | Invariant | Ajouté | Registre de décision |
+|---|---|---|---|
+| INV-001 | « La raison d'être principale ne peut être annulée par aucune décision opérationnelle ou stratégique, aucun rôle ni aucune mesure d'urgence. » | 2026-01-01 | [placeholder] |
+| INV-002 | « Toute autorité découle du registre des autorités et de la matrice de décision ; personne ne détient d'autorité non déclarée. » | 2026-01-01 | [placeholder] |
+| INV-003 | « La sortie volontaire est toujours possible et n'est jamais bloquée, pénalisée ni soumise à des conditions allant au-delà du protocole de sortie et de séparation. » | 2026-01-01 | [placeholder] |
+| INV-004 | « La sécurité physique, psychologique et celle des enfants priment sur les droits de participation, la continuité des rôles et la commodité opérationnelle. » | 2026-01-01 | [placeholder] |
+| INV-005 | « Les terres et les bâtiments de la communauté ne sont jamais vendus, hypothéqués ni donnés en garantie pour un gain privé. » | 2026-01-01 | [placeholder] |
+
+- Règle de changement :
+  - Ajouter, modifier ou supprimer un invariant est une décision constitutionnelle (matrice de décision : Cercle Général, supermajorité de 80 %), suivie d'une nouvelle ratification de ce registre
+- Registre de ratification :
+  - Version : 0.3
+  - Lien vers le registre de décision : [placeholder]
+
+## B.4 Exemple de registre des contraintes d'identité (extrait)
+
+| ID | Catégorie | Contrainte | Comment elle est vérifiée |
+|---|---|---|---|
+| IC-1 | Limite comportementale | « Aucun membre n'use de violence, de menaces ou d'intimidation envers quiconque dans la communauté. » | Un incident signalé est examiné selon le protocole de responsabilisation |
+| IC-2 | Condition de participation | « Chaque membre suit l'orientation sur les processus de sécurité et de résolution des conflits avant de recevoir les clés des bâtiments partagés. » | L'achèvement est consigné dans le registre des états de membre |
+| IC-3 | Contrainte écologique | « Aucun pesticide ni herbicide de synthèse n'est utilisé sur les terres de la communauté. » | Le Cercle des Opérations vérifie chaque trimestre les justificatifs d'achat et les carnets de terrain |
+| IC-4 | Contrainte culturelle | « L'adhésion ne dépend jamais de la religion, de la spiritualité ni de l'appartenance politique. » | Les critères d'admission ne contiennent aucun critère fondé sur les croyances ; un·e candidat·e refusé·e peut demander une revue au Cercle de Gouvernance |
+
+- Application :
+  - Les manquements suivent l'échelle de résolution des conflits et le protocole de responsabilisation, jamais l'exclusion informelle
+- Règle de changement :
+  - Décision constitutionnelle, comme pour les invariants
+
+## B.5 Exemple d'accord d'adhésion (extrait)
+
+- État d'adhésion à la signature : Essai / Plein
+- Droits des membres (exemples) :
+  - Accès aux registres de décision définis comme transparents
+  - Droits de participation selon le type de décision
+  - Une voie de sortie définie à tout moment
+- Obligations des membres (exemples) :
+  - Attentes de contribution telles que définies par le rôle et l'état d'adhésion
+  - Respect des invariants déclarés et des règles de sécurité
+  - Participation aux processus minimum d'intégration et de revue
+- Référence au processus équitable :
+  - « Toute sortie forcée ou restriction d'accès suit le processus équitable de la Couche 4 et le protocole de sortie. »
+
+## B.6 Exemple de protocole d'intégration (extrait)
+
+1. Fournir l'accès aux artefacts RCOS (Couches 0 à 6) et aux modules locaux
+2. Confirmer le consentement explicite aux artefacts de la Couche 0 et de la Couche 1
+3. Attribuer l'état d'adhésion initial et un·e parrain/marraine d'intégration
+4. Compléter l'orientation sur les processus de sécurité et de résolution des conflits
+5. Passer en revue les limites du périmètre et ce qui est hors périmètre
+6. Enregistrer l'achèvement de l'intégration dans le registre des membres
+
+## B.7 Exemple de protocole de sortie et de séparation (extrait)
+
+- Sortie volontaire :
+  - Préavis écrit adressé à la personne responsable des adhésions ; la sortie prend effet 30 jours plus tard, ou plus tôt d'un commun accord
+  - Aucune justification requise ; ni frais de sortie ni pénalité
+- Séparation (achevée avant la date de sortie) :
+  - Rôles : transmis comme décrit dans le registre des rôles ; tâches en cours réattribuées
+  - Accès : clés, comptes et outils partagés restitués ou révoqués à la date de sortie
+  - Biens : effets personnels retirés sous 60 jours ; les biens partagés restent à la communauté
+  - Finances : les crédits-temps expirent à la sortie (sans valeur monétaire) ; remboursements en attente réglés sous 90 jours
+- Sortie forcée :
+  - Uniquement après l'achèvement de l'examen de responsabilisation et de tout recours (échelle de résolution des conflits, étapes 4 à 6)
+  - Décidée par le Cercle Général comme prévu dans la matrice de décision ; le membre reçoit la décision et ses motifs par écrit
+- Après la sortie :
+  - État consigné comme Membre sorti ; les droits non liés à l'adhésion (ses propres dossiers, paiements en attente) sont maintenus
+
+## B.8 Exemple de registre des états de membre (extrait)
+
+| État | Droits | Obligations | Condition d'entrée | Condition de sortie |
+|---|---|---|---|---|
+| Candidat | Assister aux réunions ouvertes ; lire tous les artefacts de la Couche 0 et de la Couche 1 | Accomplir les étapes 1 et 2 de l'intégration | Candidature écrite acceptée pour examen | Admis comme Membre en période d'essai, candidature retirée, ou refusée avec motifs |
+| Membre en période d'essai | Utiliser les espaces partagés ; rejoindre les cercles opérationnels ; s'exprimer au Cercle Général, sans vote sur les décisions stratégiques ou constitutionnelles | 8 heures de contribution par mois ; terminer l'intégration | Intégration terminée et décision d'admission consignée | Décision de transition après 3 mois : Membre à part entière, une prolongation de 3 mois au plus, ou sortie |
+| Membre à part entière | Tous les droits de participation de la matrice de décision ; peut occuper n'importe quel rôle | 12 heures de contribution par mois ; respecter les invariants et les contraintes d'identité | Décision de transition positive consignée | Sortie volontaire, ou sortie forcée selon le protocole de sortie et de séparation |
+| Membre suspendu (optionnel) | Conserve ses droits de logement et de sortie ; ni rôle ni vote | Participer au plan de réparation convenu | Décision de l'examen de responsabilisation, pour 3 mois au plus | Date de revue : droits rétablis, ou début du processus de sortie forcée |
+| Membre sorti | Accès à ses propres dossiers ; règlement des paiements en attente | Restituer les clés et les biens partagés | Date de sortie consignée | Aucune ; un retour recommence comme Candidat |
+
+- Entrée du registre (par personne) : nom, état actuel, depuis (date), lien vers le registre de décision
+- Chaque personne a exactement un état à tout moment
+
+## B.9 Exemple de matrice de décision (extrait)
 
 | Domaine de décision | Type de décision | Organe autorisé | Mécanisme | Seuil | Escalade |
 |----------------|--------------|-----------------|-----------|-----------|------------|
@@ -1567,7 +1650,30 @@ Les exemples sont donnés à titre informatif uniquement et ne doivent pas être
 | Ajouter/supprimer un invariant fondamental | Constitutionnel | Cercle Général | Vote | Supermajorité (80 %) | Révision constitutionnelle |
 | Nomination à un rôle | Opérationnel | Responsable de Cercle | Consentement | Aucune objection | Cercle de Gouvernance |
 
-## B.4 Exemple de protocole d'économie interne (extrait)
+## B.10 Exemple de protocole de gouvernance (extrait)
+
+1. Proposition : tout Membre à part entière soumet une proposition écrite qui indique son type de décision et la ligne de la matrice de décision dont elle relève
+2. Examen : publiée à l'ensemble des membres au moins 7 jours avant la décision (30 jours pour les décisions constitutionnelles) ; questions et objections recueillies par écrit
+3. Décision : prise par l'organe, le mécanisme et le seuil prévus dans la matrice de décision
+4. Exécution : le rôle désigné met en œuvre la décision avant sa date d'entrée en vigueur et en rend compte
+5. Documentation : le registre de décision (type, autorité, mécanisme et seuil, résultat, date d'entrée en vigueur) est publié dans le journal des décisions sous 3 jours
+6. Recours : tout membre peut demander une revue sous 14 jours ; la revue est menée par un organe autre que celui qui a décidé
+
+- Décisions contradictoires :
+  - La décision de type supérieur prévaut (constitutionnel sur stratégique sur opérationnel)
+  - Entre décisions de même type, la plus récente prévaut, sauf si elle a été prise hors de son autorité
+  - Le Cercle de Gouvernance consigne quelle décision s'applique et pourquoi
+
+## B.11 Exemple de registre des autorités (extrait)
+
+| Rôle / Organe | Périmètre d'autorité | Limites | Mandat | Fondement |
+|---|---|---|---|---|
+| Cercle Général (tous les Membres à part entière) | Décisions constitutionnelles ; dépenses > 5 000 ; escalades venant d'autres cercles | Ne peut pas annuler les invariants ; agit uniquement via la matrice de décision | Permanent | État de Membre à part entière |
+| Cercle Finance | Budget annuel ; dépenses de 501 à 5 000 | Ni dette ni obligation à long terme ; ne peut pas modifier les règles de transparence | 1 an par membre | Délégué par le Cercle Général (registre de décision [placeholder]) |
+| Trésorier·ère | Paiements ≤ 500 dans les catégories approuvées | Aucune approbation de budget ; ne peut pas approuver ses propres demandes | 6 mois, renouvelable une fois | Nommé·e par le Cercle Finance |
+| Contact sécurité | Mesures de protection immédiates dans les cas critiques pour la sécurité | 7 jours au plus par mesure ; revue par le Cercle de Gouvernance sous 72 heures | Par incident | Protocole de responsabilisation |
+
+## B.12 Exemple de protocole d'économie interne (extrait)
 
 - Catégories de contribution reconnues :
   - Travail (maintenance, construction, production alimentaire)
@@ -1586,68 +1692,7 @@ Les exemples sont donnés à titre informatif uniquement et ne doivent pas être
   - Tout membre peut demander la révision d'un enregistrement dans un délai de 30 jours
   - Les corrections nécessitent une justification documentée et sont consignées dans un historique des modifications
 
-## B.5 Exemple d'échelle de résolution des conflits (extrait)
-
-1. Conversation directe (réparation informelle)  
-2. Médiation facilitée (facilitateur·rice neutre sélectionné·e à partir d'une liste approuvée)  
-3. Prise en charge de la responsabilisation (prise en charge documentée ; mesures anti-représailles activées)  
-4. Examen de responsabilisation (conclusions, plan de réparation et réponses proportionnelles)  
-5. Décision de gouvernance (si l'autorité, l'accès ou les rôles doivent changer)  
-6. Processus de séparation (si nécessaire ; coordonné avec le protocole de sortie et de séparation de la Couche 1)
-
-## B.6 Exemple de modèle de proposition de changement (extrait)
-
-- Titre du changement :
-- Résumé (1 à 3 phrases) :
-- Couches et artefacts concernés (liens) :
-- Type de changement :
-  - Changement permanent / Expérimentation
-- Type de décision et voie de décision autorisée (référence à la matrice de décision) :
-- Justification :
-- Risques et mesures d'atténuation :
-- Plan de transition et de migration :
-- Plan de retour en arrière et déclencheurs de retour en arrière :
-- Date d'entrée en vigueur et date de revue :
-
-## B.7 Exemple d'accord d'adhésion (extrait)
-
-- État d'adhésion à la signature : Essai / Plein
-- Droits des membres (exemples) :
-  - Accès aux registres de décision définis comme transparents
-  - Droits de participation selon le type de décision
-  - Une voie de sortie définie à tout moment
-- Obligations des membres (exemples) :
-  - Attentes de contribution telles que définies par le rôle et l'état d'adhésion
-  - Respect des invariants déclarés et des règles de sécurité
-  - Participation aux processus minimum d'intégration et de revue
-- Référence au processus équitable :
-  - « Toute sortie forcée ou restriction d'accès suit le processus équitable de la Couche 4 et le protocole de sortie. »
-
-## B.8 Exemple de protocole d'intégration (extrait)
-
-1. Fournir l'accès aux artefacts RCOS (Couches 0 à 6) et aux modules locaux
-2. Confirmer le consentement explicite aux artefacts de la Couche 0 et de la Couche 1
-3. Attribuer l'état d'adhésion initial et un·e parrain/marraine d'intégration
-4. Compléter l'orientation sur les processus de sécurité et de résolution des conflits
-5. Passer en revue les limites du périmètre et ce qui est hors périmètre
-6. Enregistrer l'achèvement de l'intégration dans le registre des membres
-
-## B.9 Exemple d'entrée dans le registre des rôles (extrait)
-
-- Nom du rôle : Trésorier·ère
-- Finalité : Tenir les registres de trésorerie et exécuter les paiements autorisés
-- Périmètre d'autorité :
-  - Exécuter des paiements ≤ 500 dans les catégories approuvées
-- Limites :
-  - Aucune autorité pour approuver des budgets ou modifier les règles de transparence
-- Mandat :
-  - 6 mois, renouvelable une fois sans revue
-- Redevabilité :
-  - Rapport de trésorerie mensuel publié ; contrôle d'audit trimestriel
-- Nomination/révocation :
-  - Nommé·e par le Cercle Finance ; révocable par revue du Cercle de Gouvernance
-
-## B.10 Exemple de règlement de trésorerie (extrait)
+## B.13 Exemple de règlement de trésorerie (extrait)
 
 - Transparence :
   - Bilan mensuel et synthèse des flux de trésorerie publiés à l'ensemble des membres
@@ -1663,7 +1708,72 @@ Les exemples sont donnés à titre informatif uniquement et ne doivent pas être
 - Conflit d'intérêts :
   - Un·e demandeur·euse ne peut pas approuver sa propre demande de dépense
 
-## B.11 Exemple de modèle de réunion (extrait)
+## B.14 Exemple d'échelle de résolution des conflits (extrait)
+
+1. Conversation directe (réparation informelle)  
+2. Médiation facilitée (facilitateur·rice neutre sélectionné·e à partir d'une liste approuvée)  
+3. Prise en charge de la responsabilisation (prise en charge documentée ; mesures anti-représailles activées)  
+4. Examen de responsabilisation (conclusions, plan de réparation et réponses proportionnelles)  
+5. Décision de gouvernance (si l'autorité, l'accès ou les rôles doivent changer)  
+6. Processus de séparation (si nécessaire ; coordonné avec le protocole de sortie et de séparation de la Couche 1)
+
+## B.15 Exemple de protocole de responsabilisation (extrait)
+
+- Déclencheurs :
+  - Une préoccupation soulevée à l'étape 3 de l'échelle de résolution des conflits
+  - Manquement répété à une obligation de membre ou à une contrainte d'identité
+  - Contribution inférieure aux attentes pendant 3 mois consécutifs
+- Prise en charge et notification :
+  - Prise en charge écrite par deux référent·es de responsabilisation
+  - La personne concernée est informée sous 7 jours, sauf si cette information mettait quelqu'un en danger
+- Processus équitable :
+  - Droit de prendre connaissance des préoccupations, de répondre par écrit et en personne, et d'être accompagné·e d'une personne de soutien
+  - Les examinateur·rices n'ont aucun conflit d'intérêts avec l'une ou l'autre partie
+- Garde-fous :
+  - Aucune mesure défavorable envers quiconque soulève une préoccupation, témoigne ou fait recours ; les représailles ouvrent un nouveau dossier
+  - Si un·e titulaire de rôle est impliqué·e : facilitation externe, et son autorité de rôle sur les parties est suspendue pendant le dossier
+- Réponses (la réparation d'abord) :
+  - Accord de réparation ou réparation accompagnée par une médiation
+  - Retrait temporaire d'un rôle
+  - Suspension de 3 mois au plus
+  - Sortie forcée, uniquement via le protocole de sortie et de séparation
+- Recours et rétablissement :
+  - Recours auprès du Cercle de Gouvernance sous 14 jours
+  - Les droits sont rétablis lorsque le plan de réparation est achevé et revu
+
+## B.16 Exemple de manuel opérationnel (extrait)
+
+- Processus clé : contrôle hebdomadaire du système d'eau
+  - Responsable : Intendant·e des infrastructures ; suppléance : rotation au sein du Cercle des Opérations
+  - Procédure : liste de contrôle [placeholder] ; résultats consignés dans le journal des opérations
+  - Passation : liste et journal conservés dans le dossier partagé, pour que tout membre formé puisse prendre le relais
+- Limites de charge de travail :
+  - Réunions : 4 heures au plus par membre et par semaine
+  - Rôles : 2 rôles au plus par membre à la fois
+  - Allègement : les membres peuvent demander au Cercle des Opérations de redistribuer le travail ; réponse sous 7 jours
+- Tâches temporaires :
+  - Limitées à 3 mois ; ensuite enregistrées comme rôle dans le registre des rôles, ou arrêtées
+- Circulation de l'information :
+  - Tous les dossiers opérationnels sont lisibles par chaque membre dans le dossier partagé, sauf les dossiers de responsabilisation à accès restreint
+- Continuité :
+  - Chaque processus clé a une suppléance nommée ; revue tous les 6 mois
+
+## B.17 Exemple d'entrée dans le registre des rôles (extrait)
+
+- Nom du rôle : Trésorier·ère
+- Finalité : Tenir les registres de trésorerie et exécuter les paiements autorisés
+- Périmètre d'autorité :
+  - Exécuter des paiements ≤ 500 dans les catégories approuvées
+- Limites :
+  - Aucune autorité pour approuver des budgets ou modifier les règles de transparence
+- Mandat :
+  - 6 mois, renouvelable une fois sans revue
+- Redevabilité :
+  - Rapport de trésorerie mensuel publié ; contrôle d'audit trimestriel
+- Nomination/révocation :
+  - Nommé·e par le Cercle Finance ; révocable par revue du Cercle de Gouvernance
+
+## B.18 Exemple de modèle de réunion (extrait)
 
 - Type de réunion : Opérations
 - Date/heure :
@@ -1682,7 +1792,54 @@ Les exemples sont donnés à titre informatif uniquement et ne doivent pas être
   - Résultat :
   - Date d'entrée en vigueur :
 
-## B.12 Exemple d'entrée dans le journal d'apprentissage (extrait)
+## B.19 Exemple de protocole de changement (extrait)
+
+- Proposition :
+  - Soumise avec le modèle de proposition de changement (voir B.20)
+- Classification :
+  - Le Cercle de Gouvernance confirme le type de décision ; toute modification de la raison d'être, du périmètre, des invariants ou des contraintes d'identité de la Couche 0 est constitutionnelle
+- Délais d'examen :
+  - Opérationnel : 3 jours ; stratégique : 7 jours ; constitutionnel : 30 jours avec deux lectures
+- Adoption et publication :
+  - Décidé comme prévu dans la matrice de décision ; consigné dans l'historique des versions avant son entrée en vigueur
+- Expérimentations :
+  - Signalées comme « Expérimentation » dans chaque artefact concerné ; durent 6 mois au plus ; expirent sauf renouvellement par décision
+- Retour en arrière :
+  - L'organe qui a adopté un changement peut l'annuler ; une condition de retour en arrière déclenchée ouvre une revue sous 14 jours
+- Changements d'urgence :
+  - Uniquement pour des conditions critiques pour la sécurité ; décidés par le Cercle de Gouvernance ; valables 30 jours au plus ; ne touchent jamais aux invariants ; ensuite ratifiés ou annulés
+
+## B.20 Exemple de modèle de proposition de changement (extrait)
+
+- Titre du changement :
+- Résumé (1 à 3 phrases) :
+- Couches et artefacts concernés (liens) :
+- Type de changement :
+  - Changement permanent / Expérimentation
+- Type de décision et voie de décision autorisée (référence à la matrice de décision) :
+- Justification :
+- Risques et mesures d'atténuation :
+- Plan de transition et de migration :
+- Plan de retour en arrière et déclencheurs de retour en arrière :
+- Date d'entrée en vigueur et date de revue :
+
+## B.21 Exemple d'entrée dans l'historique des versions (extrait)
+
+- Version : 0.8 — « Consentement pour les décisions opérationnelles »
+- Adoptée : 2026-03-10 ; en vigueur : 2026-04-01
+- Registre de décision :
+  - Type de décision : Stratégique
+  - Autorité : Cercle Général
+  - Mécanisme/seuil : Vote, majorité
+  - Lien : [placeholder]
+- Résumé des changements :
+  - Matrice de décision : les décisions opérationnelles passent du vote à la majorité au consentement
+- Notes de migration :
+  - Les propositions soumises avant le 2026-04-01 sont décidées selon l'ancienne règle
+- Remplace :
+  - 0.7, en vigueur du 2026-01-15 au 2026-03-31 (archivée à [placeholder])
+
+## B.22 Exemple d'entrée dans le journal d'apprentissage (extrait)
 
 - Date :
 - Événement déclencheur :
@@ -1730,7 +1887,7 @@ Format recommandé :
 
 | Couche | Artefacts requis implémentés | Lien(s) public(s) | Version/date | Notes |
 |---:|---|---|---|---|
-| 0 | Charte de raison d'être ; Déclaration de périmètre ; Registre des invariants | [placeholder] | v0.3 / 2026-01-01 | Raison d'être stable ; invariants révisés trimestriellement |
+| 0 | Charte de raison d'être ; Déclaration de périmètre ; Registre des invariants ; Registre des contraintes d'identité | [placeholder] | v0.3 / 2026-01-01 | Raison d'être stable ; invariants révisés trimestriellement |
 | 1 | Accord d'adhésion ; Protocole d'intégration ; Protocole de sortie et de séparation ; Registre des statuts d'adhésion | [placeholder] | v1.1 / 2026-02-15 | La période d'essai est de 3 mois |
 | 2 | Matrice de décision ; Protocole de gouvernance ; Registre des autorités | [placeholder] | v0.8 / 2026-03-10 | Consentement pour les opérations, vote pour le stratégique |
 | 3 | Protocole d'économie interne ; Règlement de trésorerie | [placeholder] | v0.5 / 2026-03-20 | Rapports de trésorerie mensuels publiés |

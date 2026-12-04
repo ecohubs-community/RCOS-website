@@ -1,5 +1,5 @@
 lang: fr
-sourceHash: '1d8b3e41'
+sourceHash: 'c146bb53'
 title: Noyau RCOS
 intro: ''
 sections:
@@ -294,4 +294,6 @@ sections:
     title: Journal des modifications
     blocks:
       b1:
-        md: '- [v0.1](/standard/core/0.1) — Version initiale'
+        md: |-
+          - [v0.1](/standard/core/0.1) — Version initiale
+            - 2026-12-04 (éditorial, non normatif ; aucune clause modifiée) : l'annexe B ajoute des exemples pour les dix artefacts obligatoires restants, de sorte que chaque artefact obligatoire en a désormais un, et classe tous les exemples par couche (B.1 à B.22 renumérotés). La ligne de la Couche 0 de l'annexe C.3 mentionne désormais le registre des contraintes d'identité.
