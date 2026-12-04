@@ -1,5 +1,5 @@
 lang: pt-br
-sourceHash: '1d8b3e41'
+sourceHash: 'c146bb53'
 title: Núcleo do RCOS
 intro: ''
 sections:
@@ -294,4 +294,6 @@ sections:
     title: Registro de Mudanças
     blocks:
       b1:
-        md: '- [v0.1](/standard/core/0.1) — Versão inicial'
+        md: |-
+          - [v0.1](/standard/core/0.1) — Versão inicial
+            - 2026-12-04 (editorial, não normativo; nenhuma cláusula alterada): o Apêndice B adiciona exemplos para os dez artefatos obrigatórios restantes, de modo que agora todo artefato obrigatório tem um, e ordena todos os exemplos por camada (B.1–B.22 renumerados). A linha da Camada 0 no Apêndice C.3 agora inclui o Registro de Restrições de Identidade.

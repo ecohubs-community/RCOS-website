@@ -2,7 +2,7 @@
 
 # Especificação do RCOS Core — v0.1
 
-- **Gerado em:** 2026-10-03
+- **Gerado em:** 2026-12-04
 - **Fonte (versão mais recente):** [https://rcos.ecohubs.community/pt-br/articles/rcos-core/v0-1](https://rcos.ecohubs.community/pt-br/articles/rcos-core/v0-1)
 
 - Status: Rascunho
@@ -288,6 +288,7 @@ para que cuidado, autonomia e regeneração tenham algo sólido sobre o qual se 
 ## Registro de Mudanças
 
 - [v0.1](https://rcos.ecohubs.community/pt-br/standard/core/0.1) — Versão inicial
+  - 2026-12-04 (editorial, não normativo; nenhuma cláusula alterada): o Apêndice B adiciona exemplos para os dez artefatos obrigatórios restantes, de modo que agora todo artefato obrigatório tem um, e ordena todos os exemplos por camada (B.1–B.22 renumerados). A linha da Camada 0 no Apêndice C.3 agora inclui o Registro de Restrições de Identidade.
 
 
 ---
@@ -1557,7 +1558,89 @@ Os exemplos são apenas informativos e não devem ser tratados como formatos ou 
   - Relacionamentos privados e espaços de vida privados (exceto em condições críticas de segurança)
   - Negócios externos que não utilizam ativos da comunidade
 
-## B.3 Exemplo de Matriz de Decisão (Trecho)
+## B.3 Exemplo de Registro de Invariantes (Trecho)
+
+| ID | Invariante | Adicionado | Registro de decisão |
+|---|---|---|---|
+| INV-001 | "O propósito primário não pode ser anulado por nenhuma decisão operacional ou estratégica, papel ou medida de emergência." | 2026-01-01 | [placeholder] |
+| INV-002 | "Toda autoridade remonta ao Registro de Autoridades e à Matriz de Decisão; ninguém detém autoridade não declarada." | 2026-01-01 | [placeholder] |
+| INV-003 | "A saída voluntária é sempre possível e nunca é bloqueada, penalizada ou condicionada além do Protocolo de Saída e Separação." | 2026-01-01 | [placeholder] |
+| INV-004 | "A segurança física, psicológica e infantil prevalece sobre direitos de participação, continuidade de papéis e conveniência operacional." | 2026-01-01 | [placeholder] |
+| INV-005 | "A terra e os edifícios da comunidade nunca são vendidos, hipotecados ou dados em garantia para ganho privado." | 2026-01-01 | [placeholder] |
+
+- Regra de mudança:
+  - Adicionar, alterar ou remover um invariante é uma decisão constitucional (Matriz de Decisão: Círculo Geral, supermaioria de 80%), seguida da re-ratificação deste registro
+- Registro de ratificação:
+  - Versão: 0.3
+  - Link do registro de decisão: [placeholder]
+
+## B.4 Exemplo de Registro de Restrições de Identidade (Trecho)
+
+| ID | Categoria | Restrição | Como é verificada |
+|---|---|---|---|
+| IC-1 | Limite de conduta | "Nenhum membro usa violência, ameaças ou intimidação contra qualquer pessoa da comunidade." | Um incidente relatado é analisado conforme o Protocolo de Responsabilização |
+| IC-2 | Pré-requisito de participação | "Todo membro conclui a orientação sobre segurança e processo de conflito antes de receber as chaves dos edifícios compartilhados." | A conclusão é registrada no Registro de Estados de Associação |
+| IC-3 | Restrição ecológica | "Nenhum pesticida ou herbicida sintético é usado na terra da comunidade." | O Círculo de Operações confere a cada trimestre as notas de compra e os registros de campo |
+| IC-4 | Restrição cultural | "A membresia nunca depende de religião, espiritualidade ou filiação política." | Os critérios de admissão não contêm nenhum critério baseado em crenças; um candidato recusado pode pedir revisão ao Círculo de Governança |
+
+- Aplicação:
+  - Violações seguem a Escada de Resolução de Conflitos e o Protocolo de Responsabilização, nunca a exclusão informal
+- Regra de mudança:
+  - Decisão constitucional, como para os invariantes
+
+## B.5 Exemplo de Acordo de Membresia (Trecho)
+
+- Estado de membresia ao assinar: Experimental / Pleno
+- Direitos do membro (exemplos):
+  - Acesso aos registros de decisão definidos como transparentes
+  - Direitos de participação conforme o tipo de decisão
+  - Um caminho de saída definido a qualquer momento
+- Obrigações do membro (exemplos):
+  - Expectativas de contribuição conforme definido pelo papel e estado de membresia
+  - Adesão aos invariantes declarados e regras de segurança
+  - Participação nos processos mínimos de integração e revisão
+- Referência ao devido processo:
+  - "Qualquer saída forçada ou restrição de acesso segue o devido processo da Camada 4 e o protocolo de saída."
+
+## B.6 Exemplo de Protocolo de Integração (Trecho)
+
+1. Fornecer acesso aos artefatos RCOS (Camadas 0–6) e módulos locais
+2. Confirmar consentimento explícito aos artefatos das Camadas 0 e 1
+3. Atribuir estado inicial de membresia e um padrinho/madrinha de integração
+4. Concluir orientação sobre segurança e processo de conflito
+5. Revisar os limites do escopo e o que está fora do escopo
+6. Registrar a conclusão da integração no registro de membresia
+
+## B.7 Exemplo de Protocolo de Saída e Separação (Trecho)
+
+- Saída voluntária:
+  - Aviso por escrito à pessoa responsável pela membresia; a saída vale 30 dias depois, ou antes por acordo
+  - Nenhuma justificativa exigida; sem taxa de saída ou penalidade
+- Separação:
+  - Antes da data de saída: papéis repassados conforme descrito no Registro de Papéis; tarefas em aberto redistribuídas
+  - Na data de saída: chaves, contas e ferramentas compartilhadas devolvidas ou revogadas; créditos de tempo expiram (sem valor em dinheiro)
+  - Em até 60 dias após a data de saída: pertences pessoais retirados; bens compartilhados ficam com a comunidade
+  - Em até 90 dias após a data de saída: reembolsos pendentes quitados
+- Saída forçada:
+  - Somente após a conclusão da revisão de responsabilização e de qualquer recurso (Escada de Resolução de Conflitos, etapas 4–6)
+  - Decidida pelo Círculo Geral conforme a Matriz de Decisão; o membro recebe a decisão e os motivos por escrito
+- Após a saída:
+  - Estado registrado como Membro Desligado; direitos não vinculados à membresia (registros próprios, pagamentos pendentes) permanecem
+
+## B.8 Exemplo de Registro de Estados de Associação (Trecho)
+
+| Estado | Direitos | Obrigações | Condição de entrada | Condição de saída |
+|---|---|---|---|---|
+| Candidato | Participar de reuniões abertas; ler todos os artefatos da Camada 0 e da Camada 1 | Concluir as etapas 1–2 da integração | Candidatura escrita aceita para análise | Admitido como Membro em Período de Experiência, candidatura retirada ou recusada com motivos |
+| Membro em Período de Experiência | Usar os espaços compartilhados; entrar em círculos operacionais; falar no Círculo Geral, sem voto em decisões estratégicas ou constitucionais | 8 horas de contribuição por mês; concluir a integração | Integração concluída e decisão de admissão registrada | Decisão de transição após 3 meses: Membro Pleno, uma prorrogação de até 3 meses, ou saída |
+| Membro Pleno | Todos os direitos de participação da Matriz de Decisão; pode ocupar qualquer papel | 12 horas de contribuição por mês; respeitar os invariantes e as restrições de identidade | Decisão de transição positiva registrada | Saída voluntária, ou saída forçada conforme o Protocolo de Saída e Separação |
+| Membro Suspenso (opcional) | Mantém os direitos de moradia e de saída; sem papéis nem votos | Participar do plano de reparo acordado | Decisão da revisão de responsabilização, por no máximo 3 meses | Data de revisão: direitos restabelecidos, ou início do processo de saída forçada |
+| Membro Desligado | Acesso aos próprios registros; quitação de pagamentos pendentes | Devolver chaves e bens compartilhados | Data de saída registrada | Nenhuma; um reingresso recomeça como Candidato |
+
+- Entrada do registro (por pessoa): nome, estado atual, desde (data), link do registro de decisão
+- Cada pessoa tem exatamente um estado a qualquer momento
+
+## B.9 Exemplo de Matriz de Decisão (Trecho)
 
 | Domínio de Decisão | Tipo de Decisão | Órgão Autorizado | Mecanismo | Limiar | Escalonamento |
 |----------------|--------------|-----------------|-----------|-----------|------------|
@@ -1567,7 +1650,30 @@ Os exemplos são apenas informativos e não devem ser tratados como formatos ou 
 | Adicionar/remover um invariante central | Constitucional | Círculo Geral | Voto | Supermaioria (80%) | Revisão constitucional |
 | Designação de papel | Operacional | Líder do Círculo | Consentimento | Sem objeções | Círculo de Governança |
 
-## B.4 Exemplo de Protocolo de Economia Interna (Trecho)
+## B.10 Exemplo de Protocolo de Governança (Trecho)
+
+1. Proposta: qualquer Membro Pleno envia uma proposta escrita que indica seu tipo de decisão e a linha da Matriz de Decisão em que se enquadra
+2. Análise: publicada a todos os membros antes da decisão, com pelo menos 3 dias de antecedência para decisões operacionais, 7 dias para estratégicas e 30 dias para constitucionais; perguntas e objeções recolhidas por escrito
+3. Decisão: tomada pelo órgão, mecanismo e limiar definidos na Matriz de Decisão
+4. Execução: o papel designado executa a decisão até a data de vigência e presta contas
+5. Documentação: o registro de decisão (tipo, autoridade, mecanismo e limiar, resultado, data de vigência) é publicado no log de decisões em até 3 dias
+6. Recurso: qualquer membro pode pedir revisão em até 14 dias; a revisão é feita por um órgão diferente do que decidiu
+
+- Decisões conflitantes:
+  - Prevalece a decisão de tipo superior (constitucional sobre estratégica sobre operacional)
+  - Entre decisões do mesmo tipo, prevalece a mais recente, a menos que tenha sido tomada fora de sua autoridade
+  - O Círculo de Governança registra qual decisão se aplica e por quê
+
+## B.11 Exemplo de Registro de Autoridades (Trecho)
+
+| Papel / Órgão | Escopo de autoridade | Limites | Mandato | Base |
+|---|---|---|---|---|
+| Círculo Geral (todos os Membros Plenos) | Decisões constitucionais; gastos > 5.000; escalonamentos de outros círculos | Não pode anular invariantes; atua somente pela Matriz de Decisão | Permanente | Estado de Membro Pleno |
+| Círculo de Finanças | Orçamento anual; gastos de 501–5.000 | Sem dívidas ou obrigações de longo prazo; não pode alterar as regras de transparência | 1 ano por membro | Delegado pelo Círculo Geral (registro de decisão [placeholder]) |
+| Tesoureiro | Pagamentos ≤ 500 dentro das categorias aprovadas | Sem aprovação de orçamento; não pode aprovar as próprias solicitações | 6 meses, renovável uma vez | Designado pelo Círculo de Finanças |
+| Contato de Segurança | Ações de proteção imediatas em casos críticos para a segurança | No máximo 7 dias por medida; revisão pelo Círculo de Governança em até 72 horas | Por incidente | Protocolo de Responsabilização |
+
+## B.12 Exemplo de Protocolo de Economia Interna (Trecho)
 
 - Categorias reconhecidas de contribuição:
   - Trabalho (manutenção, construção, produção de alimentos)
@@ -1586,68 +1692,7 @@ Os exemplos são apenas informativos e não devem ser tratados como formatos ou 
   - Qualquer membro pode solicitar revisão de um registro em até 30 dias
   - Correções exigem justificativa documentada e são registradas em um histórico de mudanças
 
-## B.5 Exemplo de Escada de Resolução de Conflitos (Trecho)
-
-1. Conversa direta (reparo informal)  
-2. Mediação facilitada (facilitador neutro selecionado de uma lista aprovada)  
-3. Recepção de responsabilização (recepção documentada; salvaguardas antirretaliação ativadas)  
-4. Revisão de responsabilização (constatações, plano de reparo e respostas proporcionais)  
-5. Decisão de governança (caso autoridade, acesso ou papéis precisem mudar)  
-6. Processo de separação (se necessário; coordenado com o protocolo de saída e separação da Camada 1)
-
-## B.6 Exemplo de Modelo de Proposta de Mudança (Trecho)
-
-- Título da mudança:
-- Resumo (1–3 frases):
-- Camadas e artefatos afetados (links):
-- Tipo de mudança:
-  - Mudança permanente / Experimento
-- Tipo de decisão e caminho de decisão autorizado (referência à Matriz de Decisão):
-- Justificativa:
-- Riscos e mitigações:
-- Plano de transição e migração:
-- Plano de reversão e gatilhos de reversão:
-- Data de vigência e data de revisão:
-
-## B.7 Exemplo de Acordo de Membresia (Trecho)
-
-- Estado de membresia ao assinar: Experimental / Pleno
-- Direitos do membro (exemplos):
-  - Acesso aos registros de decisão definidos como transparentes
-  - Direitos de participação conforme o tipo de decisão
-  - Um caminho de saída definido a qualquer momento
-- Obrigações do membro (exemplos):
-  - Expectativas de contribuição conforme definido pelo papel e estado de membresia
-  - Adesão aos invariantes declarados e regras de segurança
-  - Participação nos processos mínimos de integração e revisão
-- Referência ao devido processo:
-  - "Qualquer saída forçada ou restrição de acesso segue o devido processo da Camada 4 e o protocolo de saída."
-
-## B.8 Exemplo de Protocolo de Integração (Trecho)
-
-1. Fornecer acesso aos artefatos RCOS (Camadas 0–6) e módulos locais
-2. Confirmar consentimento explícito aos artefatos das Camadas 0 e 1
-3. Atribuir estado inicial de membresia e um padrinho/madrinha de integração
-4. Concluir orientação sobre segurança e processo de conflito
-5. Revisar os limites do escopo e o que está fora do escopo
-6. Registrar a conclusão da integração no registro de membresia
-
-## B.9 Exemplo de Entrada no Registro de Papéis (Trecho)
-
-- Nome do papel: Tesoureiro
-- Propósito: Manter os registros da tesouraria e executar pagamentos autorizados
-- Escopo de autoridade:
-  - Executar pagamentos ≤ 500 dentro das categorias aprovadas
-- Limites:
-  - Sem autoridade para aprovar orçamentos ou alterar regras de transparência
-- Mandato:
-  - 6 meses, renovável uma vez sem revisão
-- Responsabilização:
-  - Relatório mensal de tesouraria publicado; verificação trimestral de auditoria
-- Designação/remoção:
-  - Designado pelo Círculo de Finanças; removível por revisão do Círculo de Governança
-
-## B.10 Exemplo de Conjunto de Regras de Tesouraria (Trecho)
+## B.13 Exemplo de Conjunto de Regras de Tesouraria (Trecho)
 
 - Transparência:
   - Balanço mensal e resumo de fluxo de caixa publicados a todos os membros
@@ -1663,7 +1708,72 @@ Os exemplos são apenas informativos e não devem ser tratados como formatos ou 
 - Conflito de interesses:
   - Quem solicita um gasto não pode aprovar a própria solicitação
 
-## B.11 Exemplo de Modelo de Reunião (Trecho)
+## B.14 Exemplo de Escada de Resolução de Conflitos (Trecho)
+
+1. Conversa direta (reparo informal)  
+2. Mediação facilitada (facilitador neutro selecionado de uma lista aprovada)  
+3. Recepção de responsabilização (recepção documentada; salvaguardas antirretaliação ativadas)  
+4. Revisão de responsabilização (constatações, plano de reparo e respostas proporcionais)  
+5. Decisão de governança (caso autoridade, acesso ou papéis precisem mudar)  
+6. Processo de separação (se necessário; coordenado com o protocolo de saída e separação da Camada 1)
+
+## B.15 Exemplo de Protocolo de Responsabilização (Trecho)
+
+- Gatilhos:
+  - Uma preocupação levantada na etapa 3 da Escada de Resolução de Conflitos
+  - Violação repetida de uma obrigação de membro ou de uma restrição de identidade
+  - Contribuição abaixo do esperado por 3 meses consecutivos
+- Recepção e notificação:
+  - Recepção por escrito feita por duas pessoas responsáveis pela responsabilização
+  - A pessoa envolvida é notificada em até 7 dias, a menos que a notificação coloque alguém em risco
+- Devido processo:
+  - Direito de conhecer as preocupações, responder por escrito e pessoalmente, e levar uma pessoa de apoio
+  - Quem revisa não tem conflito de interesses com nenhuma das partes
+- Salvaguardas:
+  - Nenhuma ação adversa contra quem levanta uma preocupação, testemunha ou recorre; retaliação abre um novo caso
+  - Se houver um titular de papel envolvido: facilitação externa, e sua autoridade de papel sobre as partes fica suspensa durante o caso
+- Respostas (reparo primeiro):
+  - Acordo de reparo ou reparação mediada
+  - Afastamento temporário de um papel
+  - Suspensão por no máximo 3 meses
+  - Saída forçada, somente pelo Protocolo de Saída e Separação
+- Recurso e restabelecimento:
+  - Recurso ao Círculo de Governança em até 14 dias
+  - Os direitos são restabelecidos quando o plano de reparo é concluído e revisado
+
+## B.16 Exemplo de Manual de Operações (Trecho)
+
+- Processo essencial: verificação semanal do sistema de água
+  - Responsável: Zelador de Infraestrutura; reserva: rodízio do Círculo de Operações
+  - Procedimento: checklist [placeholder]; resultados anotados no log de operações
+  - Passagem: checklist e log guardados na pasta compartilhada, para que qualquer membro treinado possa assumir
+- Limites de carga de trabalho:
+  - Reuniões: no máximo 4 horas por membro por semana
+  - Papéis: no máximo 2 papéis por membro ao mesmo tempo
+  - Alívio: membros podem pedir ao Círculo de Operações que redistribua o trabalho; resposta em até 7 dias
+- Tarefas temporárias:
+  - Limitadas a 3 meses; depois registradas como papel no Registro de Papéis ou encerradas
+- Fluxo de informação:
+  - Todos os registros operacionais podem ser lidos por qualquer membro na pasta compartilhada, exceto registros restritos de responsabilização
+- Continuidade:
+  - Todo processo essencial tem um reserva nomeado; revisão a cada 6 meses
+
+## B.17 Exemplo de Entrada no Registro de Papéis (Trecho)
+
+- Nome do papel: Tesoureiro
+- Propósito: Manter os registros da tesouraria e executar pagamentos autorizados
+- Escopo de autoridade:
+  - Executar pagamentos ≤ 500 dentro das categorias aprovadas
+- Limites:
+  - Sem autoridade para aprovar orçamentos ou alterar regras de transparência
+- Mandato:
+  - 6 meses, renovável uma vez sem revisão
+- Responsabilização:
+  - Relatório mensal de tesouraria publicado; verificação trimestral de auditoria
+- Designação/remoção:
+  - Designado pelo Círculo de Finanças; removível por revisão do Círculo de Governança
+
+## B.18 Exemplo de Modelo de Reunião (Trecho)
 
 - Tipo de reunião: Operações
 - Data/hora:
@@ -1682,7 +1792,54 @@ Os exemplos são apenas informativos e não devem ser tratados como formatos ou 
   - Resultado:
   - Data de vigência:
 
-## B.12 Exemplo de Entrada em Diário de Aprendizagem (Trecho)
+## B.19 Exemplo de Protocolo de Mudanças (Trecho)
+
+- Proposta:
+  - Enviada com o modelo de proposta de mudança (ver B.20)
+- Classificação:
+  - O Círculo de Governança confirma o tipo de decisão; qualquer mudança no propósito, escopo, invariantes ou restrições de identidade da Camada 0 é constitucional
+- Prazos de análise:
+  - Operacional: 3 dias; estratégica: 7 dias; constitucional: 30 dias com duas leituras
+- Adoção e publicação:
+  - Decidida conforme a Matriz de Decisão; registrada no Histórico de Versões antes de entrar em vigor
+- Experimentos:
+  - Marcados como "Experimento" em cada artefato afetado; duram no máximo 6 meses; expiram salvo renovação por decisão
+- Reversão:
+  - O órgão que adotou uma mudança pode revertê-la; uma condição de reversão acionada inicia uma revisão em até 14 dias
+- Mudanças de emergência:
+  - Somente para condições críticas para a segurança; decididas pelo Círculo de Governança; válidas por no máximo 30 dias; nunca afetam invariantes; depois ratificadas ou revertidas
+
+## B.20 Exemplo de Modelo de Proposta de Mudança (Trecho)
+
+- Título da mudança:
+- Resumo (1–3 frases):
+- Camadas e artefatos afetados (links):
+- Tipo de mudança:
+  - Mudança permanente / Experimento
+- Tipo de decisão e caminho de decisão autorizado (referência à Matriz de Decisão):
+- Justificativa:
+- Riscos e mitigações:
+- Plano de transição e migração:
+- Plano de reversão e gatilhos de reversão:
+- Data de vigência e data de revisão:
+
+## B.21 Exemplo de Entrada no Histórico de Versões (Trecho)
+
+- Versão: 0.8 — "Consentimento para decisões operacionais"
+- Adotada: 2026-03-10; vigente: 2026-04-01
+- Registro de decisão:
+  - Tipo de decisão: Estratégica
+  - Autoridade: Círculo Geral
+  - Mecanismo/limiar: Voto, maioria
+  - Link: [placeholder]
+- Resumo das mudanças:
+  - Matriz de Decisão: decisões operacionais passam de voto por maioria para consentimento
+- Notas de migração:
+  - Propostas enviadas antes de 2026-04-01 são decididas pela regra antiga
+- Substitui:
+  - 0.7, vigente de 2026-01-15 a 2026-03-31 (arquivada em [placeholder])
+
+## B.22 Exemplo de Entrada em Diário de Aprendizagem (Trecho)
 
 - Data:
 - Evento gatilho:
@@ -1730,7 +1887,7 @@ Formato recomendado:
 
 | Camada | Artefatos obrigatórios implementados | Link(s) público(s) | Versão/data | Notas |
 |---:|---|---|---|---|
-| 0 | Carta de Propósito; Declaração de Escopo; Registro de Invariantes | [placeholder] | v0.3 / 2026-01-01 | Propósito estável; invariantes revisadas trimestralmente |
+| 0 | Carta de Propósito; Declaração de Escopo; Registro de Invariantes; Registro de Restrições de Identidade | [placeholder] | v0.3 / 2026-01-01 | Propósito estável; invariantes revisadas trimestralmente |
 | 1 | Acordo de Associação; Protocolo de Integração; Protocolo de Saída e Separação; Registro de Estado de Associação | [placeholder] | v1.1 / 2026-02-15 | Período de experiência é de 3 meses |
 | 2 | Matriz de Decisão; Protocolo de Governança; Registro de Autoridade | [placeholder] | v0.8 / 2026-03-10 | Consentimento para operações, votação para estratégico |
 | 3 | Protocolo de Economia Interna; Regulamento da Tesouraria | [placeholder] | v0.5 / 2026-03-20 | Relatórios mensais de tesouraria publicados |

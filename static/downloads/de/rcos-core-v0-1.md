@@ -2,7 +2,7 @@
 
 # RCOS-Kernspezifikation — v0.1
 
-- **Generiert:** 2026-10-05
+- **Generiert:** 2026-12-04
 - **Quelle (aktuelle Version):** [https://rcos.ecohubs.community/de/articles/rcos-core/v0-1](https://rcos.ecohubs.community/de/articles/rcos-core/v0-1)
 
 - Status: Entwurf
@@ -288,6 +288,7 @@ damit Fürsorge, Autonomie und Regeneration etwas Solides haben, worauf sie steh
 ## Änderungsprotokoll
 
 - [v0.1](https://rcos.ecohubs.community/de/standard/core/0.1) — Erste Version
+  - 2026-12-04 (redaktionell, nicht normativ; keine Klausel geändert): Anhang B ergänzt Beispiele für die zehn übrigen verpflichtenden Artefakte, sodass nun jedes verpflichtende Artefakt eines hat, und ordnet alle Beispiele nach Schicht (B.1–B.22 neu nummeriert). Die Zeile zu Schicht 0 in Anhang C.3 nennt nun das Register der Identitätsbeschränkungen.
 
 
 ---
@@ -1557,7 +1558,89 @@ Die Beispiele dienen nur zur Information und sollten nicht als vorgeschriebene F
   - Private Beziehungen und private Wohnräume (außer bei sicherheitskritischen Bedingungen)
   - Externe Unternehmen, die keine Gemeinschaftsressourcen nutzen
 
-## B.3 Beispiel Entscheidungsmatrix (Auszug)
+## B.3 Beispiel Invariantenregister (Auszug)
+
+| ID | Invariante | Hinzugefügt | Entscheidungsprotokoll |
+|---|---|---|---|
+| INV-001 | „Der primäre Zweck darf durch keine operative oder strategische Entscheidung, Rolle oder Notmaßnahme außer Kraft gesetzt werden." | 2026-01-01 | [Platzhalter] |
+| INV-002 | „Jede Autorität geht auf das Autoritätenregister und die Entscheidungsmatrix zurück; niemand hat nicht erklärte Autorität." | 2026-01-01 | [Platzhalter] |
+| INV-003 | „Freiwilliger Austritt ist immer möglich und wird nie blockiert, bestraft oder an Bedingungen geknüpft, die über das Austritts- & Trennungsprotokoll hinausgehen." | 2026-01-01 | [Platzhalter] |
+| INV-004 | „Körperliche, psychische und Kindersicherheit gehen Teilnahmerechten, Rollenkontinuität und betrieblicher Bequemlichkeit vor." | 2026-01-01 | [Platzhalter] |
+| INV-005 | „Land und Gebäude der Gemeinschaft werden nie zum privaten Vorteil verkauft, mit Hypotheken belastet oder verpfändet." | 2026-01-01 | [Platzhalter] |
+
+- Änderungsregel:
+  - Eine Invariante hinzuzufügen, zu ändern oder zu entfernen ist eine konstitutionelle Entscheidung (Entscheidungsmatrix: Allgemeiner Kreis, Supermehrheit von 80 %), gefolgt von einer Neu-Ratifizierung dieses Registers
+- Ratifizierungsprotokoll:
+  - Version: 0.3
+  - Link zum Entscheidungsprotokoll: [Platzhalter]
+
+## B.4 Beispiel Register der Identitätsbeschränkungen (Auszug)
+
+| ID | Kategorie | Beschränkung | Wie sie geprüft wird |
+|---|---|---|---|
+| IC-1 | Verhaltensgrenze | „Kein Mitglied wendet Gewalt, Drohungen oder Einschüchterung gegen jemanden in der Gemeinschaft an." | Ein gemeldeter Vorfall wird nach dem Rechenschaftsprotokoll geprüft |
+| IC-2 | Teilnahmevoraussetzung | „Jedes Mitglied schließt die Orientierung zu Sicherheits- und Konfliktprozessen ab, bevor es Schlüssel zu gemeinsamen Gebäuden erhält." | Der Abschluss wird im Mitgliedschaftsstatus-Register dokumentiert |
+| IC-3 | Ökologische Beschränkung | „Auf dem Land der Gemeinschaft werden keine synthetischen Pestizide oder Herbizide eingesetzt." | Der Betriebskreis prüft vierteljährlich Einkaufsbelege und Feldprotokolle |
+| IC-4 | Kulturelle Beschränkung | „Mitgliedschaft hängt nie von Religion, Spiritualität oder politischer Zugehörigkeit ab." | Die Aufnahmekriterien enthalten kein glaubensbasiertes Kriterium; abgelehnte Bewerber:innen können den Governance-Kreis um Prüfung bitten |
+
+- Durchsetzung:
+  - Verstöße folgen der Konfliktlösungsleiter und dem Rechenschaftsprotokoll, nie informellem Ausschluss
+- Änderungsregel:
+  - Konstitutionelle Entscheidung, wie bei Invarianten
+
+## B.5 Beispiel Mitgliedschaftsvereinbarung (Auszug)
+
+- Mitgliedschaftsstatus bei Unterzeichnung: Probe / Voll
+- Mitgliedsrechte (Beispiele):
+  - Zugang zu den als transparent definierten Entscheidungsprotokollen
+  - Teilnahmerechte gemäß Entscheidungstyp
+  - Ein definierter Austrittspfad zu jeder Zeit
+- Mitgliedspflichten (Beispiele):
+  - Beitragserwartungen gemäß Rolle und Mitgliedschaftsstatus
+  - Einhaltung der erklärten Invarianten und Sicherheitsregeln
+  - Teilnahme an Mindest-Onboarding- und Überprüfungsprozessen
+- Verweis auf ordnungsgemäßes Verfahren:
+  - „Jeder erzwungene Austritt oder Zugangsbeschränkung folgt dem Schicht 4 ordnungsgemäßen Verfahren und dem Austrittsprotokoll."
+
+## B.6 Beispiel Onboarding-Protokoll (Auszug)
+
+1. Zugang zu RCOS-Artefakten (Schicht 0–6) und lokalen Modulen bereitstellen
+2. Ausdrückliche Zustimmung zu Schicht 0 und Schicht 1 Artefakten bestätigen
+3. Initialen Mitgliedschaftsstatus und Onboarding-Buddy zuweisen
+4. Orientierung zu Sicherheits- und Konfliktprozessen abschließen
+5. Geltungsbereichsgrenzen und was außerhalb des Geltungsbereichs liegt besprechen
+6. Onboarding-Abschluss im Mitgliedschaftsregister dokumentieren
+
+## B.7 Beispiel Austritts- & Trennungsprotokoll (Auszug)
+
+- Freiwilliger Austritt:
+  - Schriftliche Mitteilung an die für Mitgliedschaft verantwortliche Person; der Austritt wird 30 Tage später wirksam oder früher nach Vereinbarung
+  - Keine Begründung nötig; keine Austrittsgebühr oder Strafe
+- Trennung:
+  - Vor dem Austrittsdatum: Rollen übergeben wie im Rollenregister beschrieben; offene Aufgaben neu verteilt
+  - Am Austrittsdatum: Schlüssel, Konten und gemeinsame Werkzeuge zurückgegeben oder gesperrt; Zeitguthaben verfallen (kein Geldwert)
+  - Innerhalb von 60 Tagen nach dem Austrittsdatum: private Gegenstände entfernt; gemeinsame Vermögenswerte bleiben bei der Gemeinschaft
+  - Innerhalb von 90 Tagen nach dem Austrittsdatum: offene Erstattungen beglichen
+- Erzwungener Austritt:
+  - Nur nach Abschluss der Verantwortlichkeits-Prüfung und eines etwaigen Einspruchs (Konfliktlösungsleiter, Stufen 4–6)
+  - Entschieden vom Allgemeinen Kreis wie in der Entscheidungsmatrix festgelegt; das Mitglied erhält Entscheidung und Begründung schriftlich
+- Nach dem Austritt:
+  - Status als Ausgetretenes Mitglied dokumentiert; Rechte, die nicht an die Mitgliedschaft gebunden sind (eigene Unterlagen, ausstehende Zahlungen), bleiben bestehen
+
+## B.8 Beispiel Mitgliedschaftsstatus-Register (Auszug)
+
+| Status | Rechte | Pflichten | Eintrittsbedingung | Austrittsbedingung |
+|---|---|---|---|---|
+| Bewerber:in | Offene Treffen besuchen; alle Artefakte von Schicht 0 und Schicht 1 lesen | Onboarding-Schritte 1–2 abschließen | Schriftliche Bewerbung zur Prüfung angenommen | Als Probemitglied aufgenommen, zurückgezogen oder mit Begründung abgelehnt |
+| Probemitglied | Gemeinsame Räume nutzen; operativen Kreisen beitreten; im Allgemeinen Kreis sprechen, keine Stimme bei strategischen oder konstitutionellen Entscheidungen | 8 Beitragsstunden pro Monat; Onboarding abschließen | Onboarding abgeschlossen und Aufnahmeentscheidung dokumentiert | Übergangsentscheidung nach 3 Monaten: Vollmitglied, eine Verlängerung um bis zu 3 Monate oder Austritt |
+| Vollmitglied | Alle Teilnahmerechte laut Entscheidungsmatrix; kann jede Rolle übernehmen | 12 Beitragsstunden pro Monat; Invarianten und Identitätsbeschränkungen einhalten | Positive Übergangsentscheidung dokumentiert | Freiwilliger Austritt oder erzwungener Austritt nach dem Austritts- & Trennungsprotokoll |
+| Suspendiertes Mitglied (optional) | Wohn- und Austrittsrechte bleiben; keine Rollen oder Stimmen | Am vereinbarten Reparaturplan mitwirken | Entscheidung der Verantwortlichkeits-Prüfung, für höchstens 3 Monate | Prüfungsdatum: Rechte wiederhergestellt oder Prozess für erzwungenen Austritt beginnt |
+| Ausgetretenes Mitglied | Zugang zu eigenen Unterlagen; Begleichung ausstehender Zahlungen | Schlüssel und gemeinsames Eigentum zurückgeben | Austrittsdatum dokumentiert | Keine; ein Wiedereintritt beginnt erneut als Bewerber:in |
+
+- Registereintrag (pro Person): Name, aktueller Status, seit (Datum), Link zum Entscheidungsprotokoll
+- Jede Person hat zu jedem Zeitpunkt genau einen Status
+
+## B.9 Beispiel Entscheidungsmatrix (Auszug)
 
 | Entscheidungsbereich | Entscheidungstyp | Autorisiertes Gremium | Mechanismus | Schwelle | Eskalation |
 |----------------|--------------|-----------------|-----------|-----------|------------|
@@ -1567,7 +1650,30 @@ Die Beispiele dienen nur zur Information und sollten nicht als vorgeschriebene F
 | Kern-Invariante hinzufügen/entfernen | Konstitutionell | Allgemeiner Kreis | Abstimmung | Supermehrheit (80 %) | Konstitutionelle Prüfung |
 | Rollenernennung | Operativ | Kreisleitung | Konsent | Keine Einwände | Governance-Kreis |
 
-## B.4 Beispiel Internes Wirtschaftsprotokoll (Auszug)
+## B.10 Beispiel Governance-Protokoll (Auszug)
+
+1. Vorschlag: Jedes Vollmitglied reicht einen schriftlichen Vorschlag ein, der seinen Entscheidungstyp und die zugehörige Zeile der Entscheidungsmatrix nennt
+2. Prüfung: vor der Entscheidung für alle Mitglieder veröffentlicht, mindestens 3 Tage vorher bei operativen, 7 Tage bei strategischen und 30 Tage bei konstitutionellen Entscheidungen; Fragen und Einwände werden schriftlich gesammelt
+3. Entscheidung: durch das Gremium, den Mechanismus und die Schwelle laut Entscheidungsmatrix
+4. Umsetzung: Die benannte Rolle setzt die Entscheidung bis zum Datum des Inkrafttretens um und berichtet zurück
+5. Dokumentation: Das Entscheidungsprotokoll (Typ, Autorität, Mechanismus und Schwelle, Ergebnis, Datum des Inkrafttretens) wird innerhalb von 3 Tagen im Entscheidungslog veröffentlicht
+6. Einspruch: Jedes Mitglied kann innerhalb von 14 Tagen eine Überprüfung beantragen; diese erfolgt durch ein anderes Gremium als das, das entschieden hat
+
+- Widersprüchliche Entscheidungen:
+  - Eine Entscheidung höheren Typs hat Vorrang (konstitutionell vor strategisch vor operativ)
+  - Bei Entscheidungen gleichen Typs gilt die spätere, es sei denn, sie wurde außerhalb ihrer Autorität getroffen
+  - Der Governance-Kreis dokumentiert, welche Entscheidung gilt und warum
+
+## B.11 Beispiel Autoritätenregister (Auszug)
+
+| Rolle / Gremium | Autoritätsumfang | Grenzen | Amtszeit | Grundlage |
+|---|---|---|---|---|
+| Allgemeiner Kreis (alle Vollmitglieder) | Konstitutionelle Entscheidungen; Ausgaben > 5.000; Eskalationen aus anderen Kreisen | Kann Invarianten nicht außer Kraft setzen; handelt nur über die Entscheidungsmatrix | Ständig | Status als Vollmitglied |
+| Finanzkreis | Jahresbudget; Ausgaben 501–5.000 | Keine Schulden oder langfristigen Verpflichtungen; kann Transparenzregeln nicht ändern | 1 Jahr pro Mitglied | Delegiert durch den Allgemeinen Kreis (Entscheidungsprotokoll [Platzhalter]) |
+| Kassenwart:in | Zahlungen ≤ 500 innerhalb genehmigter Kategorien | Keine Budgetgenehmigung; kann eigene Anträge nicht genehmigen | 6 Monate, einmal verlängerbar | Ernannt durch den Finanzkreis |
+| Sicherheitskontakt | Sofortige Schutzmaßnahmen in sicherheitskritischen Fällen | Höchstens 7 Tage pro Maßnahme; Prüfung durch den Governance-Kreis innerhalb von 72 Stunden | Pro Vorfall | Rechenschaftsprotokoll |
+
+## B.12 Beispiel Internes Wirtschaftsprotokoll (Auszug)
 
 - Anerkannte Beitragskategorien:
   - Arbeit (Instandhaltung, Bau, Lebensmittelproduktion)
@@ -1586,68 +1692,7 @@ Die Beispiele dienen nur zur Information und sollten nicht als vorgeschriebene F
   - Jedes Mitglied kann innerhalb von 30 Tagen eine Überprüfung eines Eintrags beantragen
   - Korrekturen erfordern eine dokumentierte Begründung und werden in einer Änderungshistorie protokolliert
 
-## B.5 Beispiel Konfliktlösungsleiter (Auszug)
-
-1. Direktes Gespräch (informelle Klärung)  
-2. Begleitete Mediation (neutrale Moderation, ausgewählt aus einer genehmigten Liste)  
-3. Verantwortlichkeits-Aufnahme (dokumentierte Aufnahme; Schutzmaßnahmen gegen Vergeltung aktiviert)  
-4. Verantwortlichkeits-Prüfung (Ergebnisse, Reparaturplan und verhältnismäßige Maßnahmen)  
-5. Governance-Entscheidung (falls Autorität, Zugang oder Rollen geändert werden müssen)  
-6. Trennungsprozess (falls erforderlich; koordiniert mit Schicht 1 Austritts- und Trennungsprotokoll)
-
-## B.6 Beispiel Änderungsvorschlag-Vorlage (Auszug)
-
-- Änderungstitel:
-- Zusammenfassung (1–3 Sätze):
-- Betroffene Schichten und Artefakte (Links):
-- Änderungstyp:
-  - Dauerhafte Änderung / Experiment
-- Entscheidungstyp und autorisierter Entscheidungsweg (Verweis auf Entscheidungsmatrix):
-- Begründung:
-- Risiken und Gegenmaßnahmen:
-- Übergangs- und Migrationsplan:
-- Rollback-Plan und Rollback-Auslöser:
-- Datum des Inkrafttretens und Überprüfungsdatum:
-
-## B.7 Beispiel Mitgliedschaftsvereinbarung (Auszug)
-
-- Mitgliedschaftsstatus bei Unterzeichnung: Probe / Voll
-- Mitgliedsrechte (Beispiele):
-  - Zugang zu den als transparent definierten Entscheidungsprotokollen
-  - Teilnahmerechte gemäß Entscheidungstyp
-  - Ein definierter Austrittspfad zu jeder Zeit
-- Mitgliedspflichten (Beispiele):
-  - Beitragserwartungen gemäß Rolle und Mitgliedschaftsstatus
-  - Einhaltung der erklärten Invarianten und Sicherheitsregeln
-  - Teilnahme an Mindest-Onboarding- und Überprüfungsprozessen
-- Verweis auf ordnungsgemäßes Verfahren:
-  - „Jeder erzwungene Austritt oder Zugangsbeschränkung folgt dem Schicht 4 ordnungsgemäßen Verfahren und dem Austrittsprotokoll."
-
-## B.8 Beispiel Onboarding-Protokoll (Auszug)
-
-1. Zugang zu RCOS-Artefakten (Schicht 0–6) und lokalen Modulen bereitstellen
-2. Ausdrückliche Zustimmung zu Schicht 0 und Schicht 1 Artefakten bestätigen
-3. Initialen Mitgliedschaftsstatus und Onboarding-Buddy zuweisen
-4. Orientierung zu Sicherheits- und Konfliktprozessen abschließen
-5. Geltungsbereichsgrenzen und was außerhalb des Geltungsbereichs liegt besprechen
-6. Onboarding-Abschluss im Mitgliedschaftsregister dokumentieren
-
-## B.9 Beispiel Rollenregister-Eintrag (Auszug)
-
-- Rollenname: Kassenwart:in
-- Zweck: Kassenunterlagen pflegen und autorisierte Zahlungen ausführen
-- Autoritätsumfang:
-  - Zahlungen ≤ 500 innerhalb genehmigter Kategorien ausführen
-- Beschränkungen:
-  - Keine Befugnis, Budgets zu genehmigen oder Transparenzregeln zu ändern
-- Amtszeit:
-  - 6 Monate, einmal ohne Prüfung verlängerbar
-- Rechenschaftspflicht:
-  - Monatlich veröffentlichter Kassenbericht; vierteljährliche Prüfung
-- Ernennung/Abberufung:
-  - Ernannt durch den Finanzkreis; abberufbar durch Prüfung des Governance-Kreises
-
-## B.10 Beispiel Kassenregelwerk (Auszug)
+## B.13 Beispiel Kassenregelwerk (Auszug)
 
 - Transparenz:
   - Monatliche Bilanz und Cashflow-Zusammenfassung, veröffentlicht für alle Mitglieder
@@ -1663,7 +1708,72 @@ Die Beispiele dienen nur zur Information und sollten nicht als vorgeschriebene F
 - Interessenkonflikt:
   - Ein:e Antragsteller:in darf den eigenen Ausgabenantrag nicht genehmigen
 
-## B.11 Beispiel Besprechungsvorlage (Auszug)
+## B.14 Beispiel Konfliktlösungsleiter (Auszug)
+
+1. Direktes Gespräch (informelle Klärung)  
+2. Begleitete Mediation (neutrale Moderation, ausgewählt aus einer genehmigten Liste)  
+3. Verantwortlichkeits-Aufnahme (dokumentierte Aufnahme; Schutzmaßnahmen gegen Vergeltung aktiviert)  
+4. Verantwortlichkeits-Prüfung (Ergebnisse, Reparaturplan und verhältnismäßige Maßnahmen)  
+5. Governance-Entscheidung (falls Autorität, Zugang oder Rollen geändert werden müssen)  
+6. Trennungsprozess (falls erforderlich; koordiniert mit Schicht 1 Austritts- und Trennungsprotokoll)
+
+## B.15 Beispiel Rechenschaftsprotokoll (Auszug)
+
+- Auslöser:
+  - Ein Anliegen auf Stufe 3 der Konfliktlösungsleiter
+  - Wiederholter Verstoß gegen eine Mitgliedspflicht oder Identitätsbeschränkung
+  - Beiträge unter den Erwartungen in 3 aufeinanderfolgenden Monaten
+- Aufnahme und Benachrichtigung:
+  - Schriftliche Aufnahme durch zwei Verantwortlichkeits-Beauftragte
+  - Die betroffene Person wird innerhalb von 7 Tagen benachrichtigt, es sei denn, die Benachrichtigung würde jemanden gefährden
+- Ordnungsgemäßes Verfahren:
+  - Recht, die Anliegen einzusehen, schriftlich und persönlich zu antworten und eine Begleitperson mitzubringen
+  - Die Prüfenden haben keinen Interessenkonflikt mit einer der Parteien
+- Schutzmaßnahmen:
+  - Keine Nachteile für Personen, die ein Anliegen vorbringen, aussagen oder Einspruch einlegen; Vergeltung eröffnet einen neuen Fall
+  - Ist ein:e Rolleninhaber:in beteiligt: externe Moderation, und deren Rollenautorität über die Parteien ruht für die Dauer des Falls
+- Maßnahmen (Reparatur zuerst):
+  - Reparaturvereinbarung oder begleitete Wiedergutmachung
+  - Vorübergehende Entbindung von einer Rolle
+  - Suspendierung für höchstens 3 Monate
+  - Erzwungener Austritt, nur über das Austritts- & Trennungsprotokoll
+- Einspruch und Wiederherstellung:
+  - Einspruch beim Governance-Kreis innerhalb von 14 Tagen
+  - Rechte werden wiederhergestellt, wenn der Reparaturplan abgeschlossen und geprüft ist
+
+## B.16 Beispiel Betriebshandbuch (Auszug)
+
+- Kernprozess: wöchentliche Prüfung des Wassersystems
+  - Verantwortlich: Infrastruktur-Verantwortliche:r; Vertretung: Rotation im Betriebskreis
+  - Ablauf: Checkliste [Platzhalter]; Ergebnisse im Betriebslog festgehalten
+  - Übergabe: Checkliste und Log liegen im gemeinsamen Laufwerk, sodass jedes geschulte Mitglied übernehmen kann
+- Arbeitslastgrenzen:
+  - Besprechungen: höchstens 4 Stunden pro Mitglied und Woche
+  - Rollen: höchstens 2 Rollen pro Mitglied gleichzeitig
+  - Entlastung: Mitglieder können den Betriebskreis um Umverteilung bitten; Antwort innerhalb von 7 Tagen
+- Vorübergehende Aufgaben:
+  - Auf 3 Monate befristet; danach entweder als Rolle im Rollenregister erfasst oder beendet
+- Informationsfluss:
+  - Alle Betriebsunterlagen sind für jedes Mitglied im gemeinsamen Laufwerk lesbar, außer zugangsbeschränkten Rechenschaftsunterlagen
+- Kontinuität:
+  - Jeder Kernprozess hat eine benannte Vertretung; Überprüfung alle 6 Monate
+
+## B.17 Beispiel Rollenregister-Eintrag (Auszug)
+
+- Rollenname: Kassenwart:in
+- Zweck: Kassenunterlagen pflegen und autorisierte Zahlungen ausführen
+- Autoritätsumfang:
+  - Zahlungen ≤ 500 innerhalb genehmigter Kategorien ausführen
+- Beschränkungen:
+  - Keine Befugnis, Budgets zu genehmigen oder Transparenzregeln zu ändern
+- Amtszeit:
+  - 6 Monate, einmal ohne Prüfung verlängerbar
+- Rechenschaftspflicht:
+  - Monatlich veröffentlichter Kassenbericht; vierteljährliche Prüfung
+- Ernennung/Abberufung:
+  - Ernannt durch den Finanzkreis; abberufbar durch Prüfung des Governance-Kreises
+
+## B.18 Beispiel Besprechungsvorlage (Auszug)
 
 - Besprechungstyp: Operativ
 - Datum/Uhrzeit:
@@ -1682,7 +1792,54 @@ Die Beispiele dienen nur zur Information und sollten nicht als vorgeschriebene F
   - Ergebnis:
   - Datum des Inkrafttretens:
 
-## B.12 Beispiel Lernprotokoll-Eintrag (Auszug)
+## B.19 Beispiel Änderungsprotokoll (Auszug)
+
+- Vorschlag:
+  - Eingereicht mit der Änderungsvorschlag-Vorlage (siehe B.20)
+- Einordnung:
+  - Der Governance-Kreis bestätigt den Entscheidungstyp; jede Änderung an Zweck, Geltungsbereich, Invarianten oder Identitätsbeschränkungen von Schicht 0 ist konstitutionell
+- Prüfungsfristen:
+  - Operativ: 3 Tage; strategisch: 7 Tage; konstitutionell: 30 Tage mit zwei Lesungen
+- Annahme und Veröffentlichung:
+  - Entschieden wie in der Entscheidungsmatrix festgelegt; vor dem Inkrafttreten in der Versionshistorie dokumentiert
+- Experimente:
+  - In jedem betroffenen Artefakt als „Experiment" gekennzeichnet; Laufzeit höchstens 6 Monate; enden, sofern sie nicht per Entscheidung verlängert werden
+- Rollback:
+  - Das Gremium, das eine Änderung angenommen hat, kann sie zurücknehmen; eine ausgelöste Rollback-Bedingung startet innerhalb von 14 Tagen eine Überprüfung
+- Notfalländerungen:
+  - Nur bei sicherheitskritischen Bedingungen; entschieden vom Governance-Kreis; höchstens 30 Tage gültig; berühren nie Invarianten; danach ratifiziert oder zurückgenommen
+
+## B.20 Beispiel Änderungsvorschlag-Vorlage (Auszug)
+
+- Änderungstitel:
+- Zusammenfassung (1–3 Sätze):
+- Betroffene Schichten und Artefakte (Links):
+- Änderungstyp:
+  - Dauerhafte Änderung / Experiment
+- Entscheidungstyp und autorisierter Entscheidungsweg (Verweis auf Entscheidungsmatrix):
+- Begründung:
+- Risiken und Gegenmaßnahmen:
+- Übergangs- und Migrationsplan:
+- Rollback-Plan und Rollback-Auslöser:
+- Datum des Inkrafttretens und Überprüfungsdatum:
+
+## B.21 Beispiel Versionshistorie-Eintrag (Auszug)
+
+- Version: 0.8 — „Konsent für operative Entscheidungen"
+- Angenommen: 2026-03-10; in Kraft: 2026-04-01
+- Entscheidungsprotokoll:
+  - Entscheidungstyp: Strategisch
+  - Autorität: Allgemeiner Kreis
+  - Mechanismus/Schwelle: Abstimmung, Mehrheit
+  - Link: [Platzhalter]
+- Zusammenfassung der Änderungen:
+  - Entscheidungsmatrix: Operative Entscheidungen wechseln von Mehrheitsabstimmung zu Konsent
+- Migrationshinweise:
+  - Vorschläge, die vor dem 2026-04-01 eingereicht wurden, werden nach der alten Regel entschieden
+- Ersetzt:
+  - 0.7, in Kraft vom 2026-01-15 bis 2026-03-31 (archiviert unter [Platzhalter])
+
+## B.22 Beispiel Lernprotokoll-Eintrag (Auszug)
 
 - Datum:
 - Auslösendes Ereignis:
@@ -1730,7 +1887,7 @@ Empfohlenes Format:
 
 | Schicht | Implementierte Pflichtartefakte | Öffentliche(r) Link(s) | Version/Datum | Anmerkungen |
 |---:|---|---|---|---|
-| 0 | Zweckcharta; Geltungsbereichserklärung; Invariantenregister | [Platzhalter] | v0.3 / 2026-01-01 | Zweck stabil; Invarianten werden vierteljährlich überprüft |
+| 0 | Zweckcharta; Geltungsbereichserklärung; Invariantenregister; Register der Identitätsbeschränkungen | [Platzhalter] | v0.3 / 2026-01-01 | Zweck stabil; Invarianten werden vierteljährlich überprüft |
 | 1 | Mitgliedschaftsvereinbarung; Onboarding-Protokoll; Austritts- & Trennungsprotokoll; Mitgliedschaftsstatus-Register | [Platzhalter] | v1.1 / 2026-02-15 | Probezeit beträgt 3 Monate |
 | 2 | Entscheidungsmatrix; Governance-Protokoll; Autoritätenregister | [Platzhalter] | v0.8 / 2026-03-10 | Konsent für operative, Abstimmung für strategische Entscheidungen |
 | 3 | Protokoll für die interne Wirtschaft; Kassensatzung | [Platzhalter] | v0.5 / 2026-03-20 | Monatliche Kassenberichte werden veröffentlicht |
