@@ -1616,11 +1616,11 @@ Die Beispiele dienen nur zur Information und sollten nicht als vorgeschriebene F
 - Freiwilliger Austritt:
   - Schriftliche Mitteilung an die für Mitgliedschaft verantwortliche Person; der Austritt wird 30 Tage später wirksam oder früher nach Vereinbarung
   - Keine Begründung nötig; keine Austrittsgebühr oder Strafe
-- Trennung (vor dem Austrittsdatum abgeschlossen):
-  - Rollen: übergeben wie im Rollenregister beschrieben; offene Aufgaben neu verteilt
-  - Zugang: Schlüssel, Konten und gemeinsame Werkzeuge am Austrittsdatum zurückgegeben oder gesperrt
-  - Vermögenswerte: private Gegenstände innerhalb von 60 Tagen entfernt; gemeinsame Vermögenswerte bleiben bei der Gemeinschaft
-  - Finanzen: Zeitguthaben verfallen beim Austritt (kein Geldwert); offene Erstattungen innerhalb von 90 Tagen beglichen
+- Trennung:
+  - Vor dem Austrittsdatum: Rollen übergeben wie im Rollenregister beschrieben; offene Aufgaben neu verteilt
+  - Am Austrittsdatum: Schlüssel, Konten und gemeinsame Werkzeuge zurückgegeben oder gesperrt; Zeitguthaben verfallen (kein Geldwert)
+  - Innerhalb von 60 Tagen nach dem Austrittsdatum: private Gegenstände entfernt; gemeinsame Vermögenswerte bleiben bei der Gemeinschaft
+  - Innerhalb von 90 Tagen nach dem Austrittsdatum: offene Erstattungen beglichen
 - Erzwungener Austritt:
   - Nur nach Abschluss der Verantwortlichkeits-Prüfung und eines etwaigen Einspruchs (Konfliktlösungsleiter, Stufen 4–6)
   - Entschieden vom Allgemeinen Kreis wie in der Entscheidungsmatrix festgelegt; das Mitglied erhält Entscheidung und Begründung schriftlich
@@ -1653,7 +1653,7 @@ Die Beispiele dienen nur zur Information und sollten nicht als vorgeschriebene F
 ## B.10 Beispiel Governance-Protokoll (Auszug)
 
 1. Vorschlag: Jedes Vollmitglied reicht einen schriftlichen Vorschlag ein, der seinen Entscheidungstyp und die zugehörige Zeile der Entscheidungsmatrix nennt
-2. Prüfung: mindestens 7 Tage vor der Entscheidung für alle Mitglieder veröffentlicht (30 Tage bei konstitutionellen Entscheidungen); Fragen und Einwände werden schriftlich gesammelt
+2. Prüfung: vor der Entscheidung für alle Mitglieder veröffentlicht, mindestens 3 Tage vorher bei operativen, 7 Tage bei strategischen und 30 Tage bei konstitutionellen Entscheidungen; Fragen und Einwände werden schriftlich gesammelt
 3. Entscheidung: durch das Gremium, den Mechanismus und die Schwelle laut Entscheidungsmatrix
 4. Umsetzung: Die benannte Rolle setzt die Entscheidung bis zum Datum des Inkrafttretens um und berichtet zurück
 5. Dokumentation: Das Entscheidungsprotokoll (Typ, Autorität, Mechanismus und Schwelle, Ergebnis, Datum des Inkrafttretens) wird innerhalb von 3 Tagen im Entscheidungslog veröffentlicht

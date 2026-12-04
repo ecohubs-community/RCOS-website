@@ -128,11 +128,11 @@ sections:
           - Voluntary exit:
             - Written notice to the Membership Steward; exit takes effect 30 days later, or earlier by agreement
             - No reason required; no exit fee or penalty
-          - Separation (completed before the exit date):
-            - Roles: handed over as described in the Role Registry; open tasks reassigned
-            - Access: keys, accounts, and shared tools returned or revoked on the exit date
-            - Assets: private belongings removed within 60 days; shared assets stay with the community
-            - Finances: time credits expire on exit (no cash value); open reimbursements settled within 90 days
+          - Separation:
+            - Before the exit date: roles handed over as described in the Role Registry; open tasks reassigned
+            - On the exit date: keys, accounts, and shared tools returned or revoked; time credits expire (no cash value)
+            - Within 60 days after the exit date: private belongings removed; shared assets stay with the community
+            - Within 90 days after the exit date: open reimbursements settled
           - Forced exit:
             - Only after the accountability review and any appeal are complete (Conflict Resolution Ladder, steps 4–6)
             - Decided by the General Circle as set out in the Decision Matrix; the member receives the decision and reasons in writing
@@ -176,7 +176,7 @@ sections:
         kind: md
         md: |-
           1. Proposal: any Full Member submits a written proposal that names its decision type and the Decision Matrix row it falls under
-          2. Review: published to all members at least 7 days before the decision (30 days for constitutional decisions); questions and objections collected in writing
+          2. Review: published to all members before the decision, at least 3 days ahead for operational, 7 days for strategic, and 30 days for constitutional decisions; questions and objections collected in writing
           3. Decision: made by the body, mechanism, and threshold in the Decision Matrix
           4. Execution: the named role carries out the decision by its effective date and reports back
           5. Documentation: the decision record (type, authority, mechanism and threshold, outcome, effective date) is published in the decision log within 3 days

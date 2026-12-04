@@ -1,5 +1,5 @@
 lang: fr
-sourceHash: '54b28d09'
+sourceHash: 'd89d11d4'
 title: Annexe B — Exemples d'artefacts (non normatif)
 intro: |-
   Cette annexe fournit des **exemples illustratifs** d'artefacts référencés dans la spécification.  
@@ -115,11 +115,11 @@ sections:
           - Sortie volontaire :
             - Préavis écrit adressé à la personne responsable des adhésions ; la sortie prend effet 30 jours plus tard, ou plus tôt d'un commun accord
             - Aucune justification requise ; ni frais de sortie ni pénalité
-          - Séparation (achevée avant la date de sortie) :
-            - Rôles : transmis comme décrit dans le registre des rôles ; tâches en cours réattribuées
-            - Accès : clés, comptes et outils partagés restitués ou révoqués à la date de sortie
-            - Biens : effets personnels retirés sous 60 jours ; les biens partagés restent à la communauté
-            - Finances : les crédits-temps expirent à la sortie (sans valeur monétaire) ; remboursements en attente réglés sous 90 jours
+          - Séparation :
+            - Avant la date de sortie : rôles transmis comme décrit dans le registre des rôles ; tâches en cours réattribuées
+            - À la date de sortie : clés, comptes et outils partagés restitués ou révoqués ; les crédits-temps expirent (sans valeur monétaire)
+            - Dans les 60 jours suivant la date de sortie : effets personnels retirés ; les biens partagés restent à la communauté
+            - Dans les 90 jours suivant la date de sortie : remboursements en attente réglés
           - Sortie forcée :
             - Uniquement après l'achèvement de l'examen de responsabilisation et de tout recours (échelle de résolution des conflits, étapes 4 à 6)
             - Décidée par le Cercle Général comme prévu dans la matrice de décision ; le membre reçoit la décision et ses motifs par écrit
@@ -159,7 +159,7 @@ sections:
       b1:
         md: |-
           1. Proposition : tout Membre à part entière soumet une proposition écrite qui indique son type de décision et la ligne de la matrice de décision dont elle relève
-          2. Examen : publiée à l'ensemble des membres au moins 7 jours avant la décision (30 jours pour les décisions constitutionnelles) ; questions et objections recueillies par écrit
+          2. Examen : publiée à l'ensemble des membres avant la décision, au moins 3 jours à l'avance pour les décisions opérationnelles, 7 jours pour les stratégiques et 30 jours pour les constitutionnelles ; questions et objections recueillies par écrit
           3. Décision : prise par l'organe, le mécanisme et le seuil prévus dans la matrice de décision
           4. Exécution : le rôle désigné met en œuvre la décision avant sa date d'entrée en vigueur et en rend compte
           5. Documentation : le registre de décision (type, autorité, mécanisme et seuil, résultat, date d'entrée en vigueur) est publié dans le journal des décisions sous 3 jours

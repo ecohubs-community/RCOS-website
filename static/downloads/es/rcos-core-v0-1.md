@@ -1616,11 +1616,11 @@ Los ejemplos son solo informativos y no deben tratarse como formatos o implement
 - Salida voluntaria:
   - Aviso por escrito a la persona responsable de membresía; la salida es efectiva 30 días después, o antes por acuerdo
   - No se requiere justificación; sin cuota de salida ni penalización
-- Separación (completada antes de la fecha de salida):
-  - Roles: traspasados según lo descrito en el Registro de Roles; tareas abiertas reasignadas
-  - Acceso: llaves, cuentas y herramientas compartidas devueltas o revocadas en la fecha de salida
-  - Bienes: pertenencias privadas retiradas en un plazo de 60 días; los bienes compartidos permanecen en la comunidad
-  - Finanzas: los créditos de tiempo caducan al salir (sin valor monetario); reembolsos pendientes liquidados en un plazo de 90 días
+- Separación:
+  - Antes de la fecha de salida: roles traspasados según lo descrito en el Registro de Roles; tareas abiertas reasignadas
+  - En la fecha de salida: llaves, cuentas y herramientas compartidas devueltas o revocadas; los créditos de tiempo caducan (sin valor monetario)
+  - En los 60 días posteriores a la fecha de salida: pertenencias privadas retiradas; los bienes compartidos permanecen en la comunidad
+  - En los 90 días posteriores a la fecha de salida: reembolsos pendientes liquidados
 - Salida forzada:
   - Solo después de completar la revisión de rendición de cuentas y cualquier apelación (Escalera de Resolución de Conflictos, pasos 4–6)
   - Decidida por el Círculo General según la Matriz de Decisiones; el miembro recibe la decisión y sus motivos por escrito
@@ -1653,7 +1653,7 @@ Los ejemplos son solo informativos y no deben tratarse como formatos o implement
 ## B.10 Ejemplo de Protocolo de Gobernanza (Extracto)
 
 1. Propuesta: cualquier Miembro Pleno presenta una propuesta escrita que indica su tipo de decisión y la fila de la Matriz de Decisiones que le corresponde
-2. Revisión: publicada para todos los miembros al menos 7 días antes de la decisión (30 días para decisiones constitucionales); preguntas y objeciones se recogen por escrito
+2. Revisión: publicada para todos los miembros antes de la decisión, con al menos 3 días de antelación para decisiones operativas, 7 días para estratégicas y 30 días para constitucionales; preguntas y objeciones se recogen por escrito
 3. Decisión: tomada por el órgano, el mecanismo y el umbral de la Matriz de Decisiones
 4. Ejecución: el rol designado ejecuta la decisión antes de su fecha de vigencia e informa de vuelta
 5. Documentación: el registro de decisión (tipo, autoridad, mecanismo y umbral, resultado, fecha de vigencia) se publica en el registro de decisiones en un plazo de 3 días

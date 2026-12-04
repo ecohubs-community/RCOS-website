@@ -1,5 +1,5 @@
 lang: pt-br
-sourceHash: '54b28d09'
+sourceHash: 'd89d11d4'
 title: Apêndice B — Exemplos de Artefatos (Não Normativo)
 intro: |-
   Este apêndice fornece **exemplos ilustrativos** de artefatos referenciados na especificação.  
@@ -115,11 +115,11 @@ sections:
           - Saída voluntária:
             - Aviso por escrito à pessoa responsável pela membresia; a saída vale 30 dias depois, ou antes por acordo
             - Nenhuma justificativa exigida; sem taxa de saída ou penalidade
-          - Separação (concluída antes da data de saída):
-            - Papéis: repassados conforme descrito no Registro de Papéis; tarefas em aberto redistribuídas
-            - Acesso: chaves, contas e ferramentas compartilhadas devolvidas ou revogadas na data de saída
-            - Bens: pertences pessoais retirados em até 60 dias; bens compartilhados ficam com a comunidade
-            - Finanças: créditos de tempo expiram na saída (sem valor em dinheiro); reembolsos pendentes quitados em até 90 dias
+          - Separação:
+            - Antes da data de saída: papéis repassados conforme descrito no Registro de Papéis; tarefas em aberto redistribuídas
+            - Na data de saída: chaves, contas e ferramentas compartilhadas devolvidas ou revogadas; créditos de tempo expiram (sem valor em dinheiro)
+            - Em até 60 dias após a data de saída: pertences pessoais retirados; bens compartilhados ficam com a comunidade
+            - Em até 90 dias após a data de saída: reembolsos pendentes quitados
           - Saída forçada:
             - Somente após a conclusão da revisão de responsabilização e de qualquer recurso (Escada de Resolução de Conflitos, etapas 4–6)
             - Decidida pelo Círculo Geral conforme a Matriz de Decisão; o membro recebe a decisão e os motivos por escrito
@@ -159,7 +159,7 @@ sections:
       b1:
         md: |-
           1. Proposta: qualquer Membro Pleno envia uma proposta escrita que indica seu tipo de decisão e a linha da Matriz de Decisão em que se enquadra
-          2. Análise: publicada a todos os membros pelo menos 7 dias antes da decisão (30 dias para decisões constitucionais); perguntas e objeções recolhidas por escrito
+          2. Análise: publicada a todos os membros antes da decisão, com pelo menos 3 dias de antecedência para decisões operacionais, 7 dias para estratégicas e 30 dias para constitucionais; perguntas e objeções recolhidas por escrito
           3. Decisão: tomada pelo órgão, mecanismo e limiar definidos na Matriz de Decisão
           4. Execução: o papel designado executa a decisão até a data de vigência e presta contas
           5. Documentação: o registro de decisão (tipo, autoridade, mecanismo e limiar, resultado, data de vigência) é publicado no log de decisões em até 3 dias
