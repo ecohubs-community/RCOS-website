@@ -1,5 +1,5 @@
 lang: de
-sourceHash: 3d261f1e
+sourceHash: c50f0e83
 sections:
   '3.1':
     inShort: Jede Person, die mit der Gemeinschaft verbunden ist, befindet sich in genau einem klar benannten Status – von der Bewerbung bis zum ausgetretenen Mitglied –, und jeder Status sagt, was diese Person darf und was sie tun muss.
@@ -29,14 +29,30 @@ sections:
         question: Haben Menschen auf Probe weniger Rechte?
         answer: Das können sie, aber ihre Pflichten müssen genauso explizit sein wie die aller anderen.
   '3.4':
-    inShort: Zu jeder Pflicht gehört ein passendes Recht, und beides ist für jeden Mitgliedschaftsstatus aufgeschrieben.
+    inShort: 'Jede Pflicht hat eine klare Grenze und ein passendes Recht: Wer etwas tun soll, bekommt auch die Rechte, den Zugang oder die Befugnis, die es dafür braucht. Beides ist für jeden Mitgliedschaftsstatus aufgeschrieben.'
     questions:
       open-ended-obligation:
         question: Können wir von Mitgliedern verlangen, „überall zu helfen, wo es gerade nötig ist“?
-        answer: Nicht als Pflicht. Pflichten dürfen nicht offen oder unbestimmt sein; sagt, was erwartet wird und in welchem Umfang.
+        answer: 'Nicht als Pflicht. Pflichten dürfen nicht offen oder unbestimmt sein: Sagt, was erwartet wird, in welchem Umfang und bis wann, damit alle erkennen, wann sie ihren Teil getan haben. Um mehr Hilfe bitten könnt ihr trotzdem, solange ein Nein keine Folgen hat.'
+        good:
+          - „Jedes Mitglied übernimmt 8 Stunden im Monat eine Aufgabe aus dem Instandhaltungsplan.“
+          - „Wer länger als vier Wochen weg ist, sagt vorher der für Mitgliedschaft verantwortlichen Person Bescheid.“
+          - „Probemitglieder machen bis zum Ende ihrer Probezeit an einem Arbeitstag im Monat mit.“
+        bad:
+          - „Mitglieder helfen überall, wo es gerade nötig ist.“ Niemand kann erkennen, wann er oder sie genug getan hat.
+          - „Alle zeigen Einsatz für die Gemeinschaft.“ Das kann alles bedeuten und lässt sich deshalb gegen jede Person verwenden.
+          - „Mitglieder stehen für dringende Arbeiten bereit.“ Es gibt keine Grenze, wie oft oder wie lange.
       obligation-without-right:
         question: Können wir eine Pflicht durchsetzen, zu der es kein passendes Recht gibt?
-        answer: Nein. Eine Pflicht kann nur durchgesetzt werden, wenn ein entsprechendes, dokumentiertes Recht existiert.
+        answer: Nein. Wenn die Gemeinschaft von jemandem etwas erwartet, muss sie auch die Rechte, den Zugang oder die Befugnis geben, die es dafür braucht, und das aufschreiben. Das passende Recht kann auch sein, was die Person im Gegenzug bekommt, etwa Mitsprache bei den Entscheidungen, die sie mit umsetzt. Solange es fehlt oder nur mündlich besteht, kann niemand auf die Pflicht festgelegt werden.
+        good:
+          - Mitglieder tragen die im Jahresbudget festgelegten Kosten mit. Sie können die Konten jederzeit einsehen und über das Budget abstimmen.
+          - Die Person mit der Küchenrolle hält die Vorräte aufgefüllt. Zur Rolle gehören ein Monatsbudget und Zugang zum Gemeinschaftskonto.
+          - Mitglieder, die in einem Konflikt benannt sind, nehmen am Verfahren teil. Sie haben das Recht, angehört zu werden und eine Begleitperson mitzubringen.
+        bad:
+          - Die Person mit der Küchenrolle soll die Vorräte aufgefüllt halten, aber jeden Einkauf muss jemand anderes genehmigen. Es fehlt die Befugnis, die Aufgabe zu erledigen.
+          - Probemitglieder sollen alle Hausregeln befolgen, aber die Regeln liegen in einem Ordner, den nur Vollmitglieder öffnen können. Es fehlt der Zugang.
+          - Mitglieder zahlen einen Monatsbeitrag und hören, sie könnten zu den Finanzen „jederzeit fragen“. Das Recht ist nicht dokumentiert.
   '3.5':
     inShort: Sagt, welche Teilnahme ihr erwartet, welche Arten von Beitrag zählen und was passiert, wenn jemand aufhört mitzumachen.
     questions:
@@ -78,7 +94,7 @@ templates:
       - Unterschreiben alle am gleichen Punkt, oder kann zu unterschiedlichen Zeitpunkten unterschrieben werden – und welchen Status verleiht welche Unterschrift?
       - Wie sieht die Person vor der Unterschrift, welchen Status sie damit annimmt?
     examples:
-      - Wer diese Vereinbarung unterschreibt, nachdem die Bewerbung angenommen wurde, wird am Tag der Unterschrift Probemitglied. Vollmitglied wird eine Person erst, wenn der Abschluss ihres Onboardings festgehalten ist; eine Unterschrift allein macht niemanden zum Vollmitglied.
+      - Wer diese Vereinbarung unterschreibt, nachdem die Bewerbung angenommen wurde, wird am Tag der Unterschrift Probemitglied. Ist der Abschluss des Onboardings festgehalten, unterschreibt die Person die Ausfertigung für Vollmitglieder, in der die für sie neuen Rechte und Pflichten stehen. Eine Unterschrift allein macht niemanden zum Vollmitglied.
   membership-agreement.member-rights:
     question: Welche Rechte hat jedes Mitglied – im Verhältnis zu dem, was wir von ihm verlangen?
     prompts:
@@ -124,6 +140,8 @@ templates:
       - Wie stellen wir sicher, dass die Zustimmung frei und informiert gegeben wird – zum Beispiel mit Zeit, vorher zu lesen und Fragen zu stellen? (Wo der Nachweis aufbewahrt wird, ist eine eigene Frage.)
     examples:
       - Ein neues Mitglied stimmt zu, indem es die Mitgliedschaftsvereinbarung in unserer Mitglieder-App unterschreibt, nach einem Treffen, in dem es Fragen stellen konnte. Der Unterschriftsbildschirm listet jedes Dokument auf, dem zugestimmt wird, mit Versionsnummer und einem Link auf genau diese Version, und die Unterschrift wird datiert.
+  membership-agreement.signatures:
+    question: Wer unterschreibt, für wen und an welchem Tag?
   membership-agreement.ratification-record:
     question: Wer hat diese Vereinbarung beschlossen, wann, und wie wurde entschieden?
   onboarding-protocol.admission-criteria:
@@ -150,7 +168,7 @@ templates:
       - Was darf sie an ihrem ersten Tag schon, und was muss warten? (Die Rechte jedes Status legt das Mitgliedschaftsstatus-Register fest.)
       - Wie stellen wir sicher, dass kein Zugang und kein Recht vor dem Schritt gegeben wird, der es freischaltet?
     examples:
-      - Wird eine Bewerbung angenommen, wird die neue Person Probemitglied, mit den Rechten, die das Mitgliedschaftsstatus-Register diesem Status gibt. Vollmitglied wird sie automatisch an dem Tag, an dem der Abschluss ihres Onboardings festgehalten wird. Es gibt keinen anderen Weg zur Vollmitgliedschaft, und kein Zugang für Vollmitglieder wird vor diesem Tag gegeben.
+      - An dem Tag, an dem eine angenommene Bewerberin oder ein angenommener Bewerber die Mitgliedschaftsvereinbarung unterschreibt, wird die Person Probemitglied, mit den Rechten, die das Mitgliedschaftsstatus-Register diesem Status gibt. Vollmitglied wird sie automatisch an dem Tag, an dem der Abschluss ihres Onboardings festgehalten wird. Es gibt keinen anderen Weg zur Vollmitgliedschaft, und kein Zugang für Vollmitglieder wird vor diesem Tag gegeben.
   onboarding-protocol.trial-and-evaluation:
     question: Wie lange ist eine neue Person auf Probe, woran wird sie gemessen, wer entscheidet – und was passiert, wenn es nicht klappt?
     prompts:

@@ -3,13 +3,13 @@ legacyPath: rcos-templates/layer-1/membership-state-registry
 id: b6d4e7f9
 title: Membership State Registry
 parentId: 2c750c19
-order: 3
+order: 0
 preamble: |-
   - **Layer:** 1 — Membership System
   - **Status:** Template — adapt for your community
   - **RCOS reference:** [§3.1](rcos:§3.1)
 
-  > Lists every membership state your community recognizes, with the rights and obligations of each and how people move between them. Each person holds exactly one state at a time.
+  > Lists every membership state your community recognizes, with the rights, obligations, and limitations of each and how people move between them. Each person holds exactly one state at a time.
 
   ---
 sections:
@@ -31,21 +31,24 @@ sections:
       - id: instructions
         kind: instructions
         summary: How to fill this in
-        body: Define every membership state your community recognizes (e.g. Applicant, Trial Member, Full Member, Exited Member). For each, list rights, obligations, entry condition, and exit condition. Keep states mutually exclusive — no individual may hold two states simultaneously.
+        body: 'The four named states are the minimum the standard requires. Keep them, and add a row only for a state you really use (e.g. Suspended Member). For each state, list rights, obligations, limitations (what a person in this state cannot do yet, or no longer), entry condition, and exit condition. Keep states mutually exclusive — no individual may hold two states simultaneously. Keep each cell short: the Membership Agreement spells out the rights and obligations in full for the state a person signs up to.'
       - id: m1
         kind: md
         md: |-
-          | State | Rights | Obligations | Entry condition | Exit condition |
-          |---|---|---|---|---|
-          | _<State 1, e.g. Applicant>_ | _<rights>_ | _<obligations>_ | _<entry>_ | _<exit>_ |
-          | _<State 2, e.g. Trial Member>_ | _<rights>_ | _<obligations>_ | _<entry>_ | _<exit>_ |
-          | _<State 3, e.g. Full Member>_ | _<rights>_ | _<obligations>_ | _<entry>_ | _<exit>_ |
-          | _<State 4, e.g. Exited Member>_ | _<rights>_ | _<obligations>_ | _<entry>_ | _<exit>_ |
+          | State | Rights | Obligations | Limitations | Entry condition | Exit condition |
+          |---|---|---|---|---|---|
+          | Applicant | _<rights>_ | _<obligations>_ | _<limitations>_ | _<entry>_ | _<exit>_ |
+          | Trial Member | _<rights>_ | _<obligations>_ | _<limitations>_ | _<entry>_ | _<exit>_ |
+          | Full Member | _<rights>_ | _<obligations>_ | _<limitations>_ | _<entry>_ | _<exit>_ |
+          | Exited Member | _<rights>_ | _<obligations>_ | _<limitations>_ | _<entry>_ | _<exit>_ |
+          | _<Further state, if any, e.g. Suspended Member>_ | _<rights>_ | _<obligations>_ | _<limitations>_ | _<entry>_ | _<exit>_ |
       - id: m2
         kind: md
         md: |-
           > No individual may hold multiple membership states simultaneously.
           > No rights or obligations may be assumed outside of the individual's current membership state.
+          >
+          > The Membership Agreement spells out the rights and obligations listed here. If the two contradict each other, this registry applies until both are corrected.
       - id: m3
         kind: md
         md: '---'

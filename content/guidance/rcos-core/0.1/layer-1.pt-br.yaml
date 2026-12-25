@@ -1,5 +1,5 @@
 lang: pt-br
-sourceHash: 3d261f1e
+sourceHash: c50f0e83
 sections:
   '3.1':
     inShort: Toda pessoa ligada à comunidade está em exatamente um estado claramente nomeado, de candidato a ex-membro, e cada estado diz o que essa pessoa pode e tem de fazer.
@@ -29,14 +29,30 @@ sections:
         question: Pessoas em experiência têm menos direitos?
         answer: Podem ter, mas as obrigações delas têm de ser tão explícitas quanto as de todo mundo.
   '3.4':
-    inShort: Cada obrigação vem acompanhada de um direito correspondente, e os dois estão escritos para cada estado de membresia.
+    inShort: 'Cada obrigação tem um limite claro e um direito correspondente: de quem se espera algo também recebe os direitos, o acesso ou a autoridade necessários para fazê-lo. Os dois estão escritos para cada estado de membresia.'
     questions:
       open-ended-obligation:
         question: Podemos pedir que os membros "ajudem onde for preciso"?
-        answer: Não como obrigação. Obrigações não podem ser abertas nem indefinidas; digam o que se espera e quanto.
+        answer: 'Não como obrigação. Obrigações não podem ser abertas nem indefinidas: digam o que se espera, quanto e até quando, para que cada pessoa saiba quando fez a sua parte. Vocês ainda podem pedir mais ajuda, desde que dizer não não tenha consequências.'
+        good:
+          - '"Cada membro dedica 8 horas por mês a uma tarefa da escala de manutenção."'
+          - '"Quem for ficar fora por mais de quatro semanas avisa antes a pessoa responsável pela membresia."'
+          - '"Membros em Experiência participam de um dia de trabalho por mês até o fim da experiência."'
+        bad:
+          - '"Os membros ajudam onde for preciso." Ninguém consegue saber quando já fez o suficiente.'
+          - '"Todos demonstram compromisso com a comunidade." Isso pode significar qualquer coisa e, por isso, ser usado contra qualquer pessoa.'
+          - '"Os membros ficam disponíveis para trabalhos urgentes." Não há limite de frequência nem de duração.'
       obligation-without-right:
         question: Podemos exigir uma obrigação que não tem um direito correspondente?
-        answer: Não. Uma obrigação só pode ser exigida quando existe um direito correspondente e documentado.
+        answer: Não. Se a comunidade espera que alguém faça algo, ela também precisa dar a essa pessoa os direitos, o acesso ou a autoridade necessários para fazê-lo, e colocar isso por escrito. O direito correspondente também pode ser o que a pessoa recebe em troca, como voz nas decisões que ajuda a executar. Enquanto ele faltar, ou existir só de boca, ninguém pode ser cobrado por essa obrigação.
+        good:
+          - Os membros dividem os custos definidos no orçamento anual. Eles podem consultar as contas a qualquer momento e votar o orçamento.
+          - A pessoa responsável pela cozinha mantém a despensa abastecida. O papel inclui um orçamento mensal e acesso à conta da comunidade.
+          - Membros nomeados em um conflito participam do processo. Eles têm o direito de ser ouvidos e de levar uma pessoa de apoio.
+        bad:
+          - A pessoa responsável pela cozinha precisa manter a despensa abastecida, mas cada compra depende da aprovação de outra pessoa. Falta a autoridade para cumprir a tarefa.
+          - Membros em Experiência precisam seguir todas as regras da casa, mas as regras estão em uma pasta que só Membros Plenos conseguem abrir. Falta o acesso.
+          - Os membros pagam uma contribuição mensal e ouvem que "sempre podem perguntar" sobre as finanças. O direito não está documentado.
   '3.5':
     inShort: Digam qual participação vocês esperam, quais tipos de contribuição contam e o que acontece quando alguém para de participar.
     questions:
@@ -78,7 +94,7 @@ templates:
       - Todas as pessoas assinam no mesmo momento, ou a assinatura pode acontecer em etapas diferentes — e qual estado cada assinatura confere?
       - Como a pessoa vê, antes de assinar, em qual estado ela está concordando em entrar?
     examples:
-      - Quem assina este acordo depois que a sua candidatura é aprovada torna-se Membro em Experiência no dia da assinatura. Essa pessoa só se torna Membro Pleno quando a conclusão da sua integração é registrada; a assinatura, por si só, nunca torna alguém Membro Pleno.
+      - Quem assina este acordo depois que a sua candidatura é aprovada torna-se Membro em Experiência no dia da assinatura. Quando a conclusão da sua integração é registrada, a pessoa assina a via para Membros Plenos, que lista os direitos e obrigações que são novos para ela. A assinatura, por si só, nunca torna alguém Membro Pleno.
   membership-agreement.member-rights:
     question: Quais são os direitos de cada membro, em proporção ao que pedimos dele?
     prompts:
@@ -124,6 +140,8 @@ templates:
       - Como garantimos que a concordância é dada de forma livre e consciente — por exemplo, com tempo para ler e fazer perguntas antes? (Onde o registro é guardado é uma pergunta própria.)
     examples:
       - Um novo membro concorda assinando o Acordo de Membresia no aplicativo dos membros, depois de uma reunião em que pôde fazer perguntas. A tela de assinatura lista cada documento com o qual a pessoa está concordando, com o número da versão e um link para exatamente aquela versão, e a assinatura é datada.
+  membership-agreement.signatures:
+    question: Quem assina, em nome de quem e em que data?
   membership-agreement.ratification-record:
     question: Quem adotou este acordo, quando, e como isso foi decidido?
   onboarding-protocol.admission-criteria:
@@ -150,7 +168,7 @@ templates:
       - O que ela já pode fazer no seu primeiro dia, e o que tem de esperar? (Os direitos de cada estado estão definidos no Registro de Estados de Membresia.)
       - Como garantimos que nenhum acesso ou direito seja concedido antes da etapa que o libera?
     examples:
-      - Quando a sua candidatura é aprovada, uma pessoa nova se torna Membro em Experiência, com os direitos que o Registro de Estados de Membresia dá a esse estado. Ela se torna Membro Pleno automaticamente no dia em que a conclusão da sua integração é registrada. Não existe outro caminho para Membro Pleno, e nenhum acesso de Membro Pleno é concedido antes desse dia.
+      - No dia em que assina o Acordo de Membresia, uma pessoa com candidatura aprovada se torna Membro em Experiência, com os direitos que o Registro de Estados de Membresia dá a esse estado. Ela se torna Membro Pleno automaticamente no dia em que a conclusão da sua integração é registrada. Não existe outro caminho para Membro Pleno, e nenhum acesso de Membro Pleno é concedido antes desse dia.
   onboarding-protocol.trial-and-evaluation:
     question: Por quanto tempo alguém novo fica em experiência, por quais critérios é avaliado, quem decide — e o que acontece se não der certo?
     prompts:

@@ -10,6 +10,7 @@
 	import IconQuote from '~icons/tabler/quote';
 	import IconGavel from '~icons/tabler/gavel';
 	import IconMessagePlus from '~icons/tabler/message-plus';
+	import IconCheck from '~icons/tabler/check';
 
 	/**
 	 * The guide for one section: in short, why it matters, examples, common
@@ -45,6 +46,26 @@
 			: ''
 	);
 </script>
+
+{#snippet cases(title: string, items: string[], good: boolean)}
+	{#if items.length}
+		<div class="flex flex-col gap-1.5">
+			<h4 class="font-ui text-[12.5px] font-semibold text-ink">{title}</h4>
+			<ul class="flex flex-col gap-1.5">
+				{#each items as item, i (i)}
+					<li class="flex gap-2 text-[14.5px] leading-normal text-ink-2">
+						{#if good}
+							<IconCheck class="mt-0.75 size-4 shrink-0 text-accent-ink" aria-hidden="true" />
+						{:else}
+							<IconX class="mt-0.75 size-4 shrink-0 text-severity-high" aria-hidden="true" />
+						{/if}
+						<span>{item}</span>
+					</li>
+				{/each}
+			</ul>
+		</div>
+	{/if}
+{/snippet}
 
 <Dialog.Root bind:open={() => !!g, (open) => !open && closeGuide()}>
 	<Dialog.Portal>
@@ -182,6 +203,8 @@
 										</Accordion.Header>
 										<Accordion.Content class="flex flex-col gap-2 px-3.5 pb-3.5">
 											<Prose html={q.answerHtml} class="text-[14.5px] leading-relaxed" />
+											{@render cases(m.std_examples_good(), q.good, true)}
+											{@render cases(m.std_examples_bad(), q.bad, false)}
 											{#if q.ref}
 												<a
 													href="#{q.ref}"

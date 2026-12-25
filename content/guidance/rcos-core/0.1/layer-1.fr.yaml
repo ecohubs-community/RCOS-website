@@ -1,5 +1,5 @@
 lang: fr
-sourceHash: 3d261f1e
+sourceHash: c50f0e83
 sections:
   '3.1':
     inShort: Chaque personne liée à la communauté se trouve dans exactement un état clairement nommé, du candidat au membre sorti, et chaque état précise ce que cette personne peut faire et doit faire.
@@ -29,14 +29,30 @@ sections:
         question: Les personnes à l'essai ont-elles moins de droits ?
         answer: C'est possible, mais leurs obligations doivent être aussi explicites que celles de tout le monde.
   '3.4':
-    inShort: Chaque obligation va de pair avec un droit correspondant, et les deux sont écrits pour chaque état d'adhésion.
+    inShort: 'Chaque obligation a une limite claire et un droit correspondant : la personne dont on attend quelque chose reçoit aussi les droits, l''accès ou l''autorité qu''il faut pour le faire. Les deux sont écrits pour chaque état d''adhésion.'
     questions:
       open-ended-obligation:
         question: Pouvons-nous demander aux membres d'« aider là où c'est nécessaire » ?
-        answer: Pas en tant qu'obligation. Les obligations ne peuvent pas être illimitées ou indéfinies ; dis ce qui est attendu et dans quelle mesure.
+        answer: 'Pas en tant qu''obligation. Les obligations ne peuvent pas être illimitées ou indéfinies : dis ce qui est attendu, combien et jusqu''à quand, pour que chacun sache quand il a fait sa part. Vous pouvez toujours demander plus d''aide, tant que dire non reste sans conséquence.'
+        good:
+          - « Chaque membre consacre 8 heures par mois à une tâche du planning d'entretien. »
+          - « Toute personne absente plus de quatre semaines prévient à l'avance la personne responsable des adhésions. »
+          - « Les Membres à l'essai participent à une journée de travail par mois jusqu'à la fin de leur essai. »
+        bad:
+          - « Les membres aident là où c'est nécessaire. » Personne ne peut savoir quand il en a fait assez.
+          - « Tout le monde s'engage pour la communauté. » Cela peut tout vouloir dire, et donc être reproché à n'importe qui.
+          - « Les membres sont disponibles pour les travaux urgents. » Il n'y a aucune limite de fréquence ni de durée.
       obligation-without-right:
         question: Pouvons-nous faire respecter une obligation à laquelle ne correspond aucun droit ?
-        answer: Non. Une obligation ne peut être appliquée que lorsqu'un droit correspondant et documenté existe.
+        answer: Non. Si la communauté attend quelque chose de quelqu'un, elle doit aussi lui donner les droits, l'accès ou l'autorité nécessaires pour le faire, et l'écrire. Le droit correspondant peut aussi être ce que la personne reçoit en retour, comme une voix dans les décisions qu'elle aide à mettre en œuvre. Tant que ce droit manque, ou n'existe qu'à l'oral, personne ne peut être tenu à cette obligation.
+        good:
+          - Les membres partagent les coûts fixés dans le budget annuel. Ils peuvent consulter les comptes à tout moment et voter le budget.
+          - La personne responsable de la cuisine veille à ce que les réserves soient pleines. Le rôle comprend un budget mensuel et l'accès au compte de la communauté.
+          - Les membres nommés dans un conflit participent au processus. Ils ont le droit d'être entendus et de venir avec une personne de soutien.
+        bad:
+          - La personne responsable de la cuisine doit veiller à ce que les réserves soient pleines, mais chaque achat nécessite l'accord de quelqu'un d'autre. Il manque l'autorité pour accomplir la tâche.
+          - Les Membres à l'essai doivent suivre toutes les règles de la maison, mais ces règles sont dans un dossier que seuls les Membres à part entière peuvent ouvrir. Il manque l'accès.
+          - Les membres paient une cotisation mensuelle et on leur dit qu'ils peuvent « toujours demander » où en sont les finances. Le droit n'est pas documenté.
   '3.5':
     inShort: Dis quelle participation tu attends, quels types de contribution comptent, et ce qui se passe quand quelqu'un cesse de participer.
     questions:
@@ -78,7 +94,7 @@ templates:
       - Est-ce que tout le monde signe au même moment, ou la signature peut-elle intervenir à différentes étapes — et quel état chaque signature confère-t-elle ?
       - Comment la personne voit-elle, avant de signer, dans quel état elle accepte d'entrer ?
     examples:
-      - Toute personne qui signe cet accord après l'approbation de sa candidature devient Membre à l'essai le jour de sa signature. Elle ne devient Membre à part entière que lorsque l'achèvement de son intégration est enregistré ; la signature seule ne fait jamais de quelqu'un un Membre à part entière.
+      - Toute personne qui signe cet accord après l'approbation de sa candidature devient Membre à l'essai le jour de sa signature. Lorsque l'achèvement de son intégration est enregistré, elle signe l'exemplaire pour Membres à part entière, qui liste les droits et obligations nouveaux pour elle. La signature seule ne fait jamais de quelqu'un un Membre à part entière.
   membership-agreement.member-rights:
     question: Quels sont les droits de chaque membre, en proportion de ce que nous leur demandons ?
     prompts:
@@ -124,6 +140,8 @@ templates:
       - Comment nous assurons-nous que l'accord est donné librement et en connaissance de cause — par exemple, du temps pour lire et poser des questions au préalable ? (Le lieu de conservation de la trace fait l'objet de sa propre question.)
     examples:
       - Un nouveau membre donne son accord en signant l'Accord d'adhésion dans notre application des membres, après une réunion où il a pu poser des questions. L'écran de signature liste chaque document auquel il donne son accord, avec son numéro de version et un lien vers cette version exacte, et la signature est datée.
+  membership-agreement.signatures:
+    question: Qui signe, au nom de qui et à quelle date ?
   membership-agreement.ratification-record:
     question: Qui a adopté cet accord, quand, et comment la décision a-t-elle été prise ?
   onboarding-protocol.admission-criteria:
@@ -150,7 +168,7 @@ templates:
       - Que peut-il déjà faire lors de son premier jour, et qu'est-ce qui doit attendre ? (Les droits de chaque état sont fixés dans le Registre des états d'adhésion.)
       - Comment nous assurons-nous qu'aucun accès ni droit n'est accordé avant l'étape qui le débloque ?
     examples:
-      - Lorsque sa candidature est approuvée, une nouvelle personne devient Membre à l'essai, avec les droits que le Registre des états d'adhésion attribue à cet état. Elle devient automatiquement Membre à part entière le jour où l'achèvement de son intégration est enregistré. Il n'existe aucune autre voie vers le statut de Membre à part entière, et aucun accès de Membre à part entière n'est accordé avant ce jour.
+      - Le jour où elle signe l'Accord d'adhésion, une personne dont la candidature a été approuvée devient Membre à l'essai, avec les droits que le Registre des états d'adhésion attribue à cet état. Elle devient automatiquement Membre à part entière le jour où l'achèvement de son intégration est enregistré. Il n'existe aucune autre voie vers le statut de Membre à part entière, et aucun accès de Membre à part entière n'est accordé avant ce jour.
   onboarding-protocol.trial-and-evaluation:
     question: Combien de temps une nouvelle personne est-elle à l'essai, sur quoi est-elle évaluée, qui décide — et que se passe-t-il si cela ne fonctionne pas ?
     prompts:

@@ -1,5 +1,5 @@
 lang: es
-sourceHash: 'e2970844'
+sourceHash: 'ef29f1ea'
 title: Capa 1 - Sistema de Membresía
 head: '**¿Quién está dentro del sistema y bajo qué condiciones?**'
 sections:
@@ -19,39 +19,46 @@ sections:
   artifacts:
     title: Artefactos
     md: |-
-      * Acuerdo de Membresía  
-      * Protocolo de Salida y Separación
+      * Registro de Estados de Membresía: cada estado, con sus derechos, obligaciones, limitaciones y transiciones
+      * Protocolo de Incorporación: criterios de admisión, pasos de incorporación y el período de prueba
+      * Acuerdo de Membresía: a qué da su consentimiento una persona para el estado en el que entra
+      * Protocolo de Salida y Separación: salida voluntaria, salida forzada, suspensión y la separación de activos, roles y responsabilidades
   layer-invariants:
     title: Invariantes de la Capa
     md: |-
       * **Invariante 1.1: Sin membresía implícita**  
-        El estado de membresía DEBE ser explícito, documentado y mutuamente reconocido.
+        La membresía solo comienza a través de un proceso de incorporación documentado. Cada persona tiene exactamente un estado de membresía explícito y mutuamente reconocido.
 
-      * **Invariante 1.2: La entrada y la salida siempre son posibles**  
-        Ningún miembro puede quedar atrapado indefinidamente; los caminos de salida DEBEN existir y estar definidos.
+      * **Invariante 1.2: La salida siempre es posible**  
+        Ningún miembro puede quedar atrapado. La salida voluntaria es posible en todo momento, mediante un proceso definido y no punitivo.
 
       * **Invariante 1.3: Simetría entre derechos y obligaciones**  
-        No hay derechos sin obligaciones, ni obligaciones sin derechos correspondientes.
+        Los derechos y las obligaciones son proporcionales al estado de membresía. Ninguna obligación es abierta, y ninguna puede hacerse cumplir sin un derecho correspondiente y documentado.
 
       * **Invariante 1.4: Proceso debido para la salida forzada**  
-        La revocación de membresía requiere un proceso predefinido y documentado.
+        La revocación de membresía requiere un proceso predefinido y documentado a través de la Capa 4.
+
+      * **Invariante 1.5: Los estados temporales terminan**  
+        La prueba y la suspensión tienen un final definido y una revisión o decisión. Ninguna puede continuar indefinidamente.
   explicitness-rules:
     title: Reglas de Explicitud
     md: |-
       #### **DEBE ser explícito**
 
-      * Estados de membresía (prueba, plena, salida)  
-      * Procesos de entrada y salida  
-      * Derechos vs obligaciones  
-      * Proceso debido para salida forzada
+      * Estados de membresía (al menos solicitante, prueba, plena, salida), con sus derechos, obligaciones y limitaciones  
+      * Criterios de admisión y el proceso de incorporación  
+      * Duración de la prueba, criterios de evaluación y decisión de transición  
+      * Expectativas de participación, formas de contribución aceptadas y reglas de sustitución  
+      * Salida voluntaria, salida forzada con proceso debido y la separación de activos, roles y responsabilidades  
+      * Condiciones de la suspensión, si existe
 
       **Por qué:** una membresía poco clara es la causa #1 de abuso y agotamiento.
 
       #### **PUEDE ser explícito**
 
-      * Expectativas de contribución por rol  
-      * Compromisos de tiempo  
-      * Normas de comportamiento
+      * Estados de membresía adicionales, incluida la suspensión  
+      * Dedicación de tiempo sugerida que no se exige a nadie  
+      * Normas sociales que no conllevan ninguna sanción
 
       #### **DEBE permanecer opcional**
 

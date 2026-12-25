@@ -381,3 +381,4 @@ sections:
         md: |-
           - [v0.1](/standard/core/0.1) — Initial version
             - 2026-12-04 (editorial, non-normative; no clause changed): Appendix B adds examples for the ten remaining mandatory artifacts, so every mandatory artifact now has one, and orders all examples by layer (B.1–B.22 renumbered). The Appendix C.3 Layer 0 row now lists the Identity Constraints Register.
+            - 2026-12-25 (editorial, non-normative; no clause changed): Appendix B lists the Layer 1 examples in the order they are used (B.5–B.8 renumbered: Membership State Registry, Onboarding Protocol, Membership Agreement, Exit & Separation Protocol) and completes them with limitations per state, admission criteria, trial rules, limits and matching rights for obligations, signatures, and suspension. In the exit example, voluntary exit no longer depends on a 30-day notice.

@@ -177,6 +177,9 @@ export const guidance = z.strictObject({
 						id: slug,
 						question: text,
 						answer: text,
+						/** Wordings or situations that meet the rule, and ones that do not (with the reason) */
+						good: z.array(text).min(1).optional(),
+						bad: z.array(text).min(1).optional(),
 						/** The clause or section that answers it ("See §2.3.4") */
 						ref: z
 							.string()

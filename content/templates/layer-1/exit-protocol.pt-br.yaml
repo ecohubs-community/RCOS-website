@@ -1,5 +1,5 @@
 lang: pt-br
-sourceHash: '66d3c1f2'
+sourceHash: '8981de9f'
 title: Protocolo de Saída e Separação
 preamble: |-
   - **Camada:** 1 — Sistema de Membresia
@@ -18,11 +18,13 @@ sections:
         body: Uma comunidade da qual é difícil sair não é uma comunidade — é uma armadilha. A saída voluntária deve estar disponível a qualquer momento, sem interrogatórios, períodos de aviso prévio ou punições, porque o direito de retirar o consentimento é o que torna real cada outro ato de consentimento. Reter o histórico de contribuições separadamente garante que sair não apague o trabalho que a pessoa realizou.
       instructions:
         summary: Como preencher esta seção
-        body: Descreva o canal para submeter a saída, o tempo até a revogação de acesso, quais registros são retidos e a transição de estado resultante.
+        body: Os dois primeiros pontos vêm do padrão; mantenha-os. Depois descreva o canal para submeter a saída, o tempo até a revogação de acesso, quais registros são retidos e a transição de estado resultante. Vocês podem pedir uma transferência de responsabilidades, mas ela não pode ser condição para sair.
       m1:
         md: |-
+          - Um membro pode sair da comunidade a qualquer momento. A saída não precisa de aprovação e nunca é punida.
+          - A saída encerra somente os direitos vinculados à associação. Todos os outros direitos permanecem.
           - _<Como um membro submete uma saída voluntária; motivos opcionais.>_
-          - _<Período de aviso prévio ou expectativa de transferência de responsabilidades, se houver.>_
+          - _<Pedido de transferência de responsabilidades, se houver (por exemplo, duas semanas para repassar papéis); ele não atrasa nem impede a saída.>_
           - _<Tempo até a revogação do acesso (por exemplo, dentro de 24 horas após a confirmação).>_
           - _<O que é retido — histórico de contribuições, registros de reconhecimento — e o que é removido.>_
           - _<Transição de estado resultante (por exemplo, para Membro Saído).>_
@@ -35,11 +37,12 @@ sections:
         body: A remoção é o poder mais agudo que a comunidade detém sobre uma pessoa. Se puder ser exercida por qualquer um com influência social suficiente, a membresia não vale nada. Exigir uma decisão concluída de responsabilização na Camada 4 — com motivos por escrito, uma notificação e uma janela mínima de reaplicação — transforma a remoção de um ato de poder em um ato de governança que pode ser revisado e contestado.
       instructions:
         summary: Como preencher esta seção
-        body: Declare que a saída forçada só pode seguir um processo de responsabilização concluído na Camada 4. Defina notificação, revogação de acesso, registros retidos, bloqueio de reaplicação e privacidade do registro da decisão.
+        body: Os dois primeiros pontos vêm do padrão; mantenha-os. Depois defina notificação, revogação de acesso, registros retidos, bloqueio de reaplicação e privacidade do registro da decisão.
       m1:
         md: |-
-          - _<A saída forçada só pode resultar de um processo de responsabilização concluído na Camada 4 com uma decisão documentada.>_
-          - _<O membro afetado DEVE ser notificado por escrito com o motivo e a referência ao registro da decisão antes que o acesso seja revogado.>_
+          - A saída forçada só resulta de um processo de responsabilização concluído na Camada 4 com uma decisão documentada.
+          - A saída forçada encerra somente os direitos vinculados à associação. Todos os outros direitos permanecem.
+          - _<O membro afetado deve ser notificado por escrito com o motivo e a referência ao registro da decisão antes que o acesso seja revogado.>_
           - _<Tempo até a revogação do acesso (por exemplo, dentro de 24 horas após a decisão).>_
           - _<O que é retido, o que é removido.>_
           - _<Bloqueio de reaplicação (duração mínima, definida pela decisão de responsabilização; referenciar Camada 4).>_
@@ -52,9 +55,11 @@ sections:
         body: Um estado de suspensão mal projetado é pior do que nenhum — torna-se uma saída disfarçada sem devido processo, ou um limbo indefinido usado para punir sem a responsabilização de uma remoção completa. Se a comunidade não consegue se comprometer com condições explícitas, limites de tempo e mecanismos de revisão, é mais seguro não ter suspensão formal do que ter uma frouxa.
       instructions:
         summary: Como preencher esta seção
-        body: Defina a suspensão explicitamente (condições de entrada, limites de tempo, direitos durante a suspensão, mecanismo de revisão, saída) ou declare que não existe suspensão formal. Não deixe esta seção ambígua.
+        body: Defina a suspensão explicitamente (condições de entrada, limites de tempo, direitos durante a suspensão, mecanismo de revisão, saída) ou declare que não existe suspensão formal. Não deixe esta seção ambígua. A última frase vem do padrão; mantenha-a nos dois casos.
       m1:
         md: '_<Ou: defina o estado de suspensão com condições de entrada, duração máxima, direitos durante a suspensão, mecanismo de revisão obrigatório e saída; ou: declare que a suspensão formal não está atualmente definida.>_'
+      m2:
+        md: A suspensão nunca é usada como substituto indefinido ou punitivo da saída.
   asset-role-and-responsibility-separation:
     title: Separação de Ativos, Papéis e Responsabilidades
     blocks:
@@ -63,7 +68,7 @@ sections:
         body: Quando alguém sai, cada fio solto — um papel que ninguém desocupou, uma chave de carteira ainda ativa, uma tarefa ainda atribuída — torna-se uma superfície de ataque ativa ou uma lacuna operacional. Uma lista de verificação força que esses fios sejam encerrados deliberadamente, e não descobertos meses depois quando algo quebra ou alguém abusa de um acesso que já não deveria mais ter.
       instructions:
         summary: Como preencher esta seção
-        body: Forneça uma lista de verificação aplicada tanto às saídas voluntárias quanto às forçadas. Inclua a desocupação de papéis, liberação de tarefas, remoção de acesso a instrumentos financeiros, revogação de administração em plataformas e resolução de obrigações pendentes.
+        body: 'Forneça uma lista de verificação aplicada tanto às saídas voluntárias quanto às forçadas. Inclua a desocupação de papéis, liberação de tarefas, remoção de acesso a instrumentos financeiros, revogação de administração em plataformas, devolução de bens compartilhados, dinheiro devido em qualquer direção e resolução de obrigações pendentes. Para cada etapa, diga quando ela deve estar concluída: antes da data de saída, nessa data ou em até X dias depois.'
       m1:
         md: 'Os seguintes passos de separação se aplicam tanto às saídas voluntárias quanto às forçadas:'
       m2:
@@ -72,6 +77,8 @@ sections:
           - _<As tarefas em andamento DEVEM ser liberadas ou transferidas.>_
           - _<O acesso à tesouraria / carteira / assinatura DEVE ser removido.>_
           - _<Todo acesso administrativo às plataformas DEVE ser revogado.>_
+          - _<Bens compartilhados (chaves, ferramentas, equipamentos) devolvidos; pertences pessoais retirados, por exemplo, em até 60 dias após a data de saída.>_
+          - _<Dinheiro devido em qualquer direção quitado, por exemplo, em até 90 dias após a data de saída.>_
           - _<Obrigações pendentes resolvidas ou transferidas antes que a saída seja finalizada, sempre que possível.>_
       m3:
         md: '---'

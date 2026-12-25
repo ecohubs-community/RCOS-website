@@ -39,6 +39,8 @@ export const TRANSLATABLE = new Set([
 	'inShort',
 	'question',
 	'answer',
+	'good',
+	'bad',
 	'prompts',
 	'examples'
 ]);

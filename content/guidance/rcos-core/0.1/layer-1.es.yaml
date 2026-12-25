@@ -1,5 +1,5 @@
 lang: es
-sourceHash: 3d261f1e
+sourceHash: c50f0e83
 sections:
   '3.1':
     inShort: Toda persona vinculada a la comunidad está en exactamente un estado con nombre claro, desde solicitante hasta miembro saliente, y cada estado dice qué puede hacer y qué tiene que hacer esa persona.
@@ -29,14 +29,30 @@ sections:
         question: ¿Las personas en prueba tienen menos derechos?
         answer: Pueden tenerlos, pero sus obligaciones tienen que ser igual de explícitas que las de todos los demás.
   '3.4':
-    inShort: Cada obligación viene con un derecho que le corresponde, y ambos están escritos para cada estado de membresía.
+    inShort: 'Cada obligación tiene un límite claro y un derecho que le corresponde: de quien se espera algo recibe también los derechos, el acceso o la autoridad que hacen falta. Ambos están escritos para cada estado de membresía.'
     questions:
       open-ended-obligation:
         question: ¿Podemos pedir a los miembros que «ayuden donde se necesite»?
-        answer: No como obligación. Las obligaciones no pueden ser abiertas ni indefinidas; di qué se espera y cuánto.
+        answer: 'No como obligación. Las obligaciones no pueden ser abiertas ni indefinidas: di qué se espera, cuánto y hasta cuándo, para que cada quien sepa cuándo ha hecho su parte. Puedes seguir pidiendo más ayuda, siempre que decir que no no tenga consecuencias.'
+        good:
+          - «Cada miembro dedica 8 horas al mes a una tarea del turno de mantenimiento».
+          - «Quien vaya a ausentarse más de cuatro semanas avisa antes a la persona responsable de membresía».
+          - «Los Miembros en Prueba participan en una jornada de trabajo al mes hasta que termine su prueba».
+        bad:
+          - «Los miembros ayudan donde se necesite». Nadie puede saber cuándo ha hecho lo suficiente.
+          - «Todos muestran compromiso con la comunidad». Puede significar cualquier cosa, así que puede usarse contra cualquiera.
+          - «Los miembros están disponibles para trabajos urgentes». No hay límite de frecuencia ni de duración.
       obligation-without-right:
         question: ¿Podemos hacer cumplir una obligación que no tiene un derecho que le corresponda?
-        answer: No. Una obligación solo se puede hacer cumplir cuando existe un derecho correspondiente y documentado.
+        answer: No. Si la comunidad espera que alguien haga algo, también tiene que darle los derechos, el acceso o la autoridad que necesita para hacerlo, y dejarlo por escrito. El derecho correspondiente también puede ser lo que recibe a cambio, como voz en las decisiones que ayuda a llevar a cabo. Mientras falte, o exista solo de palabra, no se puede exigir a nadie esa obligación.
+        good:
+          - Los miembros comparten los costos fijados en el presupuesto anual. Pueden consultar las cuentas en cualquier momento y votar el presupuesto.
+          - La persona responsable de la cocina mantiene llena la despensa. El rol incluye un presupuesto mensual y acceso a la cuenta de la comunidad.
+          - Los miembros nombrados en un conflicto participan en el proceso. Tienen derecho a ser escuchados y a llevar una persona de apoyo.
+        bad:
+          - La persona responsable de la cocina tiene que mantener llena la despensa, pero cada compra necesita la aprobación de otra persona. Falta la autoridad para hacer la tarea.
+          - Los Miembros en Prueba tienen que seguir todas las normas de la casa, pero las normas están en una carpeta que solo pueden abrir los Miembros Plenos. Falta el acceso.
+          - Los miembros pagan una cuota mensual y se les dice que «siempre pueden preguntar» por las finanzas. El derecho no está documentado.
   '3.5':
     inShort: Di qué participación esperas, qué tipos de contribución cuentan y qué pasa cuando alguien deja de participar.
     questions:
@@ -78,7 +94,7 @@ templates:
       - ¿Todo el mundo firma en el mismo punto, o la firma puede ocurrir en distintas etapas, y qué estado otorga cada firma?
       - ¿Cómo ve la persona, antes de firmar, en qué estado está aceptando entrar?
     examples:
-      - Quien firma este acuerdo después de que se apruebe su solicitud se convierte en Miembro en Prueba el día en que firma. Solo se convierte en Miembro Pleno cuando se registra la finalización de su incorporación; la firma por sí sola nunca convierte a nadie en Miembro Pleno.
+      - Quien firma este acuerdo después de que se apruebe su solicitud se convierte en Miembro en Prueba el día en que firma. Cuando se registra la finalización de su incorporación, firma el ejemplar para Miembros Plenos, que enumera los derechos y obligaciones que son nuevos para esa persona. La firma por sí sola nunca convierte a nadie en Miembro Pleno.
   membership-agreement.member-rights:
     question: ¿Cuáles son los derechos de cada miembro, en proporción a lo que le pedimos?
     prompts:
@@ -124,6 +140,8 @@ templates:
       - ¿Cómo nos aseguramos de que el consentimiento se da libremente y con conocimiento, por ejemplo con tiempo para leer y hacer preguntas antes? (Dónde se guarda el registro es una pregunta aparte.)
     examples:
       - Un nuevo miembro acepta firmando el Acuerdo de Membresía en nuestra app de miembros, después de una reunión en la que pudo hacer preguntas. La pantalla de firma lista todos los documentos que está aceptando, con su número de versión y un enlace a esa versión exacta, y la firma está fechada.
+  membership-agreement.signatures:
+    question: ¿Quién firma, en nombre de quién y en qué fecha?
   membership-agreement.ratification-record:
     question: ¿Quién adoptó este acuerdo, cuándo y cómo se decidió?
   onboarding-protocol.admission-criteria:
@@ -150,7 +168,7 @@ templates:
       - ¿Qué puede hacer ya en su primer día, y qué tiene que esperar? (Los derechos de cada estado están fijados en el Registro de Estados de Membresía.)
       - ¿Cómo nos aseguramos de que no se conceda ningún acceso ni derecho antes del paso que lo desbloquea?
     examples:
-      - Cuando se aprueba su solicitud, una persona nueva se convierte en Miembro en Prueba, con los derechos que el Registro de Estados de Membresía da a ese estado. Se convierte en Miembro Pleno automáticamente el día en que se registra la finalización de su incorporación. No hay otra vía para llegar a Miembro Pleno, y no se concede ningún acceso de Miembro Pleno antes de ese día.
+      - El día en que firma el Acuerdo de Membresía, una persona cuya solicitud fue aprobada se convierte en Miembro en Prueba, con los derechos que el Registro de Estados de Membresía da a ese estado. Se convierte en Miembro Pleno automáticamente el día en que se registra la finalización de su incorporación. No hay otra vía para llegar a Miembro Pleno, y no se concede ningún acceso de Miembro Pleno antes de ese día.
   onboarding-protocol.trial-and-evaluation:
     question: ¿Cuánto tiempo está en prueba una persona nueva, con qué se la evalúa, quién decide, y qué pasa si no funciona?
     prompts:

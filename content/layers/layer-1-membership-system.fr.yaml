@@ -1,5 +1,5 @@
 lang: fr
-sourceHash: 'e2970844'
+sourceHash: 'ef29f1ea'
 title: Couche 1 – Système d'adhésion
 head: '**Qui fait partie du système, et sous quelles conditions ?**'
 sections:
@@ -19,39 +19,46 @@ sections:
   artifacts:
     title: Artefacts
     md: |-
-      * Accord d'adhésion  
-      * Protocole de sortie et de séparation
+      * Registre des états de membre : chaque état, avec ses droits, obligations, limitations et transitions
+      * Protocole d'intégration : critères d'admission, étapes d'intégration et période d'essai
+      * Accord d'adhésion : ce à quoi une personne consent pour l'état dans lequel elle entre
+      * Protocole de sortie et de séparation : sortie volontaire, sortie forcée, suspension et séparation des actifs, rôles et responsabilités
   layer-invariants:
     title: Invariants de la Couche
     md: |-
       * **Invariant 1.1 : Pas d'adhésion implicite**  
-        Le statut d'adhésion doit être explicite, documenté et mutuellement reconnu.
+        L'adhésion ne commence que par un processus d'intégration documenté. Chaque personne a exactement un état d'adhésion explicite et mutuellement reconnu.
 
-      * **Invariant 1.2 : L'entrée et la sortie sont toujours possibles**  
-        Aucun membre ne peut être retenu indéfiniment ; des voies de sortie doivent exister et être définies.
+      * **Invariant 1.2 : La sortie est toujours possible**  
+        Aucun membre ne peut être retenu. La sortie volontaire est possible à tout moment, par un processus défini et non punitif.
 
       * **Invariant 1.3 : Symétrie des droits et des obligations**  
-        Pas de droits sans obligations, pas d'obligations sans droits correspondants.
+        Les droits et les obligations sont proportionnés à l'état d'adhésion. Aucune obligation n'est illimitée, et aucune ne peut être appliquée sans un droit correspondant et documenté.
 
       * **Invariant 1.4 : Procédure régulière pour la sortie forcée**  
-        La révocation de l'adhésion nécessite un processus prédéfini et documenté.
+        La révocation de l'adhésion nécessite un processus prédéfini et documenté via la Couche 4.
+
+      * **Invariant 1.5 : Les états temporaires prennent fin**  
+        L'essai et la suspension ont une fin définie et une révision ou une décision. Ni l'un ni l'autre ne peut se poursuivre indéfiniment.
   explicitness-rules:
     title: Règles d'explicitation
     md: |-
       #### **DOIT être explicite**
 
-      * États d'adhésion (essai, complet, sorti)  
-      * Processus d'entrée et de sortie  
-      * Droits vs obligations  
-      * Procédure régulière pour la sortie forcée
+      * États d'adhésion (au moins candidat, essai, complet, sorti), avec leurs droits, obligations et limitations  
+      * Critères d'admission et processus d'intégration  
+      * Durée de l'essai, critères d'évaluation et décision de transition  
+      * Attentes de participation, formes de contribution acceptées et règles de substitution  
+      * Sortie volontaire, sortie forcée avec procédure régulière, et séparation des actifs, rôles et responsabilités  
+      * Conditions de suspension, si la suspension existe
 
       **Pourquoi :** une adhésion floue est la première source d'abus et d'épuisement.
 
       #### **PEUT être explicite**
 
-      * Attentes de contribution par rôle  
-      * Engagements de temps  
-      * Normes de comportement
+      * États d'adhésion supplémentaires, y compris la suspension  
+      * Temps d'engagement suggéré, auquel personne n'est tenu  
+      * Normes sociales qui n'entraînent aucune sanction
 
       #### **DOIT rester OPTIONNEL**
 

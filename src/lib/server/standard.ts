@@ -52,7 +52,15 @@ export type GuideView = {
 	/** "Why it matters": the rationale of the template sections that own this section's clauses */
 	why: { html: string; source: TemplateLink }[];
 	examples: { text: string; source: TemplateLink }[];
-	questions: { id: string; question: string; answerHtml: string; ref: string | null }[];
+	questions: {
+		id: string;
+		question: string;
+		answerHtml: string;
+		/** Examples that meet the rule, and ones that do not */
+		good: string[];
+		bad: string[];
+		ref: string | null;
+	}[];
 	/** Language the guidance is written in (English until it is translated) */
 	lang: string;
 };
@@ -462,6 +470,8 @@ function buildHelp(
 				id: q.id,
 				question: q.question,
 				answerHtml: md(q.answer),
+				good: q.good ?? [],
+				bad: q.bad ?? [],
 				ref: q.ref ?? null
 			})),
 			lang

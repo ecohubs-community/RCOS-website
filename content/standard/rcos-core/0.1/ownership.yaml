@@ -229,7 +229,7 @@ dispositions:
 #
 # The clause dispositions above answer "who answers this obligation". These
 # answer a different question: "is this section something a community writes at
-# all?" Most are. Twenty-five are not, and 118 sections minus those is the
+# all?" Most are. Twenty-five are not, and 119 sections minus those is the
 # difference between a tool that asks a community 21 useful questions per
 # artifact and one that asks 46 and buries the useful ones.
 #
@@ -289,11 +289,17 @@ sections:
       them, so a community that edits a role does not have to remember to edit
       the summary — and cannot leave the two disagreeing.
 
-  # ---- Instance records (4) ------------------------------------------------
+  # ---- Instance records (5) ------------------------------------------------
   #
   # These are not definitions with one answer per community; they are the SHAPE
   # of an entry that recurs. The template shows a specimen ("<YYYY-MM-DD> —
   # <Short title>"), and a community fills in one per event, forever.
+  membership-agreement.signatures:
+    disposition: instance_record
+    note: >-
+      The signature block of one person's copy: name, date, signature on both
+      sides. One is filled in per person and membership state; how consent is
+      given is defined in `consent-acknowledgment`.
   learning-log.yyyy-mm-dd-short-title:
     disposition: instance_record
     note: >-

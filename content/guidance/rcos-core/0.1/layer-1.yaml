@@ -43,16 +43,32 @@ sections:
         answer: They can, but their obligations have to be just as explicit as everyone else's.
         ref: 3.3.3
   - ref: '3.4'
-    inShort: Every obligation comes with a matching right, and both are written down for each membership state.
+    inShort: 'Every obligation has a clear limit and a matching right: whoever is expected to do something also gets the rights, access or authority it takes. Both are written down for each membership state.'
     questions:
       - id: open-ended-obligation
         question: Can we ask members to "help wherever needed"?
-        answer: Not as an obligation. Obligations cannot be open-ended or undefined; say what is expected and how much.
+        answer: 'Not as an obligation. Obligations cannot be open-ended or undefined: say what is expected, how much, and until when, so that everyone can tell when they have done their part. You can still ask for more help, as long as saying no has no consequences.'
         ref: 3.4.5
+        good:
+          - '"Each member works 8 hours a month on a task from the maintenance rota."'
+          - '"Whoever will be away for more than four weeks tells the membership steward beforehand."'
+          - '"Trial Members take part in one work-day a month until their trial ends."'
+        bad:
+          - '"Members help wherever they are needed." Nobody can tell when they have done enough.'
+          - '"Everyone shows commitment to the community." This can mean anything, so it can be held against anyone.'
+          - '"Members are available for urgent work." There is no limit to how often, or for how long.'
       - id: obligation-without-right
         question: Can we enforce an obligation that has no matching right?
-        answer: No. An obligation can only be enforced when a corresponding, documented right exists.
+        answer: No. If the community expects someone to do something, it also has to give them the rights, access or authority they need to do it, and write that down. The matching right can also be what they get in return, such as a say in the decisions they help carry out. As long as it is missing, or exists only by word of mouth, nobody can be held to the obligation.
         ref: 3.4.4
+        good:
+          - Members share the costs set in the yearly budget. They can read the accounts at any time and vote on the budget.
+          - The kitchen steward keeps the stores filled. The role comes with a monthly budget and access to the community account.
+          - Members named in a conflict take part in the process. They have the right to be heard and to bring a support person.
+        bad:
+          - The kitchen steward has to keep the stores filled, but every purchase needs someone else's approval. The authority to do the task is missing.
+          - Trial Members have to follow all house rules, but the rules are in a folder only Full Members can open. The access is missing.
+          - Members pay a monthly contribution and are told they can "always ask" about the finances. The right is not documented.
   - ref: '3.5'
     inShort: Say what participation you expect, which kinds of contribution count, and what happens when someone stops taking part.
     questions:
@@ -101,7 +117,7 @@ templates:
       - Does everyone sign at the same point, or can signing happen at different stages — and which state does each signing give?
       - How does the person see, before they sign, which state they are agreeing to enter?
     examples:
-      - Anyone who signs this agreement after their application is approved becomes a Trial Member on the day they sign. They become a Full Member only when their onboarding completion is recorded; signing alone never makes someone a Full Member.
+      - Anyone who signs this agreement after their application is approved becomes a Trial Member on the day they sign. When their onboarding completion is recorded, they sign the copy for Full Members, which lists the rights and obligations that are new to them. Signing alone never makes someone a Full Member.
   - key: membership-agreement.member-rights
     question: What are each member's rights, in proportion to what we ask of them?
     prompts:
@@ -147,6 +163,8 @@ templates:
       - How do we make sure the agreement is given freely and knowingly — for example, time to read and ask questions first? (Where the record is kept is its own question.)
     examples:
       - A new member agrees by signing the Membership Agreement in our members' app, after a meeting where they could ask questions. The signing screen lists every document they are agreeing to, with its version number and a link to that exact version, and the signature is dated.
+  - key: membership-agreement.signatures
+    question: Who signs, for whom, and on which date?
   - key: membership-agreement.ratification-record
     question: Who adopted this agreement, when, and how was it decided?
   - key: onboarding-protocol.admission-criteria
@@ -173,7 +191,7 @@ templates:
       - What can they do yet on their first day, and what has to wait? (The rights of each state are set in the Membership State Registry.)
       - How do we make sure no access or right is given before the step that unlocks it?
     examples:
-      - When their application is approved, a new person becomes a Trial Member, with the rights the Membership State Registry gives that state. They become a Full Member automatically on the day their onboarding completion is recorded. There is no other route to Full Member, and no Full Member access is given before that day.
+      - On the day they sign the Membership Agreement, an approved applicant becomes a Trial Member, with the rights the Membership State Registry gives that state. They become a Full Member automatically on the day their onboarding completion is recorded. There is no other route to Full Member, and no Full Member access is given before that day.
   - key: onboarding-protocol.trial-and-evaluation
     question: How long is someone new on trial, what are they judged on, who decides — and what happens if it does not work out?
     prompts:
