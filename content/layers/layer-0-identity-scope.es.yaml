@@ -1,5 +1,5 @@
 lang: es
-sourceHash: '2490bf16'
+sourceHash: '70c564af'
 title: Capa 0 - Identidad y Alcance
 head: '**¿Qué problema existe para resolver esta comunidad?**'
 sections:
@@ -43,6 +43,14 @@ sections:
         * Lo que está dentro de la gobernanza
         * Lo que está fuera de la gobernanza
         * Interfaces con el mundo externo
+      * Registro de Invariantes
+        * Cada invariante, enumerada explícitamente
+        * Que las invariantes se aplican en todas las capas y prevalecen sobre cualquier otra regla
+        * Condiciones para cambiar o eliminar una invariante
+      * Registro de Restricciones de Identidad
+        * Cada restricción que afecta a la participación, el comportamiento o la gobernanza
+        * Cómo se comprueba y se hace cumplir cada restricción
+        * Condiciones para cambiar una restricción
   layer-invariants:
     title: '**Invariantes de Capa**'
     md: |-
