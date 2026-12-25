@@ -206,8 +206,9 @@ function basisLine(label, text, locale) {
 
 function preamble({ title, format, locale, isFallback }) {
 	const s = getStrings(locale);
-	// pandoc embeds the logo; markdown downloads stay plain text.
-	const logo = format === 'md' ? '' : `![RCOS](${LOGO_PNG}){width=64px}  `;
+	// pandoc embeds the logo; markdown downloads stay plain text. The path is
+	// relative (pandoc runs in this folder) because docx files keep it as written.
+	const logo = format === 'md' ? '' : `![RCOS](${path.basename(LOGO_PNG)}){width=64px}  `;
 	const lines = [
 		`${logo}**${s.siteName}**`,
 		``,
