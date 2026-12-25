@@ -1,5 +1,5 @@
 lang: de
-sourceHash: c50f0e83
+sourceHash: fa4add70
 sections:
   '3.1':
     inShort: Jede Person, die mit der Gemeinschaft verbunden ist, befindet sich in genau einem klar benannten Status – von der Bewerbung bis zum ausgetretenen Mitglied –, und jeder Status sagt, was diese Person darf und was sie tun muss.
@@ -94,7 +94,7 @@ templates:
       - Unterschreiben alle am gleichen Punkt, oder kann zu unterschiedlichen Zeitpunkten unterschrieben werden – und welchen Status verleiht welche Unterschrift?
       - Wie sieht die Person vor der Unterschrift, welchen Status sie damit annimmt?
     examples:
-      - Wer diese Vereinbarung unterschreibt, nachdem die Bewerbung angenommen wurde, wird am Tag der Unterschrift Probemitglied. Ist der Abschluss des Onboardings festgehalten, unterschreibt die Person die Ausfertigung für Vollmitglieder, in der die für sie neuen Rechte und Pflichten stehen. Eine Unterschrift allein macht niemanden zum Vollmitglied.
+      - Wer diese Vereinbarung unterschreibt, nachdem die Bewerbung angenommen wurde, wird am Tag der Unterschrift Probemitglied. Endet die Probezeit mit einer positiven Entscheidung, unterschreibt die Person die Ausfertigung für Vollmitglieder, in der die für sie neuen Rechte und Pflichten stehen. Eine Unterschrift allein macht niemanden zum Vollmitglied; der neue Status muss auch festgehalten werden.
   membership-agreement.member-rights:
     question: Welche Rechte hat jedes Mitglied – im Verhältnis zu dem, was wir von ihm verlangen?
     prompts:
@@ -153,13 +153,13 @@ templates:
   onboarding-protocol.onboarding-steps:
     question: Was passiert tatsächlich zwischen „Ich würde gern beitreten“ und „Ich bin dabei“?
     prompts:
-      - Was sind die Schritte, in ihrer Reihenfolge, von einer angenommenen Bewerbung bis zur Vollmitgliedschaft?
+      - Was sind die Schritte, in ihrer Reihenfolge, um Probemitglied zu werden – und welche weiteren Schritte führen zur Vollmitgliedschaft?
       - In welchem Schritt liest jemand alle unsere Governance-Dokumente, und woran erkennen wir, dass es passiert ist?
       - In welchem Schritt stimmt die Person ausdrücklich unseren Identitätsbeschränkungen und unseren Mitgliedschaftsregeln zu – und wie?
       - In welchem Schritt wird ihr anfänglicher Mitgliedschaftsstatus festgelegt, und von wem? (Was dieser Status erlaubt, ist eine eigene Frage.)
-      - Welche Konten, Tools und Kanäle werden eingerichtet, von wem, und in welchem Schritt?
+      - Welche Konten, Tools, Kanäle und Schlüssel bekommt jemand in jedem Mitgliedschaftsstatus, von wem, und in welchem Schritt?
     examples:
-      - 1. Die bewerbende Person liest alle unsere Governance-Dokumente gemeinsam mit einer Begleitperson, die ihre Fragen beantwortet. 2. Sie bestätigt schriftlich, dass sie unseren Identitätsbeschränkungen und der Mitgliedschaftsvereinbarung zustimmt, und der Mitgliedschafts-Steward erklärt sie zum Probemitglied. 3. Die Administration richtet ihr Mitgliedskonto ein und nimmt sie in den Mitglieder-Chat auf. 4. Wenn ihre Probezeit mit einer positiven Entscheidung endet, wird der Abschluss festgehalten und sie wird Vollmitglied.
+      - 'Probemitglied werden: 1. Die bewerbende Person liest alle unsere Governance-Dokumente gemeinsam mit einer Begleitperson, die ihre Fragen beantwortet. 2. Sie bestätigt schriftlich, dass sie unseren Identitätsbeschränkungen und der Mitgliedschaftsvereinbarung zustimmt, und der Mitgliedschafts-Steward erklärt sie zum Probemitglied und hält das fest. 3. Die Administration richtet ihr Mitgliedskonto ein, nimmt sie in den Mitglieder-Chat auf und gibt ihr einen Schlüssel zum Gemeinschaftsraum, den alle Mitglieder nutzen. Vollmitglied werden: 1. Die Probezeit endet mit einer positiven Entscheidung. 2. Die Person unterschreibt die Mitgliedschaftsvereinbarung für Vollmitglieder, und der Mitgliedschafts-Steward hält den neuen Status fest. 3. Sie bekommt, was für sie neu ist: Zugang zu Abstimmungen und einen Schlüssel zur Gemeinschaftsbibliothek, mit einer Einführung in deren Regeln.'
   onboarding-protocol.initial-membership-state:
     question: Was ist jemand an seinem ersten Tag – und was darf diese Person schon?
     prompts:
@@ -168,7 +168,7 @@ templates:
       - Was darf sie an ihrem ersten Tag schon, und was muss warten? (Die Rechte jedes Status legt das Mitgliedschaftsstatus-Register fest.)
       - Wie stellen wir sicher, dass kein Zugang und kein Recht vor dem Schritt gegeben wird, der es freischaltet?
     examples:
-      - An dem Tag, an dem eine angenommene Bewerberin oder ein angenommener Bewerber die Mitgliedschaftsvereinbarung unterschreibt, wird die Person Probemitglied, mit den Rechten, die das Mitgliedschaftsstatus-Register diesem Status gibt. Vollmitglied wird sie automatisch an dem Tag, an dem der Abschluss ihres Onboardings festgehalten wird. Es gibt keinen anderen Weg zur Vollmitgliedschaft, und kein Zugang für Vollmitglieder wird vor diesem Tag gegeben.
+      - An dem Tag, an dem eine angenommene Bewerberin oder ein angenommener Bewerber die Mitgliedschaftsvereinbarung unterschreibt, wird die Person Probemitglied, mit den Rechten, die das Mitgliedschaftsstatus-Register diesem Status gibt. Vollmitglied wird sie an dem Tag, an dem der Mitgliedschafts-Steward nach einer positiven Entscheidung am Ende der Probezeit den neuen Status festhält. Es gibt keinen anderen Weg zur Vollmitgliedschaft, und kein Zugang für Vollmitglieder wird vor diesem Tag gegeben.
   onboarding-protocol.trial-and-evaluation:
     question: Wie lange ist eine neue Person auf Probe, woran wird sie gemessen, wer entscheidet – und was passiert, wenn es nicht klappt?
     prompts:
@@ -179,7 +179,7 @@ templates:
       - Wenn die Probezeit nicht in eine Vollmitgliedschaft mündet – was passiert dann, kann sie verlängert werden, um wie viel und wie oft, und wann beginnt der Austritt?
       - Wie lange dauert es nach einem Austritt am Ende der Probezeit, bis sich jemand erneut bewerben darf?
     examples:
-      - Die Probezeit dauert 6 Monate ab dem Tag der Unterschrift, und jede Mitgliedspflicht gilt vollständig. Gemessen wird daran, dass alle Onboarding-Schritte abgeschlossen sind und das Teilnahmeminimum in mindestens 5 der 6 Monate erreicht wurde. Am Ende entscheiden die Vollmitglieder im Konsent in einer Vollversammlung. Sind die Kriterien nicht erfüllt, kann die Probezeit einmal um bis zu 3 Monate verlängert werden; danach beginnt der Austrittsprozess, und die Person darf sich nach 12 Monaten erneut bewerben.
+      - Die Probezeit dauert 6 Monate ab dem Tag der Unterschrift, und jede Mitgliedspflicht gilt vollständig. Gemessen wird daran, dass alle Schritte für Probemitglieder abgeschlossen sind und das Teilnahmeminimum in mindestens 5 der 6 Monate erreicht wurde. Am Ende entscheiden die Vollmitglieder im Konsent in einer Vollversammlung. Sind die Kriterien nicht erfüllt, kann die Probezeit einmal um bis zu 3 Monate verlängert werden; danach beginnt der Austrittsprozess, und die Person darf sich nach 12 Monaten erneut bewerben.
   onboarding-protocol.completion-record:
     question: Wie halten wir fest, dass jemand den Beitritt abgeschlossen hat, und was bewahrt dieser Nachweis auf?
     prompts:
@@ -187,7 +187,7 @@ templates:
       - Was hält er fest – mindestens das Datum und die genaue Version jedes Dokuments, dem die Person zugestimmt hat?
       - Wie lange wird er aufbewahrt, auch nachdem die Person gegangen ist?
     examples:
-      - Der Mitgliedschafts-Steward hält den Abschluss am Tag des letzten Onboarding-Schritts im Mitgliederregister fest. Der Eintrag enthält das Datum, den Namen der Person, ihren neuen Mitgliedschaftsstatus und die Versionsnummer jedes Dokuments, dem sie zugestimmt hat. Einträge werden nie gelöscht; nachdem jemand gegangen ist, bleibt der Eintrag bestehen und wird mit dem Austrittsdatum markiert.
+      - 'Der Mitgliedschafts-Steward hält jeden Statuswechsel an dem Tag, an dem er stattfindet, im Mitgliederregister fest: zuerst Probemitglied, später Vollmitglied. Jeder Eintrag enthält das Datum, den Namen der Person, ihren neuen Mitgliedschaftsstatus und die Versionsnummer jedes Dokuments, dem sie zugestimmt hat. Einträge werden nie gelöscht; nachdem jemand gegangen ist, bleiben die Einträge bestehen und werden mit dem Austrittsdatum markiert.'
   onboarding-protocol.ratification-record:
     question: Wer hat diesen Onboarding-Prozess beschlossen, wann, und wie wurde entschieden?
   exit-protocol.voluntary-exit:
@@ -241,6 +241,6 @@ templates:
       - Wie stellen wir sicher, dass niemand zwei Status gleichzeitig hat?
       - Wie stellen wir sicher, dass niemand ein Recht beansprucht oder an eine Pflicht gehalten wird, die sein aktueller Status nicht vorsieht?
     examples:
-      - 'Bewerber:in: darf an offenen Treffen teilnehmen; muss ehrliche Angaben machen; tritt mit der Bewerbung ein, geht mit der Aufnahmeentscheidung hinaus. Probemitglied: darf an allen Treffen teilnehmen und sprechen, kann nicht abstimmen und keine Rollen innehaben; hält sich an den Arbeitsplan; tritt mit der Unterschrift ein, geht mit der Probezeitentscheidung hinaus. Vollmitglied: stimmt ab und hat Rollen inne; bringt monatlich Beiträge ein und teilt die Kosten; tritt ein, wenn das Onboarding festgehalten ist, geht mit dem Austritt hinaus. Ausgetretenes Mitglied: behält den Zugang zu den eigenen Aufzeichnungen, hat keine Pflichten; darf sich erneut als Bewerber:in bewerben. Jede Person hat zu jedem Zeitpunkt genau einen Status.'
+      - 'Bewerber:in: darf an offenen Treffen teilnehmen; muss ehrliche Angaben machen; tritt mit der Bewerbung ein, geht mit der Aufnahmeentscheidung hinaus. Probemitglied: darf an allen Treffen teilnehmen und sprechen, kann nicht abstimmen und keine Rollen innehaben; hält sich an den Arbeitsplan; tritt mit der Unterschrift ein, geht mit der Probezeitentscheidung hinaus. Vollmitglied: stimmt ab und hat Rollen inne; bringt monatlich Beiträge ein und teilt die Kosten; tritt ein, wenn der neue Status nach der Probezeit festgehalten ist, geht mit dem Austritt hinaus. Ausgetretenes Mitglied: behält den Zugang zu den eigenen Aufzeichnungen, hat keine Pflichten; darf sich erneut als Bewerber:in bewerben. Jede Person hat zu jedem Zeitpunkt genau einen Status.'
   membership-state-registry.ratification-record:
     question: Wer hat die Mitgliedschaftsstatus beschlossen, wann, und wie wurde entschieden?

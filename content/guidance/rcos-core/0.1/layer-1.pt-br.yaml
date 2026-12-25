@@ -1,5 +1,5 @@
 lang: pt-br
-sourceHash: c50f0e83
+sourceHash: fa4add70
 sections:
   '3.1':
     inShort: Toda pessoa ligada à comunidade está em exatamente um estado claramente nomeado, de candidato a ex-membro, e cada estado diz o que essa pessoa pode e tem de fazer.
@@ -94,7 +94,7 @@ templates:
       - Todas as pessoas assinam no mesmo momento, ou a assinatura pode acontecer em etapas diferentes — e qual estado cada assinatura confere?
       - Como a pessoa vê, antes de assinar, em qual estado ela está concordando em entrar?
     examples:
-      - Quem assina este acordo depois que a sua candidatura é aprovada torna-se Membro em Experiência no dia da assinatura. Quando a conclusão da sua integração é registrada, a pessoa assina a via para Membros Plenos, que lista os direitos e obrigações que são novos para ela. A assinatura, por si só, nunca torna alguém Membro Pleno.
+      - Quem assina este acordo depois que a sua candidatura é aprovada torna-se Membro em Experiência no dia da assinatura. Quando o seu período de experiência termina com uma decisão positiva, a pessoa assina a via para Membros Plenos, que lista os direitos e obrigações que são novos para ela. A assinatura, por si só, nunca torna alguém Membro Pleno; o novo estado também precisa ser registrado.
   membership-agreement.member-rights:
     question: Quais são os direitos de cada membro, em proporção ao que pedimos dele?
     prompts:
@@ -153,13 +153,13 @@ templates:
   onboarding-protocol.onboarding-steps:
     question: O que acontece de fato entre "eu gostaria de entrar" e "estou dentro"?
     prompts:
-      - Quais são as etapas, em ordem, desde uma candidatura aprovada até a membresia plena?
+      - Quais são as etapas, em ordem, para se tornar Membro em Experiência — e quais etapas adicionais levam a Membro Pleno?
       - Em qual etapa a pessoa lê todos os nossos documentos de governança, e como sabemos que ela leu?
       - Em qual etapa ela concorda explicitamente com as nossas restrições de identidade e com as nossas regras de membresia — e como?
       - Em qual etapa o seu estado de membresia inicial é declarado, e por quem? (O que esse estado permite é uma pergunta própria.)
-      - Quais contas, ferramentas e canais são criados, por quem, e em qual etapa?
+      - Quais contas, ferramentas, canais e chaves alguém recebe em cada estado de membresia, de quem, e em qual etapa?
     examples:
-      - 1. A pessoa candidata lê todos os nossos documentos de governança com uma pessoa de apoio, que responde às suas perguntas. 2. Ela confirma por escrito que consente com as nossas restrições de identidade e com o Acordo de Membresia, e a pessoa responsável pela membresia a declara Membro em Experiência. 3. Quem administra os nossos sistemas cria a sua conta de membro e a adiciona ao chat dos membros. 4. Quando o seu período de experiência termina com uma decisão positiva, a conclusão é registrada e ela se torna Membro Pleno.
+      - 'Tornar-se Membro em Experiência: 1. A pessoa candidata lê todos os nossos documentos de governança com uma pessoa de apoio, que responde às suas perguntas. 2. Ela confirma por escrito que consente com as nossas restrições de identidade e com o Acordo de Membresia, e a pessoa responsável pela membresia a declara e registra como Membro em Experiência. 3. Quem administra os nossos sistemas cria a sua conta de membro, a adiciona ao chat dos membros e lhe dá uma chave da sala comunitária, que todos os membros usam. Tornar-se Membro Pleno: 1. O período de experiência termina com uma decisão positiva. 2. Ela assina o Acordo de Membresia para Membros Plenos, e a pessoa responsável pela membresia registra o novo estado. 3. Ela recebe o que é novo para ela: acesso às votações e uma chave da biblioteca comunitária, com uma introdução às suas regras.'
   onboarding-protocol.initial-membership-state:
     question: O que alguém é no seu primeiro dia — e o que já pode fazer?
     prompts:
@@ -168,7 +168,7 @@ templates:
       - O que ela já pode fazer no seu primeiro dia, e o que tem de esperar? (Os direitos de cada estado estão definidos no Registro de Estados de Membresia.)
       - Como garantimos que nenhum acesso ou direito seja concedido antes da etapa que o libera?
     examples:
-      - No dia em que assina o Acordo de Membresia, uma pessoa com candidatura aprovada se torna Membro em Experiência, com os direitos que o Registro de Estados de Membresia dá a esse estado. Ela se torna Membro Pleno automaticamente no dia em que a conclusão da sua integração é registrada. Não existe outro caminho para Membro Pleno, e nenhum acesso de Membro Pleno é concedido antes desse dia.
+      - No dia em que assina o Acordo de Membresia, uma pessoa com candidatura aprovada se torna Membro em Experiência, com os direitos que o Registro de Estados de Membresia dá a esse estado. Ela se torna Membro Pleno no dia em que a pessoa responsável pela membresia registra o novo estado, depois de uma decisão positiva no fim do período de experiência. Não existe outro caminho para Membro Pleno, e nenhum acesso de Membro Pleno é concedido antes desse dia.
   onboarding-protocol.trial-and-evaluation:
     question: Por quanto tempo alguém novo fica em experiência, por quais critérios é avaliado, quem decide — e o que acontece se não der certo?
     prompts:
@@ -179,7 +179,7 @@ templates:
       - Se o período de experiência não terminar em membresia plena, o que acontece — ele pode ser prorrogado, por quanto tempo e quantas vezes, e quando começa a saída?
       - Depois de uma saída ao fim de um período de experiência, quanto tempo se passa até a pessoa poder se candidatar de novo?
     examples:
-      - O período de experiência dura 6 meses a partir do dia em que a pessoa assina, e todas as obrigações de membro valem integralmente. A avaliação considera ter concluído todas as etapas de integração e ter cumprido o mínimo de participação em pelo menos 5 dos 6 meses. No fim, os membros plenos decidem por consentimento em assembleia geral. Se os critérios não forem cumpridos, o período de experiência pode ser prorrogado uma vez por até 3 meses; depois disso, começa o processo de saída, e a pessoa pode se candidatar de novo após 12 meses.
+      - O período de experiência dura 6 meses a partir do dia em que a pessoa assina, e todas as obrigações de membro valem integralmente. A avaliação considera ter concluído todas as etapas para Membros em Experiência e ter cumprido o mínimo de participação em pelo menos 5 dos 6 meses. No fim, os membros plenos decidem por consentimento em assembleia geral. Se os critérios não forem cumpridos, o período de experiência pode ser prorrogado uma vez por até 3 meses; depois disso, começa o processo de saída, e a pessoa pode se candidatar de novo após 12 meses.
   onboarding-protocol.completion-record:
     question: Como registramos que alguém terminou de entrar, e o que esse registro guarda?
     prompts:
@@ -187,7 +187,7 @@ templates:
       - O que ele captura — no mínimo a data e a versão exata de cada documento com o qual a pessoa concordou?
       - Por quanto tempo ele é guardado, inclusive depois que a pessoa sai?
     examples:
-      - A pessoa responsável pela membresia registra a conclusão no registro de membros no dia em que a última etapa de integração é cumprida. A entrada guarda a data, o nome da pessoa, o seu novo estado de membresia e o número de versão de cada documento com o qual ela consentiu. Entradas nunca são apagadas; depois que alguém sai, a sua entrada permanece, marcada com a data de saída.
+      - 'A pessoa responsável pela membresia registra cada mudança de estado no registro de membros no dia em que ela acontece: primeiro Membro em Experiência, depois Membro Pleno. Cada entrada guarda a data, o nome da pessoa, o seu novo estado de membresia e o número de versão de cada documento com o qual ela consentiu. Entradas nunca são apagadas; depois que alguém sai, as suas entradas permanecem, marcadas com a data de saída.'
   onboarding-protocol.ratification-record:
     question: Quem adotou este processo de integração, quando, e como isso foi decidido?
   exit-protocol.voluntary-exit:
@@ -241,6 +241,6 @@ templates:
       - Como garantimos que ninguém tenha dois estados ao mesmo tempo?
       - Como garantimos que ninguém reivindique um direito, ou seja cobrado por uma obrigação, que o seu estado atual não dá?
     examples:
-      - 'Candidato: pode participar de reuniões abertas; deve dar informações honestas; entra ao se candidatar, sai com a decisão de admissão. Membro em Experiência: pode participar de todas as reuniões e falar, não pode votar nem ocupar papéis; segue a escala de trabalho; entra na assinatura, sai com a decisão sobre a experiência. Membro Pleno: vota e ocupa papéis; contribui mensalmente e divide os custos; entra quando a integração é registrada, sai na saída. Ex-Membro: mantém o acesso aos seus próprios registros, não tem obrigações; pode se candidatar de novo como Candidato. Cada pessoa tem exatamente um estado por vez.'
+      - 'Candidato: pode participar de reuniões abertas; deve dar informações honestas; entra ao se candidatar, sai com a decisão de admissão. Membro em Experiência: pode participar de todas as reuniões e falar, não pode votar nem ocupar papéis; segue a escala de trabalho; entra na assinatura, sai com a decisão sobre a experiência. Membro Pleno: vota e ocupa papéis; contribui mensalmente e divide os custos; entra quando o novo estado é registrado após o período de experiência, sai na saída. Ex-Membro: mantém o acesso aos seus próprios registros, não tem obrigações; pode se candidatar de novo como Candidato. Cada pessoa tem exatamente um estado por vez.'
   membership-state-registry.ratification-record:
     question: Quem adotou os estados de membresia, quando, e como isso foi decidido?

@@ -28,28 +28,36 @@ L'adhésion ne commence que par ce processus d'intégration. L'adhésion informe
 
 *Clauses RCOS : [3.2.1](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-1-membership-system#3.2.1), [3.2.2](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-1-membership-system#3.2.2)*
 
+### Devenir Membre en période d'essai
+
 1. Examiner tous les artefacts RCOS-Core de la communauté (Couches 0 à 6), y compris ce protocole.
 2. Consentir explicitement aux règles de la Couche 0 et de la Couche 1 en signant l'Accord d'adhésion.
 3. L'état d'adhésion initial est déclaré et enregistré.
 4. _<Étape 4, p. ex. être accompagné·e par un parrain ou une marraine et suivre l'orientation sur la sécurité et les processus de conflit.>_
 5. _<Étape 5, p. ex. configurer les outils requis (portefeuille, comptes, identité).>_
-6. _<Étape 6, p. ex. rejoindre les canaux de communication réservés aux membres.>_
-7. _<Étape 7, p. ex. se voir accorder les permissions nécessaires à la participation à la gouvernance.>_
-8. _<Étape 8, p. ex. achèvement de l'intégration enregistré — l'état d'adhésion passe à Membre à part entière.>_
+6. _<Étape 6, p. ex. recevoir les accès dont disposent tous les membres : canaux des membres, clé de la salle commune.>_
+
+### Devenir Membre à part entière
+
+1. _<Membre à part entière, étape 1, p. ex. la période d'essai se termine par une décision positive (voir Période d'essai et évaluation).>_
+2. _<Membre à part entière, étape 2, p. ex. signer l'exemplaire de l'Accord d'adhésion pour Membres à part entière, avec les nouveaux droits et obligations.>_
+3. _<Membre à part entière, étape 3, p. ex. nouvel état d'adhésion enregistré.>_
+4. _<Membre à part entière, étape 4, p. ex. recevoir les accès liés à l'adhésion à part entière : permissions de gouvernance, clé de la bibliothèque commune.>_
+5. _<Membre à part entière, étape 5, p. ex. être initié·e à ce qui est nouveau : soumettre des propositions, voter, règles de la bibliothèque.>_
 
 ## État d'adhésion initial
 
 *Clauses RCOS : [3.1.2](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-1-membership-system#3.1.2), [3.1.4](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-1-membership-system#3.1.4), [3.2.2](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-1-membership-system#3.2.2)*
 
-- Après examen et consentement (étape 3) : _<p. ex. Membre en période d'essai.>_
-- À la fin de l'intégration : _<p. ex. Membre à part entière (automatique à l'achèvement).>_
+- Après examen et consentement (Devenir Membre en période d'essai, étape 3) : _<p. ex. Membre en période d'essai.>_
+- À la fin de la période d'essai : _<p. ex. Membre à part entière, une fois la décision positive et le nouvel état enregistrés.>_
 
 ## Période d'essai et évaluation
 
 *Clauses RCOS : [3.3.1](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-1-membership-system#3.3.1), [3.3.2](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-1-membership-system#3.3.2), [3.3.3](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-1-membership-system#3.3.3), [3.3.4](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-1-membership-system#3.3.4)*
 
 - **Durée :** _<p. ex. 30 jours à compter de la signature de l'Accord d'adhésion.>_
-- **Critères d'évaluation :** _<p. ex. toutes les étapes d'intégration accomplies et enregistrées.>_
+- **Critères d'évaluation :** _<p. ex. toutes les étapes prévues pour les Membres en période d'essai accomplies et enregistrées ; minimum de participation atteint.>_
 - **Décision de transition :** _<p. ex. automatique à l'achèvement ; ou par vote.>_
 - **Délai de grâce :** _<p. ex. X jours supplémentaires si l'intégration n'est pas terminée dans les temps.>_
 - **Non-achèvement :** _<p. ex. processus de sortie déclenché automatiquement à l'expiration de la période totale.>_
@@ -64,7 +72,7 @@ Une période d'essai ne se poursuit jamais sans décision. Si elle ne mène pas 
 
 *Clauses RCOS : [3.8.2](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-1-membership-system#3.8.2)*
 
-_<Description du dossier d'achèvement de l'intégration — où il est stocké, ce qu'il capture, et qu'il est conservé de manière permanente après la sortie.>_
+_<Description du dossier d'achèvement de l'intégration — où il est stocké, ce qu'il capture à chaque changement d'état d'adhésion, et qu'il est conservé de manière permanente après la sortie.>_
 
 ---
 

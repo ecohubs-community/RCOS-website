@@ -28,28 +28,36 @@ Membership starts only through this onboarding process. Informal, implicit, or r
 
 *RCOS clauses: [3.2.1](https://rcos.ecohubs.community/standard/core/0.1/layer-1-membership-system#3.2.1), [3.2.2](https://rcos.ecohubs.community/standard/core/0.1/layer-1-membership-system#3.2.2)*
 
+### Becoming a Trial Member
+
 1. Review all RCOS-Core artifacts of the community (Layers 0–6), including this protocol.
 2. Explicitly consent to the Layer 0 and Layer 1 rules by signing the Membership Agreement.
 3. Have the initial membership state declared and recorded.
 4. _<Step 4, e.g. get an onboarding buddy and complete the orientation on safety and conflict processes.>_
 5. _<Step 5, e.g. set up required tooling (wallet, accounts, identity).>_
-6. _<Step 6, e.g. join member-only communication channels.>_
-7. _<Step 7, e.g. be granted any required permissions for governance participation.>_
-8. _<Step 8, e.g. onboarding completion recorded — membership state transitions to Full Member.>_
+6. _<Step 6, e.g. receive the access every member has: member channels, key to the community room.>_
+
+### Becoming a Full Member
+
+1. _<Full Member, step 1, e.g. the trial ends with a positive decision (see Trial and Evaluation).>_
+2. _<Full Member, step 2, e.g. sign the Membership Agreement copy for Full Members, with the rights and obligations that are new.>_
+3. _<Full Member, step 3, e.g. new membership state recorded.>_
+4. _<Full Member, step 4, e.g. receive the access that comes with full membership: governance permissions, key to the community library.>_
+5. _<Full Member, step 5, e.g. get an introduction to what is new: submitting proposals, voting, library rules.>_
 
 ## Initial Membership State
 
 *RCOS clauses: [3.1.2](https://rcos.ecohubs.community/standard/core/0.1/layer-1-membership-system#3.1.2), [3.1.4](https://rcos.ecohubs.community/standard/core/0.1/layer-1-membership-system#3.1.4), [3.2.2](https://rcos.ecohubs.community/standard/core/0.1/layer-1-membership-system#3.2.2)*
 
-- After review and consent (step 3): _<e.g. Trial Member.>_
-- On onboarding completion: _<e.g. Full Member (automatic upon completion).>_
+- After review and consent (Becoming a Trial Member, step 3): _<e.g. Trial Member.>_
+- At the end of the trial: _<e.g. Full Member, once the positive decision and the new state are recorded.>_
 
 ## Trial and Evaluation
 
 *RCOS clauses: [3.3.1](https://rcos.ecohubs.community/standard/core/0.1/layer-1-membership-system#3.3.1), [3.3.2](https://rcos.ecohubs.community/standard/core/0.1/layer-1-membership-system#3.3.2), [3.3.3](https://rcos.ecohubs.community/standard/core/0.1/layer-1-membership-system#3.3.3), [3.3.4](https://rcos.ecohubs.community/standard/core/0.1/layer-1-membership-system#3.3.4)*
 
 - **Duration:** _<e.g. 30 days from signing the Membership Agreement.>_
-- **Evaluation criteria:** _<e.g. all onboarding steps completed and recorded.>_
+- **Evaluation criteria:** _<e.g. all Trial Member steps completed and recorded; participation minimum met.>_
 - **Transition decision:** _<e.g. automatic on completion; or vote-based.>_
 - **Grace period:** _<e.g. additional X days if onboarding not complete on time.>_
 - **Failure to complete:** _<e.g. exit process triggered automatically after total period elapses.>_
@@ -64,7 +72,7 @@ A trial never continues without a decision. If it does not lead to full membersh
 
 *RCOS clauses: [3.8.2](https://rcos.ecohubs.community/standard/core/0.1/layer-1-membership-system#3.8.2)*
 
-_<Description of the onboarding completion record — where it lives, what it captures, and that it is retained permanently after exit.>_
+_<Description of the onboarding completion record — where it lives, what it captures at each change of membership state, and that it is retained permanently after exit.>_
 
 ---
 
