@@ -95,7 +95,7 @@ terms:
     definition: Um artefato que captura grandes falhas, adaptações, reversões e lições aprendidas, incluindo gatilhos, artefatos afetados e resultados.
   member:
     term: Membro
-    definition: Uma pessoa que entrou explicitamente na comunidade por meio do processo de associação definido.
+    definition: Uma pessoa que entrou explicitamente na comunidade por meio do processo de filiação definido.
   optional-module:
     term: Módulo Opcional
     definition: Uma extensão específica de domínio que se baseia no RCOS-Core sem alterar suas camadas obrigatórias.
@@ -103,7 +103,7 @@ terms:
       - módulos opcionais
   registry:
     term: Registro (Registry)
-    definition: 'Um artefato que mantém um conjunto de entradas autoritativas (ex.: papéis, recursos, estados de associação) com clareza sobre propriedade, regras de atualização e histórico de versões.'
+    definition: 'Um artefato que mantém um conjunto de entradas autoritativas (ex.: papéis, recursos, estados de filiação) com clareza sobre propriedade, regras de atualização e histórico de versões.'
     aliases:
       - registros
   reference-implementation:

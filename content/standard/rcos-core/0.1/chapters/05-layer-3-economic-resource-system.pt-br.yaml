@@ -28,7 +28,7 @@ sections:
           - 'Obrigações de manutenção  '
           - Mecanismos de financiamento ou contribuição (se houver)
       5.1.5:
-        text: Para recursos privados, a comunidade NÃO DEVE exercer autoridade além do que está explicitamente declarado no escopo, nos acordos de associação ou em outros artefatos governados.
+        text: Para recursos privados, a comunidade NÃO DEVE exercer autoridade além do que está explicitamente declarado no escopo, nos acordos de filiação ou em outros artefatos governados.
   '5.2':
     title: Reconhecimento de Contribuições
     blocks:

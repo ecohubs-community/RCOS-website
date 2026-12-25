@@ -664,7 +664,7 @@ Seu propósito é tornar o poder econômico explícito, limitado, revisável e s
 - Obrigações de manutenção  
 - Mecanismos de financiamento ou contribuição (se houver)
 
-5.1.5 Para recursos privados, a comunidade NÃO DEVE exercer autoridade além do que está explicitamente declarado no escopo, nos acordos de associação ou em outros artefatos governados.
+5.1.5 Para recursos privados, a comunidade NÃO DEVE exercer autoridade além do que está explicitamente declarado no escopo, nos acordos de filiação ou em outros artefatos governados.
 
 ## 5.2 Reconhecimento de Contribuições
 
@@ -1479,13 +1479,13 @@ Um domínio funcional do RCOS que define um aspecto específico da operação da
 Um artefato que captura grandes falhas, adaptações, reversões e lições aprendidas, incluindo gatilhos, artefatos afetados e resultados.
 
 **Membro**  
-Uma pessoa que entrou explicitamente na comunidade por meio do processo de associação definido.
+Uma pessoa que entrou explicitamente na comunidade por meio do processo de filiação definido.
 
 **Módulo Opcional**  
 Uma extensão específica de domínio que se baseia no RCOS-Core sem alterar suas camadas obrigatórias.
 
 **Registro (Registry)**  
-Um artefato que mantém um conjunto de entradas autoritativas (ex.: papéis, recursos, estados de associação) com clareza sobre propriedade, regras de atualização e histórico de versões.
+Um artefato que mantém um conjunto de entradas autoritativas (ex.: papéis, recursos, estados de filiação) com clareza sobre propriedade, regras de atualização e histórico de versões.
 
 **Implementação de Referência**  
 Uma comunidade do mundo real que documenta publicamente sua aplicação do RCOS-Core.
