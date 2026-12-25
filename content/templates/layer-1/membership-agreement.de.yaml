@@ -32,7 +32,7 @@ sections:
         body: Rechte, die nicht schriftlich festgehalten sind, können stillschweigend entzogen werden. Sie aufzuzählen macht die Verpflichtungen der Gemeinschaft lesbar, durchsetzbar und symmetrisch zu den Pflichten, die den Mitgliedern auferlegt werden. Ohne diese Liste werden Pflichten zu unbegrenzten Forderungen ohne gegenseitigen Schutz.
       instructions:
         summary: Wie du diesen Abschnitt ausfüllst
-        body: 'Führe die Rechte aus, die das Mitgliedschaftsstatus-Register dem oben genannten Status gibt. Ersetze die Liste nicht durch einen Link: Wer unterschreibt, sollte alles, dem er oder sie zustimmt, in der Hand haben, auch auf Papier. Ändert beide Dokumente in derselben Entscheidung, damit sie übereinstimmen. Die Rechte 1 bis 3 folgen aus dem Standard; behalte sie bei. Verweise auf die Entscheidungsmatrix (Schicht 2) für Stimmrechte, das Rollenregister (Schicht 5) für Rollenberechtigung und Schicht 4 für Verfahrensgarantien.'
+        body: 'Führe die Rechte aus, die das Mitgliedschaftsstatus-Register dem oben genannten Status gibt. Ersetze die Liste nicht durch einen Link: Wer unterschreibt, sollte alles, dem er oder sie zustimmt, in der Hand haben, auch auf Papier. Ändert beide Dokumente in derselben Entscheidung, damit sie übereinstimmen. Die Rechte 1 bis 3 folgen aus dem Standard; behalte sie bei. Verweise auf die Entscheidungsmatrix (Schicht 2) für Stimmrechte, das Rollenverzeichnis (Schicht 5) für Rollenberechtigung und Schicht 4 für Verfahrensgarantien.'
       m1:
         md: 'Dies sind die Rechte des oben genannten Status, wie im Mitgliedschaftsstatus-Register, Version _<Version>_, festgelegt:'
       m2:
@@ -42,7 +42,7 @@ sections:
           3. Das Recht, ein Anliegen oder einen Konflikt ohne Vergeltung anzusprechen.
           4. _<Recht 4, z. B. das Recht auf Zugang zu allen mitgliederexklusiven Kanälen, Calls und Gemeinschaftsunterlagen.>_
           5. _<Recht 5, z. B. das Recht, bei allen Entscheidungen gemäß der Entscheidungsmatrix abzustimmen.>_
-          6. _<Recht 6, z. B. das Recht, Rollen gemäß dem Rollenregister zu übernehmen.>_
+          6. _<Recht 6, z. B. das Recht, Rollen gemäß dem Rollenverzeichnis zu übernehmen.>_
           7. _<Recht 7, z. B. das Recht, Anerkennung durch anerkannte Beiträge zu erhalten.>_
           8. _<Recht 8, z. B. das Recht, Änderungen über den Governance-Prozess vorzuschlagen.>_
   member-obligations:
@@ -64,7 +64,7 @@ sections:
           | _<Pflicht 4, z. B. das Onboarding abschließen, bevor Vollmitgliedsrechte ausgeübt werden.>_ | _<z. B. innerhalb der Probezeit.>_ | _<z. B. Zugang zu allen Artefakten und eine Onboarding-Begleitung.>_ |
           | _<Pflicht 5, z. B. die Gemeinschaft vor längerer Abwesenheit benachrichtigen.>_ | _<z. B. Abwesenheiten von mehr als X Wochen.>_ | _<z. B. Beitragserwartungen ruhen für den gemeldeten Zeitraum.>_ |
           | _<Pflicht 6, z. B. die Gemeinschaft, ihre Mitglieder oder ihre Governance nach außen nicht falsch darstellen.>_ | _<z. B. Aussagen im Namen der Gemeinschaft.>_ | _<z. B. im eigenen Namen frei sprechen.>_ |
-          | _<Pflicht 7, z. B. keine Befugnisse ausüben, die nicht ausdrücklich zugewiesen wurden.>_ | _<z. B. die im Autoritätsregister gelisteten Befugnisse.>_ | _<z. B. jederzeit einsehen, wer welche Befugnisse hat.>_ |
+          | _<Pflicht 7, z. B. keine Befugnisse ausüben, die nicht ausdrücklich zugewiesen wurden.>_ | _<z. B. die im Autoritätenregister gelisteten Befugnisse.>_ | _<z. B. jederzeit einsehen, wer welche Befugnisse hat.>_ |
       m2:
         md: 'Keine Pflicht darf ohne ein entsprechendes, dokumentiertes Recht durchgesetzt werden. Keine Pflicht ist unbegrenzt: Was diese Vereinbarung nicht festlegt, kann nicht als Bedingung der Mitgliedschaft verlangt werden.'
   participation-and-contribution-expectations:
@@ -79,7 +79,7 @@ sections:
       m1:
         md: |-
           - **Mindestbeitrag:** _<z. B. mindestens ein anerkannter Beitrag pro 6 Monate, in einer beliebigen anerkannten Kategorie.>_
-          - **Anerkannte Kategorien:** _<Verweis auf das Binnenwirtschaftsprotokoll (Schicht 3).>_
+          - **Anerkannte Kategorien:** _<Verweis auf das Protokoll für die interne Wirtschaft (Schicht 3).>_
           - **Vertretung:** _<z. B. ein Mitglied kann eine bestimmte Aufgabe delegieren, bleibt aber für die Erfüllung der Gesamtbeitragserwartungen verantwortlich.>_
           - **Längere Abwesenheit:** _<z. B. Benachrichtigung erforderlich bei Abwesenheiten länger als X Monate; Erwartungen werden für den gemeldeten Zeitraum bis zu einem Maximum pausiert.>_
           - **Auslöser bei Nichtteilnahme:** _<z. B. kein anerkannter Beitrag über X aufeinanderfolgende Monate ohne vorherige Mitteilung>_ startet das in Schicht 4 festgelegte Rechenschaftsverfahren.

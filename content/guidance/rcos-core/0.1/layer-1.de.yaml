@@ -101,9 +101,9 @@ templates:
       - 'Für jeden Mitgliedschaftsstatus: Welche Rechte hat ein Mitglied in diesem Status?'
       - Welche Rechte gelten für alle, in jedem Status – etwa ein Anliegen ohne Vergeltung ansprechen zu können oder jederzeit gehen zu dürfen?
       - Passen die Rechte jedes Status zu dem, was wir von diesem Status verlangen, sodass ein Mitglied umso mehr Schutz und Mitbestimmung hat, je mehr wir von ihm verlangen?
-      - Wo ein Recht in einem anderen Dokument festgelegt ist – Abstimmen in der Entscheidungsmatrix, Rollen im Rollenregister –, verweisen wir darauf, statt es doppelt aufzuschreiben?
+      - Wo ein Recht in einem anderen Dokument festgelegt ist – Abstimmen in der Entscheidungsmatrix, Rollen im Rollenverzeichnis –, verweisen wir darauf, statt es doppelt aufzuschreiben?
     examples:
-      - Jedes Mitglied darf in jedem Status einen Konflikt über die Konfliktlösungsleiter ansprechen, ohne Vergeltung zu befürchten, die Governance-Aufzeichnungen der Gemeinschaft lesen und jederzeit gehen. Probemitglieder dürfen außerdem an allen Treffen teilnehmen und Themen für die Agenda vorschlagen. Vollmitglieder dürfen zusätzlich über Entscheidungen abstimmen, wie es die Entscheidungsmatrix festlegt, Rollen aus dem Rollenregister innehaben und Änderungen an jeder Vereinbarung vorschlagen. Vollmitglieder tragen den Arbeitsplan und die gemeinsamen Kosten, also haben sie auch das Stimmrecht, das Probemitglieder nicht haben.
+      - Jedes Mitglied darf in jedem Status einen Konflikt über die Konfliktlösungsleiter ansprechen, ohne Vergeltung zu befürchten, die Governance-Aufzeichnungen der Gemeinschaft lesen und jederzeit gehen. Probemitglieder dürfen außerdem an allen Treffen teilnehmen und Themen für die Agenda vorschlagen. Vollmitglieder dürfen zusätzlich über Entscheidungen abstimmen, wie es die Entscheidungsmatrix festlegt, Rollen aus dem Rollenverzeichnis innehaben und Änderungen an jeder Vereinbarung vorschlagen. Vollmitglieder tragen den Arbeitsplan und die gemeinsamen Kosten, also haben sie auch das Stimmrecht, das Probemitglieder nicht haben.
   membership-agreement.member-obligations:
     question: Was erwartet die Gemeinschaft von jedem Mitglied – und wo hört diese Erwartung auf?
     prompts:
@@ -223,13 +223,13 @@ templates:
     question: 'Wenn jemand geht: Was passiert mit seinen Rollen, Aufgaben, Zugängen und allem, was er für uns hält – vereinbart, bevor jemand geht?'
     prompts:
       - Gilt eine Checkliste für jeden Austritt, ob jemand freiwillig geht oder ausgeschlossen wird – und wer arbeitet sie ab?
-      - 'Für jede Rolle, die die Person innehat: Wer markiert sie im Rollenregister als unbesetzt, und wer übernimmt sie, bis sie neu besetzt ist?'
+      - 'Für jede Rolle, die die Person innehat: Wer markiert sie im Rollenverzeichnis als unbesetzt, und wer übernimmt sie, bis sie neu besetzt ist?'
       - Wie werden ihre laufenden Aufgaben freigegeben oder übergeben, und an wen?
       - Wer entzieht ihr den Zugang zu Geld – Bankkonten, Wallets, Zeichnungsrechte – und bis wann?
       - Wer entzieht ihr die Admin-Zugänge zu unseren Plattformen und gemeinsamen Konten, und wie bestätigen wir, dass es erledigt ist?
       - Wie werden Verpflichtungen in beide Richtungen ausgeglichen oder übertragen, bevor der Austritt abgeschlossen wird?
     examples:
-      - Für jeden Austritt, freiwillig oder nicht, läuft die gleiche Checkliste, geführt vom Mitgliedschafts-Steward. Innerhalb von 24 Stunden entzieht die Plattform-Administration alle Admin-Zugänge und Zugänge zu gemeinsamen Konten, und die Kassenführung entfernt die Person als Zeichnungsberechtigte vom Bankkonto. Innerhalb von 7 Tagen werden ihre Rollen im Rollenregister als unbesetzt markiert und ihre offenen Aufgaben auf dem Aufgabenboard übergeben. Geld, das in eine der beiden Richtungen geschuldet wird, wird ausgeglichen oder in eine Rückzahlungsvereinbarung geschrieben, bevor der Austritt als abgeschlossen markiert wird.
+      - Für jeden Austritt, freiwillig oder nicht, läuft die gleiche Checkliste, geführt vom Mitgliedschafts-Steward. Innerhalb von 24 Stunden entzieht die Plattform-Administration alle Admin-Zugänge und Zugänge zu gemeinsamen Konten, und die Kassenführung entfernt die Person als Zeichnungsberechtigte vom Bankkonto. Innerhalb von 7 Tagen werden ihre Rollen im Rollenverzeichnis als unbesetzt markiert und ihre offenen Aufgaben auf dem Aufgabenboard übergeben. Geld, das in eine der beiden Richtungen geschuldet wird, wird ausgeglichen oder in eine Rückzahlungsvereinbarung geschrieben, bevor der Austritt als abgeschlossen markiert wird.
   exit-protocol.ratification-record:
     question: Wer hat dieses Austrittsprotokoll beschlossen, wann, und wie wurde entschieden?
   membership-state-registry.defined-membership-states:

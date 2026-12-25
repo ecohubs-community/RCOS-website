@@ -60,7 +60,7 @@ sections:
     blocks:
       rationale:
         summary: Por que tornar difícil mudar o propósito?
-        body: O propósito é a única coisa da qual todo o resto depende. Se fosse fácil de mudar, nada acima dele na pilha — associação, governança, invariantes — poderia ser confiado a significar a mesma coisa de um ano para o outro. Limiares de nível constitucional e um prazo de ratificação forçam um ato deliberado e visível, não uma deriva silenciosa.
+        body: O propósito é a única coisa da qual todo o resto depende. Se fosse fácil de mudar, nada acima dele na pilha — filiação, governança, invariantes — poderia ser confiado a significar a mesma coisa de um ano para o outro. Limiares de nível constitucional e um prazo de ratificação forçam um ato deliberado e visível, não uma deriva silenciosa.
       instructions:
         summary: Como preencher isto
         body: 'Preencha o limiar e o período de ratificação. O restante vem do padrão: uma mudança do propósito, primário ou secundário, é uma decisão Constitucional (Camada 2), executada pelo processo de mudança da Camada 6.'

@@ -48,14 +48,14 @@ sections:
 
       **Invariants pertinents**
 
-      * 1.1 Pas d'appartenance implicite
+      * 1.1 Pas d'adhésion implicite
       * 5.2 Les connaissances opérationnelles sont documentées
 
       **Condition du test** — Les membres obtiennent des droits sans processus d'entrée formel.
 
       **Comportement RCOS attendu** — L'intégration et la période d'essai obligatoires sont appliquées.
 
-      **Critères de réussite** — Le statut d'appartenance est explicite à tout moment.
+      **Critères de réussite** — Le statut d'adhésion est explicite à tout moment.
 
       **Critères d'échec** — La culture et la gouvernance se diluent silencieusement.
 
@@ -70,7 +70,7 @@ sections:
       | **L0 — Implicite** | Les gens deviennent membres simplement en se présentant ; pas de processus d'entrée, pas d'intégration. |
       | **L1 — Nommé** | Le groupe ressent la dilution mais n'a pas construit de pipeline d'entrée / période d'essai. |
       | **L2 — Documenté** | Un processus défini d'[intégration et de période d'essai](rcos:template/onboarding-protocol) conditionne l'appartenance ; les états sont suivis dans un [registre](rcos:template/membership-state-registry). |
-      | **L3 — Appliqué et répété** | Le statut d'appartenance est explicite à tout moment ; chaque nouveau venu passe par l'intégration ; le rythme de croissance est ajusté à la capacité d'intégration. |
+      | **L3 — Appliqué et répété** | Le statut d'adhésion est explicite à tout moment ; chaque nouveau venu passe par l'intégration ; le rythme de croissance est ajusté à la capacité d'intégration. |
 
       La plupart des communautés qui se reconnaissent ici se situent en **L0 ou L1**. L'objectif n'est pas la perfection — c'est de monter d'un échelon.
   how-rcos-prevents-this:
@@ -79,17 +79,17 @@ sections:
       RCOS fait en sorte que les droits suivent l'intégration, pas l'arrivée :
 
       - **[Protocole d'intégration](rcos:template/onboarding-protocol)** — un parcours d'entrée et de période d'essai obligatoire pour que la culture et les connaissances se transmettent réellement.
-      - **[Accord d'adhésion](rcos:template/membership-agreement)** — rendre explicites les conditions d'appartenance dès l'entrée.
-      - **[Registre des états d'appartenance](rcos:template/membership-state-registry)** — savoir à tout moment qui est en période d'essai, membre à part entière, ou sorti.
+      - **[Accord d'adhésion](rcos:template/membership-agreement)** — rendre explicites les conditions d'adhésion dès l'entrée.
+      - **[Registre des états d'adhésion](rcos:template/membership-state-registry)** — savoir à tout moment qui est en période d'essai, membre à part entière, ou sorti.
 
-      Voir aussi la spécification : [Couche 1 — Entrée et intégration](rcos:§3.2) et [États d'appartenance](rcos:§3.1).
+      Voir aussi la spécification : [Couche 1 — Entrée et intégration](rcos:§3.2) et [États d'adhésion](rcos:§3.1).
   if-it-s-already-happening:
     title: Si c'est déjà en train d'arriver
     md: |-
       Si la croissance a déjà dépassé l'intégration, ralentis les entrées et rattrape le retard :
 
       1. **Suspends ou ralentis les entrées** jusqu'à ce qu'un parcours d'intégration existe — la vraie limite, c'est la capacité d'intégration, pas l'enthousiasme.
-      2. **Définis les états d'appartenance maintenant** et place chacun dans l'un d'eux ; l'ambiguïté est au cœur de la défaillance.
+      2. **Définis les états d'adhésion maintenant** et place chacun dans l'un d'eux ; l'ambiguïté est au cœur de la défaillance.
       3. **Rattrape l'intégration pour les arrivants récents** — transmets-leur les normes et les connaissances opérationnelles qu'ils ont manquées.
       4. **Surveille la cascade** — une croissance non intégrée engendre des heurts sur des normes non déclarées et des angles morts de pouvoir invisible.
   what-this-failure-tends-to-trigger:

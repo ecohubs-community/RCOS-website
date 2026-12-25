@@ -9,7 +9,7 @@ sections:
         answer: Ele fica sem classificação, e a comunidade não pode alocá-lo, gravá-lo com ônus, monetizá-lo ou transferi-lo até que uma decisão autorizada o classifique.
       private-property:
         question: A comunidade pode decidir sobre a propriedade privada dos membros?
-        answer: Só na medida em que o escopo, os acordos de associação ou outros artefatos governados disserem isso explicitamente.
+        answer: Só na medida em que o escopo, os acordos de filiação ou outros artefatos governados disserem isso explicitamente.
   '5.2':
     inShort: Decidam quais tipos de contribuição contam, incluindo cuidado e coordenação, e como eles são reconhecidos, para que o trabalho essencial de ninguém fique invisível.
     questions:
@@ -65,7 +65,7 @@ templates:
       - Onde termina nossa voz sobre os bens privados de alguém?
       - Onde a lista é mantida, como cada mudança é datada e versionada, e o que acontece com algo que ninguém listou ainda?
     examples:
-      - 'Cada mudança em nosso registro de recursos é uma nova versão datada, acordada em uma assembleia de membros. A terra e a oficina são compartilhadas: qualquer membro pode usá-las, e o grupo da terra decide sobre elas e as mantém por meio de dias de trabalho mensais, com os reparos pagos pelo orçamento compartilhado. Recursos compartilhados não podem ser vendidos, emprestados a longo prazo ou tornados privados, exceto por votação dos membros plenos. As casas, veículos e economias dos membros são deles, e não temos voz sobre eles além do acordo de associação. Qualquer coisa ainda não registrada permanece intocada até ser classificada.'
+      - 'Cada mudança em nosso registro de recursos é uma nova versão datada, acordada em uma assembleia de membros. A terra e a oficina são compartilhadas: qualquer membro pode usá-las, e o grupo da terra decide sobre elas e as mantém por meio de dias de trabalho mensais, com os reparos pagos pelo orçamento compartilhado. Recursos compartilhados não podem ser vendidos, emprestados a longo prazo ou tornados privados, exceto por votação dos membros plenos. As casas, veículos e economias dos membros são deles, e não temos voz sobre eles além do acordo de filiação. Qualquer coisa ainda não registrada permanece intocada até ser classificada.'
   internal-economy-protocol.recognized-contribution-categories:
     question: Quais tipos de trabalho contamos como contribuição — incluindo o trabalho que ninguém vê?
     prompts:

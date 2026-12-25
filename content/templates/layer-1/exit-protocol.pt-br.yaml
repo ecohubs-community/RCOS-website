@@ -2,11 +2,11 @@ lang: pt-br
 sourceHash: '22c261db'
 title: Protocolo de Saída e Separação
 preamble: |-
-  - **Camada:** 1 — Sistema de Membresia
+  - **Camada:** 1 — Sistema de Filiação
   - **Status:** Modelo — adapte para sua comunidade
   - **Referência RCOS:** [§3.6](rcos:§3.6), [§3.7](rcos:§3.7), [§3.8](rcos:§3.8)
 
-  > Define como a associação termina — saída voluntária a qualquer momento, saída forçada e suspensão com devido processo — e como ativos, papéis e responsabilidades são separados quando alguém sai.
+  > Define como a filiação termina — saída voluntária a qualquer momento, saída forçada e suspensão com devido processo — e como ativos, papéis e responsabilidades são separados quando alguém sai.
 
   ---
 sections:
@@ -22,26 +22,26 @@ sections:
       m1:
         md: |-
           - Um membro pode sair da comunidade a qualquer momento. A saída não precisa de aprovação e nunca é punida.
-          - A saída encerra somente os direitos vinculados à associação. Todos os outros direitos permanecem.
+          - A saída encerra somente os direitos vinculados à filiação. Todos os outros direitos permanecem.
           - _<Como um membro submete uma saída voluntária; motivos opcionais.>_
           - _<Pedido de transferência de responsabilidades, se houver (por exemplo, duas semanas para repassar papéis); ele não atrasa nem impede a saída.>_
           - _<Tempo até a revogação do acesso (por exemplo, dentro de 24 horas após a confirmação).>_
           - _<O que é retido — histórico de contribuições, registros de reconhecimento — e o que é removido.>_
-          - _<Transição de estado resultante (por exemplo, para Membro Saído).>_
+          - _<Transição de estado resultante (por exemplo, para Membro Desligado).>_
           - _<Onde e como a saída é registrada com data e hora.>_
   forced-exit:
     title: Saída Forçada
     blocks:
       rationale:
         summary: Por que condicionar a remoção à Camada 4?
-        body: A remoção é o poder mais agudo que a comunidade detém sobre uma pessoa. Se puder ser exercida por qualquer um com influência social suficiente, a membresia não vale nada. Exigir uma decisão concluída de responsabilização na Camada 4 — com motivos por escrito, uma notificação e uma janela mínima de reaplicação — transforma a remoção de um ato de poder em um ato de governança que pode ser revisado e contestado.
+        body: A remoção é o poder mais agudo que a comunidade detém sobre uma pessoa. Se puder ser exercida por qualquer um com influência social suficiente, a filiação não vale nada. Exigir uma decisão concluída de responsabilização na Camada 4 — com motivos por escrito, uma notificação e uma janela mínima de reaplicação — transforma a remoção de um ato de poder em um ato de governança que pode ser revisado e contestado.
       instructions:
         summary: Como preencher esta seção
         body: Os dois primeiros pontos vêm do padrão; mantenha-os. Depois defina notificação, revogação de acesso, registros retidos, bloqueio de reaplicação e privacidade do registro da decisão.
       m1:
         md: |-
           - A saída forçada só resulta de um processo de responsabilização concluído na Camada 4 com uma decisão documentada.
-          - A saída forçada encerra somente os direitos vinculados à associação. Todos os outros direitos permanecem.
+          - A saída forçada encerra somente os direitos vinculados à filiação. Todos os outros direitos permanecem.
           - _<O membro afetado deve ser notificado por escrito com o motivo e a referência ao registro da decisão antes que o acesso seja revogado.>_
           - _<Tempo até a revogação do acesso (por exemplo, dentro de 24 horas após a decisão).>_
           - _<O que é retido, o que é removido.>_

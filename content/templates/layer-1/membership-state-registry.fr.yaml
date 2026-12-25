@@ -1,21 +1,21 @@
 lang: fr
 sourceHash: 'c6c69f5b'
-title: Registre des états de membre
+title: Registre des états d'adhésion
 preamble: |-
-  - **Couche :** 1 — Système de membres
+  - **Couche :** 1 — Système d'adhésion
   - **Statut :** Modèle — à adapter pour ta communauté
   - **Référence RCOS :** [§3.1](rcos:§3.1)
 
-  > Répertorie chaque état de membre que reconnaît ta communauté, avec les droits, obligations et limitations de chacun et la manière de passer de l'un à l'autre. Chaque personne a exactement un état à la fois.
+  > Répertorie chaque état d'adhésion que reconnaît ta communauté, avec les droits, obligations et limitations de chacun et la manière de passer de l'un à l'autre. Chaque personne a exactement un état à la fois.
 
   ---
 sections:
   defined-membership-states:
-    title: États de membre définis
+    title: États d'adhésion définis
     blocks:
       rationale:
         summary: Pourquoi un tableau unique des états ?
-        body: Les droits et obligations dispersés dans plusieurs documents finissent par diverger. Rassembler chaque état, ses droits, ses obligations et ses transitions dans un seul tableau rend le système de membres vérifiable d'un coup d'œil — tu peux voir chaque porte d'entrée et de sortie de la communauté, et ce que chacune accorde. Si deux documents se contredisent, ce registre fait foi.
+        body: Les droits et obligations dispersés dans plusieurs documents finissent par diverger. Rassembler chaque état, ses droits, ses obligations et ses transitions dans un seul tableau rend le système d'adhésion vérifiable d'un coup d'œil — tu peux voir chaque porte d'entrée et de sortie de la communauté, et ce que chacune accorde. Si deux documents se contredisent, ce registre fait foi.
       instructions:
         summary: Comment remplir cette section
         body: 'Les quatre états nommés sont le minimum exigé par le standard. Conserve-les et n''ajoute une ligne que pour un état que vous utilisez vraiment (par ex. Membre suspendu·e). Pour chaque état, liste les droits, les obligations, les limitations (ce qu''une personne dans cet état ne peut pas encore faire, ou ne peut plus faire), la condition d''entrée et la condition de sortie. Les états doivent être mutuellement exclusifs — aucune personne ne peut détenir deux états simultanément. Garde chaque cellule courte : l''Accord d''adhésion détaille en entier les droits et obligations de l''état pour lequel une personne signe.'
@@ -30,8 +30,8 @@ sections:
           | _<Autre état, le cas échéant, par ex. Membre suspendu·e>_ | _<droits>_ | _<obligations>_ | _<limitations>_ | _<entrée>_ | _<sortie>_ |
       m2:
         md: |-
-          > Aucune personne ne peut détenir plusieurs états de membre simultanément.
-          > Aucun droit ni obligation ne peut être assumé en dehors de l'état de membre actuel de la personne.
+          > Aucune personne ne peut détenir plusieurs états d'adhésion simultanément.
+          > Aucun droit ni obligation ne peut être assumé en dehors de l'état d'adhésion actuel de la personne.
           >
           > L'Accord d'adhésion détaille les droits et obligations listés ici. Si les deux se contredisent, ce registre fait foi jusqu'à ce que les deux soient corrigés.
       m3:

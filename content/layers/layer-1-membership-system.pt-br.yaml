@@ -1,6 +1,6 @@
 lang: pt-br
 sourceHash: 'ef29f1ea'
-title: Camada 1 - Sistema de Membros
+title: Camada 1 - Sistema de Filiação
 head: '**Quem está dentro do sistema e sob quais condições?**'
 sections:
   membership-lifecycle:
@@ -19,9 +19,9 @@ sections:
   artifacts:
     title: Artefatos
     md: |-
-      * Registro de Estados de Associação: cada estado, com seus direitos, obrigações, limitações e transições
+      * Registro de Estados de Filiação: cada estado, com seus direitos, obrigações, limitações e transições
       * Protocolo de Integração: critérios de admissão, etapas de integração e o período de experiência
-      * Acordo de Associação: aquilo com que uma pessoa consente para o estado em que entra
+      * Acordo de Filiação: aquilo com que uma pessoa consente para o estado em que entra
       * Protocolo de Saída e Separação: saída voluntária, saída forçada, suspensão e a separação de ativos, papéis e responsabilidades
   layer-invariants:
     title: Invariantes da Camada

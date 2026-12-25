@@ -23,7 +23,7 @@ Uma listagem não é uma vitrine. Ela mostra como uma comunidade usa o RCOS de v
 
 - **A comunidade:** o nome ou um pseudônimo, a região, o tamanho e o contexto, como rural, urbano, cohousing ou principalmente online.
 - **O que ela adotou:** a versão do RCOS, quais camadas já respondeu, quais ainda não e por quê, e desde quando.
-- **Os documentos:** links para as respostas que ela escreveu, como a carta de propósito, as regras de associação e os processos de decisão. Detalhes sensíveis podem ficar de fora, desde que a estrutura continue visível.
+- **Os documentos:** links para as respostas que ela escreveu, como a carta de propósito, as regras de filiação e os processos de decisão. Detalhes sensíveis podem ficar de fora, desde que a estrutura continue visível.
 - **Onde ela diverge:** regras que não segue, exceções que está testando e tensões que ainda não resolveu. Ser aberto sobre isso é a parte mais útil.
 - **O que ela aprendeu** (opcional): testes de estresse pelos quais passou, o que aguentou, o que não aguentou e o que mudou depois.
 

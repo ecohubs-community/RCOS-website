@@ -19,7 +19,7 @@ sections:
   artifacts:
     title: Artefacts
     md: |-
-      * Registre des états de membre : chaque état, avec ses droits, obligations, limitations et transitions
+      * Registre des états d'adhésion : chaque état, avec ses droits, obligations, limitations et transitions
       * Protocole d'intégration : critères d'admission, étapes d'intégration et période d'essai
       * Accord d'adhésion : ce à quoi une personne consent pour l'état dans lequel elle entre
       * Protocole de sortie et de séparation : sortie volontaire, sortie forcée, suspension et séparation des actifs, rôles et responsabilités

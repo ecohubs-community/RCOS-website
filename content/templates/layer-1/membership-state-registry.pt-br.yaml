@@ -1,24 +1,24 @@
 lang: pt-br
 sourceHash: 'c6c69f5b'
-title: Registro de Estados de Associação
+title: Registro de Estados de Filiação
 preamble: |-
-  - **Camada:** 1 — Sistema de Associação
+  - **Camada:** 1 — Sistema de Filiação
   - **Status:** Modelo — adapte para sua comunidade
   - **Referência RCOS:** [§3.1](rcos:§3.1)
 
-  > Lista cada estado de associação que sua comunidade reconhece, com os direitos, obrigações e limitações de cada um e como se passa de um para outro. Cada pessoa tem exatamente um estado por vez.
+  > Lista cada estado de filiação que sua comunidade reconhece, com os direitos, obrigações e limitações de cada um e como se passa de um para outro. Cada pessoa tem exatamente um estado por vez.
 
   ---
 sections:
   defined-membership-states:
-    title: Estados de Associação Definidos
+    title: Estados de Filiação Definidos
     blocks:
       rationale:
         summary: Por que uma única tabela de estados?
-        body: Direitos e obrigações espalhados por vários documentos acabam divergindo. Reunir cada estado, seus direitos, suas obrigações e suas transições em uma única tabela torna o sistema de associação auditável de relance — você consegue ver cada porta de entrada e de saída da comunidade, e o que cada uma concede. Se dois documentos algum dia discordarem, este registro é o desempate.
+        body: Direitos e obrigações espalhados por vários documentos acabam divergindo. Reunir cada estado, seus direitos, suas obrigações e suas transições em uma única tabela torna o sistema de filiação auditável de relance — você consegue ver cada porta de entrada e de saída da comunidade, e o que cada uma concede. Se dois documentos algum dia discordarem, este registro é o desempate.
       instructions:
         summary: Como preencher
-        body: 'Os quatro estados nomeados são o mínimo que o padrão exige. Mantenha-os e acrescente uma linha somente para um estado que vocês realmente usem (por exemplo, Membro Suspenso). Para cada estado, liste direitos, obrigações, limitações (o que uma pessoa nesse estado ainda não pode fazer, ou não pode mais), condição de entrada e condição de saída. Mantenha os estados mutuamente exclusivos — nenhuma pessoa pode estar em dois estados ao mesmo tempo. Deixe cada célula curta: o Acordo de Associação detalha por completo os direitos e obrigações do estado para o qual a pessoa assina.'
+        body: 'Os quatro estados nomeados são o mínimo que o padrão exige. Mantenha-os e acrescente uma linha somente para um estado que vocês realmente usem (por exemplo, Membro Suspenso). Para cada estado, liste direitos, obrigações, limitações (o que uma pessoa nesse estado ainda não pode fazer, ou não pode mais), condição de entrada e condição de saída. Mantenha os estados mutuamente exclusivos — nenhuma pessoa pode estar em dois estados ao mesmo tempo. Deixe cada célula curta: o Acordo de Filiação detalha por completo os direitos e obrigações do estado para o qual a pessoa assina.'
       m1:
         md: |-
           | Estado | Direitos | Obrigações | Limitações | Condição de entrada | Condição de saída |
@@ -26,14 +26,14 @@ sections:
           | Candidato | _<direitos>_ | _<obrigações>_ | _<limitações>_ | _<entrada>_ | _<saída>_ |
           | Membro em Período de Experiência | _<direitos>_ | _<obrigações>_ | _<limitações>_ | _<entrada>_ | _<saída>_ |
           | Membro Pleno | _<direitos>_ | _<obrigações>_ | _<limitações>_ | _<entrada>_ | _<saída>_ |
-          | Membro Egresso | _<direitos>_ | _<obrigações>_ | _<limitações>_ | _<entrada>_ | _<saída>_ |
+          | Membro Desligado | _<direitos>_ | _<obrigações>_ | _<limitações>_ | _<entrada>_ | _<saída>_ |
           | _<Outro estado, se houver, por exemplo, Membro Suspenso>_ | _<direitos>_ | _<obrigações>_ | _<limitações>_ | _<entrada>_ | _<saída>_ |
       m2:
         md: |-
-          > Nenhuma pessoa pode estar em múltiplos estados de associação ao mesmo tempo.
-          > Nenhum direito ou obrigação pode ser assumido fora do estado de associação atual da pessoa.
+          > Nenhuma pessoa pode estar em múltiplos estados de filiação ao mesmo tempo.
+          > Nenhum direito ou obrigação pode ser assumido fora do estado de filiação atual da pessoa.
           >
-          > O Acordo de Associação detalha os direitos e obrigações listados aqui. Se os dois se contradisserem, este registro prevalece até que ambos sejam corrigidos.
+          > O Acordo de Filiação detalha os direitos e obrigações listados aqui. Se os dois se contradisserem, este registro prevalece até que ambos sejam corrigidos.
       m3:
         md: '---'
   ratification-record:

@@ -6,7 +6,7 @@ sections:
     questions:
       minimum-states:
         question: De quels états d'adhésion avons-nous besoin au minimum ?
-        answer: Candidat, membre à l'essai ou en période probatoire, membre à part entière, et membre sorti. Tu peux en ajouter d'autres.
+        answer: Candidat, membre en période d'essai ou probatoire, membre à part entière, et membre sorti. Tu peux en ajouter d'autres.
       two-states:
         question: Quelqu'un peut-il être membre à part entière dans un domaine et à l'essai dans un autre ?
         answer: Non. Chaque personne détient exactement un état d'adhésion à la fois.
@@ -37,7 +37,7 @@ sections:
         good:
           - « Chaque membre consacre 8 heures par mois à une tâche du planning d'entretien. »
           - « Toute personne absente plus de quatre semaines prévient à l'avance la personne responsable des adhésions. »
-          - « Les Membres à l'essai participent à une journée de travail par mois jusqu'à la fin de leur essai. »
+          - « Les Membres en période d'essai participent à une journée de travail par mois jusqu'à la fin de leur essai. »
         bad:
           - « Les membres aident là où c'est nécessaire. » Personne ne peut savoir quand il en a fait assez.
           - « Tout le monde s'engage pour la communauté. » Cela peut tout vouloir dire, et donc être reproché à n'importe qui.
@@ -51,7 +51,7 @@ sections:
           - Les membres nommés dans un conflit participent au processus. Ils ont le droit d'être entendus et de venir avec une personne de soutien.
         bad:
           - La personne responsable de la cuisine doit veiller à ce que les réserves soient pleines, mais chaque achat nécessite l'accord de quelqu'un d'autre. Il manque l'autorité pour accomplir la tâche.
-          - Les Membres à l'essai doivent suivre toutes les règles de la maison, mais ces règles sont dans un dossier que seuls les Membres à part entière peuvent ouvrir. Il manque l'accès.
+          - Les Membres en période d'essai doivent suivre toutes les règles de la maison, mais ces règles sont dans un dossier que seuls les Membres à part entière peuvent ouvrir. Il manque l'accès.
           - Les membres paient une cotisation mensuelle et on leur dit qu'ils peuvent « toujours demander » où en sont les finances. Le droit n'est pas documenté.
   '3.5':
     inShort: Dis quelle participation tu attends, quels types de contribution comptent, et ce qui se passe quand quelqu'un cesse de participer.
@@ -94,7 +94,7 @@ templates:
       - Est-ce que tout le monde signe au même moment, ou la signature peut-elle intervenir à différentes étapes — et quel état chaque signature confère-t-elle ?
       - Comment la personne voit-elle, avant de signer, dans quel état elle accepte d'entrer ?
     examples:
-      - Toute personne qui signe cet accord après l'approbation de sa candidature devient Membre à l'essai le jour de sa signature. Lorsque son essai se termine par une décision positive, elle signe l'exemplaire pour Membres à part entière, qui liste les droits et obligations nouveaux pour elle. La signature seule ne fait jamais de quelqu'un un Membre à part entière ; le nouvel état doit aussi être enregistré.
+      - Toute personne qui signe cet accord après l'approbation de sa candidature devient Membre en période d'essai le jour de sa signature. Lorsque son essai se termine par une décision positive, elle signe l'exemplaire pour Membres à part entière, qui liste les droits et obligations nouveaux pour elle. La signature seule ne fait jamais de quelqu'un un Membre à part entière ; le nouvel état doit aussi être enregistré.
   membership-agreement.member-rights:
     question: Quels sont les droits de chaque membre, en proportion de ce que nous leur demandons ?
     prompts:
@@ -103,7 +103,7 @@ templates:
       - Les droits de chaque état correspondent-ils à ce que nous demandons à cet état, de sorte que plus nous demandons, plus un membre bénéficie de protection et de voix ?
       - Lorsqu'un droit est fixé dans un autre document — le vote dans la Matrice de décision, les rôles dans le Registre des rôles — y renvoyons-nous plutôt que de l'écrire deux fois ?
     examples:
-      - Chaque membre, dans n'importe quel état, peut soulever un conflit par l'Échelle de résolution des conflits sans représailles, consulter les archives de gouvernance de la communauté et partir à tout moment. Les Membres à l'essai peuvent en plus participer à toutes les réunions et proposer des points à l'ordre du jour. Les Membres à part entière peuvent en outre voter sur les décisions comme prévu dans la Matrice de décision, occuper les rôles listés dans le Registre des rôles et proposer des modifications à tout accord. Les Membres à part entière assument le planning de travail et les coûts partagés, et détiennent donc aussi le droit de vote que les Membres à l'essai n'ont pas.
+      - Chaque membre, dans n'importe quel état, peut soulever un conflit par l'Échelle de résolution des conflits sans représailles, consulter les archives de gouvernance de la communauté et partir à tout moment. Les Membres en période d'essai peuvent en plus participer à toutes les réunions et proposer des points à l'ordre du jour. Les Membres à part entière peuvent en outre voter sur les décisions comme prévu dans la Matrice de décision, occuper les rôles listés dans le Registre des rôles et proposer des modifications à tout accord. Les Membres à part entière assument le planning de travail et les coûts partagés, et détiennent donc aussi le droit de vote que les Membres en période d'essai n'ont pas.
   membership-agreement.member-obligations:
     question: Qu'attend la communauté de chaque membre — et où cette attente s'arrête-t-elle ?
     prompts:
@@ -153,13 +153,13 @@ templates:
   onboarding-protocol.onboarding-steps:
     question: Que se passe-t-il concrètement entre « j'aimerais adhérer » et « j'en fais partie » ?
     prompts:
-      - Quelles sont les étapes, dans l'ordre, pour devenir Membre à l'essai — et quelles étapes supplémentaires mènent au statut de Membre à part entière ?
+      - Quelles sont les étapes, dans l'ordre, pour devenir Membre en période d'essai — et quelles étapes supplémentaires mènent au statut de Membre à part entière ?
       - À quelle étape quelqu'un lit-il tous nos documents de gouvernance, et comment savons-nous qu'il l'a fait ?
       - À quelle étape accepte-t-il explicitement nos contraintes d'identité et nos règles d'adhésion — et comment ?
       - À quelle étape son état d'adhésion initial est-il déclaré, et par qui ? (Ce que cet état permet fait l'objet de sa propre question.)
       - Quels comptes, outils, canaux et clés quelqu'un reçoit-il dans chaque état d'adhésion, de qui, et à quelle étape ?
     examples:
-      - 'Devenir Membre à l''essai : 1. Le candidat lit tous nos documents de gouvernance avec un parrain, qui répond à ses questions. 2. Il confirme par écrit qu''il consent à nos contraintes d''identité et à l''Accord d''adhésion, et la personne référente des adhésions le déclare et l''enregistre comme Membre à l''essai. 3. L''administrateur crée son compte de membre, l''ajoute au chat des membres et lui remet une clé de la salle commune, que tous les membres utilisent. Devenir Membre à part entière : 1. L''essai se termine par une décision positive. 2. Il signe l''Accord d''adhésion pour Membres à part entière, et la personne référente des adhésions enregistre le nouvel état. 3. Il reçoit ce qui est nouveau pour lui : l''accès aux votes et une clé de la bibliothèque commune, avec une présentation de ses règles.'
+      - 'Devenir Membre en période d''essai : 1. Le candidat lit tous nos documents de gouvernance avec un parrain, qui répond à ses questions. 2. Il confirme par écrit qu''il consent à nos contraintes d''identité et à l''Accord d''adhésion, et la personne référente des adhésions le déclare et l''enregistre comme Membre en période d''essai. 3. L''administrateur crée son compte de membre, l''ajoute au chat des membres et lui remet une clé de la salle commune, que tous les membres utilisent. Devenir Membre à part entière : 1. L''essai se termine par une décision positive. 2. Il signe l''Accord d''adhésion pour Membres à part entière, et la personne référente des adhésions enregistre le nouvel état. 3. Il reçoit ce qui est nouveau pour lui : l''accès aux votes et une clé de la bibliothèque commune, avec une présentation de ses règles.'
   onboarding-protocol.initial-membership-state:
     question: Qu'est quelqu'un lors de son premier jour — et que peut-il déjà faire ?
     prompts:
@@ -168,7 +168,7 @@ templates:
       - Que peut-il déjà faire lors de son premier jour, et qu'est-ce qui doit attendre ? (Les droits de chaque état sont fixés dans le Registre des états d'adhésion.)
       - Comment nous assurons-nous qu'aucun accès ni droit n'est accordé avant l'étape qui le débloque ?
     examples:
-      - Le jour où elle signe l'Accord d'adhésion, une personne dont la candidature a été approuvée devient Membre à l'essai, avec les droits que le Registre des états d'adhésion attribue à cet état. Elle devient Membre à part entière le jour où la personne référente des adhésions enregistre le nouvel état, après une décision positive à la fin de l'essai. Il n'existe aucune autre voie vers le statut de Membre à part entière, et aucun accès de Membre à part entière n'est accordé avant ce jour.
+      - Le jour où elle signe l'Accord d'adhésion, une personne dont la candidature a été approuvée devient Membre en période d'essai, avec les droits que le Registre des états d'adhésion attribue à cet état. Elle devient Membre à part entière le jour où la personne référente des adhésions enregistre le nouvel état, après une décision positive à la fin de l'essai. Il n'existe aucune autre voie vers le statut de Membre à part entière, et aucun accès de Membre à part entière n'est accordé avant ce jour.
   onboarding-protocol.trial-and-evaluation:
     question: Combien de temps une nouvelle personne est-elle à l'essai, sur quoi est-elle évaluée, qui décide — et que se passe-t-il si cela ne fonctionne pas ?
     prompts:
@@ -179,7 +179,7 @@ templates:
       - Si l'essai ne se termine pas par une adhésion à part entière, que se passe-t-il — peut-il être prolongé, pour combien de temps et combien de fois, et quand la sortie commence-t-elle ?
       - Après une sortie à la fin d'un essai, au bout de combien de temps quelqu'un peut-il à nouveau candidater ?
     examples:
-      - L'essai dure 6 mois à compter du jour de la signature, et toutes les obligations des membres s'appliquent intégralement. La personne est évaluée sur l'accomplissement de chaque étape prévue pour les Membres à l'essai et sur le respect du minimum de participation pendant au moins 5 des 6 mois. À la fin, les membres à part entière décident par consentement en assemblée générale. Si les critères ne sont pas remplis, l'essai peut être prolongé une fois de 3 mois au maximum ; après cela, le processus de sortie commence, et la personne peut candidater à nouveau après 12 mois.
+      - L'essai dure 6 mois à compter du jour de la signature, et toutes les obligations des membres s'appliquent intégralement. La personne est évaluée sur l'accomplissement de chaque étape prévue pour les Membres en période d'essai et sur le respect du minimum de participation pendant au moins 5 des 6 mois. À la fin, les membres à part entière décident par consentement en assemblée générale. Si les critères ne sont pas remplis, l'essai peut être prolongé une fois de 3 mois au maximum ; après cela, le processus de sortie commence, et la personne peut candidater à nouveau après 12 mois.
   onboarding-protocol.completion-record:
     question: Comment enregistrons-nous que quelqu'un a terminé son adhésion, et que conserve cette trace ?
     prompts:
@@ -187,7 +187,7 @@ templates:
       - Que consigne-t-elle — au minimum la date, et la version exacte de chaque document que la personne a accepté ?
       - Combien de temps est-elle conservée, y compris après le départ de la personne ?
     examples:
-      - 'La personne référente des adhésions enregistre chaque changement d''état dans le registre des membres le jour où il a lieu : d''abord Membre à l''essai, puis Membre à part entière. Chaque entrée contient la date, le nom de la personne, son nouvel état d''adhésion, et le numéro de version de chaque document auquel elle a consenti. Les entrées ne sont jamais supprimées ; après le départ de quelqu''un, ses entrées restent, marquées de la date de sortie.'
+      - 'La personne référente des adhésions enregistre chaque changement d''état dans le registre des membres le jour où il a lieu : d''abord Membre en période d''essai, puis Membre à part entière. Chaque entrée contient la date, le nom de la personne, son nouvel état d''adhésion, et le numéro de version de chaque document auquel elle a consenti. Les entrées ne sont jamais supprimées ; après le départ de quelqu''un, ses entrées restent, marquées de la date de sortie.'
   onboarding-protocol.ratification-record:
     question: Qui a adopté ce processus d'intégration, quand, et comment la décision a-t-elle été prise ?
   exit-protocol.voluntary-exit:
@@ -241,6 +241,6 @@ templates:
       - Comment nous assurons-nous que personne ne détient deux états à la fois ?
       - Comment nous assurons-nous que personne ne revendique un droit, ou n'est tenu à une obligation, que son état actuel ne lui donne pas ?
     examples:
-      - 'Candidat : peut assister aux réunions ouvertes ; doit donner des informations honnêtes ; entre en candidatant, sort à la décision d''admission. Membre à l''essai : peut participer à toutes les réunions et y prendre la parole, ne peut pas voter ni occuper de rôles ; suit le planning de travail ; entre à la signature, sort à la décision d''essai. Membre à part entière : vote et occupe des rôles ; contribue chaque mois et partage les coûts ; entre lorsque le nouvel état est enregistré après l''essai, sort à la sortie. Membre sorti : conserve l''accès à ses propres archives, n''a aucune obligation ; peut candidater à nouveau comme Candidat. Chaque personne détient exactement un état à la fois.'
+      - 'Candidat : peut assister aux réunions ouvertes ; doit donner des informations honnêtes ; entre en candidatant, sort à la décision d''admission. Membre en période d''essai : peut participer à toutes les réunions et y prendre la parole, ne peut pas voter ni occuper de rôles ; suit le planning de travail ; entre à la signature, sort à la décision d''essai. Membre à part entière : vote et occupe des rôles ; contribue chaque mois et partage les coûts ; entre lorsque le nouvel état est enregistré après l''essai, sort à la sortie. Membre sorti : conserve l''accès à ses propres archives, n''a aucune obligation ; peut candidater à nouveau comme Candidat. Chaque personne détient exactement un état à la fois.'
   membership-state-registry.ratification-record:
     question: Qui a adopté les états d'adhésion, quand, et comment la décision a-t-elle été prise ?

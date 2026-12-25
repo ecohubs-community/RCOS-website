@@ -26,7 +26,7 @@ sections:
           | Solicitante | _<derechos>_ | _<obligaciones>_ | _<limitaciones>_ | _<entrada>_ | _<salida>_ |
           | Miembro en Prueba | _<derechos>_ | _<obligaciones>_ | _<limitaciones>_ | _<entrada>_ | _<salida>_ |
           | Miembro Pleno | _<derechos>_ | _<obligaciones>_ | _<limitaciones>_ | _<entrada>_ | _<salida>_ |
-          | Miembro Saliente | _<derechos>_ | _<obligaciones>_ | _<limitaciones>_ | _<entrada>_ | _<salida>_ |
+          | Miembro Retirado | _<derechos>_ | _<obligaciones>_ | _<limitaciones>_ | _<entrada>_ | _<salida>_ |
           | _<Otro estado, si lo hay, p. ej. Miembro Suspendido>_ | _<derechos>_ | _<obligaciones>_ | _<limitaciones>_ | _<entrada>_ | _<salida>_ |
       m2:
         md: |-

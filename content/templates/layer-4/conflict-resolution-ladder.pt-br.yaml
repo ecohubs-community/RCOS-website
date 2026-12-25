@@ -26,7 +26,7 @@ sections:
           | **Interpessoal** — entre pessoas | _<ex.: atrito entre membros>_ | _<prazo>_ | _<Passo 1>_ | _<a partir de qual passo; quem pode ver>_ |
           | **Baseado em papéis** — disputas de autoridade, responsabilidade ou mandato | _<ex.: disputa sobre desempenho de papel>_ | _<...>_ | _<...>_ | _<...>_ |
           | **Estrutural** — incentivos sistêmicos, regras ou alocação de recursos | _<ex.: disputa sobre processo de governança>_ | _<...>_ | _<...>_ | _<...>_ |
-          | **Violação ética ou de limites** — violação de normas declaradas, do escopo ou de limites de segurança | _<ex.: descumprimento de uma obrigação do Acordo de Associação>_ | _<...>_ | _<...>_ | _<...>_ |
+          | **Violação ética ou de limites** — violação de normas declaradas, do escopo ou de limites de segurança | _<ex.: descumprimento de uma obrigação do Acordo de Filiação>_ | _<...>_ | _<...>_ | _<...>_ |
           | **Crítico de segurança** — riscos de segurança críveis, coerção, abuso ou ameaças | _<quando um risco é considerado crível>_ | _<prazo curto>_ | _<contorna passos anteriores>_ | _<desde a abertura; quem pode ver>_ |
       m2:
         md: |-

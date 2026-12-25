@@ -117,7 +117,7 @@ templates:
       - Uma mudança pode reduzir os direitos que membros existentes já têm e, se puder, o que isso exige?
       - O que acontece com registros e acordos feitos sob a regra antiga — eles ficam como estavam?
     examples:
-      - Uma mudança conta como de alto impacto se afeta dinheiro, moradia ou direitos de membresia, ou não pode ser desfeita com facilidade. Essas mudanças recebem o dobro do tempo normal de discussão, exigem maioria de dois terços em vez de maioria simples e incluem uma seção escrita de riscos que as pessoas reconhecem antes de votar. Quem ocupa papéis afetados é avisado com no mínimo 30 dias de antecedência da entrada em vigor. Os direitos de membros existentes nunca são reduzidos sem o consentimento deles ou uma votação Constitucional, e registros feitos sob a regra antiga não são alterados.
+      - Uma mudança conta como de alto impacto se afeta dinheiro, moradia ou direitos de filiação, ou não pode ser desfeita com facilidade. Essas mudanças recebem o dobro do tempo normal de discussão, exigem maioria de dois terços em vez de maioria simples e incluem uma seção escrita de riscos que as pessoas reconhecem antes de votar. Quem ocupa papéis afetados é avisado com no mínimo 30 dias de antecedência da entrada em vigor. Os direitos de membros existentes nunca são reduzidos sem o consentimento deles ou uma votação Constitucional, e registros feitos sob a regra antiga não são alterados.
   change-protocol.rollback:
     question: Como verificamos se uma mudança está funcionando — e como a revisamos ou desfazemos se não estiver?
     prompts:

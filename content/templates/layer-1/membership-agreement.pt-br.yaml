@@ -1,27 +1,27 @@
 lang: pt-br
 sourceHash: '3f014b5c'
-title: Acordo de Associação
+title: Acordo de Filiação
 preamble: |-
-  - **Camada:** 1 — Sistema de Associação
+  - **Camada:** 1 — Sistema de Filiação
   - **Status:** Modelo — adapte para a sua comunidade
   - **Referência RCOS:** [§3.4](rcos:§3.4), [§3.5](rcos:§3.5), [§3.8](rcos:§3.8)
 
-  > Assinado (ou explicitamente reconhecido) por cada pessoa quando entra em um estado de associação. Detalha os direitos e obrigações desse estado, para que cada membro tenha em um só documento tudo aquilo com que concorda.
+  > Assinado (ou explicitamente reconhecido) por cada pessoa quando entra em um estado de filiação. Detalha os direitos e obrigações desse estado, para que cada membro tenha em um só documento tudo aquilo com que concorda.
 
   ---
 sections:
   membership-state-on-signing:
-    title: Estado de Associação na Assinatura
+    title: Estado de Filiação na Assinatura
     blocks:
       rationale:
         summary: Por que declarar o estado na assinatura?
-        body: A associação não é um único binário. Uma pessoa que está entrando precisa saber exatamente em qual estado está ingressando — Experimental ou Pleno — porque o estado determina o que ela pode fazer e o que se espera dela. Nomeá-lo no momento do consentimento evita ambiguidade posterior sobre aquilo com que ela realmente concordou.
+        body: A filiação não é um único binário. Uma pessoa que está entrando precisa saber exatamente em qual estado está ingressando — Experimental ou Pleno — porque o estado determina o que ela pode fazer e o que se espera dela. Nomeá-lo no momento do consentimento evita ambiguidade posterior sobre aquilo com que ela realmente concordou.
       instructions:
         summary: Como preencher esta seção
-        body: Adotem um único texto de acordo para toda a comunidade e preparem uma via para cada estado em que se entra por assinatura — normalmente uma para Membro Experimental e uma para Membro Pleno — com os direitos e obrigações desse estado. Quando um membro passa para um estado com outros direitos ou obrigações, ele assina a via do novo estado. O padrão exige consentimento explícito na integração; assinar de novo em uma mudança de estado posterior é uma recomendação, para que ninguém assuma obrigações que nunca lhe foram mostradas.
+        body: Adotem um único texto de acordo para toda a comunidade e preparem uma via para cada estado em que se entra por assinatura — normalmente uma para Membro em Período de Experiência e uma para Membro Pleno — com os direitos e obrigações desse estado. Quando um membro passa para um estado com outros direitos ou obrigações, ele assina a via do novo estado. O padrão exige consentimento explícito na integração; assinar de novo em uma mudança de estado posterior é uma recomendação, para que ninguém assuma obrigações que nunca lhe foram mostradas.
       m1:
         md: |-
-          - **Esta via se aplica ao estado:** _<exatamente um estado do Registro de Estados de Associação, por exemplo, Membro Experimental.>_
+          - **Esta via se aplica ao estado:** _<exatamente um estado do Registro de Estados de Filiação, por exemplo, Membro em Período de Experiência.>_
           - **O estado começa:** _<por exemplo, no dia da assinatura, após a aprovação da candidatura.>_
           - **Próxima via a assinar:** _<por exemplo, a de Membro Pleno, quando o período de experiência terminar com uma decisão positiva.>_
   member-rights:
@@ -32,9 +32,9 @@ sections:
         body: Direitos que não estão escritos são direitos que podem ser silenciosamente retirados. Enumerá-los torna os compromissos da comunidade legíveis, exigíveis e simétricos em relação às obrigações que se pede aos membros que carreguem. Sem essa lista, as obrigações se tornam exigências em aberto, sem proteção recíproca.
       instructions:
         summary: Como preencher esta seção
-        body: 'Detalhe os direitos que o Registro de Estados de Associação dá ao estado indicado acima. Não substitua a lista por um link: quem assina deveria ter em mãos tudo aquilo com que concorda, também em papel. Alterem os dois documentos na mesma decisão, para que continuem alinhados. Os direitos 1 a 3 decorrem do padrão; mantenha-os. Faça referência à Matriz de Decisão (Camada 2) para os direitos de voto, ao Registro de Papéis (Camada 5) para a elegibilidade a papéis e à Camada 4 para as garantias de devido processo.'
+        body: 'Detalhe os direitos que o Registro de Estados de Filiação dá ao estado indicado acima. Não substitua a lista por um link: quem assina deveria ter em mãos tudo aquilo com que concorda, também em papel. Alterem os dois documentos na mesma decisão, para que continuem alinhados. Os direitos 1 a 3 decorrem do padrão; mantenha-os. Faça referência à Matriz de Decisão (Camada 2) para os direitos de voto, ao Registro de Papéis (Camada 5) para a elegibilidade a papéis e à Camada 4 para as garantias de devido processo.'
       m1:
-        md: 'Estes são os direitos do estado indicado acima, conforme definidos no Registro de Estados de Associação, versão _<versão>_:'
+        md: 'Estes são os direitos do estado indicado acima, conforme definidos no Registro de Estados de Filiação, versão _<versão>_:'
       m2:
         md: |-
           1. O direito de sair da comunidade a qualquer momento.
@@ -53,7 +53,7 @@ sections:
         body: Obrigações em aberto são o caminho pelo qual as comunidades escorregam para a exploração — "contribua mais", "esteja disponível", "apareça" sem nenhum limite definido. Listar as obrigações de forma discreta, e amarrar cada uma a um direito correspondente, mantém o pedido delimitado e contestável. Um membro precisa sempre conseguir distinguir se está cumprindo o acordo ou se está sendo demandado para algo além dele.
       instructions:
         summary: Como preencher esta seção
-        body: 'Detalhe as obrigações que o Registro de Estados de Associação dá ao estado indicado acima. Cada obrigação deve ser verificável: um membro precisa conseguir saber se a está cumprindo. Para cada uma, diga onde ela termina e nomeie o direito documentado que lhe corresponde: o que o membro precisa para cumpri-la ou o que recebe em troca. Uma obrigação com uma coluna vazia não está pronta para ser adotada. Evite deveres vagos.'
+        body: 'Detalhe as obrigações que o Registro de Estados de Filiação dá ao estado indicado acima. Cada obrigação deve ser verificável: um membro precisa conseguir saber se a está cumprindo. Para cada uma, diga onde ela termina e nomeie o direito documentado que lhe corresponde: o que o membro precisa para cumpri-la ou o que recebe em troca. Uma obrigação com uma coluna vazia não está pronta para ser adotada. Evite deveres vagos.'
       m1:
         md: |-
           | Obrigação | Limite (quanto, com que frequência, até quando) | Direito correspondente |
@@ -64,9 +64,9 @@ sections:
           | _<Obrigação 4, por exemplo, concluir a integração antes de exercer os direitos de Membro Pleno.>_ | _<por exemplo, dentro do período de experiência.>_ | _<por exemplo, acesso a todos os artefatos e uma pessoa de acompanhamento.>_ |
           | _<Obrigação 5, por exemplo, notificar a comunidade antes de uma ausência prolongada.>_ | _<por exemplo, ausências de mais de X semanas.>_ | _<por exemplo, expectativas de contribuição suspensas pelo período notificado.>_ |
           | _<Obrigação 6, por exemplo, não deturpar externamente a comunidade, seus membros ou sua governança.>_ | _<por exemplo, declarações feitas em nome da comunidade.>_ | _<por exemplo, falar livremente em nome próprio.>_ |
-          | _<Obrigação 7, por exemplo, não exercer autoridade além da que foi explicitamente atribuída.>_ | _<por exemplo, a autoridade listada no Registro de Autoridade.>_ | _<por exemplo, ver a qualquer momento quem tem qual autoridade.>_ |
+          | _<Obrigação 7, por exemplo, não exercer autoridade além da que foi explicitamente atribuída.>_ | _<por exemplo, a autoridade listada no Registro de Autoridades.>_ | _<por exemplo, ver a qualquer momento quem tem qual autoridade.>_ |
       m2:
-        md: 'Nenhuma obrigação pode ser exigida sem um direito correspondente e documentado. Nenhuma obrigação é aberta: o que este acordo não define não pode ser exigido como condição da associação.'
+        md: 'Nenhuma obrigação pode ser exigida sem um direito correspondente e documentado. Nenhuma obrigação é aberta: o que este acordo não define não pode ser exigido como condição da filiação.'
   participation-and-contribution-expectations:
     title: Expectativas de Participação e Contribuição
     blocks:
@@ -88,10 +88,10 @@ sections:
     blocks:
       rationale:
         summary: Por que reafirmar o devido processo aqui?
-        body: O Acordo de Associação é o único documento que cada membro realmente lê e consente. Nomear o devido processo aqui — e não somente na Camada 4 — garante que nenhum membro possa ser removido ou restringido sob uma regra que não lhe foi mostrada quando entrou. Isso fecha a lacuna entre o que a comunidade promete e o que ela pode fazer.
+        body: O Acordo de Filiação é o único documento que cada membro realmente lê e consente. Nomear o devido processo aqui — e não somente na Camada 4 — garante que nenhum membro possa ser removido ou restringido sob uma regra que não lhe foi mostrada quando entrou. Isso fecha a lacuna entre o que a comunidade promete e o que ela pode fazer.
       instructions:
         summary: Como preencher esta seção
-        body: Faça referência à Escada de Resolução de Conflitos (Camada 4) e ao Protocolo de Saída e Separação, para que qualquer membro que leia o Acordo de Associação saiba onde residem as proteções procedimentais.
+        body: Faça referência à Escada de Resolução de Conflitos (Camada 4) e ao Protocolo de Saída e Separação, para que qualquer membro que leia o Acordo de Filiação saiba onde residem as proteções procedimentais.
       m1:
         md: Qualquer saída forçada, suspensão ou restrição de acesso segue o devido processo da Camada 4 e o Protocolo de Saída e Separação.
   consent-acknowledgment:
@@ -107,9 +107,9 @@ sections:
         md: 'Ao assinar este acordo, o membro confirma que revisou todos os artefatos RCOS-Core da comunidade e consente explicitamente com:'
       m2:
         md: |-
-          - este acordo, para o estado de associação indicado acima;
+          - este acordo, para o estado de filiação indicado acima;
           - os artefatos da Camada 0: Carta de Propósito, Declaração de Escopo, Registro de Invariantes e Registro de Restrições de Identidade;
-          - os demais artefatos da Camada 1: Registro de Estados de Associação, Protocolo de Integração e Protocolo de Saída e Separação.
+          - os demais artefatos da Camada 1: Registro de Estados de Filiação, Protocolo de Integração e Protocolo de Saída e Separação.
       m3:
         md: 'Versões em vigor na data da assinatura: _<cada artefato com sua versão, ou um link para as versões exatas.>_'
   signatures:

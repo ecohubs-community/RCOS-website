@@ -27,7 +27,7 @@ sections:
           - _<Petición de traspaso, si la hay (p. ej., dos semanas para traspasar roles); no retrasa ni impide la salida.>_
           - _<Tiempo hasta la revocación de acceso (p. ej., dentro de las 24 horas posteriores a la confirmación).>_
           - _<Qué se conserva — historial de contribuciones, registros de reconocimiento — y qué se elimina.>_
-          - _<Transición de estado resultante (p. ej., a Miembro Salido).>_
+          - _<Transición de estado resultante (p. ej., a Miembro Retirado).>_
           - _<Dónde y cómo se registra la salida con marca temporal.>_
   forced-exit:
     title: Salida Forzada

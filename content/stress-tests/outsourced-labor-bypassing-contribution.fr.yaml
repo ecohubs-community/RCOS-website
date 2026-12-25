@@ -68,7 +68,7 @@ sections:
       |---|---|
       | **L0 — Implicite** | La possibilité que l'argent remplace la participation n'est pas définie ; les gens s'achètent discrètement une sortie. |
       | **L1 — Nommé** | La tension est reconnue mais aucune règle d'équivalence ni voie de responsabilité n'existe. |
-      | **L2 — Documenté** | Le [Protocole d'économie interne](rcos:template/internal-economy-protocol) précise si et comment l'argent remplace le travail ; l'[Accord d'appartenance](rcos:template/membership-agreement) lie les obligations aux droits. |
+      | **L2 — Documenté** | Le [Protocole d'économie interne](rcos:template/internal-economy-protocol) précise si et comment l'argent remplace le travail ; l'[Accord d'adhésion](rcos:template/membership-agreement) lie les obligations aux droits. |
       | **L3 — Appliqué et rodé** | La logique de contribution est appliquée de manière cohérente ; un contournement déclenche la règle d'équivalence convenue ou un processus de responsabilité — et l'a déjà fait. |
 
       La plupart des communautés qui se reconnaissent ici se situent à **L0 ou L1**. L'objectif n'est pas la perfection — c'est de monter d'un barreau.
@@ -78,7 +78,7 @@ sections:
       RCOS force la communauté à *décider* de la relation argent–travail au lieu de la laisser par défaut :
 
       - **[Protocole d'économie interne](rcos:template/internal-economy-protocol)** — décider explicitement si l'argent peut remplacer le travail, et à quelle équivalence.
-      - **[Accord d'appartenance](rcos:template/membership-agreement)** — lier les obligations de contribution aux droits d'appartenance, pour que la participation ne soit pas optionnelle-selon-la-richesse.
+      - **[Accord d'adhésion](rcos:template/membership-agreement)** — lier les obligations de contribution aux droits d'adhésion, pour que la participation ne soit pas optionnelle-selon-la-richesse.
       - **[Protocole de responsabilité](rcos:template/accountability-protocol)** — une voie définie pour quand les attentes sont contournées.
 
       Voir aussi la spécification : [Couche 3 — Reconnaissance de la contribution](rcos:§5.2) et [Couche 1 — Droits et obligations](rcos:§3.4).

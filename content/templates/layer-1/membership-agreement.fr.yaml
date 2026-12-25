@@ -18,10 +18,10 @@ sections:
         body: L'adhésion n'est pas un simple binaire. Une personne qui rejoint la communauté doit savoir exactement dans quel état elle entre — Essai ou Plein — car cet état détermine ce qu'elle peut faire et ce qu'on attend d'elle. Le nommer au moment du consentement évite toute ambiguïté ultérieure sur ce à quoi elle s'est réellement engagée.
       instructions:
         summary: Comment remplir cette section
-        body: Adoptez un seul texte d'accord pour toute la communauté, puis préparez un exemplaire par état dans lequel on entre en signant — en général un pour Membre à l'essai et un pour Membre à part entière — avec les droits et obligations de cet état. Lorsqu'un membre passe à un état comportant d'autres droits ou obligations, il signe l'exemplaire du nouvel état. Le standard exige un consentement explicite lors de l'intégration ; signer à nouveau lors d'un changement d'état ultérieur est une recommandation, afin que personne n'assume des obligations qui ne lui ont jamais été présentées.
+        body: Adoptez un seul texte d'accord pour toute la communauté, puis préparez un exemplaire par état dans lequel on entre en signant — en général un pour Membre en période d'essai et un pour Membre à part entière — avec les droits et obligations de cet état. Lorsqu'un membre passe à un état comportant d'autres droits ou obligations, il signe l'exemplaire du nouvel état. Le standard exige un consentement explicite lors de l'intégration ; signer à nouveau lors d'un changement d'état ultérieur est une recommandation, afin que personne n'assume des obligations qui ne lui ont jamais été présentées.
       m1:
         md: |-
-          - **Cet exemplaire s'applique à l'état :** _<exactement un état du Registre des états d'adhésion, par ex. Membre à l'essai.>_
+          - **Cet exemplaire s'applique à l'état :** _<exactement un état du Registre des états d'adhésion, par ex. Membre en période d'essai.>_
           - **L'état commence :** _<par ex. le jour de la signature, après approbation de la candidature.>_
           - **Prochain exemplaire à signer :** _<par ex. celui de Membre à part entière, lorsque l'essai se termine par une décision positive.>_
   member-rights:
@@ -109,7 +109,7 @@ sections:
         md: |-
           - à cet accord, pour l'état d'adhésion indiqué ci-dessus ;
           - aux artefacts de la Couche 0 : Charte de raison d'être, Déclaration de périmètre, Registre des invariants et Registre des contraintes d'identité ;
-          - aux autres artefacts de la Couche 1 : Registre des états de membre, Protocole d'intégration et Protocole de sortie et de séparation.
+          - aux autres artefacts de la Couche 1 : Registre des états d'adhésion, Protocole d'intégration et Protocole de sortie et de séparation.
       m3:
         md: 'Versions en vigueur à la date de signature : _<chaque artefact avec sa version, ou un lien vers les versions exactes.>_'
   signatures:

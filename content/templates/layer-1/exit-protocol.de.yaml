@@ -73,7 +73,7 @@ sections:
         md: 'Die folgenden Trennungsschritte gelten sowohl für freiwillige als auch für erzwungene Austritte:'
       m2:
         md: |-
-          - _<Gehaltene Rollen müssen abgegeben und im Rollenregister dokumentiert werden.>_
+          - _<Gehaltene Rollen müssen abgegeben und im Rollenverzeichnis dokumentiert werden.>_
           - _<Laufende Aufgaben müssen freigegeben oder übergeben werden.>_
           - _<Zugang zu Kasse / Wallet / Signaturrechten muss entzogen werden.>_
           - _<Alle Administrationsrechte auf Plattformen müssen widerrufen werden.>_
