@@ -2,7 +2,7 @@
 
 # Spécification RCOS Core — v0.1
 
-- **Généré:** 2026-12-04
+- **Généré:** 2026-12-25
 - **Source (version la plus récente):** [https://rcos.ecohubs.community/fr/articles/rcos-core/v0-1](https://rcos.ecohubs.community/fr/articles/rcos-core/v0-1)
 
 - Statut : Brouillon
@@ -289,6 +289,7 @@ afin que le soin, l'autonomie et la régénération aient quelque chose de solid
 
 - [v0.1](https://rcos.ecohubs.community/fr/standard/core/0.1) — Version initiale
   - 2026-12-04 (éditorial, non normatif ; aucune clause modifiée) : l'annexe B ajoute des exemples pour les dix artefacts obligatoires restants, de sorte que chaque artefact obligatoire en a désormais un, et classe tous les exemples par couche (B.1 à B.22 renumérotés). La ligne de la Couche 0 de l'annexe C.3 mentionne désormais le registre des contraintes d'identité.
+  - 2026-12-25 (éditorial, non normatif ; aucune clause modifiée) : l'annexe B présente les exemples de la Couche 1 dans l'ordre où ils servent (B.5 à B.8 renumérotés : registre des états de membre, protocole d'intégration, accord d'adhésion, protocole de sortie et de séparation) et les complète avec les limitations par état, les critères d'admission, les règles de l'essai, les limites et droits correspondants des obligations, les signatures et la suspension. Dans l'exemple de sortie, la sortie volontaire ne dépend plus d'un préavis de 30 jours.
 
 
 ---
@@ -1588,57 +1589,87 @@ Les exemples sont donnés à titre informatif uniquement et ne doivent pas être
 - Règle de changement :
   - Décision constitutionnelle, comme pour les invariants
 
-## B.5 Exemple d'accord d'adhésion (extrait)
+## B.5 Exemple de registre des états de membre (extrait)
 
-- État d'adhésion à la signature : Essai / Plein
-- Droits des membres (exemples) :
-  - Accès aux registres de décision définis comme transparents
-  - Droits de participation selon le type de décision
-  - Une voie de sortie définie à tout moment
-- Obligations des membres (exemples) :
-  - Attentes de contribution telles que définies par le rôle et l'état d'adhésion
-  - Respect des invariants déclarés et des règles de sécurité
-  - Participation aux processus minimum d'intégration et de revue
-- Référence au processus équitable :
-  - « Toute sortie forcée ou restriction d'accès suit le processus équitable de la Couche 4 et le protocole de sortie. »
+| État | Droits | Obligations | Limitations | Condition d'entrée | Condition de sortie |
+|---|---|---|---|---|---|
+| Candidat | Assister aux réunions ouvertes ; lire tous les artefacts RCOS-Core | Donner des informations exactes ; accomplir les étapes 1 et 2 de l'intégration | Ni vote, ni rôle, ni usage des espaces réservés aux membres | Candidature écrite acceptée pour examen | Admis comme Membre en période d'essai, candidature retirée, ou refusée avec motifs |
+| Membre en période d'essai | Utiliser les espaces partagés ; rejoindre les cercles opérationnels ; s'exprimer au Cercle Général | 8 heures de contribution par mois ; terminer l'intégration | Pas de vote sur les décisions stratégiques ou constitutionnelles ; aucun rôle | Décision d'admission consignée et accord pour membres en période d'essai signé | Décision de transition après 3 mois : Membre à part entière, une prolongation de 3 mois au plus, ou sortie |
+| Membre à part entière | Tous les droits de participation de la matrice de décision ; peut occuper n'importe quel rôle | 12 heures de contribution par mois ; respecter les invariants et les contraintes d'identité | 2 rôles au plus en même temps | Décision de transition positive consignée et accord pour membres à part entière signé | Sortie volontaire, ou sortie forcée selon le protocole de sortie et de séparation |
+| Membre suspendu (optionnel) | Conserve ses droits de logement et de sortie | Participer au plan de réparation convenu | Ni rôle ni vote | Décision de l'examen de responsabilisation, pour 3 mois au plus | Date de revue : droits rétablis, ou début du processus de sortie forcée |
+| Membre sorti | Accès à ses propres dossiers ; règlement des paiements en attente | Restituer les clés et les biens partagés | Ni vote, ni rôle, ni accès aux espaces réservés aux membres | Date de sortie consignée | Aucune ; un retour recommence comme Candidat |
+
+- Entrée du registre (par personne) : nom, état actuel, depuis (date), lien vers le registre de décision
+- Chaque personne a exactement un état à tout moment
 
 ## B.6 Exemple de protocole d'intégration (extrait)
 
-1. Fournir l'accès aux artefacts RCOS (Couches 0 à 6) et aux modules locaux
-2. Confirmer le consentement explicite aux artefacts de la Couche 0 et de la Couche 1
-3. Attribuer l'état d'adhésion initial et un·e parrain/marraine d'intégration
-4. Compléter l'orientation sur les processus de sécurité et de résolution des conflits
-5. Passer en revue les limites du périmètre et ce qui est hors périmètre
-6. Enregistrer l'achèvement de l'intégration dans le registre des membres
+- Critères d'admission :
+  - Accepte par écrit l'objectif principal et les contraintes d'identité
+  - Peut contribuer 8 heures par mois pendant l'essai
+  - Aucune sortie forcée de la communauté au cours des 12 derniers mois
+- Décision d'admission :
+  - Cercle Général, comme prévu dans la matrice de décision ; un refus est motivé
+  - Il n'y a pas d'autre voie d'entrée : vivre ou travailler ici longtemps ne fait de personne un membre
+- Étapes d'intégration :
+  1. Examiner tous les artefacts RCOS-Core (Couches 0 à 6) et les modules locaux
+  2. Consentir explicitement aux règles de la Couche 0 et de la Couche 1 en signant l'accord d'adhésion pour membres en période d'essai
+  3. Déclarer et consigner l'état d'adhésion initial (Membre en période d'essai) ; attribuer un·e parrain/marraine d'intégration
+  4. Compléter l'orientation sur les processus de sécurité et de résolution des conflits
+  5. Passer en revue les limites du périmètre et ce qui est hors périmètre
+  6. Consigner l'achèvement de l'intégration dans le registre des états de membre, avec la date et les versions des artefacts acceptées
+- Essai :
+  - Durée : 3 mois à compter de la signature
+  - Critères d'évaluation : intégration terminée ; 8 heures de contribution consignées par mois ; aucun dossier de responsabilisation ouvert
+  - Décision de transition : Cercle Général, avant la fin des 3 mois
+  - Si la décision n'est pas positive : une prolongation de 3 mois au plus, ou sortie selon le protocole de sortie et de séparation
 
-## B.7 Exemple de protocole de sortie et de séparation (extrait)
+## B.7 Exemple d'accord d'adhésion (extrait)
+
+- État d'adhésion à la signature : Membre en période d'essai
+  - Les membres à part entière signent leur propre exemplaire après une décision de transition positive ; il comprend 12 heures de contribution par mois, le droit de vote et le droit d'occuper des rôles
+- Droits d'un membre en période d'essai (comme dans le registre des états de membre, B.5) :
+  - Utiliser les espaces partagés, rejoindre les cercles opérationnels et s'exprimer au Cercle Général
+  - Lire tous les artefacts RCOS-Core et les registres de décision définis comme transparents
+  - Soulever une préoccupation sans représailles ; partir à tout moment ; processus équitable avant toute sortie forcée ou restriction d'accès
+- Obligations d'un membre en période d'essai :
+
+| Obligation | Limite | Droit correspondant |
+|---|---|---|
+| Contribuer à la communauté | 8 heures par mois, dans n'importe quelle catégorie reconnue | Choisir ses tâches dans les cercles opérationnels ; utiliser les espaces partagés |
+| Terminer l'intégration | Étapes 4 à 6, pendant les 3 mois d'essai | Parrain/marraine d'intégration ; accès à tous les artefacts |
+| Respecter les invariants, les contraintes d'identité et les règles de sécurité | Les versions en vigueur, telles que publiées pour tous les membres | Orientation avant que les règles s'appliquent ; proposer des changements |
+
+- Participation :
+  - Substitution : les membres peuvent échanger des tâches ; payer une personne extérieure ne remplace pas ses propres heures
+  - Absence : les heures sont suspendues pendant 3 mois au plus si la personne responsable des adhésions est prévenue à l'avance
+  - En dessous des attentes pendant 3 mois consécutifs : processus selon le protocole de responsabilisation
+- Référence au processus équitable :
+  - « Toute sortie forcée ou restriction d'accès suit le processus équitable de la Couche 4 et le protocole de sortie. »
+- Consentement :
+  - « J'ai examiné tous les artefacts RCOS-Core et je consens explicitement à cet accord ainsi qu'aux règles de la Couche 0 et de la Couche 1, dans les versions indiquées ici. »
+- Signatures :
+  - Membre : nom, date, signature
+  - Pour la communauté (personne responsable des adhésions) : nom, date, signature
+
+## B.8 Exemple de protocole de sortie et de séparation (extrait)
 
 - Sortie volontaire :
-  - Préavis écrit adressé à la personne responsable des adhésions ; la sortie prend effet 30 jours plus tard, ou plus tôt d'un commun accord
-  - Aucune justification requise ; ni frais de sortie ni pénalité
+  - Possible à tout moment par avis écrit à la personne responsable des adhésions ; ni approbation ni justification requise ; ni frais de sortie ni pénalité
+  - Le membre fixe la date de sortie ; 30 jours pour la passation sont demandés, pas exigés
 - Séparation :
-  - Avant la date de sortie : rôles transmis comme décrit dans le registre des rôles ; tâches en cours réattribuées
+  - Avant la date de sortie, dans la mesure où le temps le permet : rôles transmis comme décrit dans le registre des rôles ; tâches en cours réattribuées
   - À la date de sortie : clés, comptes et outils partagés restitués ou révoqués ; les crédits-temps expirent (sans valeur monétaire)
   - Dans les 60 jours suivant la date de sortie : effets personnels retirés ; les biens partagés restent à la communauté
   - Dans les 90 jours suivant la date de sortie : remboursements en attente réglés
 - Sortie forcée :
   - Uniquement après l'achèvement de l'examen de responsabilisation et de tout recours (échelle de résolution des conflits, étapes 4 à 6)
   - Décidée par le Cercle Général comme prévu dans la matrice de décision ; le membre reçoit la décision et ses motifs par écrit
+- Suspension :
+  - Uniquement par décision de l'examen de responsabilisation, pour 3 mois au plus, avec une date de revue fixée dès le départ
+  - Se termine par le rétablissement des droits ou par le début du processus de sortie forcée ; elle ne peut pas être renouvelée pour la même affaire
 - Après la sortie :
   - État consigné comme Membre sorti ; les droits non liés à l'adhésion (ses propres dossiers, paiements en attente) sont maintenus
-
-## B.8 Exemple de registre des états de membre (extrait)
-
-| État | Droits | Obligations | Condition d'entrée | Condition de sortie |
-|---|---|---|---|---|
-| Candidat | Assister aux réunions ouvertes ; lire tous les artefacts de la Couche 0 et de la Couche 1 | Accomplir les étapes 1 et 2 de l'intégration | Candidature écrite acceptée pour examen | Admis comme Membre en période d'essai, candidature retirée, ou refusée avec motifs |
-| Membre en période d'essai | Utiliser les espaces partagés ; rejoindre les cercles opérationnels ; s'exprimer au Cercle Général, sans vote sur les décisions stratégiques ou constitutionnelles | 8 heures de contribution par mois ; terminer l'intégration | Intégration terminée et décision d'admission consignée | Décision de transition après 3 mois : Membre à part entière, une prolongation de 3 mois au plus, ou sortie |
-| Membre à part entière | Tous les droits de participation de la matrice de décision ; peut occuper n'importe quel rôle | 12 heures de contribution par mois ; respecter les invariants et les contraintes d'identité | Décision de transition positive consignée | Sortie volontaire, ou sortie forcée selon le protocole de sortie et de séparation |
-| Membre suspendu (optionnel) | Conserve ses droits de logement et de sortie ; ni rôle ni vote | Participer au plan de réparation convenu | Décision de l'examen de responsabilisation, pour 3 mois au plus | Date de revue : droits rétablis, ou début du processus de sortie forcée |
-| Membre sorti | Accès à ses propres dossiers ; règlement des paiements en attente | Restituer les clés et les biens partagés | Date de sortie consignée | Aucune ; un retour recommence comme Candidat |
-
-- Entrée du registre (par personne) : nom, état actuel, depuis (date), lien vers le registre de décision
-- Chaque personne a exactement un état à tout moment
 
 ## B.9 Exemple de matrice de décision (extrait)
 

@@ -2,16 +2,16 @@
 
 # Mitgliedschaftsstatus-Register
 
-- **Generiert:** 2026-11-06
+- **Generiert:** 2026-12-25
 - **Quelle (aktuelle Version):** [https://rcos.ecohubs.community/de/articles/rcos-templates/layer-1/membership-state-registry](https://rcos.ecohubs.community/de/articles/rcos-templates/layer-1/membership-state-registry)
 - **Alle RCOS-Vorlagen:** [https://rcos.ecohubs.community/de/articles/rcos-templates](https://rcos.ecohubs.community/de/articles/rcos-templates)
 
 ---
-- **Ebene:** 1 — Mitgliedschaftssystem
+- **Schicht:** 1 — Mitgliedschaftssystem
 - **Status:** Vorlage — an eure Gemeinschaft anpassen
 - **RCOS-Referenz:** [§3.1](https://rcos.ecohubs.community/de/standard/core/0.1/layer-1-membership-system#3.1)
 
-> Listet jeden Mitgliedschaftsstatus auf, den eure Gemeinschaft kennt, mit seinen Rechten und Pflichten und den Wegen zwischen den Status. Jede Person hat zu jedem Zeitpunkt genau einen Status.
+> Listet jeden Mitgliedschaftsstatus auf, den eure Gemeinschaft kennt, mit seinen Rechten, Pflichten und Einschränkungen und den Wegen zwischen den Status. Jede Person hat zu jedem Zeitpunkt genau einen Status.
 
 ---
 
@@ -29,19 +29,22 @@ Rechte und Pflichten, die über verschiedene Dokumente verstreut sind, driften a
 <details data-kind="instructions">
 <summary>Wie ihr das ausfüllt</summary>
 
-Definiert jeden Mitgliedschaftsstatus, den eure Gemeinschaft anerkennt (z. B. Bewerber·in, Probemitglied, Vollmitglied, Ausgetretenes Mitglied). Listet für jeden Status Rechte, Pflichten, Eintrittsbedingung und Austrittsbedingung auf. Haltet die Status gegenseitig ausschließend — keine Person darf zwei Status gleichzeitig innehaben.
+Die vier benannten Status sind das Minimum, das der Standard verlangt. Behaltet sie bei und ergänzt nur dann eine Zeile, wenn ihr einen weiteren Status wirklich nutzt (z. B. Suspendiertes Mitglied). Listet für jeden Status Rechte, Pflichten, Einschränkungen (was eine Person in diesem Status noch nicht oder nicht mehr kann), Eintrittsbedingung und Austrittsbedingung auf. Haltet die Status gegenseitig ausschließend — keine Person darf zwei Status gleichzeitig innehaben. Haltet jede Zelle kurz: Die Mitgliedschaftsvereinbarung führt die Rechte und Pflichten des Status, für den jemand unterschreibt, vollständig aus.
 
 </details>
 
-| Status | Rechte | Pflichten | Eintrittsbedingung | Austrittsbedingung |
-|---|---|---|---|---|
-| _<Status 1, z. B. Bewerber·in>_ | _<Rechte>_ | _<Pflichten>_ | _<Eintritt>_ | _<Austritt>_ |
-| _<Status 2, z. B. Probemitglied>_ | _<Rechte>_ | _<Pflichten>_ | _<Eintritt>_ | _<Austritt>_ |
-| _<Status 3, z. B. Vollmitglied>_ | _<Rechte>_ | _<Pflichten>_ | _<Eintritt>_ | _<Austritt>_ |
-| _<Status 4, z. B. Ausgetretenes Mitglied>_ | _<Rechte>_ | _<Pflichten>_ | _<Eintritt>_ | _<Austritt>_ |
+| Status | Rechte | Pflichten | Einschränkungen | Eintrittsbedingung | Austrittsbedingung |
+|---|---|---|---|---|---|
+| Bewerber·in | _<Rechte>_ | _<Pflichten>_ | _<Einschränkungen>_ | _<Eintritt>_ | _<Austritt>_ |
+| Probemitglied | _<Rechte>_ | _<Pflichten>_ | _<Einschränkungen>_ | _<Eintritt>_ | _<Austritt>_ |
+| Vollmitglied | _<Rechte>_ | _<Pflichten>_ | _<Einschränkungen>_ | _<Eintritt>_ | _<Austritt>_ |
+| Ausgetretenes Mitglied | _<Rechte>_ | _<Pflichten>_ | _<Einschränkungen>_ | _<Eintritt>_ | _<Austritt>_ |
+| _<Weiterer Status, falls vorhanden, z. B. Suspendiertes Mitglied>_ | _<Rechte>_ | _<Pflichten>_ | _<Einschränkungen>_ | _<Eintritt>_ | _<Austritt>_ |
 
 > Keine Person darf mehrere Mitgliedschaftsstatus gleichzeitig innehaben.
 > Keine Rechte oder Pflichten dürfen außerhalb des aktuellen Mitgliedschaftsstatus der Person angenommen werden.
+>
+> Die Mitgliedschaftsvereinbarung führt die hier gelisteten Rechte und Pflichten aus. Widersprechen sich beide, gilt dieses Register, bis beide korrigiert sind.
 
 ---
 

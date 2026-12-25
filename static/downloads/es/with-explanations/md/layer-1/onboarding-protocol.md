@@ -2,7 +2,7 @@
 
 # Protocolo de Incorporación
 
-- **Generado:** 2026-11-06
+- **Generado:** 2026-12-25
 - **Fuente (versión más reciente):** [https://rcos.ecohubs.community/es/articles/rcos-templates/layer-1/onboarding-protocol](https://rcos.ecohubs.community/es/articles/rcos-templates/layer-1/onboarding-protocol)
 - **Todas las plantillas RCOS:** [https://rcos.ecohubs.community/es/articles/rcos-templates](https://rcos.ecohubs.community/es/articles/rcos-templates)
 
@@ -29,7 +29,7 @@ La admisión es el momento en que una persona desconocida queda vinculada por �
 <details data-kind="instructions">
 <summary>Cómo completar esta sección</summary>
 
-Indica las condiciones explícitas bajo las cuales un solicitante puede ser admitido. Cada criterio debería ser verificable a partir de la propia solicitud o mediante una comprobación externa.
+Indica las condiciones explícitas bajo las cuales se puede admitir a una persona solicitante. Cada criterio debería poder comprobarse a partir de la propia solicitud o de una verificación externa. Las frases debajo de la lista provienen del estándar; mantenlas.
 
 </details>
 
@@ -37,6 +37,8 @@ Indica las condiciones explícitas bajo las cuales un solicitante puede ser admi
 2. _<Criterio 2, p. ej. disposición a contribuir activamente en al menos una categoría reconocida.>_
 3. _<Criterio 3, p. ej. sin expulsión forzosa ni rechazo previo en los últimos X meses.>_
 4. _<Criterio 4, p. ej. formulario de solicitud completado de buena fe — sin tergiversación.>_
+
+La membresía solo comienza a través de este proceso de incorporación. No se permite la membresía informal, implícita o retroactiva.
 
 ## Pasos de Incorporación
 
@@ -52,16 +54,18 @@ El consentimiento a la gobernanza solo tiene sentido si el miembro realmente ha 
 <details data-kind="instructions">
 <summary>Cómo completar esta sección</summary>
 
-Enumera los pasos ordenados que cada nuevo miembro debe completar para pasar de solicitante a Miembro Pleno. Incluye pasos explícitos de consentimiento y cualquier aprovisionamiento de herramientas o acceso requerido.
+El estándar exige los tres primeros pasos (§3.2.2); mantenlos. Después enumera, en orden, los demás pasos que cada nuevo miembro debe completar para pasar de solicitante a Miembro Pleno, incluidas las herramientas y los accesos.
 
 </details>
 
-1. _<Paso 1, p. ej. revisar todos los artefactos de las Capas 0–6 y este protocolo de incorporación.>_
-2. _<Paso 2, p. ej. consentir explícitamente el Acuerdo de Membresía y las restricciones de identidad de la Capa 0.>_
-3. _<Paso 3, p. ej. configurar las herramientas requeridas (billetera, cuentas, identidad).>_
-4. _<Paso 4, p. ej. unirse a los canales de comunicación exclusivos para miembros.>_
-5. _<Paso 5, p. ej. recibir los permisos necesarios para participar en la gobernanza.>_
-6. _<Paso 6, p. ej. finalización de la incorporación registrada — el estado de membresía cambia a Miembro Pleno.>_
+1. Revisar todos los artefactos RCOS-Core de la comunidad (Capas 0–6), incluido este protocolo.
+2. Consentir explícitamente las reglas de la Capa 0 y la Capa 1 mediante la firma del Acuerdo de Membresía.
+3. Se declara y se registra el estado inicial de membresía.
+4. _<Paso 4, p. ej. contar con una persona de acompañamiento y completar la orientación sobre seguridad y procesos de conflicto.>_
+5. _<Paso 5, p. ej. configurar las herramientas requeridas (billetera, cuentas, identidad).>_
+6. _<Paso 6, p. ej. unirse a los canales de comunicación exclusivos para miembros.>_
+7. _<Paso 7, p. ej. recibir los permisos necesarios para participar en la gobernanza.>_
+8. _<Paso 8, p. ej. finalización de la incorporación registrada — el estado de membresía cambia a Miembro Pleno.>_
 
 ## Estado Inicial de Membresía
 
@@ -81,7 +85,7 @@ Indica los estados de membresía por los que transita un miembro durante la inco
 
 </details>
 
-- Al ser aprobado: _<p. ej. Miembro en Prueba.>_
+- Tras la revisión y el consentimiento (paso 3): _<p. ej. Miembro en Prueba.>_
 - Al completar la incorporación: _<p. ej. Miembro Pleno (automático al completar).>_
 
 ## Prueba y Evaluación
@@ -102,14 +106,17 @@ Define la duración, los criterios de evaluación, la decisión de transición, 
 
 </details>
 
-- **Duración:** _<p. ej. 30 días desde la aprobación.>_
+- **Duración:** _<p. ej. 30 días desde la firma del Acuerdo de Membresía.>_
 - **Criterios de evaluación:** _<p. ej. todos los pasos de incorporación completados y registrados.>_
 - **Decisión de transición:** _<p. ej. automática al completar; o por votación.>_
 - **Periodo de gracia:** _<p. ej. X días adicionales si la incorporación no se completa a tiempo.>_
 - **Fallo en completar:** _<p. ej. proceso de salida activado automáticamente tras agotarse el periodo total.>_
 - **Extensión:** _<p. ej. extensión única de X días bajo solicitud.>_
 - **Derechos durante la prueba:** _<consultar el Registro de Estados de Membresía.>_
+- **Obligaciones durante la prueba:** _<consultar el Acuerdo de Membresía para Miembros en Prueba; cada obligación es explícita, aunque los derechos estén limitados.>_
 - **Bloqueo de nueva solicitud:** _<p. ej. los miembros que salieron por incorporación incompleta no pueden volver a solicitar durante X meses.>_
+
+Una prueba nunca continúa sin una decisión. Si no conduce a la membresía plena, comienza el proceso de salida o de extensión definido arriba.
 
 ## Registro de Finalización
 

@@ -2,7 +2,7 @@
 
 # Protocolo de Saída e Separação
 
-- **Gerado em:** 2026-11-06
+- **Gerado em:** 2026-12-25
 - **Fonte (versão mais recente):** [https://rcos.ecohubs.community/pt-br/articles/rcos-templates/layer-1/exit-protocol](https://rcos.ecohubs.community/pt-br/articles/rcos-templates/layer-1/exit-protocol)
 - **Todos os modelos RCOS:** [https://rcos.ecohubs.community/pt-br/articles/rcos-templates](https://rcos.ecohubs.community/pt-br/articles/rcos-templates)
 
@@ -29,12 +29,14 @@ Uma comunidade da qual é difícil sair não é uma comunidade — é uma armadi
 <details data-kind="instructions">
 <summary>Como preencher esta seção</summary>
 
-Descreva o canal para submeter a saída, o tempo até a revogação de acesso, quais registros são retidos e a transição de estado resultante.
+Os dois primeiros pontos vêm do padrão; mantenha-os. Depois descreva o canal para submeter a saída, o tempo até a revogação de acesso, quais registros são retidos e a transição de estado resultante. Vocês podem pedir uma transferência de responsabilidades, mas ela não pode ser condição para sair.
 
 </details>
 
+- Um membro pode sair da comunidade a qualquer momento. A saída não precisa de aprovação e nunca é punida.
+- A saída encerra somente os direitos vinculados à associação. Todos os outros direitos permanecem.
 - _<Como um membro submete uma saída voluntária; motivos opcionais.>_
-- _<Período de aviso prévio ou expectativa de transferência de responsabilidades, se houver.>_
+- _<Pedido de transferência de responsabilidades, se houver (por exemplo, duas semanas para repassar papéis); ele não atrasa nem impede a saída.>_
 - _<Tempo até a revogação do acesso (por exemplo, dentro de 24 horas após a confirmação).>_
 - _<O que é retido — histórico de contribuições, registros de reconhecimento — e o que é removido.>_
 - _<Transição de estado resultante (por exemplo, para Membro Saído).>_
@@ -54,12 +56,13 @@ A remoção é o poder mais agudo que a comunidade detém sobre uma pessoa. Se p
 <details data-kind="instructions">
 <summary>Como preencher esta seção</summary>
 
-Declare que a saída forçada só pode seguir um processo de responsabilização concluído na Camada 4. Defina notificação, revogação de acesso, registros retidos, bloqueio de reaplicação e privacidade do registro da decisão.
+Os dois primeiros pontos vêm do padrão; mantenha-os. Depois defina notificação, revogação de acesso, registros retidos, bloqueio de reaplicação e privacidade do registro da decisão.
 
 </details>
 
-- _<A saída forçada só pode resultar de um processo de responsabilização concluído na Camada 4 com uma decisão documentada.>_
-- _<O membro afetado DEVE ser notificado por escrito com o motivo e a referência ao registro da decisão antes que o acesso seja revogado.>_
+- A saída forçada só resulta de um processo de responsabilização concluído na Camada 4 com uma decisão documentada.
+- A saída forçada encerra somente os direitos vinculados à associação. Todos os outros direitos permanecem.
+- _<O membro afetado deve ser notificado por escrito com o motivo e a referência ao registro da decisão antes que o acesso seja revogado.>_
 - _<Tempo até a revogação do acesso (por exemplo, dentro de 24 horas após a decisão).>_
 - _<O que é retido, o que é removido.>_
 - _<Bloqueio de reaplicação (duração mínima, definida pela decisão de responsabilização; referenciar Camada 4).>_
@@ -79,11 +82,13 @@ Um estado de suspensão mal projetado é pior do que nenhum — torna-se uma sa�
 <details data-kind="instructions">
 <summary>Como preencher esta seção</summary>
 
-Defina a suspensão explicitamente (condições de entrada, limites de tempo, direitos durante a suspensão, mecanismo de revisão, saída) ou declare que não existe suspensão formal. Não deixe esta seção ambígua.
+Defina a suspensão explicitamente (condições de entrada, limites de tempo, direitos durante a suspensão, mecanismo de revisão, saída) ou declare que não existe suspensão formal. Não deixe esta seção ambígua. A última frase vem do padrão; mantenha-a nos dois casos.
 
 </details>
 
 _<Ou: defina o estado de suspensão com condições de entrada, duração máxima, direitos durante a suspensão, mecanismo de revisão obrigatório e saída; ou: declare que a suspensão formal não está atualmente definida.>_
+
+A suspensão nunca é usada como substituto indefinido ou punitivo da saída.
 
 ## Separação de Ativos, Papéis e Responsabilidades
 
@@ -99,7 +104,7 @@ Quando alguém sai, cada fio solto — um papel que ninguém desocupou, uma chav
 <details data-kind="instructions">
 <summary>Como preencher esta seção</summary>
 
-Forneça uma lista de verificação aplicada tanto às saídas voluntárias quanto às forçadas. Inclua a desocupação de papéis, liberação de tarefas, remoção de acesso a instrumentos financeiros, revogação de administração em plataformas e resolução de obrigações pendentes.
+Forneça uma lista de verificação aplicada tanto às saídas voluntárias quanto às forçadas. Inclua a desocupação de papéis, liberação de tarefas, remoção de acesso a instrumentos financeiros, revogação de administração em plataformas, devolução de bens compartilhados, dinheiro devido em qualquer direção e resolução de obrigações pendentes. Para cada etapa, diga quando ela deve estar concluída: antes da data de saída, nessa data ou em até X dias depois.
 
 </details>
 
@@ -109,6 +114,8 @@ Os seguintes passos de separação se aplicam tanto às saídas voluntárias qua
 - _<As tarefas em andamento DEVEM ser liberadas ou transferidas.>_
 - _<O acesso à tesouraria / carteira / assinatura DEVE ser removido.>_
 - _<Todo acesso administrativo às plataformas DEVE ser revogado.>_
+- _<Bens compartilhados (chaves, ferramentas, equipamentos) devolvidos; pertences pessoais retirados, por exemplo, em até 60 dias após a data de saída.>_
+- _<Dinheiro devido em qualquer direção quitado, por exemplo, em até 90 dias após a data de saída.>_
 - _<Obrigações pendentes resolvidas ou transferidas antes que a saída seja finalizada, sempre que possível.>_
 
 ---

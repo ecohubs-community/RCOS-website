@@ -1,5 +1,5 @@
 lang: pt-br
-sourceHash: 'e2970844'
+sourceHash: 'ef29f1ea'
 title: Camada 1 - Sistema de Membros
 head: '**Quem está dentro do sistema e sob quais condições?**'
 sections:
@@ -19,39 +19,46 @@ sections:
   artifacts:
     title: Artefatos
     md: |-
-      * Acordo de Participação
-      * Protocolo de Saída e Separação
+      * Registro de Estados de Associação: cada estado, com seus direitos, obrigações, limitações e transições
+      * Protocolo de Integração: critérios de admissão, etapas de integração e o período de experiência
+      * Acordo de Associação: aquilo com que uma pessoa consente para o estado em que entra
+      * Protocolo de Saída e Separação: saída voluntária, saída forçada, suspensão e a separação de ativos, papéis e responsabilidades
   layer-invariants:
     title: Invariantes da Camada
     md: |-
       * **Invariante 1.1: Sem participação implícita**
-        O status de participação deve ser explícito, documentado e mutuamente reconhecido.
+        A participação começa somente por meio de um processo de integração documentado. Cada pessoa tem exatamente um estado de participação explícito e mutuamente reconhecido.
 
-      * **Invariante 1.2: Entrada e saída são sempre possíveis**
-        Nenhum membro pode ficar preso indefinidamente; caminhos de saída devem existir e estar definidos.
+      * **Invariante 1.2: A saída é sempre possível**
+        Nenhum membro pode ficar preso. A saída voluntária é possível a qualquer momento, por meio de um processo definido e não punitivo.
 
       * **Invariante 1.3: Simetria entre direitos e obrigações**
-        Sem direitos sem obrigações, sem obrigações sem direitos correspondentes.
+        Direitos e obrigações são proporcionais ao estado de participação. Nenhuma obrigação é aberta, e nenhuma pode ser exigida sem um direito correspondente e documentado.
 
       * **Invariante 1.4: Devido processo para saída forçada**
-        A remoção da participação exige um processo predefinido e documentado.
+        A remoção da participação exige um processo predefinido e documentado por meio da Camada 4.
+
+      * **Invariante 1.5: Estados temporários terminam**
+        O período de experiência e a suspensão têm um fim definido e uma revisão ou decisão. Nenhum dos dois pode continuar indefinidamente.
   explicitness-rules:
     title: Regras de Explicitude
     md: |-
       #### **DEVE ser explícito**
 
-      * Estados de participação (teste, plena, saída)
-      * Processos de entrada e saída
-      * Direitos vs. obrigações
-      * Devido processo de saída forçada
+      * Estados de participação (no mínimo candidato, teste, plena, saída), com seus direitos, obrigações e limitações
+      * Critérios de admissão e o processo de integração
+      * Duração do período de experiência, critérios de avaliação e decisão de transição
+      * Expectativas de participação, formas de contribuição aceitas e regras de substituição
+      * Saída voluntária, saída forçada com devido processo e a separação de ativos, papéis e responsabilidades
+      * Condições de suspensão, se ela existir
 
       **Por quê:** uma participação pouco clara é a fonte #1 de abuso e esgotamento.
 
       #### **PODE ser explícito**
 
-      * Expectativas de contribuição por função
-      * Compromissos de tempo
-      * Normas comportamentais
+      * Estados de participação adicionais, incluindo a suspensão
+      * Dedicação de tempo sugerida, que não é cobrada de ninguém
+      * Normas sociais que não geram nenhuma sanção
 
       #### **DEVE permanecer opcional**
 

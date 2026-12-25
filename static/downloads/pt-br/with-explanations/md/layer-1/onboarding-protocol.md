@@ -2,7 +2,7 @@
 
 # Protocolo de Integração
 
-- **Gerado em:** 2026-11-06
+- **Gerado em:** 2026-12-25
 - **Fonte (versão mais recente):** [https://rcos.ecohubs.community/pt-br/articles/rcos-templates/layer-1/onboarding-protocol](https://rcos.ecohubs.community/pt-br/articles/rcos-templates/layer-1/onboarding-protocol)
 - **Todos os modelos RCOS:** [https://rcos.ecohubs.community/pt-br/articles/rcos-templates](https://rcos.ecohubs.community/pt-br/articles/rcos-templates)
 
@@ -29,7 +29,7 @@ A admissão é o momento em que uma pessoa estranha passa a estar vinculada — 
 <details data-kind="instructions">
 <summary>Como preencher</summary>
 
-Declare as condições explícitas sob as quais uma pessoa candidata pode ser admitida. Cada critério deve ser verificável a partir da própria candidatura ou de uma checagem externa.
+Declare as condições explícitas sob as quais uma pessoa candidata pode ser admitida. Cada critério deveria poder ser verificado a partir da própria candidatura ou de uma checagem externa. As frases abaixo da lista vêm do padrão; mantenha-as.
 
 </details>
 
@@ -37,6 +37,8 @@ Declare as condições explícitas sob as quais uma pessoa candidata pode ser ad
 2. _<Critério 2, ex. disposição para contribuir ativamente em pelo menos uma categoria reconhecida.>_
 3. _<Critério 3, ex. nenhuma saída forçada ou rejeição prévia nos últimos X meses.>_
 4. _<Critério 4, ex. preenchimento do formulário de candidatura em boa-fé — sem informações falsas.>_
+
+A associação começa somente por meio deste processo de integração. Associação informal, implícita ou retroativa não é permitida.
 
 ## Etapas de Integração
 
@@ -52,16 +54,18 @@ O consentimento à governança só significa algo se a pessoa membro de fato con
 <details data-kind="instructions">
 <summary>Como preencher</summary>
 
-Liste as etapas ordenadas que toda pessoa nova membro DEVE completar para passar de candidata a Membro Pleno. Inclua etapas explícitas de consentimento e qualquer provisão de ferramentas/acessos necessária.
+As três primeiras etapas são exigidas pelo padrão (§3.2.2); mantenha-as. Depois liste, em ordem, as demais etapas que cada novo membro precisa concluir para passar de candidato a Membro Pleno, incluindo ferramentas e acessos.
 
 </details>
 
-1. _<Etapa 1, ex. revisar todos os artefatos das Camadas 0–6 e este protocolo de integração.>_
-2. _<Etapa 2, ex. consentir explicitamente com o Acordo de Associação e com as restrições de identidade da Camada 0.>_
-3. _<Etapa 3, ex. configurar as ferramentas necessárias (carteira, contas, identidade).>_
-4. _<Etapa 4, ex. entrar nos canais de comunicação exclusivos para membros.>_
-5. _<Etapa 5, ex. receber as permissões necessárias para participar da governança.>_
-6. _<Etapa 6, ex. conclusão da integração registrada — o estado de associação transita para Membro Pleno.>_
+1. Revisar todos os artefatos RCOS-Core da comunidade (Camadas 0–6), incluindo este protocolo.
+2. Consentir explicitamente com as regras da Camada 0 e da Camada 1 ao assinar o Acordo de Associação.
+3. O estado inicial de associação é declarado e registrado.
+4. _<Etapa 4, ex. contar com uma pessoa de acompanhamento e concluir a orientação sobre segurança e processos de conflito.>_
+5. _<Etapa 5, ex. configurar as ferramentas necessárias (carteira, contas, identidade).>_
+6. _<Etapa 6, ex. entrar nos canais de comunicação exclusivos para membros.>_
+7. _<Etapa 7, ex. receber as permissões necessárias para participar da governança.>_
+8. _<Etapa 8, ex. conclusão da integração registrada — o estado de associação transita para Membro Pleno.>_
 
 ## Estado Inicial de Associação
 
@@ -81,7 +85,7 @@ Declare os estados de associação pelos quais uma pessoa membro transita durant
 
 </details>
 
-- Ao aprovar: _<ex. Membro em Período de Experiência.>_
+- Após revisão e consentimento (etapa 3): _<ex. Membro em Período de Experiência.>_
 - Ao concluir a integração: _<ex. Membro Pleno (automático ao concluir).>_
 
 ## Período de Experiência e Avaliação
@@ -102,14 +106,17 @@ Defina a duração, os critérios de avaliação, a decisão de transição, o p
 
 </details>
 
-- **Duração:** _<ex. 30 dias a partir da aprovação.>_
+- **Duração:** _<ex. 30 dias a partir da assinatura do Acordo de Associação.>_
 - **Critérios de avaliação:** _<ex. todas as etapas de integração concluídas e registradas.>_
 - **Decisão de transição:** _<ex. automática ao concluir; ou baseada em votação.>_
 - **Período de carência:** _<ex. mais X dias se a integração não for concluída no prazo.>_
 - **Falha em concluir:** _<ex. processo de saída acionado automaticamente após o término do período total.>_
 - **Prorrogação:** _<ex. prorrogação única de X dias mediante solicitação.>_
 - **Direitos durante o período de experiência:** _<faça referência ao Registro de Estados de Associação.>_
-- **Bloqueio de nova candidatura:** _<ex. pessoas membros excluídas por integração incompleta NÃO PODEM se recandidatar por X meses.>_
+- **Obrigações durante o período de experiência:** _<faça referência ao Acordo de Associação para membros em período de experiência; cada obrigação é explícita, mesmo quando os direitos são limitados.>_
+- **Bloqueio de nova candidatura:** _<ex. pessoas que saíram por integração incompleta não podem se recandidatar por X meses.>_
+
+Um período de experiência nunca continua sem uma decisão. Se ele não levar à associação plena, começa o processo de saída ou de prorrogação definido acima.
 
 ## Registro de Conclusão
 

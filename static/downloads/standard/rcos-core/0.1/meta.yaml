@@ -1,6 +1,6 @@
 standard: rcos-core
 version: '0.1'
-generated: '2026-11-06'
+generated: '2026-12-25'
 licence: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
 attribution: RCOS — Regenerative Community Operating System, EcoHubs
 source: https://rcos.ecohubs.community/standard/core/0.1
@@ -32,7 +32,7 @@ counts:
   countable: 171
   artifacts: 22
   mandatoryArtifacts: 21
-  sections: 118
+  sections: 119
   authoredSections: 94
   optionalSections: 1
   sectionsWithoutClauses: 24

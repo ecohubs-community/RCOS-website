@@ -23,39 +23,46 @@ sections:
   - id: artifacts
     title: Artifacts
     md: |-
-      * Membership Agreement  
-      * Exit & Separation Protocol
+      * Membership State Registry: every state, with its rights, obligations, limitations, and transitions
+      * Onboarding Protocol: admission criteria, onboarding steps, and the trial period
+      * Membership Agreement: what a person consents to for the state they enter
+      * Exit & Separation Protocol: voluntary exit, forced exit, suspension, and the separation of assets, roles, and responsibilities
   - id: layer-invariants
     title: Layer Invariants
     md: |-
       * **Invariant 1.1: No implicit membership**  
-        Membership status must be explicit, documented, and mutually acknowledged.
+        Membership starts only through a documented onboarding process. Every person holds exactly one explicit, mutually acknowledged membership state.
 
-      * **Invariant 1.2: Entry and exit are always possible**  
-        No member can be trapped indefinitely; exit paths must exist and be defined.
+      * **Invariant 1.2: Exit is always possible**  
+        No member can be trapped. Voluntary exit is possible at all times, through a defined and non-punitive process.
 
       * **Invariant 1.3: Rights and obligations symmetry**  
-        No rights without obligations, no obligations without corresponding rights.
+        Rights and obligations are proportionate to the membership state. No obligation is open-ended, and none can be enforced without a corresponding, documented right.
 
       * **Invariant 1.4: Due process for forced exit**  
-        Removal of membership requires a predefined, documented process
+        Removal of membership requires a predefined, documented process through Layer 4.
+
+      * **Invariant 1.5: Temporary states end**  
+        Trial and suspension have a defined end and a review or decision. Neither can continue indefinitely.
   - id: explicitness-rules
     title: Explicitness Rules
     md: |-
       #### **MUST be explicit**
 
-      * Membership states (trial, full, exited)  
-      * Entry and exit processes  
-      * Rights vs obligations  
-      * Forced exit due process
+      * Membership states (at least applicant, trial, full, exited), with their rights, obligations, and limitations  
+      * Admission criteria and the onboarding process  
+      * Trial duration, evaluation criteria, and transition decision  
+      * Participation expectations, accepted forms of contribution, and rules for substitution  
+      * Voluntary exit, forced exit with due process, and the separation of assets, roles, and responsibilities  
+      * Suspension conditions, if suspension exists
 
       **Why:** unclear membership is the #1 source of abuse and burnout.
 
       #### **MAY be explicit**
 
-      * Contribution expectations per role  
-      * Time commitments  
-      * Behavioral norms
+      * Additional membership states, including suspension  
+      * Suggested time commitments that nobody is held to  
+      * Social norms that carry no sanction
 
       #### **MUST remain optional**
 

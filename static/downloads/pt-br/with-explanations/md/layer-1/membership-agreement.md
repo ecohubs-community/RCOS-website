@@ -2,7 +2,7 @@
 
 # Acordo de Associação
 
-- **Gerado em:** 2026-11-06
+- **Gerado em:** 2026-12-25
 - **Fonte (versão mais recente):** [https://rcos.ecohubs.community/pt-br/articles/rcos-templates/layer-1/membership-agreement](https://rcos.ecohubs.community/pt-br/articles/rcos-templates/layer-1/membership-agreement)
 - **Todos os modelos RCOS:** [https://rcos.ecohubs.community/pt-br/articles/rcos-templates](https://rcos.ecohubs.community/pt-br/articles/rcos-templates)
 
@@ -11,7 +11,7 @@
 - **Status:** Modelo — adapte para a sua comunidade
 - **Referência RCOS:** [§3.4](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-1-membership-system#3.4), [§3.5](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-1-membership-system#3.5), [§3.8](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-1-membership-system#3.8)
 
-> Assinado (ou explicitamente reconhecido) por cada membro no momento da admissão. Define os direitos e obrigações de cada estado de associação.
+> Assinado (ou explicitamente reconhecido) por cada pessoa quando entra em um estado de associação. Detalha os direitos e obrigações desse estado, para que cada membro tenha em um só documento tudo aquilo com que concorda.
 
 ---
 
@@ -29,11 +29,13 @@ A associação não é um único binário. Uma pessoa que está entrando precisa
 <details data-kind="instructions">
 <summary>Como preencher esta seção</summary>
 
-Indique em qual(is) estado(s) de associação um novo membro entra no momento da assinatura (por exemplo, Membro Experimental, Membro Pleno ou qualquer estado personalizado definido no Registro de Estados de Associação).
+Adotem um único texto de acordo para toda a comunidade e preparem uma via para cada estado em que se entra por assinatura — normalmente uma para Membro Experimental e uma para Membro Pleno — com os direitos e obrigações desse estado. Quando um membro passa para um estado com outros direitos ou obrigações, ele assina a via do novo estado. O padrão exige consentimento explícito na integração; assinar de novo em uma mudança de estado posterior é uma recomendação, para que ninguém assuma obrigações que nunca lhe foram mostradas.
 
 </details>
 
-_<Estado de associação atribuído na assinatura — por exemplo, Membro Experimental na aprovação da candidatura; Membro Pleno na conclusão da integração.>_
+- **Esta via se aplica ao estado:** _<exatamente um estado do Registro de Estados de Associação, por exemplo, Membro Experimental.>_
+- **O estado começa:** _<por exemplo, no dia da assinatura, após a aprovação da candidatura.>_
+- **Próxima via a assinar:** _<por exemplo, a de Membro Pleno, quando o período de experiência terminar com uma decisão positiva.>_
 
 ## Direitos dos Membros
 
@@ -49,18 +51,20 @@ Direitos que não estão escritos são direitos que podem ser silenciosamente re
 <details data-kind="instructions">
 <summary>Como preencher esta seção</summary>
 
-Liste direitos concretos concedidos a cada estado de associação. Faça referência à Matriz de Decisão (Camada 2) para os direitos de voto, ao Registro de Papéis (Camada 5) para a elegibilidade a papéis e à Camada 4 para as garantias de devido processo.
+Detalhe os direitos que o Registro de Estados de Associação dá ao estado indicado acima. Não substitua a lista por um link: quem assina deveria ter em mãos tudo aquilo com que concorda, também em papel. Alterem os dois documentos na mesma decisão, para que continuem alinhados. Os direitos 1 a 3 decorrem do padrão; mantenha-os. Faça referência à Matriz de Decisão (Camada 2) para os direitos de voto, ao Registro de Papéis (Camada 5) para a elegibilidade a papéis e à Camada 4 para as garantias de devido processo.
 
 </details>
 
-1. _<Direito 1, por exemplo, o direito de votar em todas as decisões definidas na Matriz de Decisão.>_
-2. _<Direito 2, por exemplo, o direito de acessar todos os canais exclusivos para membros, chamadas e registros da comunidade.>_
-3. _<Direito 3, por exemplo, o direito de ocupar papéis conforme definido no Registro de Papéis.>_
-4. _<Direito 4, por exemplo, o direito de obter reconhecimento por meio de contribuições reconhecidas.>_
-5. _<Direito 5, por exemplo, o direito de propor mudanças por meio do processo de governança.>_
-6. _<Direito 6, por exemplo, o direito de apresentar um conflito por meio da Escada de Resolução de Conflitos sem sofrer retaliação.>_
-7. _<Direito 7, por exemplo, o direito de sair da comunidade voluntariamente a qualquer momento.>_
-8. _<Direito 8, por exemplo, o direito ao devido processo antes de qualquer saída forçada, suspensão ou restrição de acesso.>_
+Estes são os direitos do estado indicado acima, conforme definidos no Registro de Estados de Associação, versão _<versão>_:
+
+1. O direito de sair da comunidade a qualquer momento.
+2. O direito ao devido processo antes de qualquer saída forçada, suspensão ou restrição de acesso.
+3. O direito de apresentar uma preocupação ou um conflito sem sofrer retaliação.
+4. _<Direito 4, por exemplo, o direito de acessar todos os canais exclusivos para membros, chamadas e registros da comunidade.>_
+5. _<Direito 5, por exemplo, o direito de votar em todas as decisões definidas na Matriz de Decisão.>_
+6. _<Direito 6, por exemplo, o direito de ocupar papéis conforme definido no Registro de Papéis.>_
+7. _<Direito 7, por exemplo, o direito de obter reconhecimento por meio de contribuições reconhecidas.>_
+8. _<Direito 8, por exemplo, o direito de propor mudanças por meio do processo de governança.>_
 
 ## Obrigações dos Membros
 
@@ -76,17 +80,21 @@ Obrigações em aberto são o caminho pelo qual as comunidades escorregam para a
 <details data-kind="instructions">
 <summary>Como preencher esta seção</summary>
 
-Liste obrigações concretas e delimitadas. Cada obrigação deve ser verificável: um membro precisa conseguir saber se está cumprindo-a. Evite deveres vagos.
+Detalhe as obrigações que o Registro de Estados de Associação dá ao estado indicado acima. Cada obrigação deve ser verificável: um membro precisa conseguir saber se a está cumprindo. Para cada uma, diga onde ela termina e nomeie o direito documentado que lhe corresponde: o que o membro precisa para cumpri-la ou o que recebe em troca. Uma obrigação com uma coluna vazia não está pronta para ser adotada. Evite deveres vagos.
 
 </details>
 
-1. _<Obrigação 1, por exemplo, aderir a todas as restrições e invariantes de identidade da Camada 0 em todos os momentos.>_
-2. _<Obrigação 2, por exemplo, contribuir para a comunidade em pelo menos uma categoria reconhecida por período definido.>_
-3. _<Obrigação 3, por exemplo, participar dos processos de resolução de conflitos quando nomeado como parte ou solicitado como testemunha.>_
-4. _<Obrigação 4, por exemplo, concluir a integração antes de exercer os direitos de Membro Pleno.>_
-5. _<Obrigação 5, por exemplo, notificar a comunidade antes de uma ausência prolongada.>_
-6. _<Obrigação 6, por exemplo, não deturpar externamente a comunidade, seus membros ou sua governança.>_
-7. _<Obrigação 7, por exemplo, não exercer autoridade além daquilo que foi explicitamente atribuído pelo sistema de governança.>_
+| Obrigação | Limite (quanto, com que frequência, até quando) | Direito correspondente |
+|---|---|---|
+| _<Obrigação 1, por exemplo, contribuir para a comunidade em pelo menos uma categoria reconhecida.>_ | _<por exemplo, 8 horas por mês.>_ | _<por exemplo, escolher livremente entre as categorias reconhecidas.>_ |
+| _<Obrigação 2, por exemplo, respeitar todas as restrições de identidade e invariantes da Camada 0.>_ | _<por exemplo, as versões em vigor, conforme publicadas para todos os membros.>_ | _<por exemplo, ler todos os artefatos da Camada 0 e propor mudanças neles.>_ |
+| _<Obrigação 3, por exemplo, participar da resolução de conflitos quando nomeado como parte ou solicitado como testemunha.>_ | _<por exemplo, até a conclusão desse processo.>_ | _<por exemplo, ser ouvido e levar uma pessoa de apoio.>_ |
+| _<Obrigação 4, por exemplo, concluir a integração antes de exercer os direitos de Membro Pleno.>_ | _<por exemplo, dentro do período de experiência.>_ | _<por exemplo, acesso a todos os artefatos e uma pessoa de acompanhamento.>_ |
+| _<Obrigação 5, por exemplo, notificar a comunidade antes de uma ausência prolongada.>_ | _<por exemplo, ausências de mais de X semanas.>_ | _<por exemplo, expectativas de contribuição suspensas pelo período notificado.>_ |
+| _<Obrigação 6, por exemplo, não deturpar externamente a comunidade, seus membros ou sua governança.>_ | _<por exemplo, declarações feitas em nome da comunidade.>_ | _<por exemplo, falar livremente em nome próprio.>_ |
+| _<Obrigação 7, por exemplo, não exercer autoridade além da que foi explicitamente atribuída.>_ | _<por exemplo, a autoridade listada no Registro de Autoridade.>_ | _<por exemplo, ver a qualquer momento quem tem qual autoridade.>_ |
+
+Nenhuma obrigação pode ser exigida sem um direito correspondente e documentado. Nenhuma obrigação é aberta: o que este acordo não define não pode ser exigido como condição da associação.
 
 ## Expectativas de Participação e Contribuição
 
@@ -110,7 +118,7 @@ Indique um mínimo mensurável (frequência × categoria), regras de substituiç
 - **Categorias reconhecidas:** _<faça referência ao Protocolo de Economia Interna (Camada 3).>_
 - **Substituição:** _<por exemplo, um membro pode delegar uma tarefa específica, mas permanece responsável por cumprir as expectativas gerais de contribuição.>_
 - **Ausência prolongada:** _<por exemplo, notificação obrigatória antes de ausências superiores a X meses; expectativas suspensas pelo período notificado até um limite máximo.>_
-- **Gatilho de não participação:** _<por exemplo, ausência de contribuição reconhecida por X meses consecutivos sem aviso prévio aciona uma verificação de responsabilização (Camada 4).>_
+- **Gatilho de não participação:** _<por exemplo, nenhuma contribuição reconhecida por X meses consecutivos sem aviso prévio>_ inicia o processo de responsabilização definido na Camada 4.
 
 ## Referência ao Devido Processo
 
@@ -146,11 +154,42 @@ Consentimento presumido é consentimento que pode ser negado depois. Exigir um a
 <details data-kind="instructions">
 <summary>Como preencher esta seção</summary>
 
-Descreva o ato de consentimento (assinatura, reconhecimento no aplicativo etc.) e a quais versões dos artefatos o membro está consentindo naquele momento.
+Mantenha a declaração e liste as versões exatas com as quais o membro consente. Se o consentimento for dado por outro ato que não a assinatura (por exemplo, um reconhecimento no aplicativo), descreva-o aqui; ele precisa registrar a pessoa, as versões e a data.
 
 </details>
 
-Ao entrar na comunidade por meio do processo de integração definido, o membro consente explicitamente com os termos deste acordo e com os artefatos da Camada 0 em vigor no momento da admissão.
+Ao assinar este acordo, o membro confirma que revisou todos os artefatos RCOS-Core da comunidade e consente explicitamente com:
+
+- este acordo, para o estado de associação indicado acima;
+- os artefatos da Camada 0: Carta de Propósito, Declaração de Escopo, Registro de Invariantes e Registro de Restrições de Identidade;
+- os demais artefatos da Camada 1: Registro de Estados de Associação, Protocolo de Integração e Protocolo de Saída e Separação.
+
+Versões em vigor na data da assinatura: _<cada artefato com sua versão, ou um link para as versões exatas.>_
+
+## Assinaturas
+
+*Cláusulas RCOS: [3.2.2](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-1-membership-system#3.2.2)*
+
+<details data-kind="rationale">
+<summary>Por que assinar dos dois lados?</summary>
+
+O acordo vincula em duas direções: o membro assume obrigações, e a comunidade concede direitos. Duas assinaturas e uma data tornam isso mútuo e mostram quais versões valiam quando o consentimento foi dado. O Registro de Ratificação abaixo é outra coisa: ele mostra quando a comunidade adotou este texto, não quem concordou com ele.
+
+</details>
+
+<details data-kind="instructions">
+<summary>Como preencher esta seção</summary>
+
+Use um bloco de assinaturas por pessoa e por via. Nomeie o papel que assina pela comunidade. O membro recebe uma via assinada; a comunidade guarda outra junto com o registro de conclusão da integração. Se vocês coletam o consentimento digitalmente, registrem os mesmos campos na ferramenta de vocês.
+
+</details>
+
+| | Membro | Pela comunidade |
+|---|----------|----------|
+| **Nome** | ____________________________ | ____________________________ |
+| **Papel** | — | ____________________________ |
+| **Data** | ____________________________ | ____________________________ |
+| **Assinatura** | ____________________________ | ____________________________ |
 
 ---
 

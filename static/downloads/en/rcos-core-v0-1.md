@@ -2,7 +2,7 @@
 
 # RCOS Core Specification — v0.1
 
-- **Generated:** 2026-12-04
+- **Generated:** 2026-12-25
 - **Source (latest version):** [https://rcos.ecohubs.community/articles/rcos-core/v0-1](https://rcos.ecohubs.community/articles/rcos-core/v0-1)
 
 - Status: Draft
@@ -290,6 +290,7 @@ so that care, autonomy, and regeneration have something solid to stand on.
 
 - [v0.1](https://rcos.ecohubs.community/standard/core/0.1) — Initial version
   - 2026-12-04 (editorial, non-normative; no clause changed): Appendix B adds examples for the ten remaining mandatory artifacts, so every mandatory artifact now has one, and orders all examples by layer (B.1–B.22 renumbered). The Appendix C.3 Layer 0 row now lists the Identity Constraints Register.
+  - 2026-12-25 (editorial, non-normative; no clause changed): Appendix B lists the Layer 1 examples in the order they are used (B.5–B.8 renumbered: Membership State Registry, Onboarding Protocol, Membership Agreement, Exit & Separation Protocol) and completes them with limitations per state, admission criteria, trial rules, limits and matching rights for obligations, signatures, and suspension. In the exit example, voluntary exit no longer depends on a 30-day notice.
 
 
 ---
@@ -1589,57 +1590,87 @@ Examples are informative only and should not be treated as required formats or i
 - Change rule:
   - Constitutional decision, as for invariants
 
-## B.5 Example Membership Agreement (Excerpt)
+## B.5 Example Membership State Registry (Excerpt)
 
-- Membership state on signing: Trial / Full
-- Member rights (examples):
-  - Access to the decision records defined as transparent
-  - Participation rights according to decision type
-  - A defined exit pathway at all times
-- Member obligations (examples):
-  - Contribution expectations as defined by role and membership state
-  - Adherence to declared invariants and safety rules
-  - Participation in minimum onboarding and review processes
-- Due process reference:
-  - “Any forced exit or access restriction follows Layer 4 due process and the exit protocol.”
+| State | Rights | Obligations | Limitations | Entry condition | Exit condition |
+|---|---|---|---|---|---|
+| Applicant | Attend open meetings; read all RCOS-Core artifacts | Give truthful information; complete onboarding steps 1–2 | No vote, no roles, no use of member-only spaces | Written application accepted for review | Admitted as Trial Member, withdrawn, or declined with reasons |
+| Trial Member | Use shared spaces; join operational circles; speak in the General Circle | 8 contribution hours per month; complete onboarding | No strategic or constitutional vote; no roles | Admission decision recorded and agreement for Trial Members signed | Transition decision after 3 months: Full Member, one extension of up to 3 months, or exit |
+| Full Member | All participation rights in the Decision Matrix; may hold any role | 12 contribution hours per month; uphold invariants and identity constraints | At most 2 roles at a time | Positive transition decision recorded and agreement for Full Members signed | Voluntary exit, or forced exit under the Exit & Separation Protocol |
+| Suspended Member (optional) | Housing and exit rights kept | Take part in the agreed repair plan | No roles or votes | Accountability review decision, for at most 3 months | Review date: rights restored, or forced exit process starts |
+| Exited Member | Access to own records; settlement of outstanding payments | Return keys and shared property | No votes, roles, or access to member-only spaces | Exit date recorded | None; re-entry starts again as Applicant |
+
+- Registry entry (per person): name, current state, since (date), decision record link
+- Each person holds exactly one state at any time
 
 ## B.6 Example Onboarding Protocol (Excerpt)
 
-1. Provide access to RCOS artifacts (Layers 0–6) and local modules
-2. Confirm explicit consent to Layer 0 and Layer 1 artifacts
-3. Assign initial membership state and onboarding buddy
-4. Complete safety and conflict process orientation
-5. Review scope boundaries and what is out of scope
-6. Record onboarding completion in the membership registry
+- Admission criteria:
+  - Agrees in writing with the primary purpose and the identity constraints
+  - Is able to contribute 8 hours per month during the trial
+  - No forced exit from the community in the last 12 months
+- Admission decision:
+  - General Circle, as set out in the Decision Matrix; a refusal is given with reasons
+  - There is no other way in: living or working here for a long time does not make anyone a member
+- Onboarding steps:
+  1. Review all RCOS-Core artifacts (Layers 0–6) and local modules
+  2. Explicitly consent to the Layer 0 and Layer 1 rules by signing the Membership Agreement for Trial Members
+  3. Declare and record the initial membership state (Trial Member); assign an onboarding buddy
+  4. Complete safety and conflict process orientation
+  5. Review scope boundaries and what is out of scope
+  6. Record onboarding completion in the Membership State Registry, with the date and the artifact versions consented to
+- Trial:
+  - Duration: 3 months from signing
+  - Evaluation criteria: onboarding completed; 8 contribution hours recorded per month; no open accountability case
+  - Transition decision: General Circle, before the 3 months end
+  - If the decision is not positive: one extension of up to 3 months, or exit under the Exit & Separation Protocol
 
-## B.7 Example Exit & Separation Protocol (Excerpt)
+## B.7 Example Membership Agreement (Excerpt)
+
+- Membership state on signing: Trial Member
+  - Full Members sign their own copy after a positive transition decision; it lists 12 contribution hours per month, the right to vote, and the right to hold roles
+- Rights of a Trial Member (as in the Membership State Registry, B.5):
+  - Use shared spaces, join operational circles, and speak in the General Circle
+  - Read all RCOS-Core artifacts and the decision records defined as transparent
+  - Raise a concern without retaliation; leave at any time; due process before any forced exit or access restriction
+- Obligations of a Trial Member:
+
+| Obligation | Limit | Matching right |
+|---|---|---|
+| Contribute to the community | 8 hours per month, in any recognized category | Choose tasks in the operational circles; use the shared spaces |
+| Complete onboarding | Steps 4–6, within the 3-month trial | Onboarding buddy; access to all artifacts |
+| Uphold invariants, identity constraints, and safety rules | The versions in force, as published to all members | Orientation before the rules apply; propose changes |
+
+- Participation:
+  - Substitution: members may swap tasks; paying an outsider does not replace own hours
+  - Absence: hours are paused for up to 3 months if the Membership Steward is told beforehand
+  - Below expectations for 3 consecutive months: process under the Accountability Protocol
+- Due process reference:
+  - “Any forced exit or access restriction follows Layer 4 due process and the exit protocol.”
+- Consent:
+  - “I have reviewed all RCOS-Core artifacts and explicitly consent to this agreement and to the Layer 0 and Layer 1 rules, in the versions listed here.”
+- Signatures:
+  - Member: name, date, signature
+  - For the community (Membership Steward): name, date, signature
+
+## B.8 Example Exit & Separation Protocol (Excerpt)
 
 - Voluntary exit:
-  - Written notice to the Membership Steward; exit takes effect 30 days later, or earlier by agreement
-  - No reason required; no exit fee or penalty
+  - Possible at any time by written notice to the Membership Steward; no approval or reason required; no exit fee or penalty
+  - The member sets the exit date; 30 days for the handover are requested, not required
 - Separation:
-  - Before the exit date: roles handed over as described in the Role Registry; open tasks reassigned
+  - Before the exit date, as far as time allows: roles handed over as described in the Role Registry; open tasks reassigned
   - On the exit date: keys, accounts, and shared tools returned or revoked; time credits expire (no cash value)
   - Within 60 days after the exit date: private belongings removed; shared assets stay with the community
   - Within 90 days after the exit date: open reimbursements settled
 - Forced exit:
   - Only after the accountability review and any appeal are complete (Conflict Resolution Ladder, steps 4–6)
   - Decided by the General Circle as set out in the Decision Matrix; the member receives the decision and reasons in writing
+- Suspension:
+  - Only by accountability review decision, for at most 3 months, with a review date set at the start
+  - Ends with rights restored or with the start of the forced exit process; it cannot be renewed for the same matter
 - After exit:
   - State recorded as Exited Member; rights not tied to membership (own records, outstanding payments) remain
-
-## B.8 Example Membership State Registry (Excerpt)
-
-| State | Rights | Obligations | Entry condition | Exit condition |
-|---|---|---|---|---|
-| Applicant | Attend open meetings; read all Layer 0 and Layer 1 artifacts | Complete onboarding steps 1–2 | Written application accepted for review | Admitted as Trial Member, withdrawn, or declined with reasons |
-| Trial Member | Use shared spaces; join operational circles; speak in the General Circle, no strategic or constitutional vote | 8 contribution hours per month; complete onboarding | Onboarding completed and admission decision recorded | Transition decision after 3 months: Full Member, one extension of up to 3 months, or exit |
-| Full Member | All participation rights in the Decision Matrix; may hold any role | 12 contribution hours per month; uphold invariants and identity constraints | Positive transition decision recorded | Voluntary exit, or forced exit under the Exit & Separation Protocol |
-| Suspended Member (optional) | Housing and exit rights kept; no roles or votes | Take part in the agreed repair plan | Accountability review decision, for at most 3 months | Review date: rights restored, or forced exit process starts |
-| Exited Member | Access to own records; settlement of outstanding payments | Return keys and shared property | Exit date recorded | None; re-entry starts again as Applicant |
-
-- Registry entry (per person): name, current state, since (date), decision record link
-- Each person holds exactly one state at any time
 
 ## B.9 Example Decision Matrix (Excerpt)
 

@@ -662,6 +662,8 @@ async function applyGuidance(sections) {
 						id: q.id,
 						question: q.question,
 						answer: q.answer,
+						...(q.good && { good: q.good }),
+						...(q.bad && { bad: q.bad }),
 						ref: q.ref ?? null
 					}))
 				};

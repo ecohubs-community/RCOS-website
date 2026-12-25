@@ -2,7 +2,7 @@
 
 # Especificação do RCOS Core — v0.1
 
-- **Gerado em:** 2026-12-04
+- **Gerado em:** 2026-12-25
 - **Fonte (versão mais recente):** [https://rcos.ecohubs.community/pt-br/articles/rcos-core/v0-1](https://rcos.ecohubs.community/pt-br/articles/rcos-core/v0-1)
 
 - Status: Rascunho
@@ -289,6 +289,7 @@ para que cuidado, autonomia e regeneração tenham algo sólido sobre o qual se 
 
 - [v0.1](https://rcos.ecohubs.community/pt-br/standard/core/0.1) — Versão inicial
   - 2026-12-04 (editorial, não normativo; nenhuma cláusula alterada): o Apêndice B adiciona exemplos para os dez artefatos obrigatórios restantes, de modo que agora todo artefato obrigatório tem um, e ordena todos os exemplos por camada (B.1–B.22 renumerados). A linha da Camada 0 no Apêndice C.3 agora inclui o Registro de Restrições de Identidade.
+  - 2026-12-25 (editorial, não normativo; nenhuma cláusula alterada): o Apêndice B apresenta os exemplos da Camada 1 na ordem em que são usados (B.5–B.8 renumerados: Registro de Estados de Associação, Protocolo de Integração, Acordo de Membresia, Protocolo de Saída e Separação) e os completa com limitações por estado, critérios de admissão, regras do período de experiência, limites e direitos correspondentes para as obrigações, assinaturas e suspensão. No exemplo de saída, a saída voluntária não depende mais de um aviso prévio de 30 dias.
 
 
 ---
@@ -1588,57 +1589,87 @@ Os exemplos são apenas informativos e não devem ser tratados como formatos ou 
 - Regra de mudança:
   - Decisão constitucional, como para os invariantes
 
-## B.5 Exemplo de Acordo de Membresia (Trecho)
+## B.5 Exemplo de Registro de Estados de Associação (Trecho)
 
-- Estado de membresia ao assinar: Experimental / Pleno
-- Direitos do membro (exemplos):
-  - Acesso aos registros de decisão definidos como transparentes
-  - Direitos de participação conforme o tipo de decisão
-  - Um caminho de saída definido a qualquer momento
-- Obrigações do membro (exemplos):
-  - Expectativas de contribuição conforme definido pelo papel e estado de membresia
-  - Adesão aos invariantes declarados e regras de segurança
-  - Participação nos processos mínimos de integração e revisão
-- Referência ao devido processo:
-  - "Qualquer saída forçada ou restrição de acesso segue o devido processo da Camada 4 e o protocolo de saída."
+| Estado | Direitos | Obrigações | Limitações | Condição de entrada | Condição de saída |
+|---|---|---|---|---|---|
+| Candidato | Participar de reuniões abertas; ler todos os artefatos RCOS-Core | Dar informações verdadeiras; concluir as etapas 1–2 da integração | Sem voto, sem papéis, sem uso dos espaços exclusivos para membros | Candidatura escrita aceita para análise | Admitido como Membro em Período de Experiência, candidatura retirada ou recusada com motivos |
+| Membro em Período de Experiência | Usar os espaços compartilhados; entrar em círculos operacionais; falar no Círculo Geral | 8 horas de contribuição por mês; concluir a integração | Sem voto em decisões estratégicas ou constitucionais; sem papéis | Decisão de admissão registrada e acordo para membros em período de experiência assinado | Decisão de transição após 3 meses: Membro Pleno, uma prorrogação de até 3 meses, ou saída |
+| Membro Pleno | Todos os direitos de participação da Matriz de Decisão; pode ocupar qualquer papel | 12 horas de contribuição por mês; respeitar os invariantes e as restrições de identidade | No máximo 2 papéis ao mesmo tempo | Decisão de transição positiva registrada e acordo para Membros Plenos assinado | Saída voluntária, ou saída forçada conforme o Protocolo de Saída e Separação |
+| Membro Suspenso (opcional) | Mantém os direitos de moradia e de saída | Participar do plano de reparo acordado | Sem papéis nem votos | Decisão da revisão de responsabilização, por no máximo 3 meses | Data de revisão: direitos restabelecidos, ou início do processo de saída forçada |
+| Membro Desligado | Acesso aos próprios registros; quitação de pagamentos pendentes | Devolver chaves e bens compartilhados | Sem votos, papéis ou acesso aos espaços exclusivos para membros | Data de saída registrada | Nenhuma; um reingresso recomeça como Candidato |
+
+- Entrada do registro (por pessoa): nome, estado atual, desde (data), link do registro de decisão
+- Cada pessoa tem exatamente um estado a qualquer momento
 
 ## B.6 Exemplo de Protocolo de Integração (Trecho)
 
-1. Fornecer acesso aos artefatos RCOS (Camadas 0–6) e módulos locais
-2. Confirmar consentimento explícito aos artefatos das Camadas 0 e 1
-3. Atribuir estado inicial de membresia e um padrinho/madrinha de integração
-4. Concluir orientação sobre segurança e processo de conflito
-5. Revisar os limites do escopo e o que está fora do escopo
-6. Registrar a conclusão da integração no registro de membresia
+- Critérios de admissão:
+  - Concorda por escrito com o propósito principal e as restrições de identidade
+  - Consegue contribuir 8 horas por mês durante o período de experiência
+  - Nenhuma saída forçada da comunidade nos últimos 12 meses
+- Decisão de admissão:
+  - Círculo Geral, conforme a Matriz de Decisão; uma recusa é dada com motivos
+  - Não há outro caminho de entrada: morar ou trabalhar aqui por muito tempo não torna ninguém membro
+- Etapas de integração:
+  1. Revisar todos os artefatos RCOS-Core (Camadas 0–6) e os módulos locais
+  2. Consentir explicitamente com as regras da Camada 0 e da Camada 1 ao assinar o Acordo de Membresia para membros em período de experiência
+  3. Declarar e registrar o estado inicial de membresia (Membro em Período de Experiência); atribuir um padrinho/madrinha de integração
+  4. Concluir orientação sobre segurança e processo de conflito
+  5. Revisar os limites do escopo e o que está fora do escopo
+  6. Registrar a conclusão da integração no Registro de Estados de Associação, com a data e as versões dos artefatos aceitas
+- Período de experiência:
+  - Duração: 3 meses a partir da assinatura
+  - Critérios de avaliação: integração concluída; 8 horas de contribuição registradas por mês; nenhum caso de responsabilização em aberto
+  - Decisão de transição: Círculo Geral, antes do fim dos 3 meses
+  - Se a decisão não for positiva: uma prorrogação de até 3 meses, ou saída conforme o Protocolo de Saída e Separação
 
-## B.7 Exemplo de Protocolo de Saída e Separação (Trecho)
+## B.7 Exemplo de Acordo de Membresia (Trecho)
+
+- Estado de membresia ao assinar: Membro em Período de Experiência
+  - Membros Plenos assinam a própria via após uma decisão de transição positiva; ela inclui 12 horas de contribuição por mês, o direito de votar e o direito de ocupar papéis
+- Direitos de um membro em período de experiência (como no Registro de Estados de Associação, B.5):
+  - Usar os espaços compartilhados, entrar em círculos operacionais e falar no Círculo Geral
+  - Ler todos os artefatos RCOS-Core e os registros de decisão definidos como transparentes
+  - Levantar uma preocupação sem retaliação; sair a qualquer momento; devido processo antes de qualquer saída forçada ou restrição de acesso
+- Obrigações de um membro em período de experiência:
+
+| Obrigação | Limite | Direito correspondente |
+|---|---|---|
+| Contribuir para a comunidade | 8 horas por mês, em qualquer categoria reconhecida | Escolher tarefas nos círculos operacionais; usar os espaços compartilhados |
+| Concluir a integração | Etapas 4–6, dentro dos 3 meses de experiência | Padrinho/madrinha de integração; acesso a todos os artefatos |
+| Respeitar os invariantes, as restrições de identidade e as regras de segurança | As versões em vigor, conforme publicadas para todos os membros | Orientação antes que as regras se apliquem; propor mudanças |
+
+- Participação:
+  - Substituição: membros podem trocar tarefas; pagar alguém de fora não substitui as próprias horas
+  - Ausência: as horas ficam suspensas por até 3 meses se a pessoa responsável pela membresia for avisada antes
+  - Abaixo do esperado por 3 meses consecutivos: processo conforme o Protocolo de Responsabilização
+- Referência ao devido processo:
+  - "Qualquer saída forçada ou restrição de acesso segue o devido processo da Camada 4 e o protocolo de saída."
+- Consentimento:
+  - "Revisei todos os artefatos RCOS-Core e consinto explicitamente com este acordo e com as regras da Camada 0 e da Camada 1, nas versões listadas aqui."
+- Assinaturas:
+  - Membro: nome, data, assinatura
+  - Pela comunidade (pessoa responsável pela membresia): nome, data, assinatura
+
+## B.8 Exemplo de Protocolo de Saída e Separação (Trecho)
 
 - Saída voluntária:
-  - Aviso por escrito à pessoa responsável pela membresia; a saída vale 30 dias depois, ou antes por acordo
-  - Nenhuma justificativa exigida; sem taxa de saída ou penalidade
+  - Possível a qualquer momento por aviso escrito à pessoa responsável pela membresia; nenhuma aprovação ou justificativa exigida; sem taxa de saída ou penalidade
+  - O membro define a data de saída; 30 dias para a transferência são pedidos, não exigidos
 - Separação:
-  - Antes da data de saída: papéis repassados conforme descrito no Registro de Papéis; tarefas em aberto redistribuídas
+  - Antes da data de saída, na medida em que o tempo permitir: papéis repassados conforme descrito no Registro de Papéis; tarefas em aberto redistribuídas
   - Na data de saída: chaves, contas e ferramentas compartilhadas devolvidas ou revogadas; créditos de tempo expiram (sem valor em dinheiro)
   - Em até 60 dias após a data de saída: pertences pessoais retirados; bens compartilhados ficam com a comunidade
   - Em até 90 dias após a data de saída: reembolsos pendentes quitados
 - Saída forçada:
   - Somente após a conclusão da revisão de responsabilização e de qualquer recurso (Escada de Resolução de Conflitos, etapas 4–6)
   - Decidida pelo Círculo Geral conforme a Matriz de Decisão; o membro recebe a decisão e os motivos por escrito
+- Suspensão:
+  - Somente por decisão da revisão de responsabilização, por no máximo 3 meses, com uma data de revisão definida desde o início
+  - Termina com o restabelecimento dos direitos ou com o início do processo de saída forçada; não pode ser renovada pelo mesmo assunto
 - Após a saída:
   - Estado registrado como Membro Desligado; direitos não vinculados à membresia (registros próprios, pagamentos pendentes) permanecem
-
-## B.8 Exemplo de Registro de Estados de Associação (Trecho)
-
-| Estado | Direitos | Obrigações | Condição de entrada | Condição de saída |
-|---|---|---|---|---|
-| Candidato | Participar de reuniões abertas; ler todos os artefatos da Camada 0 e da Camada 1 | Concluir as etapas 1–2 da integração | Candidatura escrita aceita para análise | Admitido como Membro em Período de Experiência, candidatura retirada ou recusada com motivos |
-| Membro em Período de Experiência | Usar os espaços compartilhados; entrar em círculos operacionais; falar no Círculo Geral, sem voto em decisões estratégicas ou constitucionais | 8 horas de contribuição por mês; concluir a integração | Integração concluída e decisão de admissão registrada | Decisão de transição após 3 meses: Membro Pleno, uma prorrogação de até 3 meses, ou saída |
-| Membro Pleno | Todos os direitos de participação da Matriz de Decisão; pode ocupar qualquer papel | 12 horas de contribuição por mês; respeitar os invariantes e as restrições de identidade | Decisão de transição positiva registrada | Saída voluntária, ou saída forçada conforme o Protocolo de Saída e Separação |
-| Membro Suspenso (opcional) | Mantém os direitos de moradia e de saída; sem papéis nem votos | Participar do plano de reparo acordado | Decisão da revisão de responsabilização, por no máximo 3 meses | Data de revisão: direitos restabelecidos, ou início do processo de saída forçada |
-| Membro Desligado | Acesso aos próprios registros; quitação de pagamentos pendentes | Devolver chaves e bens compartilhados | Data de saída registrada | Nenhuma; um reingresso recomeça como Candidato |
-
-- Entrada do registro (por pessoa): nome, estado atual, desde (data), link do registro de decisão
-- Cada pessoa tem exatamente um estado a qualquer momento
 
 ## B.9 Exemplo de Matriz de Decisão (Trecho)
 

@@ -14,17 +14,17 @@ Everything about the standard is YAML under `content/`. Markdown, docx, odt,
 PDF and the data RCOS Compass uses are **generated** from it. Do not add new
 markdown content.
 
-| Folder                                          | What                                                                                                            | Schema kind           |
-| ----------------------------------------------- | --------------------------------------------------------------------------------------------------------------- | --------------------- |
-| `content/standard/rcos-core/0.1/chapters/`      | The core standard: chapters with sections, clauses, rationale, glossary (Appendix A)                            | `chapter`, `glossary` |
-| `content/standard/rcos-core/`                   | About page and version page                                                                                     | `doc`                 |
-| `content/standard/modules/`                     | Optional modules (permaculture, minimal permaculture)                                                           | `chapter`             |
-| `content/standard/rcos-core/0.1/ownership.yaml` | Which template section answers which clause (one owner per MUST clause)                                         | —                     |
-| `content/templates/layer-N/`                    | The 29 templates (artifacts): sections with clauses, rationale, instructions and fill-in markdown               | `template`            |
-| `content/layers/`                               | One guide per layer                                                                                             | `doc`                 |
-| `content/stress-tests/`                         | 24 stress tests (failure scenarios), with `layers`, severity and the templates that prevent them                | `doc`                 |
-| `content/guidance/rcos-core/0.1/layer-N.yaml`   | Reader guidance: "In short" and questions per spec section; question, prompts and examples per template section | `guidance`            |
-| `content/pages/**.md`                           | The few pages that are still markdown: hub intros, toolkit, safeguards, reference implementations               | frontmatter           |
+| Folder                                          | What                                                                                                                                                  | Schema kind           |
+| ----------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------- |
+| `content/standard/rcos-core/0.1/chapters/`      | The core standard: chapters with sections, clauses, rationale, glossary (Appendix A)                                                                  | `chapter`, `glossary` |
+| `content/standard/rcos-core/`                   | About page and version page                                                                                                                           | `doc`                 |
+| `content/standard/modules/`                     | Optional modules (permaculture, minimal permaculture)                                                                                                 | `chapter`             |
+| `content/standard/rcos-core/0.1/ownership.yaml` | Which template section answers which clause (one owner per MUST clause)                                                                               | —                     |
+| `content/templates/layer-N/`                    | The 29 templates (artifacts): sections with clauses, rationale, instructions and fill-in markdown                                                     | `template`            |
+| `content/layers/`                               | One guide per layer                                                                                                                                   | `doc`                 |
+| `content/stress-tests/`                         | 24 stress tests (failure scenarios), with `layers`, severity and the templates that prevent them                                                      | `doc`                 |
+| `content/guidance/rcos-core/0.1/layer-N.yaml`   | Reader guidance: "In short" and questions (with optional good and bad examples) per spec section; question, prompts and examples per template section | `guidance`            |
+| `content/pages/**.md`                           | The few pages that are still markdown: hub intros, toolkit, safeguards, reference implementations                                                     | frontmatter           |
 
 Page copy that is not about the standard (home page, hub chrome, buttons) is in
 the Paraglide message files `messages/<locale>.json`, not in `content/`.
@@ -124,6 +124,8 @@ the other variant is under `<locale>/with-explanations/<format>/…` and
 `rcos-templates-<format>-with-explanations.zip`. The manifest has `bundles`/`files`
 for plain and `bundlesExplained`/`filesExplained` for the other. Inside the ZIPs
 files are numbered per layer by their `order` (`layer-0/01_purpose-charter.docx`).
+`order` is the order a community uses them in, which can differ from the order the
+standard names them (Layer 1 starts with the Membership State Registry).
 The download box on the site has an "Include explanations & instructions"
 checkbox, off by default.
 

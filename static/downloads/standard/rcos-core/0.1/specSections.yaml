@@ -872,90 +872,308 @@
     en:
       title: Rights and Obligations
       inShort: >-
-        Every obligation comes with a matching right, and both are written down for each membership
-        state.
+        Every obligation has a clear limit and a matching right: whoever is expected to do something
+        also gets the rights, access or authority it takes. Both are written down for each
+        membership state.
       questions:
         - id: open-ended-obligation
           question: Can we ask members to "help wherever needed"?
           answer: >-
-            Not as an obligation. Obligations cannot be open-ended or undefined; say what is
-            expected and how much.
+            Not as an obligation. Obligations cannot be open-ended or undefined: say what is
+            expected, how much, and until when, so that everyone can tell when they have done their
+            part. You can still ask for more help, as long as saying no has no consequences.
+          good:
+            - '"Each member works 8 hours a month on a task from the maintenance rota."'
+            - >-
+              "Whoever will be away for more than four weeks tells the membership steward
+              beforehand."
+            - '"Trial Members take part in one work-day a month until their trial ends."'
+          bad:
+            - '"Members help wherever they are needed." Nobody can tell when they have done enough.'
+            - >-
+              "Everyone shows commitment to the community." This can mean anything, so it can be
+              held against anyone.
+            - >-
+              "Members are available for urgent work." There is no limit to how often, or for how
+              long.
           ref: 3.4.5
         - id: obligation-without-right
           question: Can we enforce an obligation that has no matching right?
-          answer: No. An obligation can only be enforced when a corresponding, documented right exists.
+          answer: >-
+            No. If the community expects someone to do something, it also has to give them the
+            rights, access or authority they need to do it, and write that down. The matching right
+            can also be what they get in return, such as a say in the decisions they help carry out.
+            As long as it is missing, or exists only by word of mouth, nobody can be held to the
+            obligation.
+          good:
+            - >-
+              Members share the costs set in the yearly budget. They can read the accounts at any
+              time and vote on the budget.
+            - >-
+              The kitchen steward keeps the stores filled. The role comes with a monthly budget and
+              access to the community account.
+            - >-
+              Members named in a conflict take part in the process. They have the right to be heard
+              and to bring a support person.
+          bad:
+            - >-
+              The kitchen steward has to keep the stores filled, but every purchase needs someone
+              else's approval. The authority to do the task is missing.
+            - >-
+              Trial Members have to follow all house rules, but the rules are in a folder only Full
+              Members can open. The access is missing.
+            - >-
+              Members pay a monthly contribution and are told they can "always ask" about the
+              finances. The right is not documented.
           ref: 3.4.4
     de:
       title: Rechte und Pflichten
       inShort: >-
-        Zu jeder Pflicht gehört ein passendes Recht, und beides ist für jeden Mitgliedschaftsstatus
-        aufgeschrieben.
+        Jede Pflicht hat eine klare Grenze und ein passendes Recht: Wer etwas tun soll, bekommt auch
+        die Rechte, den Zugang oder die Befugnis, die es dafür braucht. Beides ist für jeden
+        Mitgliedschaftsstatus aufgeschrieben.
       questions:
         - id: open-ended-obligation
           question: Können wir von Mitgliedern verlangen, „überall zu helfen, wo es gerade nötig ist“?
           answer: >-
-            Nicht als Pflicht. Pflichten dürfen nicht offen oder unbestimmt sein; sagt, was erwartet
-            wird und in welchem Umfang.
+            Nicht als Pflicht. Pflichten dürfen nicht offen oder unbestimmt sein: Sagt, was erwartet
+            wird, in welchem Umfang und bis wann, damit alle erkennen, wann sie ihren Teil getan
+            haben. Um mehr Hilfe bitten könnt ihr trotzdem, solange ein Nein keine Folgen hat.
+          good:
+            - >-
+              „Jedes Mitglied übernimmt 8 Stunden im Monat eine Aufgabe aus dem
+              Instandhaltungsplan.“
+            - >-
+              „Wer länger als vier Wochen weg ist, sagt vorher der für Mitgliedschaft
+              verantwortlichen Person Bescheid.“
+            - >-
+              „Probemitglieder machen bis zum Ende ihrer Probezeit an einem Arbeitstag im Monat
+              mit.“
+          bad:
+            - >-
+              „Mitglieder helfen überall, wo es gerade nötig ist.“ Niemand kann erkennen, wann er
+              oder sie genug getan hat.
+            - >-
+              „Alle zeigen Einsatz für die Gemeinschaft.“ Das kann alles bedeuten und lässt sich
+              deshalb gegen jede Person verwenden.
+            - >-
+              „Mitglieder stehen für dringende Arbeiten bereit.“ Es gibt keine Grenze, wie oft oder
+              wie lange.
           ref: 3.4.5
         - id: obligation-without-right
           question: Können wir eine Pflicht durchsetzen, zu der es kein passendes Recht gibt?
           answer: >-
-            Nein. Eine Pflicht kann nur durchgesetzt werden, wenn ein entsprechendes, dokumentiertes
-            Recht existiert.
+            Nein. Wenn die Gemeinschaft von jemandem etwas erwartet, muss sie auch die Rechte, den
+            Zugang oder die Befugnis geben, die es dafür braucht, und das aufschreiben. Das passende
+            Recht kann auch sein, was die Person im Gegenzug bekommt, etwa Mitsprache bei den
+            Entscheidungen, die sie mit umsetzt. Solange es fehlt oder nur mündlich besteht, kann
+            niemand auf die Pflicht festgelegt werden.
+          good:
+            - >-
+              Mitglieder tragen die im Jahresbudget festgelegten Kosten mit. Sie können die Konten
+              jederzeit einsehen und über das Budget abstimmen.
+            - >-
+              Die Person mit der Küchenrolle hält die Vorräte aufgefüllt. Zur Rolle gehören ein
+              Monatsbudget und Zugang zum Gemeinschaftskonto.
+            - >-
+              Mitglieder, die in einem Konflikt benannt sind, nehmen am Verfahren teil. Sie haben
+              das Recht, angehört zu werden und eine Begleitperson mitzubringen.
+          bad:
+            - >-
+              Die Person mit der Küchenrolle soll die Vorräte aufgefüllt halten, aber jeden Einkauf
+              muss jemand anderes genehmigen. Es fehlt die Befugnis, die Aufgabe zu erledigen.
+            - >-
+              Probemitglieder sollen alle Hausregeln befolgen, aber die Regeln liegen in einem
+              Ordner, den nur Vollmitglieder öffnen können. Es fehlt der Zugang.
+            - >-
+              Mitglieder zahlen einen Monatsbeitrag und hören, sie könnten zu den Finanzen
+              „jederzeit fragen“. Das Recht ist nicht dokumentiert.
           ref: 3.4.4
     es:
       title: Derechos y Obligaciones
       inShort: >-
-        Cada obligación viene con un derecho que le corresponde, y ambos están escritos para cada
-        estado de membresía.
+        Cada obligación tiene un límite claro y un derecho que le corresponde: de quien se espera
+        algo recibe también los derechos, el acceso o la autoridad que hacen falta. Ambos están
+        escritos para cada estado de membresía.
       questions:
         - id: open-ended-obligation
           question: ¿Podemos pedir a los miembros que «ayuden donde se necesite»?
           answer: >-
-            No como obligación. Las obligaciones no pueden ser abiertas ni indefinidas; di qué se
-            espera y cuánto.
+            No como obligación. Las obligaciones no pueden ser abiertas ni indefinidas: di qué se
+            espera, cuánto y hasta cuándo, para que cada quien sepa cuándo ha hecho su parte. Puedes
+            seguir pidiendo más ayuda, siempre que decir que no no tenga consecuencias.
+          good:
+            - «Cada miembro dedica 8 horas al mes a una tarea del turno de mantenimiento».
+            - >-
+              «Quien vaya a ausentarse más de cuatro semanas avisa antes a la persona responsable de
+              membresía».
+            - >-
+              «Los Miembros en Prueba participan en una jornada de trabajo al mes hasta que termine
+              su prueba».
+          bad:
+            - >-
+              «Los miembros ayudan donde se necesite». Nadie puede saber cuándo ha hecho lo
+              suficiente.
+            - >-
+              «Todos muestran compromiso con la comunidad». Puede significar cualquier cosa, así que
+              puede usarse contra cualquiera.
+            - >-
+              «Los miembros están disponibles para trabajos urgentes». No hay límite de frecuencia
+              ni de duración.
           ref: 3.4.5
         - id: obligation-without-right
           question: ¿Podemos hacer cumplir una obligación que no tiene un derecho que le corresponda?
           answer: >-
-            No. Una obligación solo se puede hacer cumplir cuando existe un derecho correspondiente
-            y documentado.
+            No. Si la comunidad espera que alguien haga algo, también tiene que darle los derechos,
+            el acceso o la autoridad que necesita para hacerlo, y dejarlo por escrito. El derecho
+            correspondiente también puede ser lo que recibe a cambio, como voz en las decisiones que
+            ayuda a llevar a cabo. Mientras falte, o exista solo de palabra, no se puede exigir a
+            nadie esa obligación.
+          good:
+            - >-
+              Los miembros comparten los costos fijados en el presupuesto anual. Pueden consultar
+              las cuentas en cualquier momento y votar el presupuesto.
+            - >-
+              La persona responsable de la cocina mantiene llena la despensa. El rol incluye un
+              presupuesto mensual y acceso a la cuenta de la comunidad.
+            - >-
+              Los miembros nombrados en un conflicto participan en el proceso. Tienen derecho a ser
+              escuchados y a llevar una persona de apoyo.
+          bad:
+            - >-
+              La persona responsable de la cocina tiene que mantener llena la despensa, pero cada
+              compra necesita la aprobación de otra persona. Falta la autoridad para hacer la tarea.
+            - >-
+              Los Miembros en Prueba tienen que seguir todas las normas de la casa, pero las normas
+              están en una carpeta que solo pueden abrir los Miembros Plenos. Falta el acceso.
+            - >-
+              Los miembros pagan una cuota mensual y se les dice que «siempre pueden preguntar» por
+              las finanzas. El derecho no está documentado.
           ref: 3.4.4
     fr:
       title: Droits et obligations
       inShort: >-
-        Chaque obligation va de pair avec un droit correspondant, et les deux sont écrits pour
-        chaque état d'adhésion.
+        Chaque obligation a une limite claire et un droit correspondant : la personne dont on attend
+        quelque chose reçoit aussi les droits, l'accès ou l'autorité qu'il faut pour le faire. Les
+        deux sont écrits pour chaque état d'adhésion.
       questions:
         - id: open-ended-obligation
           question: Pouvons-nous demander aux membres d'« aider là où c'est nécessaire » ?
           answer: >-
             Pas en tant qu'obligation. Les obligations ne peuvent pas être illimitées ou indéfinies
-            ; dis ce qui est attendu et dans quelle mesure.
+            : dis ce qui est attendu, combien et jusqu'à quand, pour que chacun sache quand il a
+            fait sa part. Vous pouvez toujours demander plus d'aide, tant que dire non reste sans
+            conséquence.
+          good:
+            - « Chaque membre consacre 8 heures par mois à une tâche du planning d'entretien. »
+            - >-
+              « Toute personne absente plus de quatre semaines prévient à l'avance la personne
+              responsable des adhésions. »
+            - >-
+              « Les Membres à l'essai participent à une journée de travail par mois jusqu'à la fin
+              de leur essai. »
+          bad:
+            - >-
+              « Les membres aident là où c'est nécessaire. » Personne ne peut savoir quand il en a
+              fait assez.
+            - >-
+              « Tout le monde s'engage pour la communauté. » Cela peut tout vouloir dire, et donc
+              être reproché à n'importe qui.
+            - >-
+              « Les membres sont disponibles pour les travaux urgents. » Il n'y a aucune limite de
+              fréquence ni de durée.
           ref: 3.4.5
         - id: obligation-without-right
           question: Pouvons-nous faire respecter une obligation à laquelle ne correspond aucun droit ?
           answer: >-
-            Non. Une obligation ne peut être appliquée que lorsqu'un droit correspondant et
-            documenté existe.
+            Non. Si la communauté attend quelque chose de quelqu'un, elle doit aussi lui donner les
+            droits, l'accès ou l'autorité nécessaires pour le faire, et l'écrire. Le droit
+            correspondant peut aussi être ce que la personne reçoit en retour, comme une voix dans
+            les décisions qu'elle aide à mettre en œuvre. Tant que ce droit manque, ou n'existe qu'à
+            l'oral, personne ne peut être tenu à cette obligation.
+          good:
+            - >-
+              Les membres partagent les coûts fixés dans le budget annuel. Ils peuvent consulter les
+              comptes à tout moment et voter le budget.
+            - >-
+              La personne responsable de la cuisine veille à ce que les réserves soient pleines. Le
+              rôle comprend un budget mensuel et l'accès au compte de la communauté.
+            - >-
+              Les membres nommés dans un conflit participent au processus. Ils ont le droit d'être
+              entendus et de venir avec une personne de soutien.
+          bad:
+            - >-
+              La personne responsable de la cuisine doit veiller à ce que les réserves soient
+              pleines, mais chaque achat nécessite l'accord de quelqu'un d'autre. Il manque
+              l'autorité pour accomplir la tâche.
+            - >-
+              Les Membres à l'essai doivent suivre toutes les règles de la maison, mais ces règles
+              sont dans un dossier que seuls les Membres à part entière peuvent ouvrir. Il manque
+              l'accès.
+            - >-
+              Les membres paient une cotisation mensuelle et on leur dit qu'ils peuvent « toujours
+              demander » où en sont les finances. Le droit n'est pas documenté.
           ref: 3.4.4
     pt-br:
       title: Direitos e Obrigações
       inShort: >-
-        Cada obrigação vem acompanhada de um direito correspondente, e os dois estão escritos para
-        cada estado de membresia.
+        Cada obrigação tem um limite claro e um direito correspondente: de quem se espera algo
+        também recebe os direitos, o acesso ou a autoridade necessários para fazê-lo. Os dois estão
+        escritos para cada estado de membresia.
       questions:
         - id: open-ended-obligation
           question: Podemos pedir que os membros "ajudem onde for preciso"?
           answer: >-
-            Não como obrigação. Obrigações não podem ser abertas nem indefinidas; digam o que se
-            espera e quanto.
+            Não como obrigação. Obrigações não podem ser abertas nem indefinidas: digam o que se
+            espera, quanto e até quando, para que cada pessoa saiba quando fez a sua parte. Vocês
+            ainda podem pedir mais ajuda, desde que dizer não não tenha consequências.
+          good:
+            - '"Cada membro dedica 8 horas por mês a uma tarefa da escala de manutenção."'
+            - >-
+              "Quem for ficar fora por mais de quatro semanas avisa antes a pessoa responsável pela
+              membresia."
+            - >-
+              "Membros em Experiência participam de um dia de trabalho por mês até o fim da
+              experiência."
+          bad:
+            - >-
+              "Os membros ajudam onde for preciso." Ninguém consegue saber quando já fez o
+              suficiente.
+            - >-
+              "Todos demonstram compromisso com a comunidade." Isso pode significar qualquer coisa
+              e, por isso, ser usado contra qualquer pessoa.
+            - >-
+              "Os membros ficam disponíveis para trabalhos urgentes." Não há limite de frequência
+              nem de duração.
           ref: 3.4.5
         - id: obligation-without-right
           question: Podemos exigir uma obrigação que não tem um direito correspondente?
           answer: >-
-            Não. Uma obrigação só pode ser exigida quando existe um direito correspondente e
-            documentado.
+            Não. Se a comunidade espera que alguém faça algo, ela também precisa dar a essa pessoa
+            os direitos, o acesso ou a autoridade necessários para fazê-lo, e colocar isso por
+            escrito. O direito correspondente também pode ser o que a pessoa recebe em troca, como
+            voz nas decisões que ajuda a executar. Enquanto ele faltar, ou existir só de boca,
+            ninguém pode ser cobrado por essa obrigação.
+          good:
+            - >-
+              Os membros dividem os custos definidos no orçamento anual. Eles podem consultar as
+              contas a qualquer momento e votar o orçamento.
+            - >-
+              A pessoa responsável pela cozinha mantém a despensa abastecida. O papel inclui um
+              orçamento mensal e acesso à conta da comunidade.
+            - >-
+              Membros nomeados em um conflito participam do processo. Eles têm o direito de ser
+              ouvidos e de levar uma pessoa de apoio.
+          bad:
+            - >-
+              A pessoa responsável pela cozinha precisa manter a despensa abastecida, mas cada
+              compra depende da aprovação de outra pessoa. Falta a autoridade para cumprir a tarefa.
+            - >-
+              Membros em Experiência precisam seguir todas as regras da casa, mas as regras estão em
+              uma pasta que só Membros Plenos conseguem abrir. Falta o acesso.
+            - >-
+              Os membros pagam uma contribuição mensal e ouvem que "sempre podem perguntar" sobre as
+              finanças. O direito não está documentado.
           ref: 3.4.4
 - ref: '3.5'
   layer: 1

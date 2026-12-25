@@ -2,7 +2,7 @@
 
 # Registre des états de membre
 
-- **Généré:** 2026-11-06
+- **Généré:** 2026-12-25
 - **Source (version la plus récente):** [https://rcos.ecohubs.community/fr/articles/rcos-templates/layer-1/membership-state-registry](https://rcos.ecohubs.community/fr/articles/rcos-templates/layer-1/membership-state-registry)
 - **Tous les modèles RCOS:** [https://rcos.ecohubs.community/fr/articles/rcos-templates](https://rcos.ecohubs.community/fr/articles/rcos-templates)
 
@@ -11,7 +11,7 @@
 - **Statut :** Modèle — à adapter pour ta communauté
 - **Référence RCOS :** [§3.1](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-1-membership-system#3.1)
 
-> Répertorie chaque état de membre que reconnaît ta communauté, avec les droits et obligations de chacun et la manière de passer de l'un à l'autre. Chaque personne a exactement un état à la fois.
+> Répertorie chaque état de membre que reconnaît ta communauté, avec les droits, obligations et limitations de chacun et la manière de passer de l'un à l'autre. Chaque personne a exactement un état à la fois.
 
 ---
 
@@ -29,19 +29,22 @@ Les droits et obligations dispersés dans plusieurs documents finissent par dive
 <details data-kind="instructions">
 <summary>Comment remplir cette section</summary>
 
-Définis chaque état de membre que ta communauté reconnaît (par ex. Candidat·e, Membre en période d'essai, Membre à part entière, Membre sorti·e). Pour chacun, liste les droits, les obligations, la condition d'entrée et la condition de sortie. Les états doivent être mutuellement exclusifs — aucune personne ne peut détenir deux états simultanément.
+Les quatre états nommés sont le minimum exigé par le standard. Conserve-les et n'ajoute une ligne que pour un état que vous utilisez vraiment (par ex. Membre suspendu·e). Pour chaque état, liste les droits, les obligations, les limitations (ce qu'une personne dans cet état ne peut pas encore faire, ou ne peut plus faire), la condition d'entrée et la condition de sortie. Les états doivent être mutuellement exclusifs — aucune personne ne peut détenir deux états simultanément. Garde chaque cellule courte : l'Accord d'adhésion détaille en entier les droits et obligations de l'état pour lequel une personne signe.
 
 </details>
 
-| État | Droits | Obligations | Condition d'entrée | Condition de sortie |
-|---|---|---|---|---|
-| _<État 1, par ex. Candidat·e>_ | _<droits>_ | _<obligations>_ | _<entrée>_ | _<sortie>_ |
-| _<État 2, par ex. Membre en période d'essai>_ | _<droits>_ | _<obligations>_ | _<entrée>_ | _<sortie>_ |
-| _<État 3, par ex. Membre à part entière>_ | _<droits>_ | _<obligations>_ | _<entrée>_ | _<sortie>_ |
-| _<État 4, par ex. Membre sorti·e>_ | _<droits>_ | _<obligations>_ | _<entrée>_ | _<sortie>_ |
+| État | Droits | Obligations | Limitations | Condition d'entrée | Condition de sortie |
+|---|---|---|---|---|---|
+| Candidat·e | _<droits>_ | _<obligations>_ | _<limitations>_ | _<entrée>_ | _<sortie>_ |
+| Membre en période d'essai | _<droits>_ | _<obligations>_ | _<limitations>_ | _<entrée>_ | _<sortie>_ |
+| Membre à part entière | _<droits>_ | _<obligations>_ | _<limitations>_ | _<entrée>_ | _<sortie>_ |
+| Membre sorti·e | _<droits>_ | _<obligations>_ | _<limitations>_ | _<entrée>_ | _<sortie>_ |
+| _<Autre état, le cas échéant, par ex. Membre suspendu·e>_ | _<droits>_ | _<obligations>_ | _<limitations>_ | _<entrée>_ | _<sortie>_ |
 
 > Aucune personne ne peut détenir plusieurs états de membre simultanément.
 > Aucun droit ni obligation ne peut être assumé en dehors de l'état de membre actuel de la personne.
+>
+> L'Accord d'adhésion détaille les droits et obligations listés ici. Si les deux se contredisent, ce registre fait foi jusqu'à ce que les deux soient corrigés.
 
 ---
 

@@ -758,6 +758,20 @@
 												"answer": {
 													"type": "string"
 												},
+												"good": {
+													"description": "Examples that meet the rule",
+													"type": "array",
+													"items": {
+														"type": "string"
+													}
+												},
+												"bad": {
+													"description": "Examples that do not, with the reason",
+													"type": "array",
+													"items": {
+														"type": "string"
+													}
+												},
 												"ref": {
 													"description": "The clause or section that answers it",
 													"type": [
@@ -805,6 +819,20 @@
 												},
 												"answer": {
 													"type": "string"
+												},
+												"good": {
+													"description": "Examples that meet the rule",
+													"type": "array",
+													"items": {
+														"type": "string"
+													}
+												},
+												"bad": {
+													"description": "Examples that do not, with the reason",
+													"type": "array",
+													"items": {
+														"type": "string"
+													}
 												},
 												"ref": {
 													"description": "The clause or section that answers it",
@@ -854,6 +882,20 @@
 												"answer": {
 													"type": "string"
 												},
+												"good": {
+													"description": "Examples that meet the rule",
+													"type": "array",
+													"items": {
+														"type": "string"
+													}
+												},
+												"bad": {
+													"description": "Examples that do not, with the reason",
+													"type": "array",
+													"items": {
+														"type": "string"
+													}
+												},
 												"ref": {
 													"description": "The clause or section that answers it",
 													"type": [
@@ -902,6 +944,20 @@
 												"answer": {
 													"type": "string"
 												},
+												"good": {
+													"description": "Examples that meet the rule",
+													"type": "array",
+													"items": {
+														"type": "string"
+													}
+												},
+												"bad": {
+													"description": "Examples that do not, with the reason",
+													"type": "array",
+													"items": {
+														"type": "string"
+													}
+												},
 												"ref": {
 													"description": "The clause or section that answers it",
 													"type": [
@@ -949,6 +1005,20 @@
 												},
 												"answer": {
 													"type": "string"
+												},
+												"good": {
+													"description": "Examples that meet the rule",
+													"type": "array",
+													"items": {
+														"type": "string"
+													}
+												},
+												"bad": {
+													"description": "Examples that do not, with the reason",
+													"type": "array",
+													"items": {
+														"type": "string"
+													}
 												},
 												"ref": {
 													"description": "The clause or section that answers it",

@@ -1,6 +1,6 @@
 # Plantillas RCOS
 
-- **Generado:** 2026-11-02
+- **Generado:** 2026-12-25
 - **Fuente (versión más reciente):** [https://rcos.ecohubs.community/es/articles/rcos-templates](https://rcos.ecohubs.community/es/articles/rcos-templates)
 
 Este paquete contiene todas las plantillas RCOS, listas para copiar y adaptar a tu comunidad.
@@ -18,10 +18,10 @@ Estas plantillas contienen solo lo que hay que rellenar. La versión con explica
 
 ### layer-1
 
-1. [Acuerdo de Membresía](layer-1/01_membership-agreement.md)
+1. [Registro de Estados de Membresía](layer-1/01_membership-state-registry.md)
 2. [Protocolo de Incorporación](layer-1/02_onboarding-protocol.md)
-3. [Protocolo de Salida y Separación](layer-1/03_exit-protocol.md)
-4. [Registro de Estados de Membresía](layer-1/04_membership-state-registry.md)
+3. [Acuerdo de Membresía](layer-1/03_membership-agreement.md)
+4. [Protocolo de Salida y Separación](layer-1/04_exit-protocol.md)
 
 ### layer-2
 

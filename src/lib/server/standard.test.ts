@@ -102,6 +102,21 @@ describe('standard pages', () => {
 		expect(invariants.testedBy.map((t) => t.href)).toContain(
 			'/de/stress-tests/unprotected-core-invariants'
 		);
+		// Questions can carry examples that meet the rule and ones that do not.
+		const membership = (await standardPage('/standard/core/0.1/layer-1-membership-system', 'de'))!;
+		const rights = membership.sections.find((s) => s.ref === '3.4')!;
+		for (const ref of ['3.4.4', '3.4.5']) {
+			const q = rights.guide!.questions.find((x) => x.ref === ref)!;
+			expect(q.good.length, ref).toBeGreaterThan(0);
+			expect(q.bad.length, ref).toBeGreaterThan(0);
+		}
+		// Layer 1 templates in the order they are used, not the order §3.8.1 names them.
+		expect(membership.related!.templates.map((t) => t.href.split('/').pop())).toEqual([
+			'membership-state-registry',
+			'onboarding-protocol',
+			'membership-agreement',
+			'exit-protocol'
+		]);
 		// Every numbered section of every layer has guidance.
 		for (const n of [0, 1, 2, 3, 4, 5, 6]) {
 			const nav = await standardNav('en');

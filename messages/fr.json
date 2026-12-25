@@ -284,6 +284,8 @@
 	"std_why_it_matters": "Pourquoi c’est important",
 	"std_examples": "Exemples",
 	"std_examples_note": "Des exemples, pas des recommandations. Vos réponses vous appartiendront.",
+	"std_examples_good": "Ce qui convient",
+	"std_examples_bad": "Ce qui ne convient pas",
 	"std_common_questions": "Questions fréquentes",
 	"std_see_ref": "Voir §{ref}",
 	"std_from_template": "Tiré de {template} : {section}",

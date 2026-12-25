@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-06",
+  "generated": "2026-12-25",
   "defaultLocale": "en",
   "locales": [
     "en",
@@ -361,68 +361,68 @@
       ]
     },
     {
-      "id": "15fe28a6",
-      "relPath": "layer-1/membership-agreement.md",
+      "id": "b6d4e7f9",
+      "relPath": "layer-1/membership-state-registry.md",
       "layer": "layer-1",
       "titles": {
-        "en": "Membership Agreement",
-        "de": "Mitgliedschaftsvereinbarung",
-        "es": "Acuerdo de Membresía",
-        "fr": "Accord d'adhésion",
-        "pt-br": "Acordo de Associação"
+        "en": "Membership State Registry",
+        "de": "Mitgliedschaftsstatus-Register",
+        "es": "Registro de Estados de Membresía",
+        "fr": "Registre des états de membre",
+        "pt-br": "Registro de Estados de Associação"
       },
       "files": {
         "en": {
-          "md": "/downloads/en/md/layer-1/membership-agreement.md",
-          "docx": "/downloads/en/docx/layer-1/membership-agreement.docx",
-          "odt": "/downloads/en/odt/layer-1/membership-agreement.odt"
+          "md": "/downloads/en/md/layer-1/membership-state-registry.md",
+          "docx": "/downloads/en/docx/layer-1/membership-state-registry.docx",
+          "odt": "/downloads/en/odt/layer-1/membership-state-registry.odt"
         },
         "de": {
-          "md": "/downloads/de/md/layer-1/membership-agreement.md",
-          "docx": "/downloads/de/docx/layer-1/membership-agreement.docx",
-          "odt": "/downloads/de/odt/layer-1/membership-agreement.odt"
+          "md": "/downloads/de/md/layer-1/membership-state-registry.md",
+          "docx": "/downloads/de/docx/layer-1/membership-state-registry.docx",
+          "odt": "/downloads/de/odt/layer-1/membership-state-registry.odt"
         },
         "es": {
-          "md": "/downloads/es/md/layer-1/membership-agreement.md",
-          "docx": "/downloads/es/docx/layer-1/membership-agreement.docx",
-          "odt": "/downloads/es/odt/layer-1/membership-agreement.odt"
+          "md": "/downloads/es/md/layer-1/membership-state-registry.md",
+          "docx": "/downloads/es/docx/layer-1/membership-state-registry.docx",
+          "odt": "/downloads/es/odt/layer-1/membership-state-registry.odt"
         },
         "fr": {
-          "md": "/downloads/fr/md/layer-1/membership-agreement.md",
-          "docx": "/downloads/fr/docx/layer-1/membership-agreement.docx",
-          "odt": "/downloads/fr/odt/layer-1/membership-agreement.odt"
+          "md": "/downloads/fr/md/layer-1/membership-state-registry.md",
+          "docx": "/downloads/fr/docx/layer-1/membership-state-registry.docx",
+          "odt": "/downloads/fr/odt/layer-1/membership-state-registry.odt"
         },
         "pt-br": {
-          "md": "/downloads/pt-br/md/layer-1/membership-agreement.md",
-          "docx": "/downloads/pt-br/docx/layer-1/membership-agreement.docx",
-          "odt": "/downloads/pt-br/odt/layer-1/membership-agreement.odt"
+          "md": "/downloads/pt-br/md/layer-1/membership-state-registry.md",
+          "docx": "/downloads/pt-br/docx/layer-1/membership-state-registry.docx",
+          "odt": "/downloads/pt-br/odt/layer-1/membership-state-registry.odt"
         }
       },
       "filesExplained": {
         "en": {
-          "md": "/downloads/en/with-explanations/md/layer-1/membership-agreement.md",
-          "docx": "/downloads/en/with-explanations/docx/layer-1/membership-agreement.docx",
-          "odt": "/downloads/en/with-explanations/odt/layer-1/membership-agreement.odt"
+          "md": "/downloads/en/with-explanations/md/layer-1/membership-state-registry.md",
+          "docx": "/downloads/en/with-explanations/docx/layer-1/membership-state-registry.docx",
+          "odt": "/downloads/en/with-explanations/odt/layer-1/membership-state-registry.odt"
         },
         "de": {
-          "md": "/downloads/de/with-explanations/md/layer-1/membership-agreement.md",
-          "docx": "/downloads/de/with-explanations/docx/layer-1/membership-agreement.docx",
-          "odt": "/downloads/de/with-explanations/odt/layer-1/membership-agreement.odt"
+          "md": "/downloads/de/with-explanations/md/layer-1/membership-state-registry.md",
+          "docx": "/downloads/de/with-explanations/docx/layer-1/membership-state-registry.docx",
+          "odt": "/downloads/de/with-explanations/odt/layer-1/membership-state-registry.odt"
         },
         "es": {
-          "md": "/downloads/es/with-explanations/md/layer-1/membership-agreement.md",
-          "docx": "/downloads/es/with-explanations/docx/layer-1/membership-agreement.docx",
-          "odt": "/downloads/es/with-explanations/odt/layer-1/membership-agreement.odt"
+          "md": "/downloads/es/with-explanations/md/layer-1/membership-state-registry.md",
+          "docx": "/downloads/es/with-explanations/docx/layer-1/membership-state-registry.docx",
+          "odt": "/downloads/es/with-explanations/odt/layer-1/membership-state-registry.odt"
         },
         "fr": {
-          "md": "/downloads/fr/with-explanations/md/layer-1/membership-agreement.md",
-          "docx": "/downloads/fr/with-explanations/docx/layer-1/membership-agreement.docx",
-          "odt": "/downloads/fr/with-explanations/odt/layer-1/membership-agreement.odt"
+          "md": "/downloads/fr/with-explanations/md/layer-1/membership-state-registry.md",
+          "docx": "/downloads/fr/with-explanations/docx/layer-1/membership-state-registry.docx",
+          "odt": "/downloads/fr/with-explanations/odt/layer-1/membership-state-registry.odt"
         },
         "pt-br": {
-          "md": "/downloads/pt-br/with-explanations/md/layer-1/membership-agreement.md",
-          "docx": "/downloads/pt-br/with-explanations/docx/layer-1/membership-agreement.docx",
-          "odt": "/downloads/pt-br/with-explanations/odt/layer-1/membership-agreement.odt"
+          "md": "/downloads/pt-br/with-explanations/md/layer-1/membership-state-registry.md",
+          "docx": "/downloads/pt-br/with-explanations/docx/layer-1/membership-state-registry.docx",
+          "odt": "/downloads/pt-br/with-explanations/odt/layer-1/membership-state-registry.odt"
         }
       },
       "availableLocales": [
@@ -507,6 +507,79 @@
       ]
     },
     {
+      "id": "15fe28a6",
+      "relPath": "layer-1/membership-agreement.md",
+      "layer": "layer-1",
+      "titles": {
+        "en": "Membership Agreement",
+        "de": "Mitgliedschaftsvereinbarung",
+        "es": "Acuerdo de Membresía",
+        "fr": "Accord d'adhésion",
+        "pt-br": "Acordo de Associação"
+      },
+      "files": {
+        "en": {
+          "md": "/downloads/en/md/layer-1/membership-agreement.md",
+          "docx": "/downloads/en/docx/layer-1/membership-agreement.docx",
+          "odt": "/downloads/en/odt/layer-1/membership-agreement.odt"
+        },
+        "de": {
+          "md": "/downloads/de/md/layer-1/membership-agreement.md",
+          "docx": "/downloads/de/docx/layer-1/membership-agreement.docx",
+          "odt": "/downloads/de/odt/layer-1/membership-agreement.odt"
+        },
+        "es": {
+          "md": "/downloads/es/md/layer-1/membership-agreement.md",
+          "docx": "/downloads/es/docx/layer-1/membership-agreement.docx",
+          "odt": "/downloads/es/odt/layer-1/membership-agreement.odt"
+        },
+        "fr": {
+          "md": "/downloads/fr/md/layer-1/membership-agreement.md",
+          "docx": "/downloads/fr/docx/layer-1/membership-agreement.docx",
+          "odt": "/downloads/fr/odt/layer-1/membership-agreement.odt"
+        },
+        "pt-br": {
+          "md": "/downloads/pt-br/md/layer-1/membership-agreement.md",
+          "docx": "/downloads/pt-br/docx/layer-1/membership-agreement.docx",
+          "odt": "/downloads/pt-br/odt/layer-1/membership-agreement.odt"
+        }
+      },
+      "filesExplained": {
+        "en": {
+          "md": "/downloads/en/with-explanations/md/layer-1/membership-agreement.md",
+          "docx": "/downloads/en/with-explanations/docx/layer-1/membership-agreement.docx",
+          "odt": "/downloads/en/with-explanations/odt/layer-1/membership-agreement.odt"
+        },
+        "de": {
+          "md": "/downloads/de/with-explanations/md/layer-1/membership-agreement.md",
+          "docx": "/downloads/de/with-explanations/docx/layer-1/membership-agreement.docx",
+          "odt": "/downloads/de/with-explanations/odt/layer-1/membership-agreement.odt"
+        },
+        "es": {
+          "md": "/downloads/es/with-explanations/md/layer-1/membership-agreement.md",
+          "docx": "/downloads/es/with-explanations/docx/layer-1/membership-agreement.docx",
+          "odt": "/downloads/es/with-explanations/odt/layer-1/membership-agreement.odt"
+        },
+        "fr": {
+          "md": "/downloads/fr/with-explanations/md/layer-1/membership-agreement.md",
+          "docx": "/downloads/fr/with-explanations/docx/layer-1/membership-agreement.docx",
+          "odt": "/downloads/fr/with-explanations/odt/layer-1/membership-agreement.odt"
+        },
+        "pt-br": {
+          "md": "/downloads/pt-br/with-explanations/md/layer-1/membership-agreement.md",
+          "docx": "/downloads/pt-br/with-explanations/docx/layer-1/membership-agreement.docx",
+          "odt": "/downloads/pt-br/with-explanations/odt/layer-1/membership-agreement.odt"
+        }
+      },
+      "availableLocales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "pt-br"
+      ]
+    },
+    {
       "id": "0e61a813",
       "relPath": "layer-1/exit-protocol.md",
       "layer": "layer-1",
@@ -569,79 +642,6 @@
           "md": "/downloads/pt-br/with-explanations/md/layer-1/exit-protocol.md",
           "docx": "/downloads/pt-br/with-explanations/docx/layer-1/exit-protocol.docx",
           "odt": "/downloads/pt-br/with-explanations/odt/layer-1/exit-protocol.odt"
-        }
-      },
-      "availableLocales": [
-        "de",
-        "en",
-        "es",
-        "fr",
-        "pt-br"
-      ]
-    },
-    {
-      "id": "b6d4e7f9",
-      "relPath": "layer-1/membership-state-registry.md",
-      "layer": "layer-1",
-      "titles": {
-        "en": "Membership State Registry",
-        "de": "Mitgliedschaftsstatus-Register",
-        "es": "Registro de Estados de Membresía",
-        "fr": "Registre des états de membre",
-        "pt-br": "Registro de Estados de Associação"
-      },
-      "files": {
-        "en": {
-          "md": "/downloads/en/md/layer-1/membership-state-registry.md",
-          "docx": "/downloads/en/docx/layer-1/membership-state-registry.docx",
-          "odt": "/downloads/en/odt/layer-1/membership-state-registry.odt"
-        },
-        "de": {
-          "md": "/downloads/de/md/layer-1/membership-state-registry.md",
-          "docx": "/downloads/de/docx/layer-1/membership-state-registry.docx",
-          "odt": "/downloads/de/odt/layer-1/membership-state-registry.odt"
-        },
-        "es": {
-          "md": "/downloads/es/md/layer-1/membership-state-registry.md",
-          "docx": "/downloads/es/docx/layer-1/membership-state-registry.docx",
-          "odt": "/downloads/es/odt/layer-1/membership-state-registry.odt"
-        },
-        "fr": {
-          "md": "/downloads/fr/md/layer-1/membership-state-registry.md",
-          "docx": "/downloads/fr/docx/layer-1/membership-state-registry.docx",
-          "odt": "/downloads/fr/odt/layer-1/membership-state-registry.odt"
-        },
-        "pt-br": {
-          "md": "/downloads/pt-br/md/layer-1/membership-state-registry.md",
-          "docx": "/downloads/pt-br/docx/layer-1/membership-state-registry.docx",
-          "odt": "/downloads/pt-br/odt/layer-1/membership-state-registry.odt"
-        }
-      },
-      "filesExplained": {
-        "en": {
-          "md": "/downloads/en/with-explanations/md/layer-1/membership-state-registry.md",
-          "docx": "/downloads/en/with-explanations/docx/layer-1/membership-state-registry.docx",
-          "odt": "/downloads/en/with-explanations/odt/layer-1/membership-state-registry.odt"
-        },
-        "de": {
-          "md": "/downloads/de/with-explanations/md/layer-1/membership-state-registry.md",
-          "docx": "/downloads/de/with-explanations/docx/layer-1/membership-state-registry.docx",
-          "odt": "/downloads/de/with-explanations/odt/layer-1/membership-state-registry.odt"
-        },
-        "es": {
-          "md": "/downloads/es/with-explanations/md/layer-1/membership-state-registry.md",
-          "docx": "/downloads/es/with-explanations/docx/layer-1/membership-state-registry.docx",
-          "odt": "/downloads/es/with-explanations/odt/layer-1/membership-state-registry.odt"
-        },
-        "fr": {
-          "md": "/downloads/fr/with-explanations/md/layer-1/membership-state-registry.md",
-          "docx": "/downloads/fr/with-explanations/docx/layer-1/membership-state-registry.docx",
-          "odt": "/downloads/fr/with-explanations/odt/layer-1/membership-state-registry.odt"
-        },
-        "pt-br": {
-          "md": "/downloads/pt-br/with-explanations/md/layer-1/membership-state-registry.md",
-          "docx": "/downloads/pt-br/with-explanations/docx/layer-1/membership-state-registry.docx",
-          "odt": "/downloads/pt-br/with-explanations/odt/layer-1/membership-state-registry.odt"
         }
       },
       "availableLocales": [

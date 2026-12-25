@@ -11,7 +11,7 @@
  * Two variants: the plain one (the default) has only what a community fills
  * in; "with explanations" keeps the rationale and instructions blocks. Inside
  * the ZIPs the files are numbered per layer (`01_purpose-charter.docx`) so
- * they sort in the order the standard lists them.
+ * they sort in the order the site lists them (`order` in each template).
  *
  * For each registered locale:
  *   - Walk content/articles/rcos-templates and detect translations via
@@ -160,7 +160,7 @@ async function readTemplateGroups() {
 		group.order = group.translations[DEFAULT_LOCALE]?.data?.order ?? Number.MAX_SAFE_INTEGER;
 	}
 
-	// The order the standard lists them in: by layer, then by `order`.
+	// The order the site lists them in: by layer, then by `order`.
 	const sorted = [...groups.values()].sort(
 		(a, b) =>
 			a.layer.localeCompare(b.layer) || a.order - b.order || a.relPath.localeCompare(b.relPath)

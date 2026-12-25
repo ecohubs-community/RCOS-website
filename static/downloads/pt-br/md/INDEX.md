@@ -1,6 +1,6 @@
 # Modelos RCOS
 
-- **Gerado em:** 2026-11-02
+- **Gerado em:** 2026-12-25
 - **Fonte (versão mais recente):** [https://rcos.ecohubs.community/pt-br/articles/rcos-templates](https://rcos.ecohubs.community/pt-br/articles/rcos-templates)
 
 Este pacote contém todos os modelos RCOS, prontos para copiar e adaptar à sua comunidade.
@@ -18,10 +18,10 @@ Estes modelos contêm apenas o que você vai preencher. A versão com explicaç�
 
 ### layer-1
 
-1. [Acordo de Associação](layer-1/01_membership-agreement.md)
+1. [Registro de Estados de Associação](layer-1/01_membership-state-registry.md)
 2. [Protocolo de Integração](layer-1/02_onboarding-protocol.md)
-3. [Protocolo de Saída e Separação](layer-1/03_exit-protocol.md)
-4. [Registro de Estados de Associação](layer-1/04_membership-state-registry.md)
+3. [Acordo de Associação](layer-1/03_membership-agreement.md)
+4. [Protocolo de Saída e Separação](layer-1/04_exit-protocol.md)
 
 ### layer-2
 

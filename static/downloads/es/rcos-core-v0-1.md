@@ -2,7 +2,7 @@
 
 # Especificación RCOS Core — v0.1
 
-- **Generado:** 2026-12-04
+- **Generado:** 2026-12-25
 - **Fuente (versión más reciente):** [https://rcos.ecohubs.community/es/articles/rcos-core/v0-1](https://rcos.ecohubs.community/es/articles/rcos-core/v0-1)
 
 - Estado: Borrador
@@ -289,6 +289,7 @@ para que el cuidado, la autonomía y la regeneración tengan algo sólido sobre 
 
 - [v0.1](https://rcos.ecohubs.community/es/standard/core/0.1) — Versión inicial
   - 2026-12-04 (editorial, no normativo; ninguna cláusula cambió): el Apéndice B añade ejemplos para los diez artefactos obligatorios restantes, de modo que ahora cada artefacto obligatorio tiene uno, y ordena todos los ejemplos por capa (B.1–B.22 renumerados). La fila de la Capa 0 en el Apéndice C.3 ahora incluye el Registro de Restricciones de Identidad.
+  - 2026-12-25 (editorial, no normativo; ninguna cláusula cambió): el Apéndice B presenta los ejemplos de la Capa 1 en el orden en que se usan (B.5–B.8 renumerados: Registro de Estados de Membresía, Protocolo de Incorporación, Acuerdo de Membresía, Protocolo de Salida y Separación) y los completa con limitaciones por estado, criterios de admisión, reglas de la prueba, límites y derechos correspondientes para las obligaciones, firmas y suspensión. En el ejemplo de salida, la salida voluntaria ya no depende de un preaviso de 30 días.
 
 
 ---
@@ -1588,57 +1589,87 @@ Los ejemplos son solo informativos y no deben tratarse como formatos o implement
 - Regla de cambio:
   - Decisión constitucional, igual que para las invariantes
 
-## B.5 Ejemplo de Acuerdo de Membresía (Extracto)
+## B.5 Ejemplo de Registro de Estados de Membresía (Extracto)
 
-- Estado de membresía al firmar: Prueba / Plena
-- Derechos de los miembros (ejemplos):
-  - Acceso a los registros de decisiones definidos como transparentes
-  - Derechos de participación según el tipo de decisión
-  - Una ruta de salida definida en todo momento
-- Obligaciones de los miembros (ejemplos):
-  - Expectativas de contribución según el rol y el estado de membresía
-  - Adhesión a los invariantes declarados y las reglas de seguridad
-  - Participación en los procesos mínimos de incorporación y revisión
-- Referencia al debido proceso:
-  - "Cualquier salida forzada o restricción de acceso sigue el debido proceso de la Capa 4 y el protocolo de salida."
+| Estado | Derechos | Obligaciones | Limitaciones | Condición de entrada | Condición de salida |
+|---|---|---|---|---|---|
+| Solicitante | Asistir a reuniones abiertas; leer todos los artefactos RCOS-Core | Dar información veraz; completar los pasos 1–2 de la incorporación | Sin voto, sin roles, sin uso de los espacios exclusivos para miembros | Solicitud escrita aceptada para revisión | Admitido como Miembro en Prueba, solicitud retirada o rechazada con motivos |
+| Miembro en Prueba | Usar los espacios compartidos; unirse a círculos operativos; hablar en el Círculo General | 8 horas de contribución al mes; completar la incorporación | Sin voto en decisiones estratégicas o constitucionales; sin roles | Decisión de admisión registrada y acuerdo para Miembros en Prueba firmado | Decisión de transición a los 3 meses: Miembro Pleno, una extensión de hasta 3 meses, o salida |
+| Miembro Pleno | Todos los derechos de participación de la Matriz de Decisiones; puede ocupar cualquier rol | 12 horas de contribución al mes; respetar las invariantes y las restricciones de identidad | Como máximo 2 roles a la vez | Decisión de transición positiva registrada y acuerdo para Miembros Plenos firmado | Salida voluntaria, o salida forzada según el Protocolo de Salida y Separación |
+| Miembro Suspendido (opcional) | Conserva los derechos de vivienda y de salida | Participar en el plan de reparación acordado | Sin roles ni votos | Decisión de la revisión de rendición de cuentas, por un máximo de 3 meses | Fecha de revisión: derechos restablecidos, o inicia el proceso de salida forzada |
+| Miembro Retirado | Acceso a sus propios registros; liquidación de pagos pendientes | Devolver llaves y bienes compartidos | Sin votos, roles ni acceso a los espacios exclusivos para miembros | Fecha de salida registrada | Ninguna; el reingreso empieza de nuevo como Solicitante |
+
+- Entrada del registro (por persona): nombre, estado actual, desde (fecha), enlace al registro de decisión
+- Cada persona tiene exactamente un estado en todo momento
 
 ## B.6 Ejemplo de Protocolo de Incorporación (Extracto)
 
-1. Proporcionar acceso a los artefactos RCOS (Capas 0–6) y módulos locales
-2. Confirmar consentimiento explícito a los artefactos de la Capa 0 y la Capa 1
-3. Asignar estado de membresía inicial y compañero/a de incorporación
-4. Completar la orientación sobre seguridad y procesos de conflicto
-5. Revisar los límites de alcance y lo que está fuera del alcance
-6. Registrar la finalización de la incorporación en el registro de membresía
+- Criterios de admisión:
+  - Acepta por escrito el propósito principal y las restricciones de identidad
+  - Puede contribuir 8 horas al mes durante la prueba
+  - Ninguna salida forzada de la comunidad en los últimos 12 meses
+- Decisión de admisión:
+  - Círculo General, según la Matriz de Decisiones; un rechazo se comunica con sus motivos
+  - No hay otra vía de entrada: vivir o trabajar aquí mucho tiempo no convierte a nadie en miembro
+- Pasos de incorporación:
+  1. Revisar todos los artefactos RCOS-Core (Capas 0–6) y los módulos locales
+  2. Consentir explícitamente las reglas de la Capa 0 y la Capa 1 mediante la firma del Acuerdo de Membresía para Miembros en Prueba
+  3. Declarar y registrar el estado inicial de membresía (Miembro en Prueba); asignar compañero/a de incorporación
+  4. Completar la orientación sobre seguridad y procesos de conflicto
+  5. Revisar los límites de alcance y lo que está fuera del alcance
+  6. Registrar la finalización de la incorporación en el Registro de Estados de Membresía, con la fecha y las versiones de los artefactos aceptadas
+- Prueba:
+  - Duración: 3 meses desde la firma
+  - Criterios de evaluación: incorporación completada; 8 horas de contribución registradas al mes; ningún caso de rendición de cuentas abierto
+  - Decisión de transición: Círculo General, antes de que terminen los 3 meses
+  - Si la decisión no es positiva: una extensión de hasta 3 meses, o salida según el Protocolo de Salida y Separación
 
-## B.7 Ejemplo de Protocolo de Salida y Separación (Extracto)
+## B.7 Ejemplo de Acuerdo de Membresía (Extracto)
+
+- Estado de membresía al firmar: Miembro en Prueba
+  - Los Miembros Plenos firman su propio ejemplar tras una decisión de transición positiva; incluye 12 horas de contribución al mes, el derecho a votar y el derecho a ocupar roles
+- Derechos de un Miembro en Prueba (como en el Registro de Estados de Membresía, B.5):
+  - Usar los espacios compartidos, unirse a círculos operativos y hablar en el Círculo General
+  - Leer todos los artefactos RCOS-Core y los registros de decisiones definidos como transparentes
+  - Plantear una inquietud sin represalias; salir en cualquier momento; debido proceso antes de cualquier salida forzada o restricción de acceso
+- Obligaciones de un Miembro en Prueba:
+
+| Obligación | Límite | Derecho correspondiente |
+|---|---|---|
+| Contribuir a la comunidad | 8 horas al mes, en cualquier categoría reconocida | Elegir tareas en los círculos operativos; usar los espacios compartidos |
+| Completar la incorporación | Pasos 4–6, dentro de los 3 meses de prueba | Compañero/a de incorporación; acceso a todos los artefactos |
+| Respetar las invariantes, las restricciones de identidad y las reglas de seguridad | Las versiones vigentes, tal como se publican para todos los miembros | Orientación antes de que las reglas se apliquen; proponer cambios |
+
+- Participación:
+  - Sustitución: los miembros pueden intercambiar tareas; pagar a alguien externo no sustituye las horas propias
+  - Ausencia: las horas quedan en pausa hasta 3 meses si se avisa antes a la persona responsable de membresía
+  - Por debajo de lo esperado durante 3 meses consecutivos: proceso según el Protocolo de Rendición de Cuentas
+- Referencia al debido proceso:
+  - "Cualquier salida forzada o restricción de acceso sigue el debido proceso de la Capa 4 y el protocolo de salida."
+- Consentimiento:
+  - "He revisado todos los artefactos RCOS-Core y consiento explícitamente este acuerdo y las reglas de la Capa 0 y la Capa 1, en las versiones aquí indicadas."
+- Firmas:
+  - Miembro: nombre, fecha, firma
+  - Por la comunidad (persona responsable de membresía): nombre, fecha, firma
+
+## B.8 Ejemplo de Protocolo de Salida y Separación (Extracto)
 
 - Salida voluntaria:
-  - Aviso por escrito a la persona responsable de membresía; la salida es efectiva 30 días después, o antes por acuerdo
-  - No se requiere justificación; sin cuota de salida ni penalización
+  - Posible en cualquier momento mediante aviso por escrito a la persona responsable de membresía; no requiere aprobación ni justificación; sin cuota de salida ni penalización
+  - El miembro fija la fecha de salida; se piden 30 días para el traspaso, pero no se exigen
 - Separación:
-  - Antes de la fecha de salida: roles traspasados según lo descrito en el Registro de Roles; tareas abiertas reasignadas
+  - Antes de la fecha de salida, en la medida en que el tiempo lo permita: roles traspasados según lo descrito en el Registro de Roles; tareas abiertas reasignadas
   - En la fecha de salida: llaves, cuentas y herramientas compartidas devueltas o revocadas; los créditos de tiempo caducan (sin valor monetario)
   - En los 60 días posteriores a la fecha de salida: pertenencias privadas retiradas; los bienes compartidos permanecen en la comunidad
   - En los 90 días posteriores a la fecha de salida: reembolsos pendientes liquidados
 - Salida forzada:
   - Solo después de completar la revisión de rendición de cuentas y cualquier apelación (Escalera de Resolución de Conflictos, pasos 4–6)
   - Decidida por el Círculo General según la Matriz de Decisiones; el miembro recibe la decisión y sus motivos por escrito
+- Suspensión:
+  - Solo por decisión de la revisión de rendición de cuentas, por un máximo de 3 meses, con una fecha de revisión fijada desde el inicio
+  - Termina con el restablecimiento de los derechos o con el inicio del proceso de salida forzada; no puede renovarse por el mismo asunto
 - Después de la salida:
   - Estado registrado como Miembro Retirado; los derechos no vinculados a la membresía (registros propios, pagos pendientes) se mantienen
-
-## B.8 Ejemplo de Registro de Estados de Membresía (Extracto)
-
-| Estado | Derechos | Obligaciones | Condición de entrada | Condición de salida |
-|---|---|---|---|---|
-| Solicitante | Asistir a reuniones abiertas; leer todos los artefactos de la Capa 0 y la Capa 1 | Completar los pasos 1–2 de la incorporación | Solicitud escrita aceptada para revisión | Admitido como Miembro en Prueba, solicitud retirada o rechazada con motivos |
-| Miembro en Prueba | Usar los espacios compartidos; unirse a círculos operativos; hablar en el Círculo General, sin voto en decisiones estratégicas o constitucionales | 8 horas de contribución al mes; completar la incorporación | Incorporación completada y decisión de admisión registrada | Decisión de transición a los 3 meses: Miembro Pleno, una extensión de hasta 3 meses, o salida |
-| Miembro Pleno | Todos los derechos de participación de la Matriz de Decisiones; puede ocupar cualquier rol | 12 horas de contribución al mes; respetar las invariantes y las restricciones de identidad | Decisión de transición positiva registrada | Salida voluntaria, o salida forzada según el Protocolo de Salida y Separación |
-| Miembro Suspendido (opcional) | Conserva los derechos de vivienda y de salida; sin roles ni votos | Participar en el plan de reparación acordado | Decisión de la revisión de rendición de cuentas, por un máximo de 3 meses | Fecha de revisión: derechos restablecidos, o inicia el proceso de salida forzada |
-| Miembro Retirado | Acceso a sus propios registros; liquidación de pagos pendientes | Devolver llaves y bienes compartidos | Fecha de salida registrada | Ninguna; el reingreso empieza de nuevo como Solicitante |
-
-- Entrada del registro (por persona): nombre, estado actual, desde (fecha), enlace al registro de decisión
-- Cada persona tiene exactamente un estado en todo momento
 
 ## B.9 Ejemplo de Matriz de Decisiones (Extracto)
 

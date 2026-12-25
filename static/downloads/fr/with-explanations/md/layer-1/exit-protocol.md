@@ -2,7 +2,7 @@
 
 # Protocole de sortie et de séparation
 
-- **Généré:** 2026-11-06
+- **Généré:** 2026-12-25
 - **Source (version la plus récente):** [https://rcos.ecohubs.community/fr/articles/rcos-templates/layer-1/exit-protocol](https://rcos.ecohubs.community/fr/articles/rcos-templates/layer-1/exit-protocol)
 - **Tous les modèles RCOS:** [https://rcos.ecohubs.community/fr/articles/rcos-templates](https://rcos.ecohubs.community/fr/articles/rcos-templates)
 
@@ -29,12 +29,14 @@ Une communauté qu'il est difficile de quitter n'est pas une communauté — c'e
 <details data-kind="instructions">
 <summary>Comment remplir cette section</summary>
 
-Décris le canal de soumission de la sortie, le délai de révocation des accès, les données conservées et la transition d'état résultante.
+Les deux premiers points viennent du standard ; conserve-les. Décris ensuite le canal de soumission de la sortie, le délai de révocation des accès, les données conservées et la transition d'état résultante. Vous pouvez demander une passation, mais elle ne peut pas être une condition pour partir.
 
 </details>
 
+- Un membre peut quitter la communauté à tout moment. Partir ne nécessite aucune approbation et n'est jamais sanctionné.
+- La sortie ne met fin qu'aux droits liés à l'adhésion. Tous les autres droits sont maintenus.
 - _<Comment un membre soumet une sortie volontaire ; les raisons sont facultatives.>_
-- _<Délai de préavis ou attente de passation, le cas échéant.>_
+- _<Demande de passation, le cas échéant (par ex. deux semaines pour transmettre les rôles) ; elle ne retarde ni n'empêche la sortie.>_
 - _<Délai de révocation des accès (par ex. dans les 24 heures suivant la confirmation).>_
 - _<Ce qui est conservé — historique des contributions, registres de reconnaissance — et ce qui est supprimé.>_
 - _<Transition d'état résultante (par ex. vers Membre sorti·e).>_
@@ -54,12 +56,13 @@ L'exclusion est le pouvoir le plus tranchant que la communauté détient sur une
 <details data-kind="instructions">
 <summary>Comment remplir cette section</summary>
 
-Indique que la sortie forcée ne peut résulter que d'un processus de responsabilité conclu en Couche 4. Définis la notification, la révocation des accès, les données conservées, le blocage de nouvelle candidature et la confidentialité du dossier de décision.
+Les deux premiers points viennent du standard ; conserve-les. Définis ensuite la notification, la révocation des accès, les données conservées, le blocage de nouvelle candidature et la confidentialité du dossier de décision.
 
 </details>
 
-- _<La sortie forcée ne PEUT résulter que d'un processus de responsabilité conclu en Couche 4 avec une décision documentée.>_
-- _<Le membre concerné DOIT être notifié par écrit avec le motif et la référence du dossier de décision avant que les accès ne soient révoqués.>_
+- La sortie forcée ne résulte que d'un processus de responsabilité conclu en Couche 4 avec une décision documentée.
+- La sortie forcée ne met fin qu'aux droits liés à l'adhésion. Tous les autres droits sont maintenus.
+- _<Le membre concerné doit être notifié par écrit avec le motif et la référence du dossier de décision avant que les accès ne soient révoqués.>_
 - _<Délai de révocation des accès (par ex. dans les 24 heures suivant la décision).>_
 - _<Ce qui est conservé, ce qui est supprimé.>_
 - _<Blocage de nouvelle candidature (durée minimale, fixée par la décision de responsabilité ; référence Couche 4).>_
@@ -79,11 +82,13 @@ Un état de suspension mal conçu est pire que pas de suspension du tout — il 
 <details data-kind="instructions">
 <summary>Comment remplir cette section</summary>
 
-Soit tu définis explicitement la suspension (conditions d'entrée, limites de durée, droits pendant la suspension, mécanisme de révision, sortie), soit tu indiques qu'aucune suspension formelle n'existe. Ne laisse pas cette section ambiguë.
+Soit tu définis explicitement la suspension (conditions d'entrée, limites de durée, droits pendant la suspension, mécanisme de révision, sortie), soit tu indiques qu'aucune suspension formelle n'existe. Ne laisse pas cette section ambiguë. La dernière phrase vient du standard ; conserve-la dans les deux cas.
 
 </details>
 
 _<Soit : définis l'état de suspension avec les conditions d'entrée, la durée maximale, les droits pendant la suspension, le mécanisme de révision obligatoire et la sortie ; soit : indique que la suspension formelle n'est pas définie actuellement.>_
+
+La suspension n'est jamais utilisée comme substitut indéfini ou punitif à la sortie.
 
 ## Séparation des actifs, rôles et responsabilités
 
@@ -99,7 +104,7 @@ Quand quelqu'un part, chaque fil non clos — un rôle que personne n'a libéré
 <details data-kind="instructions">
 <summary>Comment remplir cette section</summary>
 
-Fournis une liste de vérification applicable aux sorties volontaires et forcées. Inclus la libération des rôles, le transfert des tâches, la suppression des accès aux instruments financiers, la révocation des droits d'administration des plateformes et la résolution des obligations en cours.
+Fournis une liste de vérification applicable aux sorties volontaires et forcées. Inclus la libération des rôles, le transfert des tâches, la suppression des accès aux instruments financiers, la révocation des droits d'administration des plateformes, la restitution des biens partagés, l'argent dû dans un sens ou dans l'autre et la résolution des obligations en cours. Pour chaque étape, indique quand elle est faite : avant la date de sortie, à cette date, ou dans les X jours qui suivent.
 
 </details>
 
@@ -109,6 +114,8 @@ Les étapes de séparation suivantes s'appliquent aux sorties volontaires et for
 - _<Les tâches en cours DOIVENT être libérées ou transférées.>_
 - _<Les accès à la trésorerie / au portefeuille / à la signature DOIVENT être supprimés.>_
 - _<Tous les accès administratifs aux plateformes DOIVENT être révoqués.>_
+- _<Biens partagés (clés, outils, équipement) restitués ; effets personnels retirés, par ex. dans les 60 jours suivant la date de sortie.>_
+- _<Argent dû dans un sens ou dans l'autre réglé, par ex. dans les 90 jours suivant la date de sortie.>_
 - _<Les obligations en cours sont résolues ou transférées avant la finalisation de la sortie dans la mesure du possible.>_
 
 ---

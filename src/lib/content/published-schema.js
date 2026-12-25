@@ -100,6 +100,8 @@ export const specSection = z
 						id: z.string(),
 						question: z.string(),
 						answer: z.string(),
+						good: z.array(z.string()).optional().describe('Examples that meet the rule'),
+						bad: z.array(z.string()).optional().describe('Examples that do not, with the reason'),
 						ref: z.string().nullable().describe('The clause or section that answers it')
 					})
 				)
