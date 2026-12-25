@@ -368,8 +368,8 @@
         "en": "Membership State Registry",
         "de": "Mitgliedschaftsstatus-Register",
         "es": "Registro de Estados de Membresía",
-        "fr": "Registre des états de membre",
-        "pt-br": "Registro de Estados de Associação"
+        "fr": "Registre des états d'adhésion",
+        "pt-br": "Registro de Estados de Filiação"
       },
       "files": {
         "en": {
@@ -515,7 +515,7 @@
         "de": "Mitgliedschaftsvereinbarung",
         "es": "Acuerdo de Membresía",
         "fr": "Accord d'adhésion",
-        "pt-br": "Acordo de Associação"
+        "pt-br": "Acordo de Filiação"
       },
       "files": {
         "en": {

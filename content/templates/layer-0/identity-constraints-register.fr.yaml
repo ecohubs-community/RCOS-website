@@ -25,7 +25,7 @@ sections:
           |---|---|---|---|
           | IC-001 | _<p. ex. Limite comportementale>_ | _<p. ex. Aucun membre n'use de violence, de menaces ou d'intimidation envers quiconque dans la communauté.>_ | _<p. ex. Un incident signalé est examiné selon le Protocole de responsabilisation (Couche 4).>_ |
           | IC-002 | _<p. ex. Limite éthique>_ | _<p. ex. L'adhésion et les actifs partagés ne servent pas à un gain financier spéculatif.>_ | _<p. ex. La revue annuelle de la trésorerie contrôle les transferts et les ventes.>_ |
-          | IC-003 | _<p. ex. Prérequis de participation>_ | _<p. ex. Chaque membre suit l'accueil sur la sécurité et les conflits avant la fin de la période d'essai.>_ | _<p. ex. L'achèvement est consigné dans le Registre des états de membre (Couche 1).>_ |
+          | IC-003 | _<p. ex. Prérequis de participation>_ | _<p. ex. Chaque membre suit l'accueil sur la sécurité et les conflits avant la fin de la période d'essai.>_ | _<p. ex. L'achèvement est consigné dans le Registre des états d'adhésion (Couche 1).>_ |
           | IC-004 | _<p. ex. Contrainte écologique>_ | _<p. ex. L'impact écologique est évalué avant chaque décision importante sur la terre, les ressources ou les infrastructures.>_ | _<p. ex. Le compte rendu de la décision contient l'évaluation.>_ |
           | IC-005 | _<p. ex. Contrainte culturelle>_ | _<p. ex. Aucun système de croyance, aucune spiritualité, culture ou idéologie politique n'est exigé pour l'adhésion ou la participation.>_ | _<p. ex. Les critères d'admission ne contiennent aucun critère de ce type.>_ |
   enforcement-and-testability:

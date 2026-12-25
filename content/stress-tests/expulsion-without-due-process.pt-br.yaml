@@ -42,7 +42,7 @@ sections:
 
       **Modo de Falha** — Um membro é removido sem um processo predefinido e documentado.
 
-      **Camadas Envolvidas** — Camada 1 (Membresia), Camada 4 (Conflito)
+      **Camadas Envolvidas** — Camada 1 (Filiação), Camada 4 (Conflito)
 
       **Invariantes Relevantes**
 
@@ -75,11 +75,11 @@ sections:
   how-rcos-prevents-this:
     title: Como o RCOS previne isso
     md: |-
-      O RCOS exige que a decisão mais difícil de membresia seja a mais procedimental:
+      O RCOS exige que a decisão mais difícil de filiação seja a mais procedimental:
 
       - **[Protocolo de Saída](rcos:template/exit-protocol)** — defina fundamentos, notificação, audiência e recurso para saída forçada *antes* de precisar.
       - **[Protocolo de Accountability](rcos:template/accountability-protocol)** — um caminho que prioriza a reparação, para que a remoção seja o último recurso, não o primeiro reflexo.
-      - **[Registro de Estado de Membresia](rcos:template/membership-state-registry)** — torne a suspensão ou remoção uma mudança de estado explícita e registrada, não um humor.
+      - **[Registro de Estados de Filiação](rcos:template/membership-state-registry)** — torne a suspensão ou remoção uma mudança de estado explícita e registrada, não um humor.
 
       Veja também a especificação: [Camada 1 — Saída e Separação](rcos:§3.6) e [Camada 4 — Sanções, Reparação e Separação](rcos:§6.4).
   if-it-s-already-happening:

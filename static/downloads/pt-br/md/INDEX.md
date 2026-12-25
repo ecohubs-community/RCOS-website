@@ -17,9 +17,9 @@ Estes modelos contêm apenas o que você vai preencher. A versão com explicaç�
 
 ### layer-1
 
-1. [Registro de Estados de Associação](layer-1/01_membership-state-registry.md)
+1. [Registro de Estados de Filiação](layer-1/01_membership-state-registry.md)
 2. [Protocolo de Integração](layer-1/02_onboarding-protocol.md)
-3. [Acordo de Associação](layer-1/03_membership-agreement.md)
+3. [Acordo de Filiação](layer-1/03_membership-agreement.md)
 4. [Protocolo de Saída e Separação](layer-1/04_exit-protocol.md)
 
 ### layer-2

@@ -289,7 +289,7 @@ afin que le soin, l'autonomie et la régénération aient quelque chose de solid
 
 - [v0.1](https://rcos.ecohubs.community/fr/standard/core/0.1) — Version initiale
   - 2026-12-04 (éditorial, non normatif ; aucune clause modifiée) : l'annexe B ajoute des exemples pour les dix artefacts obligatoires restants, de sorte que chaque artefact obligatoire en a désormais un, et classe tous les exemples par couche (B.1 à B.22 renumérotés). La ligne de la Couche 0 de l'annexe C.3 mentionne désormais le registre des contraintes d'identité.
-  - 2026-12-25 (éditorial, non normatif ; aucune clause modifiée) : l'annexe B présente les exemples de la Couche 1 dans l'ordre où ils servent (B.5 à B.8 renumérotés : registre des états de membre, protocole d'intégration, accord d'adhésion, protocole de sortie et de séparation) et les complète avec les limitations par état, les critères d'admission, les règles de l'essai, les limites et droits correspondants des obligations, les signatures et la suspension. Dans l'exemple de sortie, la sortie volontaire ne dépend plus d'un préavis de 30 jours.
+  - 2026-12-25 (éditorial, non normatif ; aucune clause modifiée) : l'annexe B présente les exemples de la Couche 1 dans l'ordre où ils servent (B.5 à B.8 renumérotés : registre des états d'adhésion, protocole d'intégration, accord d'adhésion, protocole de sortie et de séparation) et les complète avec les limitations par état, les critères d'admission, les règles de l'essai, les limites et droits correspondants des obligations, les signatures et la suspension. Dans l'exemple de sortie, la sortie volontaire ne dépend plus d'un préavis de 30 jours.
   - 2026-12-25 (éditorial, non normatif ; aucune clause modifiée) : l'annexe B complète les exemples des Couches 2 à 6 (B.9, B.10, B.12 à B.14, B.16 à B.22) avec des éléments que le standard exige mais qui manquaient dans les exemples, comme les ressources communes et privées, les réserves et les limites d'endettement, les classes de conflit, la passation des rôles, ainsi que le rejet et la transition des changements. Dans B.21, une modification de la matrice de décision est désormais une décision constitutionnelle, comme l'exige la clause 4.1.4 ; dans B.9, les rôles sont nommés par le cercle dont ils relèvent. L'exemple de Déclaration de périmètre (B.2) énumère désormais aussi les activités et responsabilités, ainsi que la règle pour tout ce qui n'est pas listé.
 
 
@@ -1587,7 +1587,7 @@ Les exemples sont donnés à titre informatif uniquement et ne doivent pas être
 | ID | Catégorie | Contrainte | Comment elle est vérifiée |
 |---|---|---|---|
 | IC-1 | Limite comportementale | « Aucun membre n'use de violence, de menaces ou d'intimidation envers quiconque dans la communauté. » | Un incident signalé est examiné selon le protocole de responsabilisation |
-| IC-2 | Condition de participation | « Chaque membre suit l'orientation sur les processus de sécurité et de résolution des conflits avant de recevoir les clés des bâtiments partagés. » | L'achèvement est consigné dans le registre des états de membre |
+| IC-2 | Condition de participation | « Chaque membre suit l'orientation sur les processus de sécurité et de résolution des conflits avant de recevoir les clés des bâtiments partagés. » | L'achèvement est consigné dans le registre des états d'adhésion |
 | IC-3 | Contrainte écologique | « Aucun pesticide ni herbicide de synthèse n'est utilisé sur les terres de la communauté. » | Le Cercle des Opérations vérifie chaque trimestre les justificatifs d'achat et les carnets de terrain |
 | IC-4 | Contrainte culturelle | « L'adhésion ne dépend jamais de la religion, de la spiritualité ni de l'appartenance politique. » | Les critères d'admission ne contiennent aucun critère fondé sur les croyances ; un·e candidat·e refusé·e peut demander une revue au Cercle de Gouvernance |
 
@@ -1596,7 +1596,7 @@ Les exemples sont donnés à titre informatif uniquement et ne doivent pas être
 - Règle de changement :
   - Décision constitutionnelle, comme pour les invariants
 
-## B.5 Exemple de registre des états de membre (extrait)
+## B.5 Exemple de registre des états d'adhésion (extrait)
 
 | État | Droits | Obligations | Limitations | Condition d'entrée | Condition de sortie |
 |---|---|---|---|---|---|
@@ -1624,7 +1624,7 @@ Les exemples sont donnés à titre informatif uniquement et ne doivent pas être
   3. Déclarer et consigner l'état d'adhésion initial (Membre en période d'essai) ; attribuer un·e parrain/marraine d'intégration
   4. Compléter l'orientation sur les processus de sécurité et de résolution des conflits
   5. Passer en revue les limites du périmètre et ce qui est hors périmètre
-  6. Consigner l'achèvement de l'intégration dans le registre des états de membre, avec la date et les versions des artefacts acceptées
+  6. Consigner l'achèvement de l'intégration dans le registre des états d'adhésion, avec la date et les versions des artefacts acceptées
 - Essai :
   - Durée : 3 mois à compter de la signature
   - Critères d'évaluation : intégration terminée ; 8 heures de contribution consignées par mois ; aucun dossier de responsabilisation ouvert
@@ -1635,7 +1635,7 @@ Les exemples sont donnés à titre informatif uniquement et ne doivent pas être
 
 - État d'adhésion à la signature : Membre en période d'essai
   - Les membres à part entière signent leur propre exemplaire après une décision de transition positive ; il comprend 12 heures de contribution par mois, le droit de vote et le droit d'occuper des rôles
-- Droits d'un membre en période d'essai (comme dans le registre des états de membre, B.5) :
+- Droits d'un membre en période d'essai (comme dans le registre des états d'adhésion, B.5) :
   - Utiliser les espaces partagés, rejoindre les cercles opérationnels et s'exprimer au Cercle Général
   - Lire tous les artefacts RCOS-Core et les registres de décision définis comme transparents
   - Soulever une préoccupation sans représailles ; partir à tout moment ; processus équitable avant toute sortie forcée ou restriction d'accès

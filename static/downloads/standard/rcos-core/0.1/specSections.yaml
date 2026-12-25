@@ -661,7 +661,7 @@
         - id: minimum-states
           question: De quels états d'adhésion avons-nous besoin au minimum ?
           answer: >-
-            Candidat, membre à l'essai ou en période probatoire, membre à part entière, et membre
+            Candidat, membre en période d'essai ou probatoire, membre à part entière, et membre
             sorti. Tu peux en ajouter d'autres.
           ref: 3.1.2
         - id: two-states
@@ -677,14 +677,14 @@
         candidato a ex-membro, e cada estado diz o que essa pessoa pode e tem de fazer.
       questions:
         - id: minimum-states
-          question: De quais estados de membresia precisamos, no mínimo?
+          question: De quais estados de filiação precisamos, no mínimo?
           answer: >-
             Candidato, membro em experiência ou provisório, membro pleno e ex-membro. Vocês podem
             acrescentar outros.
           ref: 3.1.2
         - id: two-states
           question: Alguém pode ser membro pleno em uma área e estar em experiência em outra?
-          answer: Não. Cada pessoa tem exatamente um estado de membresia por vez.
+          answer: Não. Cada pessoa tem exatamente um estado de filiação por vez.
           ref: 3.1.4
 - ref: '3.2'
   layer: 1
@@ -770,14 +770,14 @@
         - id: long-time-guest
           question: Alguém frequenta a comunidade há anos. Essa pessoa é membro?
           answer: >-
-            Não, a menos que tenha passado pela integração. Membresia informal, implícita ou
+            Não, a menos que tenha passado pela integração. Filiação informal, implícita ou
             retroativa não é permitida.
           ref: 3.2.4
         - id: what-onboarding-includes
           question: O que a integração tem de incluir?
           answer: >-
             Uma leitura dos artefatos do RCOS-Core, consentimento explícito às regras da Camada 0 e
-            da Camada 1, e um estado de membresia inicial declarado.
+            da Camada 1, e um estado de filiação inicial declarado.
           ref: 3.2.2
 - ref: '3.3'
   layer: 1
@@ -1070,8 +1070,8 @@
               « Toute personne absente plus de quatre semaines prévient à l'avance la personne
               responsable des adhésions. »
             - >-
-              « Les Membres à l'essai participent à une journée de travail par mois jusqu'à la fin
-              de leur essai. »
+              « Les Membres en période d'essai participent à une journée de travail par mois jusqu'à
+              la fin de leur essai. »
           bad:
             - >-
               « Les membres aident là où c'est nécessaire. » Personne ne peut savoir quand il en a
@@ -1107,9 +1107,9 @@
               pleines, mais chaque achat nécessite l'accord de quelqu'un d'autre. Il manque
               l'autorité pour accomplir la tâche.
             - >-
-              Les Membres à l'essai doivent suivre toutes les règles de la maison, mais ces règles
-              sont dans un dossier que seuls les Membres à part entière peuvent ouvrir. Il manque
-              l'accès.
+              Les Membres en période d'essai doivent suivre toutes les règles de la maison, mais ces
+              règles sont dans un dossier que seuls les Membres à part entière peuvent ouvrir. Il
+              manque l'accès.
             - >-
               Les membres paient une cotisation mensuelle et on leur dit qu'ils peuvent « toujours
               demander » où en sont les finances. Le droit n'est pas documenté.
@@ -1119,7 +1119,7 @@
       inShort: >-
         Cada obrigação tem um limite claro e um direito correspondente: de quem se espera algo
         também recebe os direitos, o acesso ou a autoridade necessários para fazê-lo. Os dois estão
-        escritos para cada estado de membresia.
+        escritos para cada estado de filiação.
       questions:
         - id: open-ended-obligation
           question: Podemos pedir que os membros "ajudem onde for preciso"?
@@ -1131,10 +1131,10 @@
             - '"Cada membro dedica 8 horas por mês a uma tarefa da escala de manutenção."'
             - >-
               "Quem for ficar fora por mais de quatro semanas avisa antes a pessoa responsável pela
-              membresia."
+              filiação."
             - >-
-              "Membros em Experiência participam de um dia de trabalho por mês até o fim da
-              experiência."
+              "Membros em Período de Experiência participam de um dia de trabalho por mês até o fim
+              da experiência."
           bad:
             - >-
               "Os membros ajudam onde for preciso." Ninguém consegue saber quando já fez o
@@ -1169,8 +1169,8 @@
               A pessoa responsável pela cozinha precisa manter a despensa abastecida, mas cada
               compra depende da aprovação de outra pessoa. Falta a autoridade para cumprir a tarefa.
             - >-
-              Membros em Experiência precisam seguir todas as regras da casa, mas as regras estão em
-              uma pasta que só Membros Plenos conseguem abrir. Falta o acesso.
+              Membros em Período de Experiência precisam seguir todas as regras da casa, mas as
+              regras estão em uma pasta que só Membros Plenos conseguem abrir. Falta o acesso.
             - >-
               Os membros pagam uma contribuição mensal e ouvem que "sempre podem perguntar" sobre as
               finanças. O direito não está documentado.
@@ -1357,7 +1357,7 @@
           question: A comunidade pode condicionar a saída ao pagamento de algo?
           answer: >-
             A saída tem de permanecer possível a qualquer momento, e sair não pode custar direitos
-            além daqueles ligados à membresia. Qualquer separação de bens ou responsabilidades é
+            além daqueles ligados à filiação. Qualquer separação de bens ou responsabilidades é
             definida de antemão, não inventada na hora da despedida.
           ref: 3.6.1
         - id: forced-exit
@@ -1511,8 +1511,8 @@
         - id: which-documents
           question: De quais documentos a Camada 1 precisa?
           answer: >-
-            Um Acordo de Membresia, um Protocolo de Integração, um Protocolo de Saída e Separação e
-            um Registro de Estados de Membresia.
+            Um Acordo de Filiação, um Protocolo de Integração, um Protocolo de Saída e Separação e
+            um Registro de Estados de Filiação.
           ref: 3.8.1
 - ref: '4.1'
   layer: 2
@@ -2198,7 +2198,7 @@
         - id: private-property
           question: A comunidade pode decidir sobre a propriedade privada dos membros?
           answer: >-
-            Só na medida em que o escopo, os acordos de associação ou outros artefatos governados
+            Só na medida em que o escopo, os acordos de filiação ou outros artefatos governados
             disserem isso explicitamente.
           ref: 5.1.5
 - ref: '5.2'

@@ -11,6 +11,8 @@
 
 > Define cómo una persona se convierte en miembro: los criterios de admisión, los pasos de incorporación, el estado de membresía con el que empieza y cómo se evalúa y registra el período de prueba.
 
+**Cómo encajan los cuatro documentos de la Capa 1:** el [Registro de Estados de Membresía](https://rcos.ecohubs.community/es/templates/layer-1/membership-state-registry) dice qué significa cada estado; el [Protocolo de Incorporación](https://rcos.ecohubs.community/es/templates/layer-1/onboarding-protocol), cómo se avanza; el [Acuerdo de Membresía](https://rcos.ecohubs.community/es/templates/layer-1/membership-agreement), qué se firma; y el [Protocolo de Salida y Separación](https://rcos.ecohubs.community/es/templates/layer-1/exit-protocol), cómo se sale.
+
 ---
 
 ## Criterios de Admisión
@@ -21,6 +23,8 @@
 2. _<Criterio 2, p. ej. disposición a contribuir activamente en al menos una categoría reconocida.>_
 3. _<Criterio 3, p. ej. sin expulsión forzosa ni rechazo previo en los últimos X meses.>_
 4. _<Criterio 4, p. ej. formulario de solicitud completado de buena fe — sin tergiversación.>_
+
+**Quién decide la admisión:** el órgano que la Matriz de Decisiones (Capa 2) indica para la admisión de miembros: _<órgano que decide la admisión, p. ej., el Círculo General; un rechazo se comunica por escrito, con sus motivos.>_
 
 La membresía solo comienza a través de este proceso de incorporación. No se permite la membresía informal, implícita o retroactiva.
 
@@ -56,17 +60,24 @@ La membresía solo comienza a través de este proceso de incorporación. No se p
 
 *Cláusulas RCOS: [3.3.1](https://rcos.ecohubs.community/es/standard/core/0.1/layer-1-membership-system#3.3.1), [3.3.2](https://rcos.ecohubs.community/es/standard/core/0.1/layer-1-membership-system#3.3.2), [3.3.3](https://rcos.ecohubs.community/es/standard/core/0.1/layer-1-membership-system#3.3.3), [3.3.4](https://rcos.ecohubs.community/es/standard/core/0.1/layer-1-membership-system#3.3.4)*
 
-- **Duración:** _<p. ej. 30 días desde la firma del Acuerdo de Membresía.>_
+- **Duración:** _<p. ej. 3 meses desde la firma del Acuerdo de Membresía.>_
 - **Criterios de evaluación:** _<p. ej. todos los pasos para Miembros en Prueba completados y registrados; mínimo de participación cumplido.>_
-- **Decisión de transición:** _<p. ej. automática al completar; o por votación.>_
-- **Periodo de gracia:** _<p. ej. X días adicionales si la incorporación no se completa a tiempo.>_
-- **Fallo en completar:** _<p. ej. proceso de salida activado automáticamente tras agotarse el periodo total.>_
-- **Extensión:** _<p. ej. extensión única de X días bajo solicitud.>_
 - **Derechos durante la prueba:** _<consultar el Registro de Estados de Membresía.>_
 - **Obligaciones durante la prueba:** _<consultar el Acuerdo de Membresía para Miembros en Prueba; cada obligación es explícita, aunque los derechos estén limitados.>_
-- **Bloqueo de nueva solicitud:** _<p. ej. los miembros que salieron por incorporación incompleta no pueden volver a solicitar durante X meses.>_
+- **Quién decide, y para cuándo:** _<quién decide al final de la prueba, p. ej. el Círculo General, según la Matriz de Decisiones, en su última reunión antes de que termine la prueba.>_
 
-Una prueba nunca continúa sin una decisión. Si no conduce a la membresía plena, comienza el proceso de salida o de extensión definido arriba.
+### Fin de la Prueba
+
+La prueba termina con una decisión registrada. Hay tres resultados posibles:
+
+1. **Miembro Pleno:** _<resultado 1, membresía plena, p. ej. se cumplen los criterios; siguen los pasos de Convertirse en Miembro Pleno.>_
+2. **Una extensión:** _<resultado 2, extensión, p. ej. una sola vez, de hasta 3 meses; se indica a la persona por escrito qué criterios siguen pendientes.>_
+3. **Salida:** _<resultado 3, salida, p. ej. no se cumplen los criterios; se escucha a la persona antes de la decisión y recibe los motivos por escrito. Los accesos y pertenencias se resuelven con la lista de verificación de separación del Protocolo de Salida y Separación.>_
+
+- **Si nadie decide a tiempo:** _<qué pasa si nadie decide a tiempo, p. ej. la única extensión empieza automáticamente, por 30 días; si después sigue sin haber decisión, la persona responsable de membresía decide en 7 días, según los criterios de arriba.>_
+- **Volver a solicitar:** _<tiempo de espera tras una salida al final de una prueba, p. ej. X meses.>_
+
+Una prueba nunca se prolonga sin más. Si no conduce a la membresía plena, empieza la extensión o la salida definida arriba. Una mala conducta durante la prueba se trata a través de la Capa 4, como con cualquier miembro.
 
 ## Registro de Finalización
 

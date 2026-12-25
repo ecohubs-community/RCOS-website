@@ -33,11 +33,11 @@ sections:
         body: Escopo não é só sobre coisas — é sobre quais tipos de perguntas a comunidade tem direito de responder coletivamente. Nomear os domínios de decisão deixa inequívoco onde a autoridade coletiva se aplica e onde um indivíduo ou parte externa ainda decide, evitando a captura silenciosa de território decisório.
       instructions:
         summary: Como preencher
-        body: Liste as categorias de decisões sobre as quais a comunidade tem autoridade. Estas se conectam às camadas posteriores (governança, associação, tesouraria, etc.) — nomeie-as em um nível que deixe claro quais tipos de perguntas a comunidade decide em conjunto.
+        body: Liste as categorias de decisões sobre as quais a comunidade tem autoridade. Estas se conectam às camadas posteriores (governança, filiação, tesouraria, etc.) — nomeie-as em um nível que deixe claro quais tipos de perguntas a comunidade decide em conjunto.
       m1:
         md: |-
           1. _<Domínio de decisão 1, ex.: regras de governança e processos de decisão (Camada 2).>_
-          2. _<Domínio de decisão 2, ex.: regras de associação e admissão (Camada 1).>_
+          2. _<Domínio de decisão 2, ex.: regras de filiação e admissão (Camada 1).>_
           3. _<Domínio de decisão 3, ex.: tesouraria e alocação de recursos compartilhados (Camada 3).>_
           4. _<Domínio de decisão 4.>_
   in-scope-activities-and-responsibilities:

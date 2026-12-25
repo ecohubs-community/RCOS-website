@@ -11,19 +11,53 @@
 
 > Listet jeden Mitgliedschaftsstatus auf, den eure Gemeinschaft kennt, mit seinen Rechten, Pflichten und Einschränkungen und den Wegen zwischen den Status. Jede Person hat zu jedem Zeitpunkt genau einen Status.
 
+**So gehören die vier Dokumente der Schicht 1 zusammen:** Das [Mitgliedschaftsstatus-Register](https://rcos.ecohubs.community/de/templates/layer-1/membership-state-registry) sagt, was jeder Status bedeutet, das [Onboarding-Protokoll](https://rcos.ecohubs.community/de/templates/layer-1/onboarding-protocol), wie man aufsteigt, die [Mitgliedschaftsvereinbarung](https://rcos.ecohubs.community/de/templates/layer-1/membership-agreement), was man unterschreibt, und das [Austritts- & Trennungsprotokoll](https://rcos.ecohubs.community/de/templates/layer-1/exit-protocol), wie man geht.
+
 ---
 
 ## Definierte Mitgliedschaftsstatus
 
 *RCOS-Klauseln: [3.1.1](https://rcos.ecohubs.community/de/standard/core/0.1/layer-1-membership-system#3.1.1), [3.1.2](https://rcos.ecohubs.community/de/standard/core/0.1/layer-1-membership-system#3.1.2), [3.1.3](https://rcos.ecohubs.community/de/standard/core/0.1/layer-1-membership-system#3.1.3), [3.1.4](https://rcos.ecohubs.community/de/standard/core/0.1/layer-1-membership-system#3.1.4), [3.1.5](https://rcos.ecohubs.community/de/standard/core/0.1/layer-1-membership-system#3.1.5)*
 
-| Status | Rechte | Pflichten | Einschränkungen | Eintrittsbedingung | Austrittsbedingung |
-|---|---|---|---|---|---|
-| Bewerber·in | _<Rechte>_ | _<Pflichten>_ | _<Einschränkungen>_ | _<Eintritt>_ | _<Austritt>_ |
-| Probemitglied | _<Rechte>_ | _<Pflichten>_ | _<Einschränkungen>_ | _<Eintritt>_ | _<Austritt>_ |
-| Vollmitglied | _<Rechte>_ | _<Pflichten>_ | _<Einschränkungen>_ | _<Eintritt>_ | _<Austritt>_ |
-| Ausgetretenes Mitglied | _<Rechte>_ | _<Pflichten>_ | _<Einschränkungen>_ | _<Eintritt>_ | _<Austritt>_ |
-| _<Weiterer Status, falls vorhanden, z. B. Suspendiertes Mitglied>_ | _<Rechte>_ | _<Pflichten>_ | _<Einschränkungen>_ | _<Eintritt>_ | _<Austritt>_ |
+### Bewerber:in
+
+- **Rechte:** _<Rechte im Status Bewerber:in, z. B. offene Treffen besuchen; alle RCOS-Core-Artefakte der Gemeinschaft lesen.>_
+- **Pflichten:** _<Pflichten im Status Bewerber:in, z. B. wahrheitsgemäße Angaben machen.>_
+- **Einschränkungen:** _<Einschränkungen im Status Bewerber:in, z. B. keine Stimme, keine Rollen, keine Nutzung von Räumen nur für Mitglieder.>_
+- **Beginnt, wenn:** _<Beginn des Status Bewerber:in, z. B. die schriftliche Bewerbung ist eingegangen.>_
+- **Endet, wenn:** _<Ende des Status Bewerber:in, z. B. als Probemitglied aufgenommen, zurückgezogen oder mit Begründung abgelehnt.>_
+
+### Probemitglied
+
+- **Rechte:** _<Rechte als Probemitglied, z. B. gemeinsame Räume nutzen; an allen Treffen teilnehmen und mitreden.>_
+- **Pflichten:** _<Pflichten als Probemitglied, z. B. die Onboarding-Schritte abschließen; so viel beitragen, wie die Mitgliedschaftsvereinbarung für Probemitglieder festlegt.>_
+- **Einschränkungen:** _<Einschränkungen als Probemitglied, z. B. keine Stimme bei strategischen oder konstitutionellen Entscheidungen; keine Rollen.>_
+- **Beginnt, wenn:** _<Beginn als Probemitglied, z. B. die Aufnahme ist entschieden, die Mitgliedschaftsvereinbarung unterschrieben und der Status dokumentiert.>_
+- **Endet, wenn:** _<Ende als Probemitglied, z. B. die Entscheidung am Ende der Probezeit: Vollmitglied oder Austritt. Bei einer Verlängerung bleibt die Person in diesem Status.>_
+
+### Vollmitglied
+
+- **Rechte:** _<Rechte als Vollmitglied, z. B. alles, was ein Probemitglied darf; abstimmen wie in der Entscheidungsmatrix festgelegt; Rollen übernehmen.>_
+- **Pflichten:** _<Pflichten als Vollmitglied, z. B. so viel beitragen, wie die Mitgliedschaftsvereinbarung für Vollmitglieder festlegt; die Kosten aus dem Jahresbudget mittragen.>_
+- **Einschränkungen:** _<Einschränkungen als Vollmitglied, z. B. höchstens 2 Rollen gleichzeitig.>_
+- **Beginnt, wenn:** _<Beginn als Vollmitglied, z. B. die Probezeit endet mit einer positiven Entscheidung, die Vereinbarung für Vollmitglieder ist unterschrieben und der neue Status dokumentiert.>_
+- **Endet, wenn:** _<Ende als Vollmitglied, z. B. freiwilliger Austritt oder erzwungener Austritt über Schicht 4.>_
+
+### Ausgetretenes Mitglied
+
+- **Rechte:** _<Rechte als ausgetretenes Mitglied, z. B. die eigenen Unterlagen einsehen; Geld erhalten, das die Gemeinschaft noch schuldet.>_
+- **Pflichten:** _<Pflichten als ausgetretenes Mitglied, z. B. Schlüssel und gemeinsames Eigentum zurückgeben.>_
+- **Einschränkungen:** _<Einschränkungen als ausgetretenes Mitglied, z. B. keine Stimme, keine Rollen, kein Zugang zu Räumen nur für Mitglieder.>_
+- **Beginnt, wenn:** _<Beginn als ausgetretenes Mitglied, z. B. das Austrittsdatum ist dokumentiert.>_
+- **Endet, wenn:** _<Ende als ausgetretenes Mitglied, z. B. endet nicht von selbst; wer zurückkommt, beginnt erneut als Bewerber:in.>_
+
+### _<Weiterer Status, falls vorhanden, z. B. Suspendiertes Mitglied>_
+
+- **Rechte:** _<Rechte im weiteren Status, z. B. Wohnraum und Zugang zu Gemeinschaftsunterlagen bleiben.>_
+- **Pflichten:** _<Pflichten im weiteren Status, z. B. am laufenden Rechenschaftsverfahren mitwirken.>_
+- **Einschränkungen:** _<Einschränkungen im weiteren Status, z. B. keine Stimme und keine Rollen.>_
+- **Beginnt, wenn:** _<Beginn des weiteren Status, z. B. eine Suspendierung, die nach dem Austritts- & Trennungsprotokoll beschlossen wurde.>_
+- **Endet, wenn:** _<Ende des weiteren Status, z. B. das Enddatum oder die Überprüfung, je nachdem, was zuerst kommt.>_
 
 > Keine Person darf mehrere Mitgliedschaftsstatus gleichzeitig innehaben.
 > Keine Rechte oder Pflichten dürfen außerhalb des aktuellen Mitgliedschaftsstatus der Person angenommen werden.

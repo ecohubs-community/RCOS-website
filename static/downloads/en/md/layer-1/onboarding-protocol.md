@@ -11,6 +11,8 @@
 
 > Defines how a person becomes a member: the admission criteria, the onboarding steps, the membership state they start in, and how the trial period is evaluated and recorded.
 
+**How the four Layer 1 documents fit together:** the [Membership State Registry](https://rcos.ecohubs.community/templates/layer-1/membership-state-registry) says what each state means, the [Onboarding Protocol](https://rcos.ecohubs.community/templates/layer-1/onboarding-protocol) how people move up, the [Membership Agreement](https://rcos.ecohubs.community/templates/layer-1/membership-agreement) what they sign, and the [Exit & Separation Protocol](https://rcos.ecohubs.community/templates/layer-1/exit-protocol) how they leave.
+
 ---
 
 ## Admission Criteria
@@ -21,6 +23,8 @@
 2. _<Criterion 2, e.g. willingness to actively contribute in at least one recognized category.>_
 3. _<Criterion 3, e.g. no prior forced exit or rejection within the last X months.>_
 4. _<Criterion 4, e.g. completion of the application form in good faith — no misrepresentation.>_
+
+**Who decides on admission:** the body named for membership admission in the Decision Matrix (Layer 2): _<body that decides on admission, e.g. the General Circle; a refusal is given in writing, with reasons.>_
 
 Membership starts only through this onboarding process. Informal, implicit, or retroactive membership is not permitted.
 
@@ -56,17 +60,24 @@ Membership starts only through this onboarding process. Informal, implicit, or r
 
 *RCOS clauses: [3.3.1](https://rcos.ecohubs.community/standard/core/0.1/layer-1-membership-system#3.3.1), [3.3.2](https://rcos.ecohubs.community/standard/core/0.1/layer-1-membership-system#3.3.2), [3.3.3](https://rcos.ecohubs.community/standard/core/0.1/layer-1-membership-system#3.3.3), [3.3.4](https://rcos.ecohubs.community/standard/core/0.1/layer-1-membership-system#3.3.4)*
 
-- **Duration:** _<e.g. 30 days from signing the Membership Agreement.>_
+- **Duration:** _<e.g. 3 months from signing the Membership Agreement.>_
 - **Evaluation criteria:** _<e.g. all Trial Member steps completed and recorded; participation minimum met.>_
-- **Transition decision:** _<e.g. automatic on completion; or vote-based.>_
-- **Grace period:** _<e.g. additional X days if onboarding not complete on time.>_
-- **Failure to complete:** _<e.g. exit process triggered automatically after total period elapses.>_
-- **Extension:** _<e.g. one-time X-day extension on request.>_
 - **Rights during trial:** _<reference Membership State Registry.>_
 - **Obligations during trial:** _<reference Membership Agreement for Trial Members; every obligation is explicit, even where rights are limited.>_
-- **Re-application block:** _<e.g. members exited due to incomplete onboarding may not reapply for X months.>_
+- **Who decides, and by when:** _<who decides at the end of the trial, e.g. the General Circle, as set in the Decision Matrix, at its last meeting before the trial ends.>_
 
-A trial never continues without a decision. If it does not lead to full membership, the exit or extension process defined above starts.
+### End of the Trial
+
+The trial ends with a recorded decision. There are three possible outcomes:
+
+1. **Full member:** _<outcome 1, full membership, e.g. the criteria are met; the steps under Becoming a Full Member follow.>_
+2. **One extension:** _<outcome 2, extension, e.g. once, for up to 3 months; the person is told in writing which criteria are still open.>_
+3. **Exit:** _<outcome 3, exit, e.g. the criteria are not met; the person is heard before the decision and gets the reasons in writing. Access and belongings are handled with the separation checklist in the Exit & Separation Protocol.>_
+
+- **If nobody decides in time:** _<what happens if nobody decides in time, e.g. the one extension starts automatically, for 30 days; if there is still no decision after that, the Membership Steward decides within 7 days, on the criteria above.>_
+- **Applying again:** _<waiting time after an exit at the end of a trial, e.g. X months.>_
+
+A trial never simply runs on. If it does not lead to full membership, the extension or exit defined above starts. Misconduct during a trial is handled through Layer 4, as for every member.
 
 ## Completion Record
 

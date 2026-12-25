@@ -1,5 +1,5 @@
 lang: es
-sourceHash: fa4add70
+sourceHash: 'ebc903d5'
 sections:
   '3.1':
     inShort: Toda persona vinculada a la comunidad está en exactamente un estado con nombre claro, desde solicitante hasta miembro saliente, y cada estado dice qué puede hacer y qué tiene que hacer esa persona.
@@ -177,9 +177,10 @@ templates:
       - ¿Quién toma la decisión al final de la prueba, y cómo?
       - Durante la prueba, ¿qué obligaciones se aplican, y cómo las conoce el nuevo miembro? (Qué derechos están limitados está fijado en el Registro de Estados de Membresía.)
       - 'Si la prueba no termina en membresía plena, ¿qué pasa: se puede extender, por cuánto tiempo y cuántas veces, y cuándo empieza la salida?'
+      - ¿Qué pasa si la prueba termina y nadie ha decidido?
       - Después de una salida al final de una prueba, ¿cuánto tiempo pasa antes de que alguien pueda volver a solicitar?
     examples:
-      - La prueba dura 6 meses desde el día en que la persona firma, y todas las obligaciones de miembro se aplican por completo. Se la evalúa por haber completado todos los pasos para Miembros en Prueba y haber cumplido el mínimo de participación en al menos 5 de los 6 meses. Al final, los miembros plenos deciden por consentimiento en una asamblea general. Si no se cumplen los criterios, la prueba se puede extender una vez por hasta 3 meses; después de eso empieza el proceso de salida, y la persona puede volver a solicitar al cabo de 12 meses.
+      - La prueba dura 6 meses desde el día en que la persona firma, y todas las obligaciones de miembro se aplican por completo. Se la evalúa por haber completado todos los pasos para Miembros en Prueba y haber cumplido el mínimo de participación en al menos 5 de los 6 meses. Al final, los miembros plenos deciden por consentimiento en una asamblea general. Si no se cumplen los criterios, la prueba se puede extender una vez por hasta 3 meses; después de eso la persona sale, con los motivos por escrito, y puede volver a solicitar al cabo de 12 meses. Si la asamblea no ha decidido al cumplirse los 6 meses, la extensión empieza por sí sola, por 30 días, y después la persona responsable de membresía decide en 7 días.
   onboarding-protocol.completion-record:
     question: ¿Cómo registramos que alguien ha terminado de incorporarse, y qué guarda ese registro?
     prompts:
@@ -225,11 +226,12 @@ templates:
       - ¿Se aplica una misma lista de verificación a cada salida, tanto si alguien se va por decisión propia como si es expulsado, y quién la ejecuta?
       - 'Para cada rol que ocupa alguien: ¿quién lo marca como vacante en el Registro de Roles, y quién lo cubre hasta que se ocupe de nuevo?'
       - ¿Cómo se liberan o se traspasan sus tareas en curso, y a quién?
+      - ¿Qué llaves, cuentas y cosas compartidas recibió la persona al entrar, y quién recoge cada una?
       - ¿Quién le quita el acceso al dinero (cuentas bancarias, monederos, derechos de firma), y para cuándo?
       - ¿Quién revoca su acceso de administración a nuestras plataformas y cuentas compartidas, y cómo confirmamos que está hecho?
       - ¿Cómo se liquidan o se transfieren las obligaciones en cualquiera de los dos sentidos antes de finalizar la salida?
     examples:
-      - La misma lista de verificación se ejecuta en cada salida, voluntaria o no, dirigida por la persona responsable de membresía. En 24 horas, la administración de la plataforma revoca todos los accesos de administración y a cuentas compartidas, y la tesorería quita a la persona como firmante de la cuenta bancaria. En 7 días sus roles se marcan como vacantes en el Registro de Roles y sus tareas abiertas se traspasan en el tablero de tareas. El dinero que se deba en cualquiera de los dos sentidos se liquida, o se recoge en un acuerdo de devolución, antes de marcar la salida como completada.
+      - La misma lista de verificación se ejecuta en cada salida, voluntaria o no, dirigida por la persona responsable de membresía. En 24 horas, la administración de la plataforma revoca todos los accesos de administración y a cuentas compartidas, y la tesorería quita a la persona como firmante de la cuenta bancaria. En la fecha de salida devuelve sus llaves y las herramientas prestadas. En 7 días sus roles se marcan como vacantes en el Registro de Roles y sus tareas abiertas se traspasan en el tablero de tareas. El dinero que se deba en cualquiera de los dos sentidos se liquida, o se recoge en un acuerdo de devolución, antes de marcar la salida como completada.
   exit-protocol.ratification-record:
     question: ¿Quién adoptó este protocolo de salida, cuándo y cómo se decidió?
   membership-state-registry.defined-membership-states:
@@ -241,6 +243,6 @@ templates:
       - ¿Cómo nos aseguramos de que nadie tenga dos estados a la vez?
       - ¿Cómo nos aseguramos de que nadie reclame un derecho, ni se le exija una obligación, que su estado actual no le da?
     examples:
-      - 'Solicitante: puede asistir a las reuniones abiertas; debe dar información honesta; entra al solicitar, sale con la decisión de admisión. Miembro en Prueba: puede asistir a todas las reuniones y hablar, no puede votar ni ocupar roles; sigue la rotación de trabajo; entra al firmar, sale con la decisión de la prueba. Miembro Pleno: vota y ocupa roles; contribuye cada mes y comparte los costos; entra cuando se registra el nuevo estado tras la prueba, sale al salir. Miembro Saliente: conserva el acceso a sus propios registros, no tiene obligaciones; puede volver a solicitar como Solicitante. Cada persona tiene exactamente un estado a la vez.'
+      - 'Solicitante: puede asistir a las reuniones abiertas; debe dar información honesta; entra al solicitar, sale con la decisión de admisión. Miembro en Prueba: puede asistir a todas las reuniones y hablar, no puede votar ni ocupar roles; sigue la rotación de trabajo; entra al firmar, sale con la decisión de la prueba. Miembro Pleno: vota y ocupa roles; contribuye cada mes y comparte los costos; entra cuando se registra el nuevo estado tras la prueba, sale al salir. Miembro Retirado: conserva el acceso a sus propios registros, no tiene obligaciones; puede volver a solicitar como Solicitante. Cada persona tiene exactamente un estado a la vez.'
   membership-state-registry.ratification-record:
     question: ¿Quién adoptó los estados de membresía, cuándo y cómo se decidió?

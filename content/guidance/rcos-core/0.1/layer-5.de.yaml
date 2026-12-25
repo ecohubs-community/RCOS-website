@@ -121,7 +121,7 @@ templates:
       - Wie stellen wir sicher, dass keine einzelne Person oder Rolle der einzige Zugang zu Informationen ist, die andere brauchen – Passwörter, Dateien, Kontakte?
       - Was passiert, wenn jemand Informationen zurückhält, auf die ein Mitglied Anspruch hat?
     examples:
-      - Jedes Vollmitglied kann Entscheidungen, Protokolle, Rollenzuweisungen, Mitgliedsstatus und Beitragsaufzeichnungen im gemeinsamen Laufwerk lesen, ohne jemanden zu fragen. Protokolle werden innerhalb von 48 Stunden veröffentlicht. Jede andere Anfrage nach Informationen, auf die ein Mitglied Anspruch hat, wird innerhalb von fünf Tagen beantwortet. Jedes gemeinsame Konto und jeder gemeinsame Ordner hat mindestens zwei Personen mit Zugang, und Informationen zurückzuhalten, auf die ein Mitglied Anspruch hat, wird in unserem Konfliktprozess als Verantwortlichkeitsfrage behandelt.
+      - Jedes Vollmitglied kann Entscheidungen, Protokolle, Rollenzuweisungen, Mitgliedschaftsstatus und Beitragsaufzeichnungen im gemeinsamen Laufwerk lesen, ohne jemanden zu fragen. Protokolle werden innerhalb von 48 Stunden veröffentlicht. Jede andere Anfrage nach Informationen, auf die ein Mitglied Anspruch hat, wird innerhalb von fünf Tagen beantwortet. Jedes gemeinsame Konto und jeder gemeinsame Ordner hat mindestens zwei Personen mit Zugang, und Informationen zurückzuhalten, auf die ein Mitglied Anspruch hat, wird in unserem Konfliktprozess als Verantwortlichkeitsfrage behandelt.
   operations-manual.documentation-locations-and-update-procedures:
     question: Was schreiben wir auf, wo, und wer darf es lesen – und lässt sich jede Entscheidung darauf zurückführen, wer sie wie getroffen hat?
     prompts:

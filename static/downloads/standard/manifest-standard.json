@@ -26,20 +26,20 @@
       "bytes": 274004
     },
     "rcos-core/0.1/sections.yaml": {
-      "sha256": "84cfd5dcc38cab2ddea94c5f1b28b8090b93ac3caa8a8fc502fd5edc429d5b08",
-      "bytes": 1361118
+      "sha256": "7a80f047e69015c75ef2a9a4bcf53ec2afb8d1bafb5de0aff5e71d78a074a391",
+      "bytes": 1397698
     },
     "rcos-core/0.1/artifacts.yaml": {
-      "sha256": "8128eb8dff778bf014e317af239542694c0e2e25242fc28d8af0c168880404f6",
-      "bytes": 42692
+      "sha256": "2fc519bdc3b3a177ea050b7ef2f560ee98ac1a90e9bd6118a8d46daa60475726",
+      "bytes": 42684
     },
     "rcos-core/0.1/glossary.yaml": {
       "sha256": "6d63d85757135aab4298484364330ec5266c758e8dd2f78c5e38516d16c2056e",
       "bytes": 42152
     },
     "rcos-core/0.1/specSections.yaml": {
-      "sha256": "47b32551a639b350e10c6132c0defe38ef43c0bf6f6ab98b66358f65635eb83b",
-      "bytes": 203883
+      "sha256": "282cf0cec28bc803e05fdc6d01d9bb8e79b354a29a97de54bbfe8902caf9daf6",
+      "bytes": 203929
     },
     "rcos-core/0.1/meta.yaml": {
       "sha256": "7db19238b594c481e85497ed218878edc786aa54c27dc813eb52eec357f14d28",

@@ -1,5 +1,5 @@
 lang: de
-sourceHash: 'c6c69f5b'
+sourceHash: '6443e9ff'
 title: Mitgliedschaftsstatus-Register
 preamble: |-
   - **Schicht:** 1 — Mitgliedschaftssystem
@@ -8,33 +8,71 @@ preamble: |-
 
   > Listet jeden Mitgliedschaftsstatus auf, den eure Gemeinschaft kennt, mit seinen Rechten, Pflichten und Einschränkungen und den Wegen zwischen den Status. Jede Person hat zu jedem Zeitpunkt genau einen Status.
 
+  **So gehören die vier Dokumente der Schicht 1 zusammen:** Das [Mitgliedschaftsstatus-Register](rcos:template/membership-state-registry) sagt, was jeder Status bedeutet, das [Onboarding-Protokoll](rcos:template/onboarding-protocol), wie man aufsteigt, die [Mitgliedschaftsvereinbarung](rcos:template/membership-agreement), was man unterschreibt, und das [Austritts- & Trennungsprotokoll](rcos:template/exit-protocol), wie man geht.
+
   ---
 sections:
   defined-membership-states:
     title: Definierte Mitgliedschaftsstatus
     blocks:
       rationale:
-        summary: Warum eine einzige Statustabelle?
-        body: Rechte und Pflichten, die über verschiedene Dokumente verstreut sind, driften auseinander. Alle Status, ihre Rechte, Pflichten und Übergänge in einer Tabelle zu sammeln, macht das Mitgliedschaftssystem auf einen Blick überprüfbar — ihr seht jede Tür in die und aus der Gemeinschaft und was jede davon gewährt. Falls zwei Dokumente jemals widersprüchlich sind, ist dieses Register der Schiedsrichter.
+        summary: 'Warum alle Status an einem Ort?'
+        body: 'Rechte und Pflichten, die über verschiedene Dokumente verstreut sind, driften auseinander. Alle Status, ihre Rechte, Pflichten und Übergänge in einem Dokument zu sammeln, macht das Mitgliedschaftssystem auf einen Blick überprüfbar — ihr seht jede Tür in die und aus der Gemeinschaft und was jede davon gewährt. Falls zwei Dokumente jemals widersprüchlich sind, ist dieses Register der Schiedsrichter.'
       instructions:
         summary: Wie ihr das ausfüllt
-        body: 'Die vier benannten Status sind das Minimum, das der Standard verlangt. Behaltet sie bei und ergänzt nur dann eine Zeile, wenn ihr einen weiteren Status wirklich nutzt (z. B. Suspendiertes Mitglied). Listet für jeden Status Rechte, Pflichten, Einschränkungen (was eine Person in diesem Status noch nicht oder nicht mehr kann), Eintrittsbedingung und Austrittsbedingung auf. Haltet die Status gegenseitig ausschließend — keine Person darf zwei Status gleichzeitig innehaben. Haltet jede Zelle kurz: Die Mitgliedschaftsvereinbarung führt die Rechte und Pflichten des Status, für den jemand unterschreibt, vollständig aus.'
+        body: 'Die vier benannten Status sind das Minimum, das der Standard verlangt. Behaltet sie bei und ergänzt nur dann einen Block, wenn ihr einen weiteren Status wirklich nutzt (z. B. Suspendiertes Mitglied); sonst löscht den letzten Block. Listet für jeden Status Rechte, Pflichten und Einschränkungen auf (was eine Person in diesem Status noch nicht oder nicht mehr kann) sowie, wodurch er beginnt und endet. Haltet die Status gegenseitig ausschließend — keine Person darf zwei Status gleichzeitig innehaben. Haltet jeden Eintrag kurz: Die Mitgliedschaftsvereinbarung führt die Rechte und Pflichten des Status, für den jemand unterschreibt, vollständig aus.'
       m1:
-        md: |-
-          | Status | Rechte | Pflichten | Einschränkungen | Eintrittsbedingung | Austrittsbedingung |
-          |---|---|---|---|---|---|
-          | Bewerber·in | _<Rechte>_ | _<Pflichten>_ | _<Einschränkungen>_ | _<Eintritt>_ | _<Austritt>_ |
-          | Probemitglied | _<Rechte>_ | _<Pflichten>_ | _<Einschränkungen>_ | _<Eintritt>_ | _<Austritt>_ |
-          | Vollmitglied | _<Rechte>_ | _<Pflichten>_ | _<Einschränkungen>_ | _<Eintritt>_ | _<Austritt>_ |
-          | Ausgetretenes Mitglied | _<Rechte>_ | _<Pflichten>_ | _<Einschränkungen>_ | _<Eintritt>_ | _<Austritt>_ |
-          | _<Weiterer Status, falls vorhanden, z. B. Suspendiertes Mitglied>_ | _<Rechte>_ | _<Pflichten>_ | _<Einschränkungen>_ | _<Eintritt>_ | _<Austritt>_ |
+        md: '### Bewerber:in'
       m2:
+        md: |-
+          - **Rechte:** _<Rechte im Status Bewerber:in, z. B. offene Treffen besuchen; alle RCOS-Core-Artefakte der Gemeinschaft lesen.>_
+          - **Pflichten:** _<Pflichten im Status Bewerber:in, z. B. wahrheitsgemäße Angaben machen.>_
+          - **Einschränkungen:** _<Einschränkungen im Status Bewerber:in, z. B. keine Stimme, keine Rollen, keine Nutzung von Räumen nur für Mitglieder.>_
+          - **Beginnt, wenn:** _<Beginn des Status Bewerber:in, z. B. die schriftliche Bewerbung ist eingegangen.>_
+          - **Endet, wenn:** _<Ende des Status Bewerber:in, z. B. als Probemitglied aufgenommen, zurückgezogen oder mit Begründung abgelehnt.>_
+      m3:
+        md: '### Probemitglied'
+      m4:
+        md: |-
+          - **Rechte:** _<Rechte als Probemitglied, z. B. gemeinsame Räume nutzen; an allen Treffen teilnehmen und mitreden.>_
+          - **Pflichten:** _<Pflichten als Probemitglied, z. B. die Onboarding-Schritte abschließen; so viel beitragen, wie die Mitgliedschaftsvereinbarung für Probemitglieder festlegt.>_
+          - **Einschränkungen:** _<Einschränkungen als Probemitglied, z. B. keine Stimme bei strategischen oder konstitutionellen Entscheidungen; keine Rollen.>_
+          - **Beginnt, wenn:** _<Beginn als Probemitglied, z. B. die Aufnahme ist entschieden, die Mitgliedschaftsvereinbarung unterschrieben und der Status dokumentiert.>_
+          - **Endet, wenn:** _<Ende als Probemitglied, z. B. die Entscheidung am Ende der Probezeit: Vollmitglied oder Austritt. Bei einer Verlängerung bleibt die Person in diesem Status.>_
+      m5:
+        md: '### Vollmitglied'
+      m6:
+        md: |-
+          - **Rechte:** _<Rechte als Vollmitglied, z. B. alles, was ein Probemitglied darf; abstimmen wie in der Entscheidungsmatrix festgelegt; Rollen übernehmen.>_
+          - **Pflichten:** _<Pflichten als Vollmitglied, z. B. so viel beitragen, wie die Mitgliedschaftsvereinbarung für Vollmitglieder festlegt; die Kosten aus dem Jahresbudget mittragen.>_
+          - **Einschränkungen:** _<Einschränkungen als Vollmitglied, z. B. höchstens 2 Rollen gleichzeitig.>_
+          - **Beginnt, wenn:** _<Beginn als Vollmitglied, z. B. die Probezeit endet mit einer positiven Entscheidung, die Vereinbarung für Vollmitglieder ist unterschrieben und der neue Status dokumentiert.>_
+          - **Endet, wenn:** _<Ende als Vollmitglied, z. B. freiwilliger Austritt oder erzwungener Austritt über Schicht 4.>_
+      m7:
+        md: '### Ausgetretenes Mitglied'
+      m8:
+        md: |-
+          - **Rechte:** _<Rechte als ausgetretenes Mitglied, z. B. die eigenen Unterlagen einsehen; Geld erhalten, das die Gemeinschaft noch schuldet.>_
+          - **Pflichten:** _<Pflichten als ausgetretenes Mitglied, z. B. Schlüssel und gemeinsames Eigentum zurückgeben.>_
+          - **Einschränkungen:** _<Einschränkungen als ausgetretenes Mitglied, z. B. keine Stimme, keine Rollen, kein Zugang zu Räumen nur für Mitglieder.>_
+          - **Beginnt, wenn:** _<Beginn als ausgetretenes Mitglied, z. B. das Austrittsdatum ist dokumentiert.>_
+          - **Endet, wenn:** _<Ende als ausgetretenes Mitglied, z. B. endet nicht von selbst; wer zurückkommt, beginnt erneut als Bewerber:in.>_
+      m9:
+        md: '### _<Weiterer Status, falls vorhanden, z. B. Suspendiertes Mitglied>_'
+      m10:
+        md: |-
+          - **Rechte:** _<Rechte im weiteren Status, z. B. Wohnraum und Zugang zu Gemeinschaftsunterlagen bleiben.>_
+          - **Pflichten:** _<Pflichten im weiteren Status, z. B. am laufenden Rechenschaftsverfahren mitwirken.>_
+          - **Einschränkungen:** _<Einschränkungen im weiteren Status, z. B. keine Stimme und keine Rollen.>_
+          - **Beginnt, wenn:** _<Beginn des weiteren Status, z. B. eine Suspendierung, die nach dem Austritts- & Trennungsprotokoll beschlossen wurde.>_
+          - **Endet, wenn:** _<Ende des weiteren Status, z. B. das Enddatum oder die Überprüfung, je nachdem, was zuerst kommt.>_
+      m11:
         md: |-
           > Keine Person darf mehrere Mitgliedschaftsstatus gleichzeitig innehaben.
           > Keine Rechte oder Pflichten dürfen außerhalb des aktuellen Mitgliedschaftsstatus der Person angenommen werden.
           >
           > Die Mitgliedschaftsvereinbarung führt die hier gelisteten Rechte und Pflichten aus. Widersprechen sich beide, gilt dieses Register, bis beide korrigiert sind.
-      m3:
+      m12:
         md: '---'
   ratification-record:
     title: Ratifizierungsprotokoll

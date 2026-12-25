@@ -27,14 +27,14 @@ A autoridade que não é registrada explicitamente acaba sendo preenchida por pa
 <details data-kind="instructions">
 <summary>Como preencher</summary>
 
-Para cada papel, órgão ou círculo que detém autoridade, liste o escopo da autoridade, os limites rígidos, o mandato/duração e a base (estado de associação, ato de delegação, etc.). O conjunto coletivo de Membros Plenos é em si uma autoridade e pertence a esta tabela. Se vocês permitem autoridade temporária ou de emergência, acrescente uma linha com o limite de tempo e quem a revisa. As regras no final vêm do padrão; mantenha-as.
+Para cada papel, órgão ou círculo que detém autoridade, liste o escopo da autoridade, os limites rígidos, o mandato/duração e a base (estado de filiação, ato de delegação, etc.). O conjunto coletivo de Membros Plenos é em si uma autoridade e pertence a esta tabela. Se vocês permitem autoridade temporária ou de emergência, acrescente uma linha com o limite de tempo e quem a revisa. As regras no final vêm do padrão; mantenha-as.
 
 </details>
 
 | Papel / Órgão | Escopo da autoridade | Limites | Mandato / Duração | Base |
 |---|---|---|---|---|
-| _<ex.: Membros Plenos (coletivo)>_ | _<escopo>_ | _<limites — não pode anular invariantes; não pode agir fora da Matriz de Decisão>_ | _<duração>_ | _<base — estado de associação>_ |
-| _<ex.: Administrador de Associação>_ | _<escopo>_ | _<limites>_ | _<duração>_ | _<base — delegada pelos Membros Plenos>_ |
+| _<ex.: Membros Plenos (coletivo)>_ | _<escopo>_ | _<limites — não pode anular invariantes; não pode agir fora da Matriz de Decisão>_ | _<duração>_ | _<base — estado de filiação>_ |
+| _<ex.: Administrador de Filiação>_ | _<escopo>_ | _<limites>_ | _<duração>_ | _<base — delegada pelos Membros Plenos>_ |
 | _<ex.: Responsável de Finanças>_ | _<escopo>_ | _<limites — teto de gastos>_ | _<duração>_ | _<base>_ |
 | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
 

@@ -187,7 +187,7 @@
     pt-br:
       title: Protocolo de Saída e Separação
       summary: >-
-        Define como a associação termina — saída voluntária a qualquer momento, saída forçada e
+        Define como a filiação termina — saída voluntária a qualquer momento, saída forçada e
         suspensão com devido processo — e como ativos, papéis e responsabilidades são separados
         quando alguém sai.
   mandatory: true
@@ -227,11 +227,11 @@
         d'adhésion. Détaille les droits et obligations de cet état, de sorte que chaque membre
         dispose dans un seul document de tout ce qu'il accepte.
     pt-br:
-      title: Acordo de Associação
+      title: Acordo de Filiação
       summary: >-
         Assinado (ou explicitamente reconhecido) por cada pessoa quando entra em um estado de
-        associação. Detalha os direitos e obrigações desse estado, para que cada membro tenha em um
-        só documento tudo aquilo com que concorda.
+        filiação. Detalha os direitos e obrigações desse estado, para que cada membro tenha em um só
+        documento tudo aquilo com que concorda.
   mandatory: true
   sectionKeys:
     - membership-agreement.membership-state-on-signing
@@ -266,15 +266,15 @@
         limitaciones de cada uno y cómo se pasa de uno a otro. Cada persona tiene exactamente un
         estado a la vez.
     fr:
-      title: Registre des états de membre
+      title: Registre des états d'adhésion
       summary: >-
-        Répertorie chaque état de membre que reconnaît ta communauté, avec les droits, obligations
+        Répertorie chaque état d'adhésion que reconnaît ta communauté, avec les droits, obligations
         et limitations de chacun et la manière de passer de l'un à l'autre. Chaque personne a
         exactement un état à la fois.
     pt-br:
-      title: Registro de Estados de Associação
+      title: Registro de Estados de Filiação
       summary: >-
-        Lista cada estado de associação que sua comunidade reconhece, com os direitos, obrigações e
+        Lista cada estado de filiação que sua comunidade reconhece, com os direitos, obrigações e
         limitações de cada um e como se passa de um para outro. Cada pessoa tem exatamente um estado
         por vez.
   mandatory: true
@@ -313,7 +313,7 @@
       title: Protocolo de Integração
       summary: >-
         Define como uma pessoa se torna membro: os critérios de admissão, as etapas de integração, o
-        estado de associação em que ela começa e como o período de experiência é avaliado e
+        estado de filiação em que ela começa e como o período de experiência é avaliado e
         registrado.
   mandatory: true
   sectionKeys:

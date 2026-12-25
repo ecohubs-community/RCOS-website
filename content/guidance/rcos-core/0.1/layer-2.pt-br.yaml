@@ -77,7 +77,7 @@ templates:
   decision-matrix.matrix:
     question: Quais decisões pertencem a quem — numa tabela que possamos apontar no meio de uma discussão?
     prompts:
-      - 'Para cada área sobre a qual decidimos (associação, dinheiro, terra e construções, parcerias, nossas próprias regras): qual é o tipo de decisão e qual papel ou órgão decide?'
+      - 'Para cada área sobre a qual decidimos (filiação, dinheiro, terra e construções, parcerias, nossas próprias regras): qual é o tipo de decisão e qual papel ou órgão decide?'
       - 'Para cada linha: qual mecanismo e qual limiar de aprovação se aplicam?'
       - 'Para cada linha: para onde o assunto vai se o papel ou órgão que decide não conseguir chegar a acordo, tiver conflito de interesse, ou o assunto passar do seu limite?'
       - Onde a matriz fica guardada para que todo membro possa ler a qualquer momento, e como avisamos os membros quando ela muda?
@@ -176,4 +176,4 @@ templates:
       - De onde cada um tira sua autoridade — nunca de antiguidade, propriedade, carisma ou de ter fundado a comunidade?
       - Que autoridade temporária ou de emergência permitimos, como ela é limitada no tempo, e como é revisada depois?
     examples:
-      - Os membros plenos em conjunto decidem o que a Matriz de Decisões lhes dá, enquanto forem membros. A pessoa que cuida das finanças paga contas aprovadas e pode gastar até €300 por item dentro do orçamento, por um mandato de dois anos, nomeada por votação. A pessoa que administra a associação conduz entradas e saídas, mas não pode admitir ninguém sozinha. Ninguém tem autoridade por ter fundado a comunidade ou por ser proprietário de terra aqui. Numa emergência, quaisquer duas pessoas responsáveis por uma área podem agir por até 72 horas, e a próxima assembleia geral revisa o que elas fizeram.
+      - Os membros plenos em conjunto decidem o que a Matriz de Decisões lhes dá, enquanto forem membros. A pessoa que cuida das finanças paga contas aprovadas e pode gastar até €300 por item dentro do orçamento, por um mandato de dois anos, nomeada por votação. A pessoa que administra a filiação conduz entradas e saídas, mas não pode admitir ninguém sozinha. Ninguém tem autoridade por ter fundado a comunidade ou por ser proprietário de terra aqui. Numa emergência, quaisquer duas pessoas responsáveis por uma área podem agir por até 72 horas, e a próxima assembleia geral revisa o que elas fizeram.

@@ -78,7 +78,7 @@ sections:
       RCOS hace que la comunidad decida *qué gobierna realmente* antes de aplicar:
 
       - **[Declaración de Alcance](rcos:template/scope-declaration)** — clasifica cada norma importante como invariante central, condición de pertenencia o preferencia fuera de alcance.
-      - **[Acuerdo de Pertenencia](rcos:template/membership-agreement)** — haz explícitas las condiciones conductuales vinculantes al ingreso, para que nadie sea castigado por sorpresa.
+      - **[Acuerdo de Membresía](rcos:template/membership-agreement)** — haz explícitas las condiciones conductuales vinculantes al ingreso, para que nadie sea castigado por sorpresa.
       - **[Registro de Restricciones de Identidad](rcos:template/identity-constraints-register)** — declara qué gobierna y qué no gobierna la identidad de la comunidad.
 
       Ver también la especificación: [Capa 0 — Declaración de Alcance](rcos:§2.2) y [Capa 1 — Derechos y Obligaciones](rcos:§3.4).

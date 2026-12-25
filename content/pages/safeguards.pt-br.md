@@ -23,7 +23,7 @@ Outras áreas em que uma salvaguarda pode fazer sentido incluem limites ao poder
 Considere uma salvaguarda quando uma falha:
 
 - seria impossível de desfazer, como perder a terra ou ver a comunidade ser tomada por meio da estrutura jurídica;
-- atingiria várias áreas ao mesmo tempo, como governança, dinheiro e associação;
+- atingiria várias áreas ao mesmo tempo, como governança, dinheiro e filiação;
 - tornaria a saída impossível ou punitiva;
 - deixaria o poder ou os bens se concentrarem em poucas mãos sem que ninguém percebesse;
 - envolveria sistemas jurídicos ou financeiros externos.

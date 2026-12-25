@@ -24,7 +24,7 @@ sections:
       m2:
         md: |-
           1. _<Um membro não fez uma contribuição reconhecida por X meses consecutivos.>_
-          2. _<Um membro descumpriu uma obrigação do Acordo de Membresia.>_
+          2. _<Um membro descumpriu uma obrigação do Acordo de Filiação.>_
           3. _<Um membro violou uma restrição ou invariante de identidade da Camada 0.>_
           4. _<É feito um encaminhamento a partir da Escada de Resolução de Conflitos (Etapa 3 ou superior).>_
   investigation-and-review:
@@ -37,7 +37,7 @@ sections:
         summary: Como preencher
         body: Defina caminhos leve (inatividade), médio (descumprimento de obrigação) e sério (violação de invariante, segurança). Indique quem inicia, a janela de resposta e a rota de escalonamento para cada um.
       m1:
-        md: '> **Orientação sobre a gravidade do descumprimento:** _<médio = descumprimento de uma obrigação do Acordo de Membresia que não ameaça a segurança dos membros ou a integridade da comunidade; sério = violação de invariante da Camada 0, preocupação crível com segurança, conduta persistente de má-fé.>_'
+        md: '> **Orientação sobre a gravidade do descumprimento:** _<médio = descumprimento de uma obrigação do Acordo de Filiação que não ameaça a segurança dos membros ou a integridade da comunidade; sério = violação de invariante da Camada 0, preocupação crível com segurança, conduta persistente de má-fé.>_'
       m2:
         md: |-
           - **Inatividade (descumprimento leve):** _<quem contata o membro; janela de resposta; caminhos de desfecho.>_

@@ -50,12 +50,12 @@ Escopo não é só sobre coisas — é sobre quais tipos de perguntas a comunida
 <details data-kind="instructions">
 <summary>Como preencher</summary>
 
-Liste as categorias de decisões sobre as quais a comunidade tem autoridade. Estas se conectam às camadas posteriores (governança, associação, tesouraria, etc.) — nomeie-as em um nível que deixe claro quais tipos de perguntas a comunidade decide em conjunto.
+Liste as categorias de decisões sobre as quais a comunidade tem autoridade. Estas se conectam às camadas posteriores (governança, filiação, tesouraria, etc.) — nomeie-as em um nível que deixe claro quais tipos de perguntas a comunidade decide em conjunto.
 
 </details>
 
 1. _<Domínio de decisão 1, ex.: regras de governança e processos de decisão (Camada 2).>_
-2. _<Domínio de decisão 2, ex.: regras de associação e admissão (Camada 1).>_
+2. _<Domínio de decisão 2, ex.: regras de filiação e admissão (Camada 1).>_
 3. _<Domínio de decisão 3, ex.: tesouraria e alocação de recursos compartilhados (Camada 3).>_
 4. _<Domínio de decisão 4.>_
 

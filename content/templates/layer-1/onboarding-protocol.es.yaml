@@ -1,5 +1,5 @@
 lang: es
-sourceHash: '80f25f56'
+sourceHash: 'be44d20a'
 title: Protocolo de Incorporación
 preamble: |-
   - **Capa:** 1 — Sistema de Membresía
@@ -7,6 +7,8 @@ preamble: |-
   - **Referencia RCOS:** [§3.2](rcos:§3.2), [§3.3](rcos:§3.3), [§3.8](rcos:§3.8)
 
   > Define cómo una persona se convierte en miembro: los criterios de admisión, los pasos de incorporación, el estado de membresía con el que empieza y cómo se evalúa y registra el período de prueba.
+
+  **Cómo encajan los cuatro documentos de la Capa 1:** el [Registro de Estados de Membresía](rcos:template/membership-state-registry) dice qué significa cada estado; el [Protocolo de Incorporación](rcos:template/onboarding-protocol), cómo se avanza; el [Acuerdo de Membresía](rcos:template/membership-agreement), qué se firma; y el [Protocolo de Salida y Separación](rcos:template/exit-protocol), cómo se sale.
 
   ---
 sections:
@@ -18,7 +20,7 @@ sections:
         body: La admisión es el momento en que una persona desconocida queda vinculada por — y protegida por — las reglas de la comunidad. Si los criterios son informales, la decisión se reduce a quién le cae bien al solicitante en ese momento. Los criterios escritos hacen de la admisión un acto de gobernanza, no un favor social, y hacen que un rechazo sea defendible con fundamentos que la comunidad puede señalar.
       instructions:
         summary: Cómo completar esta sección
-        body: Indica las condiciones explícitas bajo las cuales se puede admitir a una persona solicitante. Cada criterio debería poder comprobarse a partir de la propia solicitud o de una verificación externa. Las frases debajo de la lista provienen del estándar; mantenlas.
+        body: 'Indica las condiciones explícitas bajo las cuales se puede admitir a una persona solicitante. Cada criterio debería poder comprobarse a partir de la propia solicitud o de una verificación externa. Después nombra quién decide, exactamente como en la Matriz de Decisiones; no escribas aquí una segunda regla. Las dos últimas frases provienen del estándar; mantenlas.'
       m1:
         md: |-
           1. _<Criterio 1, p. ej. alineación con el propósito principal y las restricciones de identidad de la Capa 0.>_
@@ -26,7 +28,9 @@ sections:
           3. _<Criterio 3, p. ej. sin expulsión forzosa ni rechazo previo en los últimos X meses.>_
           4. _<Criterio 4, p. ej. formulario de solicitud completado de buena fe — sin tergiversación.>_
       m2:
-        md: La membresía solo comienza a través de este proceso de incorporación. No se permite la membresía informal, implícita o retroactiva.
+        md: '**Quién decide la admisión:** el órgano que la Matriz de Decisiones (Capa 2) indica para la admisión de miembros: _<órgano que decide la admisión, p. ej., el Círculo General; un rechazo se comunica por escrito, con sus motivos.>_'
+      m3:
+        md: 'La membresía solo comienza a través de este proceso de incorporación. No se permite la membresía informal, implícita o retroactiva.'
   onboarding-steps:
     title: Pasos de Incorporación
     blocks:
@@ -35,7 +39,7 @@ sections:
         body: El consentimiento a la gobernanza solo tiene sentido si el miembro realmente ha visto la gobernanza. Una secuencia fija — revisión, consentimiento, estado registrado, acceso — garantiza que todas las personas crucen el mismo umbral en el mismo orden. Una lista por estado de membresía mantiene los accesos alineados con los derechos, de modo que nadie tenga las llaves de un estado en el que aún no ha entrado y nadie se pierda algo que le corresponde.
       instructions:
         summary: Cómo completar esta sección
-        body: Escribe una lista por cada estado de membresía en el que entra una persona, e incluye solo lo que es nuevo en ese estado. El estándar exige los tres primeros pasos para convertirse en Miembro en Prueba (§3.2.2); mantenlos. Da los accesos solo después de registrar el nuevo estado. El Registro de Estados de Membresía fija qué derechos tiene cada estado; los pasos de aquí los ponen en práctica. Los accesos que corresponden a un rol van en el Registro de Roles, no aquí. Si las personas pueden entrar en otros estados, añade una lista para cada uno.
+        body: Escribe una lista por cada estado de membresía en el que entra una persona, e incluye solo lo que es nuevo en ese estado. El estándar exige los tres primeros pasos para convertirse en Miembro en Prueba (§3.2.2); mantenlos. Da los accesos solo después de registrar el nuevo estado. El Registro de Estados de Membresía fija qué derechos tiene cada estado; los pasos de aquí los ponen en práctica. Los accesos que corresponden a un rol van en el Registro de Roles, no aquí. Si las personas pueden entrar en otros estados, añade una lista para cada uno. Todo lo que entregues aquí tiene que volver cuando alguien se va, así que dale una línea en la lista de verificación de separación del Protocolo de Salida y Separación.
       m1:
         md: '### Convertirse en Miembro en Prueba'
       m2:
@@ -76,20 +80,29 @@ sections:
         body: 'Un periodo de prueba sin límite es una membresía de segunda clase que nunca termina — todas las obligaciones, menos derechos. Fijar la duración, los criterios y el camino en caso de fallo obliga a un punto de decisión: o el nuevo miembro pasa a pleno derecho o se ejecuta una salida definida. Esto evita que el estado de prueba se convierta en un limbo permanente.'
       instructions:
         summary: Cómo completar esta sección
-        body: Define la duración, los criterios de evaluación, la decisión de transición, el periodo de gracia, el camino en caso de fallo y cualquier regla de extensión. Los derechos durante la prueba se definen en el Registro de Estados de Membresía.
+        body: 'Fija la duración, los criterios de evaluación y quién decide y para cuándo. Después describe los tres resultados, y qué pasa si nadie decide a tiempo, para que toda prueba tenga un final. Una salida al final de una prueba es la salida definida de §3.3.4: se basa en los criterios de evaluación, no en una mala conducta. Los derechos durante la prueba se definen en el Registro de Estados de Membresía. El último párrafo se deriva del estándar; mantenlo.'
       m1:
         md: |-
-          - **Duración:** _<p. ej. 30 días desde la firma del Acuerdo de Membresía.>_
+          - **Duración:** _<p. ej. 3 meses desde la firma del Acuerdo de Membresía.>_
           - **Criterios de evaluación:** _<p. ej. todos los pasos para Miembros en Prueba completados y registrados; mínimo de participación cumplido.>_
-          - **Decisión de transición:** _<p. ej. automática al completar; o por votación.>_
-          - **Periodo de gracia:** _<p. ej. X días adicionales si la incorporación no se completa a tiempo.>_
-          - **Fallo en completar:** _<p. ej. proceso de salida activado automáticamente tras agotarse el periodo total.>_
-          - **Extensión:** _<p. ej. extensión única de X días bajo solicitud.>_
           - **Derechos durante la prueba:** _<consultar el Registro de Estados de Membresía.>_
           - **Obligaciones durante la prueba:** _<consultar el Acuerdo de Membresía para Miembros en Prueba; cada obligación es explícita, aunque los derechos estén limitados.>_
-          - **Bloqueo de nueva solicitud:** _<p. ej. los miembros que salieron por incorporación incompleta no pueden volver a solicitar durante X meses.>_
+          - **Quién decide, y para cuándo:** _<quién decide al final de la prueba, p. ej. el Círculo General, según la Matriz de Decisiones, en su última reunión antes de que termine la prueba.>_
       m2:
-        md: Una prueba nunca continúa sin una decisión. Si no conduce a la membresía plena, comienza el proceso de salida o de extensión definido arriba.
+        md: '### Fin de la Prueba'
+      m3:
+        md: 'La prueba termina con una decisión registrada. Hay tres resultados posibles:'
+      m4:
+        md: |-
+          1. **Miembro Pleno:** _<resultado 1, membresía plena, p. ej. se cumplen los criterios; siguen los pasos de Convertirse en Miembro Pleno.>_
+          2. **Una extensión:** _<resultado 2, extensión, p. ej. una sola vez, de hasta 3 meses; se indica a la persona por escrito qué criterios siguen pendientes.>_
+          3. **Salida:** _<resultado 3, salida, p. ej. no se cumplen los criterios; se escucha a la persona antes de la decisión y recibe los motivos por escrito. Los accesos y pertenencias se resuelven con la lista de verificación de separación del Protocolo de Salida y Separación.>_
+      m5:
+        md: |-
+          - **Si nadie decide a tiempo:** _<qué pasa si nadie decide a tiempo, p. ej. la única extensión empieza automáticamente, por 30 días; si después sigue sin haber decisión, la persona responsable de membresía decide en 7 días, según los criterios de arriba.>_
+          - **Volver a solicitar:** _<tiempo de espera tras una salida al final de una prueba, p. ej. X meses.>_
+      m6:
+        md: 'Una prueba nunca se prolonga sin más. Si no conduce a la membresía plena, empieza la extensión o la salida definida arriba. Una mala conducta durante la prueba se trata a través de la Capa 4, como con cualquier miembro.'
   completion-record:
     title: Registro de Finalización
     blocks:
