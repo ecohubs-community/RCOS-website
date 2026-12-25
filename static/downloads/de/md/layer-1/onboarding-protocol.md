@@ -11,6 +11,8 @@
 
 > Legt fest, wie eine Person Mitglied wird: die Aufnahmekriterien, die Onboarding-Schritte, der Mitgliedschaftsstatus, mit dem sie beginnt, und wie die Probezeit bewertet und dokumentiert wird.
 
+**So gehören die vier Dokumente der Schicht 1 zusammen:** Das [Mitgliedschaftsstatus-Register](https://rcos.ecohubs.community/de/templates/layer-1/membership-state-registry) sagt, was jeder Status bedeutet, das [Onboarding-Protokoll](https://rcos.ecohubs.community/de/templates/layer-1/onboarding-protocol), wie man aufsteigt, die [Mitgliedschaftsvereinbarung](https://rcos.ecohubs.community/de/templates/layer-1/membership-agreement), was man unterschreibt, und das [Austritts- & Trennungsprotokoll](https://rcos.ecohubs.community/de/templates/layer-1/exit-protocol), wie man geht.
+
 ---
 
 ## Aufnahmekriterien
@@ -21,6 +23,8 @@
 2. _<Kriterium 2, z. B. Bereitschaft, in mindestens einer anerkannten Kategorie aktiv beizutragen.>_
 3. _<Kriterium 3, z. B. kein erzwungener Austritt oder Ablehnung innerhalb der letzten X Monate.>_
 4. _<Kriterium 4, z. B. Bewerbungsformular in gutem Glauben ausgefüllt — keine Falschangaben.>_
+
+**Wer über die Aufnahme entscheidet:** das Gremium, das die Entscheidungsmatrix (Schicht 2) für die Aufnahme von Mitgliedern nennt: _<Gremium, das über die Aufnahme entscheidet, z. B. der Allgemeine Kreis; eine Ablehnung wird schriftlich begründet.>_
 
 Die Mitgliedschaft beginnt nur über diesen Onboarding-Prozess. Informelle, implizite oder rückwirkende Mitgliedschaft ist nicht zulässig.
 
@@ -56,17 +60,24 @@ Die Mitgliedschaft beginnt nur über diesen Onboarding-Prozess. Informelle, impl
 
 *RCOS-Klauseln: [3.3.1](https://rcos.ecohubs.community/de/standard/core/0.1/layer-1-membership-system#3.3.1), [3.3.2](https://rcos.ecohubs.community/de/standard/core/0.1/layer-1-membership-system#3.3.2), [3.3.3](https://rcos.ecohubs.community/de/standard/core/0.1/layer-1-membership-system#3.3.3), [3.3.4](https://rcos.ecohubs.community/de/standard/core/0.1/layer-1-membership-system#3.3.4)*
 
-- **Dauer:** _<z. B. 30 Tage ab Unterzeichnung der Mitgliedschaftsvereinbarung.>_
+- **Dauer:** _<z. B. 3 Monate ab Unterzeichnung der Mitgliedschaftsvereinbarung.>_
 - **Bewertungskriterien:** _<z. B. alle Schritte für Probemitglieder abgeschlossen und dokumentiert; Teilnahmeminimum erreicht.>_
-- **Übergangsentscheidung:** _<z. B. automatisch bei Abschluss; oder abstimmungsbasiert.>_
-- **Nachfrist:** _<z. B. zusätzliche X Tage, falls Onboarding nicht rechtzeitig abgeschlossen.>_
-- **Nichtabschluss:** _<z. B. Austrittsprozess wird automatisch nach Ablauf der Gesamtfrist ausgelöst.>_
-- **Verlängerung:** _<z. B. einmalige X-Tage-Verlängerung auf Anfrage.>_
 - **Rechte während der Probezeit:** _<Verweis auf das Mitgliedschaftsstatus-Register.>_
 - **Pflichten während der Probezeit:** _<Verweis auf die Mitgliedschaftsvereinbarung für Probemitglieder; jede Pflicht ist explizit, auch wenn Rechte eingeschränkt sind.>_
-- **Wiederbewerb-Sperre:** _<z. B. Mitglieder, die wegen unvollständigem Onboarding ausgetreten sind, dürfen sich X Monate lang nicht erneut bewerben.>_
+- **Wer entscheidet, und bis wann:** _<wer am Ende der Probezeit entscheidet, z. B. der Allgemeine Kreis, wie in der Entscheidungsmatrix festgelegt, beim letzten Treffen vor Ablauf der Probezeit.>_
 
-Eine Probezeit läuft nie ohne Entscheidung weiter. Führt sie nicht zur Vollmitgliedschaft, beginnt der oben festgelegte Austritts- oder Verlängerungsprozess.
+### Ende der Probezeit
+
+Die Probezeit endet mit einer dokumentierten Entscheidung. Es gibt drei mögliche Ergebnisse:
+
+1. **Vollmitglied:** _<Ergebnis 1, Vollmitgliedschaft, z. B. die Kriterien sind erfüllt; es folgen die Schritte unter Vollmitglied werden.>_
+2. **Eine Verlängerung:** _<Ergebnis 2, Verlängerung, z. B. einmalig, um bis zu 3 Monate; die Person erfährt schriftlich, welche Kriterien noch offen sind.>_
+3. **Austritt:** _<Ergebnis 3, Austritt, z. B. die Kriterien sind nicht erfüllt; die Person wird vor der Entscheidung angehört und erhält die Gründe schriftlich. Zugänge und Eigentum werden mit der Checkliste zur Trennung im Austritts- & Trennungsprotokoll geregelt.>_
+
+- **Wenn niemand rechtzeitig entscheidet:** _<was passiert, wenn niemand rechtzeitig entscheidet, z. B. die eine Verlängerung beginnt automatisch, für 30 Tage; gibt es danach immer noch keine Entscheidung, entscheidet der Mitgliedschafts-Steward innerhalb von 7 Tagen anhand der Kriterien oben.>_
+- **Erneute Bewerbung:** _<Wartezeit nach einem Austritt am Ende der Probezeit, z. B. X Monate.>_
+
+Eine Probezeit läuft nie einfach weiter. Führt sie nicht zur Vollmitgliedschaft, beginnt die oben festgelegte Verlängerung oder der Austritt. Fehlverhalten während der Probezeit wird wie bei jedem Mitglied über Schicht 4 behandelt.
 
 ## Abschlussnachweis
 

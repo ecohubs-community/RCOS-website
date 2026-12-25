@@ -11,6 +11,8 @@
 
 > Legt fest, wie eine Mitgliedschaft endet — freiwilliger Austritt jederzeit, erzwungener Austritt und Suspendierung mit fairem Verfahren — und wie Vermögenswerte, Rollen und Verantwortlichkeiten getrennt werden, wenn jemand geht.
 
+**So gehören die vier Dokumente der Schicht 1 zusammen:** Das [Mitgliedschaftsstatus-Register](https://rcos.ecohubs.community/de/templates/layer-1/membership-state-registry) sagt, was jeder Status bedeutet, das [Onboarding-Protokoll](https://rcos.ecohubs.community/de/templates/layer-1/onboarding-protocol), wie man aufsteigt, die [Mitgliedschaftsvereinbarung](https://rcos.ecohubs.community/de/templates/layer-1/membership-agreement), was man unterschreibt, und das [Austritts- & Trennungsprotokoll](https://rcos.ecohubs.community/de/templates/layer-1/exit-protocol), wie man geht.
+
 ---
 
 ## Freiwilliger Austritt
@@ -27,18 +29,18 @@ Eine Gemeinschaft, die schwer zu verlassen ist, ist keine Gemeinschaft — sie i
 <details data-kind="instructions">
 <summary>Wie du diesen Abschnitt ausfüllst</summary>
 
-Die ersten beiden Punkte stammen aus dem Standard; behalte sie bei. Beschreibe danach den Kanal für die Einreichung des Austritts, die Frist bis zum Entzug des Zugangs, welche Aufzeichnungen aufbewahrt werden und den resultierenden Statusübergang. Ihr könnt um eine Übergabe bitten, sie darf aber keine Bedingung für den Austritt sein.
+Die ersten beiden Punkte stammen aus dem Standard; behalte sie bei. Beantworte danach jeden beschrifteten Punkt in ein oder zwei Sätzen, sodass jemand, der gehen möchte, der Liste von oben nach unten folgen kann. Ihr könnt um eine Übergabe bitten, sie darf aber keine Bedingung für den Austritt sein.
 
 </details>
 
 - Ein Mitglied kann die Gemeinschaft jederzeit verlassen. Der Austritt braucht keine Genehmigung und wird nie bestraft.
 - Mit dem Austritt enden nur die Rechte, die an die Mitgliedschaft gebunden sind. Alle anderen Rechte bleiben bestehen.
-- _<Wie ein Mitglied einen freiwilligen Austritt einreicht; Gründe optional.>_
-- _<Bitte um Übergabe, falls gewünscht (z. B. zwei Wochen für die Übergabe von Rollen); sie verzögert oder verhindert den Austritt nicht.>_
-- _<Frist bis zum Entzug des Zugangs (z. B. innerhalb von 24 Stunden nach Bestätigung).>_
-- _<Was aufbewahrt wird — Beitragshistorie, Anerkennungsnachweise — und was entfernt wird.>_
-- _<Resultierender Statusübergang (z. B. zu „Ausgetretenes Mitglied“).>_
-- _<Wo und wie der Austritt mit Zeitstempel erfasst wird.>_
+- **So sagst du uns Bescheid:** _<wie ein Mitglied der Gemeinschaft seinen Austritt mitteilt, z. B. eine schriftliche Nachricht an den Mitgliedschafts-Steward; Gründe sind freiwillig.>_
+- **Übergabe:** _<Bitte um Übergabe, falls gewünscht, z. B. zwei Wochen für die Übergabe von Rollen; sie verzögert oder verhindert den Austritt nicht.>_
+- **Wann der Zugang endet:** _<wann der Zugang nach einem freiwilligen Austritt endet, z. B. innerhalb von 24 Stunden nach dem Austrittsdatum, das das Mitglied gewählt hat.>_
+- **Was wir aufbewahren und was wir löschen:** _<Unterlagen nach einem freiwilligen Austritt, z. B. Beitragshistorie und Anerkennungsnachweise werden aufbewahrt; das Mitgliederprofil wird gelöscht.>_
+- **Neuer Status:** _<Status nach einem freiwilligen Austritt, z. B. Ausgetretenes Mitglied.>_
+- **Wo es festgehalten wird:** _<wo und wie der Austritt mit Datum erfasst wird.>_
 
 ## Erzwungener Austritt
 
@@ -54,17 +56,19 @@ Der Ausschluss ist die schärfste Macht, die eine Gemeinschaft über eine Person
 <details data-kind="instructions">
 <summary>Wie du diesen Abschnitt ausfüllst</summary>
 
-Die ersten beiden Punkte stammen aus dem Standard; behalte sie bei. Lege danach Benachrichtigung, Zugangsentzug, aufbewahrte Aufzeichnungen, Sperrfrist für erneute Bewerbung und Datenschutz des Entscheidungsprotokolls fest.
+Die ersten beiden Punkte stammen aus dem Standard; behalte sie bei. Beantworte danach jeden beschrifteten Punkt. Die Gründe für einen erzwungenen Austritt gehören in das Rechenschaftsverfahren der Schicht 4; dieser Abschnitt sagt nur, was nach der Entscheidung passiert. Behalte den Hinweis zur Probezeit unter der Liste bei.
 
 </details>
 
 - Ein erzwungener Austritt ist nur das Ergebnis eines abgeschlossenen Rechenschaftsverfahrens der Schicht 4 mit dokumentierter Entscheidung.
 - Mit dem erzwungenen Austritt enden nur die Rechte, die an die Mitgliedschaft gebunden sind. Alle anderen Rechte bleiben bestehen.
-- _<Das betroffene Mitglied muss schriftlich mit Begründung und Verweis auf das Entscheidungsprotokoll benachrichtigt werden, bevor der Zugang entzogen wird.>_
-- _<Frist bis zum Entzug des Zugangs (z. B. innerhalb von 24 Stunden nach Entscheidung).>_
-- _<Was aufbewahrt wird, was entfernt wird.>_
-- _<Sperrfrist für erneute Bewerbung (Mindestdauer, festgelegt durch Rechenschaftsentscheidung; Verweis auf Schicht 4).>_
-- _<Datenschutz des Entscheidungsprotokolls (Verweis auf die Datenschutzregeln der Konfliktlösungsleiter).>_
+- **Wie das Mitglied es erfährt:** _<wie das Mitglied von einem erzwungenen Austritt erfährt, z. B. schriftlich, mit Begründung und Verweis auf das Entscheidungsprotokoll, bevor der Zugang endet.>_
+- **Wann der Zugang endet:** _<wann der Zugang nach einem erzwungenen Austritt endet, z. B. 48 Stunden, nachdem das Mitglied die Entscheidung erhalten hat.>_
+- **Was wir aufbewahren und was wir löschen:** _<Unterlagen nach einem erzwungenen Austritt, z. B. Entscheidungsprotokoll und Beitragshistorie werden aufbewahrt; das Mitgliederprofil wird gelöscht.>_
+- **Erneute Bewerbung:** _<Wartezeit nach einem erzwungenen Austritt, z. B. mindestens 12 Monate; die genaue Dauer legt die Rechenschaftsentscheidung fest (Schicht 4).>_
+- **Wer das Entscheidungsprotokoll lesen darf:** _<wer das Entscheidungsprotokoll lesen darf, z. B. nur die Beteiligten und die Personen, die den Fall bearbeitet haben; Verweis auf die Datenschutzregeln der Konfliktlösungsleiter.>_
+
+Ein Austritt am Ende der Probezeit ist kein erzwungener Austritt; für ihn gelten die Regeln unter Ende der Probezeit im Onboarding-Protokoll. Ein Probemitglied wegen Fehlverhaltens auszuschließen, ist ein erzwungener Austritt.
 
 ## Suspendierung
 
@@ -80,11 +84,16 @@ Ein schlecht gestalteter Suspendierungsstatus ist schlimmer als keiner — er wi
 <details data-kind="instructions">
 <summary>Wie du diesen Abschnitt ausfüllst</summary>
 
-Definiere die Suspendierung entweder explizit (Eintrittsbedingungen, Zeitlimits, Rechte während der Suspendierung, Überprüfungsmechanismus, Ende) oder stelle fest, dass keine formale Suspendierung existiert. Lass diesen Abschnitt nicht mehrdeutig. Der letzte Satz stammt aus dem Standard; behalte ihn in beiden Fällen bei.
+Entscheidet zuerst, ob ihr Suspendierungen überhaupt nutzt. Wenn ja, fülle jeden Punkt aus: Bedingungen, Zeitlimit, Rechte, Überprüfung und Ende. Wenn nein, sag das im ersten Punkt und lösche die anderen. Lass diesen Abschnitt nicht mehrdeutig. Der letzte Satz stammt aus dem Standard; behalte ihn in beiden Fällen bei.
 
 </details>
 
-_<Entweder: Definiere den Suspendierungsstatus mit Eintrittsbedingungen, Höchstdauer, Rechten während der Suspendierung, verpflichtendem Überprüfungsmechanismus und Ende; oder: stelle fest, dass eine formale Suspendierung derzeit nicht definiert ist.>_
+- **Nutzen wir Suspendierungen?** _<ja, wie hier beschrieben; oder: nein, eine formale Suspendierung ist derzeit nicht definiert (dann die anderen Punkte löschen).>_
+- **Was dazu führen kann, und wer entscheidet:** _<Eintrittsbedingungen für eine Suspendierung und wer entscheidet, z. B. nur während eines laufenden Rechenschaftsverfahrens, durch Entscheidung der Personen, die es führen.>_
+- **Wie lange höchstens:** _<Höchstdauer einer Suspendierung, z. B. 30 Tage.>_
+- **Was währenddessen weiter gilt:** _<Rechte während der Suspendierung, z. B. Wohnraum, Zugang zu Gemeinschaftsunterlagen und das Recht, Stellung zu nehmen; Stimmrecht und Rollen ruhen.>_
+- **Wer sie überprüft, und wann:** _<verpflichtende Überprüfung einer Suspendierung, z. B. durch den Allgemeinen Kreis an Tag 14.>_
+- **Wie sie endet:** _<Ende einer Suspendierung, z. B. am letzten Tag oder mit Abschluss des Verfahrens, je nachdem, was zuerst kommt; sie kann in derselben Sache nicht erneuert werden.>_
 
 Eine Suspendierung dient nie als unbefristeter oder strafender Ersatz für einen Austritt.
 
@@ -102,19 +111,22 @@ Wenn jemand geht, wird jeder offene Faden — eine Rolle, die niemand abgegeben 
 <details data-kind="instructions">
 <summary>Wie du diesen Abschnitt ausfüllst</summary>
 
-Erstelle eine Checkliste, die sowohl bei freiwilligem als auch bei erzwungenem Austritt angewendet wird. Berücksichtige Rollenabgabe, Aufgabenfreigabe, Entzug des Zugangs zu Finanzinstrumenten, Entzug von Plattform-Administrationsrechten, Rückgabe gemeinsamen Eigentums, Geldforderungen in beide Richtungen und Klärung offener Verpflichtungen. Gib für jeden Schritt an, bis wann er erledigt ist: vor dem Austrittsdatum, am Austrittsdatum oder innerhalb von X Tagen danach.
+Geh die Zugangslisten im Onboarding-Protokoll durch: Alles, was dort ausgegeben wird, braucht hier eine Zeile. Ergänze, was mit Rollen verbunden ist, etwa Administrationsrechte und Zugang zu Geld. Gib für jede Zeile an, bis wann sie erledigt ist: vor dem Austrittsdatum, am Austrittsdatum oder innerhalb von X Tagen danach.
 
 </details>
 
-Die folgenden Trennungsschritte gelten sowohl für freiwillige als auch für erzwungene Austritte:
+Die folgende Checkliste gilt für jeden Austritt: freiwillig, erzwungen oder am Ende der Probezeit.
 
-- _<Gehaltene Rollen müssen abgegeben und im Rollenregister dokumentiert werden.>_
-- _<Laufende Aufgaben müssen freigegeben oder übergeben werden.>_
-- _<Zugang zu Kasse / Wallet / Signaturrechten muss entzogen werden.>_
-- _<Alle Administrationsrechte auf Plattformen müssen widerrufen werden.>_
-- _<Gemeinsames Eigentum (Schlüssel, Werkzeuge, Ausrüstung) zurückgegeben; private Gegenstände abgeholt, z. B. innerhalb von 60 Tagen nach dem Austrittsdatum.>_
-- _<Geldforderungen in beide Richtungen beglichen, z. B. innerhalb von 90 Tagen nach dem Austrittsdatum.>_
-- _<Offene Verpflichtungen werden nach Möglichkeit geklärt oder übertragen, bevor der Austritt abgeschlossen wird.>_
+- **Rollen:** _<Rollen übergeben und im Rollenverzeichnis als unbesetzt markiert.>_
+- **Aufgaben:** _<laufende Aufgaben freigegeben oder übergeben.>_
+- **Konten und Kanäle:** _<Mitgliedskonten, Chats und Mailinglisten geschlossen, z. B. am Austrittsdatum.>_
+- **Governance-Berechtigungen:** _<Zugang zu Vorschlägen und Abstimmungen entfernt, z. B. am Austrittsdatum.>_
+- **Administrationsrechte:** _<Administrationsrechte auf allen Plattformen widerrufen, z. B. am Austrittsdatum.>_
+- **Zugang zu Geld:** _<Zugang zu Kasse, Wallet und Signaturrechten entzogen, z. B. am Austrittsdatum.>_
+- **Schlüssel, Werkzeuge und Ausrüstung:** _<alles Ausgeliehene zurückgegeben, z. B. Schlüssel zum Gemeinschaftsraum und zur Gemeinschaftsbibliothek, am Austrittsdatum.>_
+- **Private Gegenstände:** _<private Gegenstände abgeholt, z. B. innerhalb von 60 Tagen nach dem Austrittsdatum.>_
+- **Geldforderungen in beide Richtungen:** _<offene Zahlungen beglichen, z. B. innerhalb von 90 Tagen nach dem Austrittsdatum.>_
+- **Offene Verpflichtungen:** _<offene Verpflichtungen nach Möglichkeit geklärt oder übertragen, bevor der Austritt abgeschlossen wird.>_
 
 ---
 

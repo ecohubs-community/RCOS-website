@@ -11,6 +11,8 @@
 
 > Defines how membership ends — voluntary exit at any time, forced exit and suspension with due process — and how assets, roles, and responsibilities are separated when someone leaves.
 
+**How the four Layer 1 documents fit together:** the [Membership State Registry](https://rcos.ecohubs.community/templates/layer-1/membership-state-registry) says what each state means, the [Onboarding Protocol](https://rcos.ecohubs.community/templates/layer-1/onboarding-protocol) how people move up, the [Membership Agreement](https://rcos.ecohubs.community/templates/layer-1/membership-agreement) what they sign, and the [Exit & Separation Protocol](https://rcos.ecohubs.community/templates/layer-1/exit-protocol) how they leave.
+
 ---
 
 ## Voluntary Exit
@@ -27,18 +29,18 @@ A community that is hard to leave is not a community — it is a trap. Voluntary
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-The first two points come from the standard; keep them. Then describe the channel for submitting exit, time-to-revocation of access, what records are retained, and the resulting state transition. You can ask for a handover, but it cannot be a condition for leaving.
+The first two points come from the standard; keep them. Then answer each labeled point in one or two sentences, so that someone who wants to leave can follow the list from top to bottom. You can ask for a handover, but it cannot be a condition for leaving.
 
 </details>
 
 - A member can leave the community at any time. Leaving needs no approval and is never punished.
 - Leaving ends only the rights tied to membership. All other rights remain.
-- _<How a member submits a voluntary exit; reasons optional.>_
-- _<Handover request, if any (e.g. two weeks to hand over roles); it does not delay or prevent the exit.>_
-- _<Time-to-revocation of access (e.g. within 24 hours of confirmation).>_
-- _<What is retained — contribution history, recognition records — and what is removed.>_
-- _<Resulting state transition (e.g. to Exited Member).>_
-- _<Where and how the exit is recorded with timestamp.>_
+- **How to tell us:** _<how a member tells the community that they are leaving, e.g. a written message to the Membership Steward; giving reasons is optional.>_
+- **Handover:** _<handover request, if any, e.g. two weeks to hand over roles; it does not delay or prevent the exit.>_
+- **When access ends:** _<when access ends after a voluntary exit, e.g. within 24 hours after the exit date the member has chosen.>_
+- **What we keep and what we delete:** _<records after a voluntary exit, e.g. contribution history and recognition records are kept; the member profile is deleted.>_
+- **New state:** _<state after a voluntary exit, e.g. Exited Member.>_
+- **Where it is recorded:** _<where and how the exit is recorded, with its date.>_
 
 ## Forced Exit
 
@@ -54,17 +56,19 @@ Removal is the sharpest power the community holds over a person. If it can be ex
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-The first two points come from the standard; keep them. Then define notification, access revocation, retained records, re-application block, and decision-record privacy.
+The first two points come from the standard; keep them. Then answer each labeled point. Leave the reasons for a forced exit to the accountability process in Layer 4; this section only says what happens once it is decided. Keep the note on trials below the list.
 
 </details>
 
 - Forced exit only results from a concluded Layer 4 accountability process with a documented decision.
 - Forced exit ends only the rights tied to membership. All other rights remain.
-- _<Affected member must be notified in writing with reason and decision-record reference before access is revoked.>_
-- _<Time-to-revocation of access (e.g. within 24 hours of decision).>_
-- _<What is retained, what is removed.>_
-- _<Re-application block (minimum duration, set by accountability decision; reference Layer 4).>_
-- _<Privacy of the decision record (reference Conflict Resolution Ladder privacy rules).>_
+- **How the member is told:** _<how the member is told about a forced exit, e.g. in writing, with the reasons and the reference to the decision record, before access ends.>_
+- **When access ends:** _<when access ends after a forced exit, e.g. 48 hours after the member has received the decision.>_
+- **What we keep and what we delete:** _<records after a forced exit, e.g. the decision record and contribution history are kept; the member profile is deleted.>_
+- **Applying again:** _<waiting time after a forced exit, e.g. at least 12 months; the exact time is set in the accountability decision (Layer 4).>_
+- **Who can read the decision record:** _<who can read the decision record, e.g. only the parties and the people who handled the case; reference the privacy rules of the Conflict Resolution Ladder.>_
+
+An exit at the end of a trial is not a forced exit; it follows the rules under End of the Trial in the Onboarding Protocol. Removing a Trial Member for misconduct is a forced exit.
 
 ## Suspension
 
@@ -80,11 +84,16 @@ A poorly-designed suspension state is worse than none — it becomes a soft exit
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-Either define suspension explicitly (entry conditions, time limits, rights during suspension, review mechanism, exit) or state that no formal suspension exists. Do not leave this section ambiguous. The last sentence comes from the standard; keep it in both cases.
+First decide whether you use suspension at all. If you do, fill in every point: conditions, time limit, rights, review, and end. If not, say so in the first point and delete the others. Do not leave this section ambiguous. The last sentence comes from the standard; keep it in both cases.
 
 </details>
 
-_<Either: define suspension state with entry conditions, maximum duration, rights during suspension, mandatory review mechanism, and exit; or: state that formal suspension is not currently defined.>_
+- **Do we use suspension?** _<yes, as described here; or: no, formal suspension is not defined at this time (then delete the other points).>_
+- **What can lead to it, and who decides:** _<entry conditions for suspension and who decides, e.g. only while an accountability process is open, by decision of the people handling it.>_
+- **How long at most:** _<maximum length of a suspension, e.g. 30 days.>_
+- **What still applies during it:** _<rights during suspension, e.g. housing, access to community records, and the right to respond; voting and roles are paused.>_
+- **Who reviews it, and when:** _<mandatory review of a suspension, e.g. the General Circle on day 14.>_
+- **How it ends:** _<end of a suspension, e.g. on the last day or when the process concludes, whichever comes first; it cannot be renewed for the same matter.>_
 
 Suspension is never used as an indefinite or punitive substitute for exit.
 
@@ -102,19 +111,22 @@ When someone leaves, every unclosed thread — a role nobody vacated, a wallet k
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-Provide a checklist applied to both voluntary and forced exits. Include role vacation, task release, financial-instrument access removal, platform admin revocation, return of shared property, money owed in either direction, and resolution of outstanding obligations. For each step, say by when it is done: before the exit date, on it, or within X days after it.
+Go through the access lists in the Onboarding Protocol: everything handed out there needs a line here. Add what comes with roles, such as admin rights and access to money. For each line, say by when it is done: before the exit date, on the exit date, or within X days after it.
 
 </details>
 
-The following separation steps apply to both voluntary and forced exits:
+The following checklist applies to every exit: voluntary, forced, or at the end of a trial.
 
-- _<Roles held must be vacated and documented in the Role Registry.>_
-- _<Ongoing tasks must be released or handed over.>_
-- _<Treasury / wallet / signing access must be removed.>_
-- _<All administrative access to platforms must be revoked.>_
-- _<Shared property (keys, tools, equipment) returned; private belongings removed, e.g. within 60 days after the exit date.>_
-- _<Money owed in either direction settled, e.g. within 90 days after the exit date.>_
-- _<Outstanding obligations resolved or transferred before exit is finalised where possible.>_
+- **Roles:** _<roles handed over and marked vacant in the Role Registry.>_
+- **Tasks:** _<ongoing tasks released or handed over.>_
+- **Accounts and channels:** _<member accounts, chats, and mailing lists closed, e.g. on the exit date.>_
+- **Governance permissions:** _<access to proposals and voting removed, e.g. on the exit date.>_
+- **Admin rights:** _<admin access to all platforms revoked, e.g. on the exit date.>_
+- **Money access:** _<treasury, wallet, and signing access removed, e.g. on the exit date.>_
+- **Keys, tools, and equipment:** _<everything lent out returned, e.g. keys to the community room and the community library, on the exit date.>_
+- **Private belongings:** _<private belongings picked up, e.g. within 60 days after the exit date.>_
+- **Money owed in either direction:** _<open payments settled, e.g. within 90 days after the exit date.>_
+- **Open obligations:** _<outstanding obligations resolved or transferred before the exit is finalized, where possible.>_
 
 ---
 

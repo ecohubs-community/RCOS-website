@@ -289,7 +289,7 @@ para que cuidado, autonomia e regeneração tenham algo sólido sobre o qual se 
 
 - [v0.1](https://rcos.ecohubs.community/pt-br/standard/core/0.1) — Versão inicial
   - 2026-12-04 (editorial, não normativo; nenhuma cláusula alterada): o Apêndice B adiciona exemplos para os dez artefatos obrigatórios restantes, de modo que agora todo artefato obrigatório tem um, e ordena todos os exemplos por camada (B.1–B.22 renumerados). A linha da Camada 0 no Apêndice C.3 agora inclui o Registro de Restrições de Identidade.
-  - 2026-12-25 (editorial, não normativo; nenhuma cláusula alterada): o Apêndice B apresenta os exemplos da Camada 1 na ordem em que são usados (B.5–B.8 renumerados: Registro de Estados de Associação, Protocolo de Integração, Acordo de Membresia, Protocolo de Saída e Separação) e os completa com limitações por estado, critérios de admissão, regras do período de experiência, limites e direitos correspondentes para as obrigações, assinaturas e suspensão. No exemplo de saída, a saída voluntária não depende mais de um aviso prévio de 30 dias.
+  - 2026-12-25 (editorial, não normativo; nenhuma cláusula alterada): o Apêndice B apresenta os exemplos da Camada 1 na ordem em que são usados (B.5–B.8 renumerados: Registro de Estados de Filiação, Protocolo de Integração, Acordo de Filiação, Protocolo de Saída e Separação) e os completa com limitações por estado, critérios de admissão, regras do período de experiência, limites e direitos correspondentes para as obrigações, assinaturas e suspensão. No exemplo de saída, a saída voluntária não depende mais de um aviso prévio de 30 dias.
   - 2026-12-25 (editorial, não normativo; nenhuma cláusula alterada): o Apêndice B completa os exemplos das Camadas 2–6 (B.9, B.10, B.12–B.14, B.16–B.22) com itens que o padrão exige e que faltavam nos exemplos, como recursos comuns e privados, reservas e limites de dívida, classes de conflito, passagem de papéis, e a rejeição e a transição de mudanças. Em B.21, uma mudança na Matriz de Decisão agora é uma decisão constitucional, como exige a cláusula 4.1.4; em B.9, os papéis são designados pelo círculo ao qual pertencem. O exemplo da Declaração de Escopo (B.2) agora também lista as atividades e responsabilidades, e a regra para tudo o que não está listado.
 
 
@@ -1552,7 +1552,7 @@ Os exemplos são apenas informativos e não devem ser tratados como formatos ou 
   - Infraestrutura compartilhada: sistema de água, painel solar, veículos compartilhados
 - Domínios de autoridade dentro do escopo:
   - Regras de governança e processo de decisão (Camada 2)
-  - Regras e estados de membresia (Camada 1)
+  - Regras e estados de filiação (Camada 1)
   - Tesouraria e alocação de recursos compartilhados (Camada 3)
   - Coordenação operacional do trabalho compartilhado (Camada 5)
 - Atividades e responsabilidades dentro do escopo:
@@ -1587,16 +1587,16 @@ Os exemplos são apenas informativos e não devem ser tratados como formatos ou 
 | ID | Categoria | Restrição | Como é verificada |
 |---|---|---|---|
 | IC-1 | Limite de conduta | "Nenhum membro usa violência, ameaças ou intimidação contra qualquer pessoa da comunidade." | Um incidente relatado é analisado conforme o Protocolo de Responsabilização |
-| IC-2 | Pré-requisito de participação | "Todo membro conclui a orientação sobre segurança e processo de conflito antes de receber as chaves dos edifícios compartilhados." | A conclusão é registrada no Registro de Estados de Associação |
+| IC-2 | Pré-requisito de participação | "Todo membro conclui a orientação sobre segurança e processo de conflito antes de receber as chaves dos edifícios compartilhados." | A conclusão é registrada no Registro de Estados de Filiação |
 | IC-3 | Restrição ecológica | "Nenhum pesticida ou herbicida sintético é usado na terra da comunidade." | O Círculo de Operações confere a cada trimestre as notas de compra e os registros de campo |
-| IC-4 | Restrição cultural | "A membresia nunca depende de religião, espiritualidade ou filiação política." | Os critérios de admissão não contêm nenhum critério baseado em crenças; um candidato recusado pode pedir revisão ao Círculo de Governança |
+| IC-4 | Restrição cultural | "A filiação nunca depende de religião, espiritualidade ou filiação política." | Os critérios de admissão não contêm nenhum critério baseado em crenças; um candidato recusado pode pedir revisão ao Círculo de Governança |
 
 - Aplicação:
   - Violações seguem a Escada de Resolução de Conflitos e o Protocolo de Responsabilização, nunca a exclusão informal
 - Regra de mudança:
   - Decisão constitucional, como para os invariantes
 
-## B.5 Exemplo de Registro de Estados de Associação (Trecho)
+## B.5 Exemplo de Registro de Estados de Filiação (Trecho)
 
 | Estado | Direitos | Obrigações | Limitações | Condição de entrada | Condição de saída |
 |---|---|---|---|---|---|
@@ -1620,22 +1620,22 @@ Os exemplos são apenas informativos e não devem ser tratados como formatos ou 
   - Não há outro caminho de entrada: morar ou trabalhar aqui por muito tempo não torna ninguém membro
 - Etapas de integração:
   1. Revisar todos os artefatos RCOS-Core (Camadas 0–6) e os módulos locais
-  2. Consentir explicitamente com as regras da Camada 0 e da Camada 1 ao assinar o Acordo de Membresia para membros em período de experiência
-  3. Declarar e registrar o estado inicial de membresia (Membro em Período de Experiência); atribuir um padrinho/madrinha de integração
+  2. Consentir explicitamente com as regras da Camada 0 e da Camada 1 ao assinar o Acordo de Filiação para membros em período de experiência
+  3. Declarar e registrar o estado inicial de filiação (Membro em Período de Experiência); atribuir um padrinho/madrinha de integração
   4. Concluir orientação sobre segurança e processo de conflito
   5. Revisar os limites do escopo e o que está fora do escopo
-  6. Registrar a conclusão da integração no Registro de Estados de Associação, com a data e as versões dos artefatos aceitas
+  6. Registrar a conclusão da integração no Registro de Estados de Filiação, com a data e as versões dos artefatos aceitas
 - Período de experiência:
   - Duração: 3 meses a partir da assinatura
   - Critérios de avaliação: integração concluída; 8 horas de contribuição registradas por mês; nenhum caso de responsabilização em aberto
   - Decisão de transição: Círculo Geral, antes do fim dos 3 meses
   - Se a decisão não for positiva: uma prorrogação de até 3 meses, ou saída conforme o Protocolo de Saída e Separação
 
-## B.7 Exemplo de Acordo de Membresia (Trecho)
+## B.7 Exemplo de Acordo de Filiação (Trecho)
 
-- Estado de membresia ao assinar: Membro em Período de Experiência
+- Estado de filiação ao assinar: Membro em Período de Experiência
   - Membros Plenos assinam a própria via após uma decisão de transição positiva; ela inclui 12 horas de contribuição por mês, o direito de votar e o direito de ocupar papéis
-- Direitos de um membro em período de experiência (como no Registro de Estados de Associação, B.5):
+- Direitos de um membro em período de experiência (como no Registro de Estados de Filiação, B.5):
   - Usar os espaços compartilhados, entrar em círculos operacionais e falar no Círculo Geral
   - Ler todos os artefatos RCOS-Core e os registros de decisão definidos como transparentes
   - Levantar uma preocupação sem retaliação; sair a qualquer momento; devido processo antes de qualquer saída forçada ou restrição de acesso
@@ -1649,7 +1649,7 @@ Os exemplos são apenas informativos e não devem ser tratados como formatos ou 
 
 - Participação:
   - Substituição: membros podem trocar tarefas; pagar alguém de fora não substitui as próprias horas
-  - Ausência: as horas ficam suspensas por até 3 meses se a pessoa responsável pela membresia for avisada antes
+  - Ausência: as horas ficam suspensas por até 3 meses se a pessoa responsável pela filiação for avisada antes
   - Abaixo do esperado por 3 meses consecutivos: processo conforme o Protocolo de Responsabilização
 - Referência ao devido processo:
   - "Qualquer saída forçada ou restrição de acesso segue o devido processo da Camada 4 e o protocolo de saída."
@@ -1657,12 +1657,12 @@ Os exemplos são apenas informativos e não devem ser tratados como formatos ou 
   - "Revisei todos os artefatos RCOS-Core e consinto explicitamente com este acordo e com as regras da Camada 0 e da Camada 1, nas versões listadas aqui."
 - Assinaturas:
   - Membro: nome, data, assinatura
-  - Pela comunidade (pessoa responsável pela membresia): nome, data, assinatura
+  - Pela comunidade (pessoa responsável pela filiação): nome, data, assinatura
 
 ## B.8 Exemplo de Protocolo de Saída e Separação (Trecho)
 
 - Saída voluntária:
-  - Possível a qualquer momento por aviso escrito à pessoa responsável pela membresia; nenhuma aprovação ou justificativa exigida; sem taxa de saída ou penalidade
+  - Possível a qualquer momento por aviso escrito à pessoa responsável pela filiação; nenhuma aprovação ou justificativa exigida; sem taxa de saída ou penalidade
   - O membro define a data de saída; 30 dias para a transferência são pedidos, não exigidos
 - Separação:
   - Antes da data de saída, na medida em que o tempo permitir: papéis repassados conforme descrito no Registro de Papéis; tarefas em aberto redistribuídas
@@ -1676,7 +1676,7 @@ Os exemplos são apenas informativos e não devem ser tratados como formatos ou 
   - Somente por decisão da revisão de responsabilização, por no máximo 3 meses, com uma data de revisão definida desde o início
   - Termina com o restabelecimento dos direitos ou com o início do processo de saída forçada; não pode ser renovada pelo mesmo assunto
 - Após a saída:
-  - Estado registrado como Membro Desligado; direitos não vinculados à membresia (registros próprios, pagamentos pendentes) permanecem
+  - Estado registrado como Membro Desligado; direitos não vinculados à filiação (registros próprios, pagamentos pendentes) permanecem
 
 ## B.9 Exemplo de Matriz de Decisão (Trecho)
 
@@ -1974,7 +1974,7 @@ Formato recomendado:
 | Camada | Artefatos obrigatórios implementados | Link(s) público(s) | Versão/data | Notas |
 |---:|---|---|---|---|
 | 0 | Carta de Propósito; Declaração de Escopo; Registro de Invariantes; Registro de Restrições de Identidade | [placeholder] | v0.3 / 2026-01-01 | Propósito estável; invariantes revisadas trimestralmente |
-| 1 | Acordo de Associação; Protocolo de Integração; Protocolo de Saída e Separação; Registro de Estado de Associação | [placeholder] | v1.1 / 2026-02-15 | Período de experiência é de 3 meses |
+| 1 | Acordo de Filiação; Protocolo de Integração; Protocolo de Saída e Separação; Registro de Estados de Filiação | [placeholder] | v1.1 / 2026-02-15 | Período de experiência é de 3 meses |
 | 2 | Matriz de Decisão; Protocolo de Governança; Registro de Autoridade | [placeholder] | v0.8 / 2026-03-10 | Consentimento para operações, votação para estratégico |
 | 3 | Protocolo de Economia Interna; Regulamento da Tesouraria | [placeholder] | v0.5 / 2026-03-20 | Relatórios mensais de tesouraria publicados |
 | 4 | Escada de Resolução de Conflitos; Protocolo de Responsabilização | [placeholder] | v0.6 / 2026-04-01 | Política antirretaliação incluída |

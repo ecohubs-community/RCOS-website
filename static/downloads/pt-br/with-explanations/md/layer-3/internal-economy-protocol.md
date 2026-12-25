@@ -46,7 +46,7 @@ Para cada recurso que a comunidade possui, declare a classificação (Bens Comun
 
 > Um recurso não classificado não é alocado, onerado, monetizado nem transferido até ser classificado por uma decisão autorizada.
 > Bens comuns nunca são privatizados por ação informal, implícita ou unilateral.
-> A comunidade não tem autoridade sobre recursos privados além do que declaram o escopo, os acordos de associação ou outros artefatos governados.
+> A comunidade não tem autoridade sobre recursos privados além do que declaram o escopo, os acordos de filiação ou outros artefatos governados.
 
 ## Categorias de Contribuição Reconhecidas
 
@@ -132,7 +132,7 @@ Se sua comunidade usa unidades internas (XP, ECO, créditos, etc.), defina todas
 | **Prevenção de fraude, disputas e correção** | _<...>_ | _<...>_ |
 | **Privacidade e transparência** | _<quem pode ver saldos e transações>_ | _<...>_ |
 
-> As unidades internas não concedem direitos de governança além do que o estado de membresia define.
+> As unidades internas não concedem direitos de governança além do que o estado de filiação define.
 
 ## Restrições de Acumulação
 

@@ -11,6 +11,8 @@
 
 > Définit comment l'adhésion prend fin — sortie volontaire à tout moment, sortie forcée et suspension avec une procédure régulière — et comment les actifs, rôles et responsabilités sont séparés lorsqu'une personne part.
 
+**Comment les quatre documents de la Couche 1 s'articulent :** le [Registre des états d'adhésion](https://rcos.ecohubs.community/fr/templates/layer-1/membership-state-registry) dit ce que signifie chaque état ; le [Protocole d'intégration](https://rcos.ecohubs.community/fr/templates/layer-1/onboarding-protocol), comment on progresse ; l'[Accord d'adhésion](https://rcos.ecohubs.community/fr/templates/layer-1/membership-agreement), ce qu'on signe ; et le [Protocole de sortie et de séparation](https://rcos.ecohubs.community/fr/templates/layer-1/exit-protocol), comment on part.
+
 ---
 
 ## Sortie volontaire
@@ -27,18 +29,18 @@ Une communauté qu'il est difficile de quitter n'est pas une communauté — c'e
 <details data-kind="instructions">
 <summary>Comment remplir cette section</summary>
 
-Les deux premiers points viennent du standard ; conserve-les. Décris ensuite le canal de soumission de la sortie, le délai de révocation des accès, les données conservées et la transition d'état résultante. Vous pouvez demander une passation, mais elle ne peut pas être une condition pour partir.
+Les deux premiers points viennent du standard ; conserve-les. Réponds ensuite à chaque point étiqueté en une ou deux phrases, pour que quelqu'un qui veut partir puisse suivre la liste de haut en bas. Vous pouvez demander une passation, mais elle ne peut pas être une condition pour partir.
 
 </details>
 
 - Un membre peut quitter la communauté à tout moment. Partir ne nécessite aucune approbation et n'est jamais sanctionné.
 - La sortie ne met fin qu'aux droits liés à l'adhésion. Tous les autres droits sont maintenus.
-- _<Comment un membre soumet une sortie volontaire ; les raisons sont facultatives.>_
-- _<Demande de passation, le cas échéant (par ex. deux semaines pour transmettre les rôles) ; elle ne retarde ni n'empêche la sortie.>_
-- _<Délai de révocation des accès (par ex. dans les 24 heures suivant la confirmation).>_
-- _<Ce qui est conservé — historique des contributions, registres de reconnaissance — et ce qui est supprimé.>_
-- _<Transition d'état résultante (par ex. vers Membre sorti·e).>_
-- _<Où et comment la sortie est enregistrée avec horodatage.>_
+- **Comment nous prévenir :** _<comment un membre annonce son départ à la communauté, par ex. un message écrit à la personne référente des adhésions ; donner ses raisons est facultatif.>_
+- **Passation :** _<demande de passation, le cas échéant, par ex. deux semaines pour transmettre les rôles ; elle ne retarde ni n'empêche la sortie.>_
+- **Quand l'accès prend fin :** _<quand l'accès prend fin après une sortie volontaire, par ex. dans les 24 heures suivant la date de sortie choisie par le membre.>_
+- **Ce que nous gardons et ce que nous supprimons :** _<données après une sortie volontaire, par ex. l'historique des contributions et les registres de reconnaissance sont conservés ; le profil de membre est supprimé.>_
+- **Nouvel état :** _<état après une sortie volontaire, par ex. Membre sorti·e.>_
+- **Où c'est enregistré :** _<où et comment la sortie est enregistrée, avec sa date.>_
 
 ## Sortie forcée
 
@@ -54,17 +56,19 @@ L'exclusion est le pouvoir le plus tranchant que la communauté détient sur une
 <details data-kind="instructions">
 <summary>Comment remplir cette section</summary>
 
-Les deux premiers points viennent du standard ; conserve-les. Définis ensuite la notification, la révocation des accès, les données conservées, le blocage de nouvelle candidature et la confidentialité du dossier de décision.
+Les deux premiers points viennent du standard ; conserve-les. Réponds ensuite à chaque point étiqueté. Laisse les motifs d'une sortie forcée au processus de responsabilisation de la Couche 4 ; cette section dit seulement ce qui se passe une fois la décision prise. Conserve la note sur la période d'essai sous la liste.
 
 </details>
 
 - La sortie forcée ne résulte que d'un processus de responsabilité conclu en Couche 4 avec une décision documentée.
 - La sortie forcée ne met fin qu'aux droits liés à l'adhésion. Tous les autres droits sont maintenus.
-- _<Le membre concerné doit être notifié par écrit avec le motif et la référence du dossier de décision avant que les accès ne soient révoqués.>_
-- _<Délai de révocation des accès (par ex. dans les 24 heures suivant la décision).>_
-- _<Ce qui est conservé, ce qui est supprimé.>_
-- _<Blocage de nouvelle candidature (durée minimale, fixée par la décision de responsabilité ; référence Couche 4).>_
-- _<Confidentialité du dossier de décision (référence aux règles de confidentialité de l'Échelle de résolution des conflits).>_
+- **Comment le membre est informé :** _<comment le membre est informé d'une sortie forcée, par ex. par écrit, avec les motifs et la référence du dossier de décision, avant que l'accès ne prenne fin.>_
+- **Quand l'accès prend fin :** _<quand l'accès prend fin après une sortie forcée, par ex. 48 heures après que le membre a reçu la décision.>_
+- **Ce que nous gardons et ce que nous supprimons :** _<données après une sortie forcée, par ex. le dossier de décision et l'historique des contributions sont conservés ; le profil de membre est supprimé.>_
+- **Candidater à nouveau :** _<délai d'attente après une sortie forcée, par ex. au moins 12 mois ; la durée exacte est fixée dans la décision de responsabilisation (Couche 4).>_
+- **Qui peut lire le dossier de décision :** _<qui peut lire le dossier de décision, par ex. uniquement les parties et les personnes qui ont traité l'affaire ; référence aux règles de confidentialité de l'Échelle de résolution des conflits.>_
+
+Une sortie à la fin d'une période d'essai n'est pas une sortie forcée ; elle suit les règles de Fin de la période d'essai dans le Protocole d'intégration. Exclure un Membre en période d'essai pour comportement fautif est une sortie forcée.
 
 ## Suspension
 
@@ -80,11 +84,16 @@ Un état de suspension mal conçu est pire que pas de suspension du tout — il 
 <details data-kind="instructions">
 <summary>Comment remplir cette section</summary>
 
-Soit tu définis explicitement la suspension (conditions d'entrée, limites de durée, droits pendant la suspension, mécanisme de révision, sortie), soit tu indiques qu'aucune suspension formelle n'existe. Ne laisse pas cette section ambiguë. La dernière phrase vient du standard ; conserve-la dans les deux cas.
+Décidez d'abord si vous utilisez la suspension. Si oui, remplis chaque point : conditions, limite de durée, droits, réexamen et fin. Sinon, dis-le au premier point et supprime les autres. Ne laisse pas cette section ambiguë. La dernière phrase vient du standard ; conserve-la dans les deux cas.
 
 </details>
 
-_<Soit : définis l'état de suspension avec les conditions d'entrée, la durée maximale, les droits pendant la suspension, le mécanisme de révision obligatoire et la sortie ; soit : indique que la suspension formelle n'est pas définie actuellement.>_
+- **Utilisons-nous la suspension ?** _<oui, comme décrit ici ; ou : non, la suspension formelle n'est pas définie actuellement (supprime alors les autres points).>_
+- **Ce qui peut y mener, et qui décide :** _<conditions d'entrée en suspension et qui décide, par ex. uniquement pendant qu'un processus de responsabilisation est ouvert, sur décision des personnes qui le conduisent.>_
+- **Combien de temps au plus :** _<durée maximale d'une suspension, par ex. 30 jours.>_
+- **Ce qui reste valable pendant ce temps :** _<droits pendant la suspension, par ex. le logement, l'accès aux documents de la communauté et le droit de répondre ; le vote et les rôles sont en pause.>_
+- **Qui la réexamine, et quand :** _<réexamen obligatoire d'une suspension, par ex. par le Cercle Général au 14e jour.>_
+- **Comment elle se termine :** _<fin d'une suspension, par ex. le dernier jour ou à la clôture du processus, selon ce qui arrive en premier ; elle ne peut pas être renouvelée pour la même affaire.>_
 
 La suspension n'est jamais utilisée comme substitut indéfini ou punitif à la sortie.
 
@@ -102,19 +111,22 @@ Quand quelqu'un part, chaque fil non clos — un rôle que personne n'a libéré
 <details data-kind="instructions">
 <summary>Comment remplir cette section</summary>
 
-Fournis une liste de vérification applicable aux sorties volontaires et forcées. Inclus la libération des rôles, le transfert des tâches, la suppression des accès aux instruments financiers, la révocation des droits d'administration des plateformes, la restitution des biens partagés, l'argent dû dans un sens ou dans l'autre et la résolution des obligations en cours. Pour chaque étape, indique quand elle est faite : avant la date de sortie, à cette date, ou dans les X jours qui suivent.
+Parcours les listes d'accès du Protocole d'intégration : tout ce qui y est remis a besoin d'une ligne ici. Ajoute ce qui va avec les rôles, comme les droits d'administration et l'accès à l'argent. Pour chaque ligne, indique pour quand elle est faite : avant la date de sortie, à cette date, ou dans les X jours qui suivent.
 
 </details>
 
-Les étapes de séparation suivantes s'appliquent aux sorties volontaires et forcées :
+La liste de vérification suivante s'applique à chaque sortie : volontaire, forcée ou à la fin d'une période d'essai.
 
-- _<Les rôles détenus DOIVENT être libérés et documentés dans le Registre des rôles.>_
-- _<Les tâches en cours DOIVENT être libérées ou transférées.>_
-- _<Les accès à la trésorerie / au portefeuille / à la signature DOIVENT être supprimés.>_
-- _<Tous les accès administratifs aux plateformes DOIVENT être révoqués.>_
-- _<Biens partagés (clés, outils, équipement) restitués ; effets personnels retirés, par ex. dans les 60 jours suivant la date de sortie.>_
-- _<Argent dû dans un sens ou dans l'autre réglé, par ex. dans les 90 jours suivant la date de sortie.>_
-- _<Les obligations en cours sont résolues ou transférées avant la finalisation de la sortie dans la mesure du possible.>_
+- **Rôles :** _<rôles transmis et marqués vacants dans le Registre des rôles.>_
+- **Tâches :** _<tâches en cours libérées ou transmises.>_
+- **Comptes et canaux :** _<comptes de membre, messageries et listes de diffusion fermés, par ex. à la date de sortie.>_
+- **Droits de gouvernance :** _<accès aux propositions et aux votes retiré, par ex. à la date de sortie.>_
+- **Droits d'administration :** _<accès administratif à toutes les plateformes révoqué, par ex. à la date de sortie.>_
+- **Accès à l'argent :** _<accès à la trésorerie, au portefeuille et à la signature retiré, par ex. à la date de sortie.>_
+- **Clés, outils et équipement :** _<tout ce qui a été prêté est restitué, par ex. les clés de la salle commune et de la bibliothèque de la communauté, à la date de sortie.>_
+- **Effets personnels :** _<effets personnels récupérés, par ex. dans les 60 jours suivant la date de sortie.>_
+- **Argent dû dans un sens ou dans l'autre :** _<paiements en attente réglés, par ex. dans les 90 jours suivant la date de sortie.>_
+- **Obligations en cours :** _<obligations en cours résolues ou transférées avant la finalisation de la sortie, dans la mesure du possible.>_
 
 ---
 

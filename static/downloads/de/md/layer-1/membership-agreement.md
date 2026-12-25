@@ -11,6 +11,8 @@
 
 > Wird von jeder Person unterschrieben (oder ausdrücklich bestätigt), wenn sie in einen Mitgliedschaftsstatus eintritt. Führt die Rechte und Pflichten dieses Status aus, sodass jedes Mitglied alles, dem es zustimmt, in einem Dokument in der Hand hat.
 
+**So gehören die vier Dokumente der Schicht 1 zusammen:** Das [Mitgliedschaftsstatus-Register](https://rcos.ecohubs.community/de/templates/layer-1/membership-state-registry) sagt, was jeder Status bedeutet, das [Onboarding-Protokoll](https://rcos.ecohubs.community/de/templates/layer-1/onboarding-protocol), wie man aufsteigt, die [Mitgliedschaftsvereinbarung](https://rcos.ecohubs.community/de/templates/layer-1/membership-agreement), was man unterschreibt, und das [Austritts- & Trennungsprotokoll](https://rcos.ecohubs.community/de/templates/layer-1/exit-protocol), wie man geht.
+
 ---
 
 ## Mitgliedschaftsstatus bei Unterzeichnung
@@ -30,11 +32,11 @@ Dies sind die Rechte des oben genannten Status, wie im Mitgliedschaftsstatus-Reg
 1. Das Recht, die Gemeinschaft jederzeit zu verlassen.
 2. Das Recht auf ein ordentliches Verfahren vor jedem erzwungenen Austritt, jeder Suspendierung oder Zugangsbeschränkung.
 3. Das Recht, ein Anliegen oder einen Konflikt ohne Vergeltung anzusprechen.
-4. _<Recht 4, z. B. das Recht auf Zugang zu allen mitgliederexklusiven Kanälen, Calls und Gemeinschaftsunterlagen.>_
-5. _<Recht 5, z. B. das Recht, bei allen Entscheidungen gemäß der Entscheidungsmatrix abzustimmen.>_
-6. _<Recht 6, z. B. das Recht, Rollen gemäß dem Rollenregister zu übernehmen.>_
-7. _<Recht 7, z. B. das Recht, Anerkennung durch anerkannte Beiträge zu erhalten.>_
-8. _<Recht 8, z. B. das Recht, Änderungen über den Governance-Prozess vorzuschlagen.>_
+4. _<Recht 4, alle Mitglieder, z. B. das Recht auf Zugang zu allen mitgliederexklusiven Kanälen, Calls und Gemeinschaftsunterlagen.>_
+5. _<Recht 5, alle Mitglieder, z. B. das Recht, Anerkennung durch anerkannte Beiträge zu erhalten.>_
+6. _<Recht 6, alle Mitglieder, z. B. das Recht, Änderungen über den Governance-Prozess vorzuschlagen.>_
+7. _<Recht 7, Vollmitglieder, z. B. das Recht, bei allen Entscheidungen gemäß der Entscheidungsmatrix abzustimmen.>_
+8. _<Recht 8, Vollmitglieder, z. B. das Recht, Rollen gemäß dem Rollenverzeichnis zu übernehmen.>_
 
 ## Pflichten der Mitglieder
 
@@ -42,13 +44,13 @@ Dies sind die Rechte des oben genannten Status, wie im Mitgliedschaftsstatus-Reg
 
 | Pflicht | Grenze (wie viel, wie oft, bis wann) | Zugehöriges Recht |
 |---|---|---|
-| _<Pflicht 1, z. B. in mindestens einer anerkannten Kategorie zur Gemeinschaft beitragen.>_ | _<z. B. 8 Stunden pro Monat.>_ | _<z. B. frei unter den anerkannten Kategorien wählen.>_ |
-| _<Pflicht 2, z. B. alle Identitätsvorgaben und Invarianten der Schicht 0 einhalten.>_ | _<z. B. die geltenden Fassungen, wie für alle Mitglieder veröffentlicht.>_ | _<z. B. alle Artefakte der Schicht 0 lesen und Änderungen daran vorschlagen.>_ |
-| _<Pflicht 3, z. B. an Konfliktlösungsverfahren teilnehmen, wenn als Partei benannt oder als Zeuge angefragt.>_ | _<z. B. bis dieses Verfahren abgeschlossen ist.>_ | _<z. B. angehört werden und eine Begleitperson mitbringen.>_ |
-| _<Pflicht 4, z. B. das Onboarding abschließen, bevor Vollmitgliedsrechte ausgeübt werden.>_ | _<z. B. innerhalb der Probezeit.>_ | _<z. B. Zugang zu allen Artefakten und eine Onboarding-Begleitung.>_ |
-| _<Pflicht 5, z. B. die Gemeinschaft vor längerer Abwesenheit benachrichtigen.>_ | _<z. B. Abwesenheiten von mehr als X Wochen.>_ | _<z. B. Beitragserwartungen ruhen für den gemeldeten Zeitraum.>_ |
-| _<Pflicht 6, z. B. die Gemeinschaft, ihre Mitglieder oder ihre Governance nach außen nicht falsch darstellen.>_ | _<z. B. Aussagen im Namen der Gemeinschaft.>_ | _<z. B. im eigenen Namen frei sprechen.>_ |
-| _<Pflicht 7, z. B. keine Befugnisse ausüben, die nicht ausdrücklich zugewiesen wurden.>_ | _<z. B. die im Autoritätsregister gelisteten Befugnisse.>_ | _<z. B. jederzeit einsehen, wer welche Befugnisse hat.>_ |
+| _<Pflicht 1, alle Mitglieder, z. B. in mindestens einer anerkannten Kategorie zur Gemeinschaft beitragen.>_ | _<z. B. der Mindestbeitrag, der unten unter Erwartungen an Teilnahme und Beitrag festgelegt ist.>_ | _<z. B. frei unter den anerkannten Kategorien wählen.>_ |
+| _<Pflicht 2, alle Mitglieder, z. B. alle Identitätsvorgaben und Invarianten der Schicht 0 einhalten.>_ | _<z. B. die geltenden Fassungen, wie für alle Mitglieder veröffentlicht.>_ | _<z. B. alle Artefakte der Schicht 0 lesen und Änderungen daran vorschlagen.>_ |
+| _<Pflicht 3, alle Mitglieder, z. B. an Konfliktlösungsverfahren teilnehmen, wenn als Partei benannt oder als Zeuge angefragt.>_ | _<z. B. bis dieses Verfahren abgeschlossen ist.>_ | _<z. B. angehört werden und eine Begleitperson mitbringen.>_ |
+| _<Pflicht 4, Probemitglieder, z. B. alle Onboarding-Schritte für Probemitglieder abschließen.>_ | _<z. B. innerhalb der Probezeit.>_ | _<z. B. Zugang zu allen Artefakten und eine Onboarding-Begleitung.>_ |
+| _<Pflicht 5, alle Mitglieder, z. B. die Gemeinschaft vor längerer Abwesenheit benachrichtigen.>_ | _<z. B. Abwesenheiten, die länger sind als die Grenze unten unter Erwartungen an Teilnahme und Beitrag.>_ | _<z. B. Beitragserwartungen ruhen für den gemeldeten Zeitraum.>_ |
+| _<Pflicht 6, alle Mitglieder, z. B. die Gemeinschaft, ihre Mitglieder oder ihre Governance nach außen nicht falsch darstellen.>_ | _<z. B. Aussagen im Namen der Gemeinschaft.>_ | _<z. B. im eigenen Namen frei sprechen.>_ |
+| _<Pflicht 7, alle Mitglieder, z. B. keine Befugnisse ausüben, die nicht ausdrücklich zugewiesen wurden.>_ | _<z. B. die im Autoritätenregister gelisteten Befugnisse.>_ | _<z. B. jederzeit einsehen, wer welche Befugnisse hat.>_ |
 
 Keine Pflicht darf ohne ein entsprechendes, dokumentiertes Recht durchgesetzt werden. Keine Pflicht ist unbegrenzt: Was diese Vereinbarung nicht festlegt, kann nicht als Bedingung der Mitgliedschaft verlangt werden.
 
@@ -56,11 +58,11 @@ Keine Pflicht darf ohne ein entsprechendes, dokumentiertes Recht durchgesetzt we
 
 *RCOS-Klauseln: [3.5.1](https://rcos.ecohubs.community/de/standard/core/0.1/layer-1-membership-system#3.5.1), [3.5.2](https://rcos.ecohubs.community/de/standard/core/0.1/layer-1-membership-system#3.5.2), [3.5.3](https://rcos.ecohubs.community/de/standard/core/0.1/layer-1-membership-system#3.5.3), [3.5.4](https://rcos.ecohubs.community/de/standard/core/0.1/layer-1-membership-system#3.5.4)*
 
-- **Mindestbeitrag:** _<z. B. mindestens ein anerkannter Beitrag pro 6 Monate, in einer beliebigen anerkannten Kategorie.>_
-- **Anerkannte Kategorien:** _<Verweis auf das Binnenwirtschaftsprotokoll (Schicht 3).>_
+- **Mindestbeitrag:** _<Minimum für den Status dieser Ausfertigung, z. B. 8 Stunden pro Monat für Probemitglieder, 12 Stunden pro Monat für Vollmitglieder, in einer beliebigen anerkannten Kategorie.>_
+- **Anerkannte Kategorien:** _<Verweis auf das Protokoll für die interne Wirtschaft (Schicht 3).>_
 - **Vertretung:** _<z. B. ein Mitglied kann eine bestimmte Aufgabe delegieren, bleibt aber für die Erfüllung der Gesamtbeitragserwartungen verantwortlich.>_
-- **Längere Abwesenheit:** _<z. B. Benachrichtigung erforderlich bei Abwesenheiten länger als X Monate; Erwartungen werden für den gemeldeten Zeitraum bis zu einem Maximum pausiert.>_
-- **Auslöser bei Nichtteilnahme:** _<z. B. kein anerkannter Beitrag über X aufeinanderfolgende Monate ohne vorherige Mitteilung>_ startet das in Schicht 4 festgelegte Rechenschaftsverfahren.
+- **Längere Abwesenheit:** _<z. B. dem Mitgliedschafts-Steward vor einer Abwesenheit von mehr als 4 Wochen Bescheid geben; die Erwartungen ruhen für den gemeldeten Zeitraum, höchstens 3 Monate.>_
+- **Auslöser bei Nichtteilnahme:** _<z. B. 3 aufeinanderfolgende Monate unter dem Mindestbeitrag ohne vorherige Mitteilung>_ startet das in Schicht 4 festgelegte Rechenschaftsverfahren.
 
 ## Verweis auf ordentliches Verfahren
 

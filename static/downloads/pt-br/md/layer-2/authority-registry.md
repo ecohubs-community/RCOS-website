@@ -19,8 +19,8 @@
 
 | Papel / Órgão | Escopo da autoridade | Limites | Mandato / Duração | Base |
 |---|---|---|---|---|
-| _<ex.: Membros Plenos (coletivo)>_ | _<escopo>_ | _<limites — não pode anular invariantes; não pode agir fora da Matriz de Decisão>_ | _<duração>_ | _<base — estado de associação>_ |
-| _<ex.: Administrador de Associação>_ | _<escopo>_ | _<limites>_ | _<duração>_ | _<base — delegada pelos Membros Plenos>_ |
+| _<ex.: Membros Plenos (coletivo)>_ | _<escopo>_ | _<limites — não pode anular invariantes; não pode agir fora da Matriz de Decisão>_ | _<duração>_ | _<base — estado de filiação>_ |
+| _<ex.: Administrador de Filiação>_ | _<escopo>_ | _<limites>_ | _<duração>_ | _<base — delegada pelos Membros Plenos>_ |
 | _<ex.: Responsável de Finanças>_ | _<escopo>_ | _<limites — teto de gastos>_ | _<duração>_ | _<base>_ |
 | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
 

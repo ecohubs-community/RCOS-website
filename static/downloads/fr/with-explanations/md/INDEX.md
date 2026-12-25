@@ -17,7 +17,7 @@ Chaque modèle inclut un bloc de justification (pourquoi la section existe) et d
 
 ### layer-1
 
-1. [Registre des états de membre](layer-1/01_membership-state-registry.md)
+1. [Registre des états d'adhésion](layer-1/01_membership-state-registry.md)
 2. [Protocole d'intégration](layer-1/02_onboarding-protocol.md)
 3. [Accord d'adhésion](layer-1/03_membership-agreement.md)
 4. [Protocole de sortie et de séparation](layer-1/04_exit-protocol.md)

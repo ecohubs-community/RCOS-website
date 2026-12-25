@@ -11,6 +11,8 @@
 
 > Définit comment une personne devient membre : les critères d'admission, les étapes d'intégration, l'état d'adhésion de départ et la manière dont la période d'essai est évaluée et consignée.
 
+**Comment les quatre documents de la Couche 1 s'articulent :** le [Registre des états d'adhésion](https://rcos.ecohubs.community/fr/templates/layer-1/membership-state-registry) dit ce que signifie chaque état ; le [Protocole d'intégration](https://rcos.ecohubs.community/fr/templates/layer-1/onboarding-protocol), comment on progresse ; l'[Accord d'adhésion](https://rcos.ecohubs.community/fr/templates/layer-1/membership-agreement), ce qu'on signe ; et le [Protocole de sortie et de séparation](https://rcos.ecohubs.community/fr/templates/layer-1/exit-protocol), comment on part.
+
 ---
 
 ## Critères d'admission
@@ -21,6 +23,8 @@
 2. _<Critère 2, p. ex. volonté de contribuer activement dans au moins une catégorie reconnue.>_
 3. _<Critère 3, p. ex. aucune sortie forcée ou rejet au cours des X derniers mois.>_
 4. _<Critère 4, p. ex. formulaire de candidature rempli de bonne foi — pas de déclaration trompeuse.>_
+
+**Qui décide de l'admission :** l'organe que la Matrice de décision (Couche 2) désigne pour l'admission des membres : _<organe qui décide de l'admission, p. ex. le Cercle Général ; un refus est donné par écrit, avec ses motifs.>_
 
 L'adhésion ne commence que par ce processus d'intégration. L'adhésion informelle, implicite ou rétroactive n'est pas permise.
 
@@ -56,17 +60,24 @@ L'adhésion ne commence que par ce processus d'intégration. L'adhésion informe
 
 *Clauses RCOS : [3.3.1](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-1-membership-system#3.3.1), [3.3.2](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-1-membership-system#3.3.2), [3.3.3](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-1-membership-system#3.3.3), [3.3.4](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-1-membership-system#3.3.4)*
 
-- **Durée :** _<p. ex. 30 jours à compter de la signature de l'Accord d'adhésion.>_
+- **Durée :** _<p. ex. 3 mois à compter de la signature de l'Accord d'adhésion.>_
 - **Critères d'évaluation :** _<p. ex. toutes les étapes prévues pour les Membres en période d'essai accomplies et enregistrées ; minimum de participation atteint.>_
-- **Décision de transition :** _<p. ex. automatique à l'achèvement ; ou par vote.>_
-- **Délai de grâce :** _<p. ex. X jours supplémentaires si l'intégration n'est pas terminée dans les temps.>_
-- **Non-achèvement :** _<p. ex. processus de sortie déclenché automatiquement à l'expiration de la période totale.>_
-- **Prolongation :** _<p. ex. une prolongation unique de X jours sur demande.>_
 - **Droits pendant la période d'essai :** _<référence au Registre des états d'adhésion.>_
 - **Obligations pendant la période d'essai :** _<référence à l'Accord d'adhésion pour les membres en période d'essai ; chaque obligation est explicite, même lorsque les droits sont limités.>_
-- **Blocage de recandidature :** _<p. ex. les membres sortis pour intégration incomplète ne peuvent pas recandidater pendant X mois.>_
+- **Qui décide, et pour quand :** _<qui décide à la fin de l'essai, p. ex. le Cercle Général, comme prévu dans la Matrice de décision, lors de sa dernière réunion avant la fin de l'essai.>_
 
-Une période d'essai ne se poursuit jamais sans décision. Si elle ne mène pas à l'adhésion complète, le processus de sortie ou de prolongation défini ci-dessus commence.
+### Fin de la période d'essai
+
+La période d'essai se termine par une décision enregistrée. Trois résultats sont possibles :
+
+1. **Membre à part entière :** _<résultat 1, adhésion à part entière, p. ex. les critères sont remplis ; les étapes de Devenir Membre à part entière suivent.>_
+2. **Une prolongation :** _<résultat 2, prolongation, p. ex. une seule fois, de 3 mois au plus ; la personne est informée par écrit des critères encore ouverts.>_
+3. **Sortie :** _<résultat 3, sortie, p. ex. les critères ne sont pas remplis ; la personne est entendue avant la décision et reçoit les motifs par écrit. Les accès et les affaires sont réglés avec la liste de vérification de séparation du Protocole de sortie et de séparation.>_
+
+- **Si personne ne décide à temps :** _<ce qui se passe si personne ne décide à temps, p. ex. l'unique prolongation commence automatiquement, pour 30 jours ; s'il n'y a toujours pas de décision ensuite, la personne référente des adhésions décide dans les 7 jours, selon les critères ci-dessus.>_
+- **Candidater à nouveau :** _<délai d'attente après une sortie à la fin d'un essai, p. ex. X mois.>_
+
+Une période d'essai ne se poursuit jamais d'elle-même. Si elle ne mène pas à l'adhésion à part entière, la prolongation ou la sortie définie ci-dessus commence. Un comportement fautif pendant l'essai est traité via la Couche 4, comme pour tout membre.
 
 ## Dossier d'achèvement
 

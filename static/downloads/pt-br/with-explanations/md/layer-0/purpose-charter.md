@@ -88,7 +88,7 @@ Nomeie as coisas que sua comunidade explicitamente NÃO é, especialmente identi
 <details data-kind="rationale">
 <summary>Por que tornar difícil mudar o propósito?</summary>
 
-O propósito é a única coisa da qual todo o resto depende. Se fosse fácil de mudar, nada acima dele na pilha — associação, governança, invariantes — poderia ser confiado a significar a mesma coisa de um ano para o outro. Limiares de nível constitucional e um prazo de ratificação forçam um ato deliberado e visível, não uma deriva silenciosa.
+O propósito é a única coisa da qual todo o resto depende. Se fosse fácil de mudar, nada acima dele na pilha — filiação, governança, invariantes — poderia ser confiado a significar a mesma coisa de um ano para o outro. Limiares de nível constitucional e um prazo de ratificação forçam um ato deliberado e visível, não uma deriva silenciosa.
 
 </details>
 

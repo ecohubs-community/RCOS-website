@@ -27,7 +27,7 @@
 *Cláusulas RCOS: [2.2.1](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-0-identity-scope#2.2.1), [2.2.2](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-0-identity-scope#2.2.2)*
 
 1. _<Domínio de decisão 1, ex.: regras de governança e processos de decisão (Camada 2).>_
-2. _<Domínio de decisão 2, ex.: regras de associação e admissão (Camada 1).>_
+2. _<Domínio de decisão 2, ex.: regras de filiação e admissão (Camada 1).>_
 3. _<Domínio de decisão 3, ex.: tesouraria e alocação de recursos compartilhados (Camada 3).>_
 4. _<Domínio de decisão 4.>_
 

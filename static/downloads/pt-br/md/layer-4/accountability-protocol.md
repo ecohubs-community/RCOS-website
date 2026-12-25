@@ -20,7 +20,7 @@
 Uma verificação de responsabilização é iniciada quando:
 
 1. _<Um membro não fez uma contribuição reconhecida por X meses consecutivos.>_
-2. _<Um membro descumpriu uma obrigação do Acordo de Membresia.>_
+2. _<Um membro descumpriu uma obrigação do Acordo de Filiação.>_
 3. _<Um membro violou uma restrição ou invariante de identidade da Camada 0.>_
 4. _<É feito um encaminhamento a partir da Escada de Resolução de Conflitos (Etapa 3 ou superior).>_
 
@@ -28,7 +28,7 @@ Uma verificação de responsabilização é iniciada quando:
 
 *Cláusulas RCOS: [6.4.2](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-4-conflict-repair-accountability#6.4.2), [6.4.3](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-4-conflict-repair-accountability#6.4.3), [6.4.6](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-4-conflict-repair-accountability#6.4.6), [6.5.4](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-4-conflict-repair-accountability#6.5.4)*
 
-> **Orientação sobre a gravidade do descumprimento:** _<médio = descumprimento de uma obrigação do Acordo de Membresia que não ameaça a segurança dos membros ou a integridade da comunidade; sério = violação de invariante da Camada 0, preocupação crível com segurança, conduta persistente de má-fé.>_
+> **Orientação sobre a gravidade do descumprimento:** _<médio = descumprimento de uma obrigação do Acordo de Filiação que não ameaça a segurança dos membros ou a integridade da comunidade; sério = violação de invariante da Camada 0, preocupação crível com segurança, conduta persistente de má-fé.>_
 
 - **Inatividade (descumprimento leve):** _<quem contata o membro; janela de resposta; caminhos de desfecho.>_
 - **Descumprimento de obrigação (médio):** _<notificação escrita; janela de resposta; caminhos de resolução / escalonamento.>_

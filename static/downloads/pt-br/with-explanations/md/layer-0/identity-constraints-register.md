@@ -34,10 +34,10 @@ Liste cada restrição que afete a participação, o comportamento ou a governan
 | ID | Categoria | Restrição | Como é verificada |
 |---|---|---|---|
 | IC-001 | _<ex.: Limite de conduta>_ | _<ex.: Nenhum membro usa violência, ameaças ou intimidação contra qualquer pessoa da comunidade.>_ | _<ex.: Um incidente relatado é analisado conforme o Protocolo de Responsabilização (Camada 4).>_ |
-| IC-002 | _<ex.: Limite ético>_ | _<ex.: A associação e os ativos compartilhados não são usados para ganho financeiro especulativo.>_ | _<ex.: A revisão anual da tesouraria confere transferências e vendas.>_ |
-| IC-003 | _<ex.: Pré-requisito de participação>_ | _<ex.: Todo membro conclui a integração sobre segurança e conflitos antes do fim do período de experiência.>_ | _<ex.: A conclusão é registrada no Registro de Estados de Associação (Camada 1).>_ |
+| IC-002 | _<ex.: Limite ético>_ | _<ex.: A filiação e os ativos compartilhados não são usados para ganho financeiro especulativo.>_ | _<ex.: A revisão anual da tesouraria confere transferências e vendas.>_ |
+| IC-003 | _<ex.: Pré-requisito de participação>_ | _<ex.: Todo membro conclui a integração sobre segurança e conflitos antes do fim do período de experiência.>_ | _<ex.: A conclusão é registrada no Registro de Estados de Filiação (Camada 1).>_ |
 | IC-004 | _<ex.: Restrição ecológica>_ | _<ex.: O impacto ecológico é avaliado antes de cada decisão significativa sobre terra, recursos ou infraestrutura.>_ | _<ex.: O registro da decisão contém a avaliação.>_ |
-| IC-005 | _<ex.: Restrição cultural>_ | _<ex.: Nenhum sistema de crenças, espiritualidade, cultura ou ideologia política é exigido para a associação ou a participação.>_ | _<ex.: Os critérios de admissão não contêm nenhum critério desse tipo.>_ |
+| IC-005 | _<ex.: Restrição cultural>_ | _<ex.: Nenhum sistema de crenças, espiritualidade, cultura ou ideologia política é exigido para a filiação ou a participação.>_ | _<ex.: Os critérios de admissão não contêm nenhum critério desse tipo.>_ |
 
 ## Aplicação e Testabilidade
 
