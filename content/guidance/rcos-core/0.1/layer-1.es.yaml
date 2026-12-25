@@ -1,5 +1,5 @@
 lang: es
-sourceHash: c50f0e83
+sourceHash: fa4add70
 sections:
   '3.1':
     inShort: Toda persona vinculada a la comunidad está en exactamente un estado con nombre claro, desde solicitante hasta miembro saliente, y cada estado dice qué puede hacer y qué tiene que hacer esa persona.
@@ -94,7 +94,7 @@ templates:
       - ¿Todo el mundo firma en el mismo punto, o la firma puede ocurrir en distintas etapas, y qué estado otorga cada firma?
       - ¿Cómo ve la persona, antes de firmar, en qué estado está aceptando entrar?
     examples:
-      - Quien firma este acuerdo después de que se apruebe su solicitud se convierte en Miembro en Prueba el día en que firma. Cuando se registra la finalización de su incorporación, firma el ejemplar para Miembros Plenos, que enumera los derechos y obligaciones que son nuevos para esa persona. La firma por sí sola nunca convierte a nadie en Miembro Pleno.
+      - Quien firma este acuerdo después de que se apruebe su solicitud se convierte en Miembro en Prueba el día en que firma. Cuando su prueba termina con una decisión positiva, firma el ejemplar para Miembros Plenos, que enumera los derechos y obligaciones que son nuevos para esa persona. La firma por sí sola nunca convierte a nadie en Miembro Pleno; también hay que registrar el nuevo estado.
   membership-agreement.member-rights:
     question: ¿Cuáles son los derechos de cada miembro, en proporción a lo que le pedimos?
     prompts:
@@ -153,13 +153,13 @@ templates:
   onboarding-protocol.onboarding-steps:
     question: ¿Qué pasa realmente entre «me gustaría unirme» y «ya estoy dentro»?
     prompts:
-      - ¿Cuáles son los pasos, en orden, desde una solicitud aprobada hasta la membresía plena?
+      - ¿Cuáles son los pasos, en orden, para convertirse en Miembro en Prueba, y qué pasos adicionales llevan a Miembro Pleno?
       - ¿En qué paso lee alguien todos nuestros documentos de gobernanza, y cómo sabemos que lo ha hecho?
       - ¿En qué paso acepta explícitamente nuestras restricciones de identidad y nuestras reglas de membresía, y cómo?
       - ¿En qué paso se declara su estado de membresía inicial, y quién lo hace? (Lo que ese estado permite es una pregunta aparte.)
-      - ¿Qué cuentas, herramientas y canales se configuran, quién lo hace y en qué paso?
+      - ¿Qué cuentas, herramientas, canales y llaves recibe alguien en cada estado de membresía, de quién y en qué paso?
     examples:
-      - 1. La persona solicitante lee todos nuestros documentos de gobernanza con un acompañante, que responde a sus preguntas. 2. Confirma por escrito que consiente nuestras restricciones de identidad y el Acuerdo de Membresía, y la persona responsable de membresía la declara Miembro en Prueba. 3. La administración crea su cuenta de miembro y la añade al chat de miembros. 4. Cuando su prueba termina con una decisión positiva, se registra la finalización y pasa a ser Miembro Pleno.
+      - 'Convertirse en Miembro en Prueba: 1. La persona solicitante lee todos nuestros documentos de gobernanza con un acompañante, que responde a sus preguntas. 2. Confirma por escrito que consiente nuestras restricciones de identidad y el Acuerdo de Membresía, y la persona responsable de membresía la declara y registra como Miembro en Prueba. 3. La administración crea su cuenta de miembro, la añade al chat de miembros y le da una llave de la sala comunitaria, que usan todos los miembros. Convertirse en Miembro Pleno: 1. La prueba termina con una decisión positiva. 2. Firma el Acuerdo de Membresía para Miembros Plenos, y la persona responsable de membresía registra el nuevo estado. 3. Recibe lo que es nuevo para ella: acceso a las votaciones y una llave de la biblioteca comunitaria, con una introducción a sus reglas.'
   onboarding-protocol.initial-membership-state:
     question: ¿Qué es alguien en su primer día, y qué puede hacer ya?
     prompts:
@@ -168,7 +168,7 @@ templates:
       - ¿Qué puede hacer ya en su primer día, y qué tiene que esperar? (Los derechos de cada estado están fijados en el Registro de Estados de Membresía.)
       - ¿Cómo nos aseguramos de que no se conceda ningún acceso ni derecho antes del paso que lo desbloquea?
     examples:
-      - El día en que firma el Acuerdo de Membresía, una persona cuya solicitud fue aprobada se convierte en Miembro en Prueba, con los derechos que el Registro de Estados de Membresía da a ese estado. Se convierte en Miembro Pleno automáticamente el día en que se registra la finalización de su incorporación. No hay otra vía para llegar a Miembro Pleno, y no se concede ningún acceso de Miembro Pleno antes de ese día.
+      - El día en que firma el Acuerdo de Membresía, una persona cuya solicitud fue aprobada se convierte en Miembro en Prueba, con los derechos que el Registro de Estados de Membresía da a ese estado. Se convierte en Miembro Pleno el día en que la persona responsable de membresía registra el nuevo estado, tras una decisión positiva al final de la prueba. No hay otra vía para llegar a Miembro Pleno, y no se concede ningún acceso de Miembro Pleno antes de ese día.
   onboarding-protocol.trial-and-evaluation:
     question: ¿Cuánto tiempo está en prueba una persona nueva, con qué se la evalúa, quién decide, y qué pasa si no funciona?
     prompts:
@@ -179,7 +179,7 @@ templates:
       - 'Si la prueba no termina en membresía plena, ¿qué pasa: se puede extender, por cuánto tiempo y cuántas veces, y cuándo empieza la salida?'
       - Después de una salida al final de una prueba, ¿cuánto tiempo pasa antes de que alguien pueda volver a solicitar?
     examples:
-      - La prueba dura 6 meses desde el día en que la persona firma, y todas las obligaciones de miembro se aplican por completo. Se la evalúa por haber completado todos los pasos de incorporación y haber cumplido el mínimo de participación en al menos 5 de los 6 meses. Al final, los miembros plenos deciden por consentimiento en una asamblea general. Si no se cumplen los criterios, la prueba se puede extender una vez por hasta 3 meses; después de eso empieza el proceso de salida, y la persona puede volver a solicitar al cabo de 12 meses.
+      - La prueba dura 6 meses desde el día en que la persona firma, y todas las obligaciones de miembro se aplican por completo. Se la evalúa por haber completado todos los pasos para Miembros en Prueba y haber cumplido el mínimo de participación en al menos 5 de los 6 meses. Al final, los miembros plenos deciden por consentimiento en una asamblea general. Si no se cumplen los criterios, la prueba se puede extender una vez por hasta 3 meses; después de eso empieza el proceso de salida, y la persona puede volver a solicitar al cabo de 12 meses.
   onboarding-protocol.completion-record:
     question: ¿Cómo registramos que alguien ha terminado de incorporarse, y qué guarda ese registro?
     prompts:
@@ -187,7 +187,7 @@ templates:
       - '¿Qué recoge: al menos la fecha y la versión exacta de cada documento que la persona aceptó?'
       - ¿Cuánto tiempo se conserva, incluso después de que la persona se vaya?
     examples:
-      - La persona responsable de membresía registra la finalización en el registro de miembros el día en que se completa el último paso de incorporación. La entrada contiene la fecha, el nombre de la persona, su nuevo estado de membresía y el número de versión de cada documento que consintió. Las entradas nunca se borran; después de que alguien se va, su entrada permanece, marcada con la fecha de salida.
+      - 'La persona responsable de membresía registra cada cambio de estado en el registro de miembros el día en que ocurre: primero Miembro en Prueba, después Miembro Pleno. Cada entrada contiene la fecha, el nombre de la persona, su nuevo estado de membresía y el número de versión de cada documento que consintió. Las entradas nunca se borran; después de que alguien se va, sus entradas permanecen, marcadas con la fecha de salida.'
   onboarding-protocol.ratification-record:
     question: ¿Quién adoptó este proceso de incorporación, cuándo y cómo se decidió?
   exit-protocol.voluntary-exit:
@@ -241,6 +241,6 @@ templates:
       - ¿Cómo nos aseguramos de que nadie tenga dos estados a la vez?
       - ¿Cómo nos aseguramos de que nadie reclame un derecho, ni se le exija una obligación, que su estado actual no le da?
     examples:
-      - 'Solicitante: puede asistir a las reuniones abiertas; debe dar información honesta; entra al solicitar, sale con la decisión de admisión. Miembro en Prueba: puede asistir a todas las reuniones y hablar, no puede votar ni ocupar roles; sigue la rotación de trabajo; entra al firmar, sale con la decisión de la prueba. Miembro Pleno: vota y ocupa roles; contribuye cada mes y comparte los costos; entra cuando se registra la incorporación, sale al salir. Miembro Saliente: conserva el acceso a sus propios registros, no tiene obligaciones; puede volver a solicitar como Solicitante. Cada persona tiene exactamente un estado a la vez.'
+      - 'Solicitante: puede asistir a las reuniones abiertas; debe dar información honesta; entra al solicitar, sale con la decisión de admisión. Miembro en Prueba: puede asistir a todas las reuniones y hablar, no puede votar ni ocupar roles; sigue la rotación de trabajo; entra al firmar, sale con la decisión de la prueba. Miembro Pleno: vota y ocupa roles; contribuye cada mes y comparte los costos; entra cuando se registra el nuevo estado tras la prueba, sale al salir. Miembro Saliente: conserva el acceso a sus propios registros, no tiene obligaciones; puede volver a solicitar como Solicitante. Cada persona tiene exactamente un estado a la vez.'
   membership-state-registry.ratification-record:
     question: ¿Quién adoptó los estados de membresía, cuándo y cómo se decidió?

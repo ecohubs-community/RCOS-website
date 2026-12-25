@@ -45,25 +45,33 @@ La membresía solo comienza a través de este proceso de incorporación. No se p
 <details data-kind="rationale">
 <summary>¿Por qué hacer del proceso una secuencia fija?</summary>
 
-El consentimiento a la gobernanza solo tiene sentido si el miembro realmente ha visto la gobernanza. Una secuencia fija — revisión, consentimiento, configuración técnica — garantiza que cada Miembro Pleno cruzó el mismo umbral en el mismo orden, de modo que nadie accede a derechos plenos sin haber conocido las restricciones que los acompañan.
+El consentimiento a la gobernanza solo tiene sentido si el miembro realmente ha visto la gobernanza. Una secuencia fija — revisión, consentimiento, estado registrado, acceso — garantiza que todas las personas crucen el mismo umbral en el mismo orden. Una lista por estado de membresía mantiene los accesos alineados con los derechos, de modo que nadie tenga las llaves de un estado en el que aún no ha entrado y nadie se pierda algo que le corresponde.
 
 </details>
 
 <details data-kind="instructions">
 <summary>Cómo completar esta sección</summary>
 
-El estándar exige los tres primeros pasos (§3.2.2); mantenlos. Después enumera, en orden, los demás pasos que cada nuevo miembro debe completar para pasar de solicitante a Miembro Pleno, incluidas las herramientas y los accesos.
+Escribe una lista por cada estado de membresía en el que entra una persona, e incluye solo lo que es nuevo en ese estado. El estándar exige los tres primeros pasos para convertirse en Miembro en Prueba (§3.2.2); mantenlos. Da los accesos solo después de registrar el nuevo estado. El Registro de Estados de Membresía fija qué derechos tiene cada estado; los pasos de aquí los ponen en práctica. Los accesos que corresponden a un rol van en el Registro de Roles, no aquí. Si las personas pueden entrar en otros estados, añade una lista para cada uno.
 
 </details>
+
+### Convertirse en Miembro en Prueba
 
 1. Revisar todos los artefactos RCOS-Core de la comunidad (Capas 0–6), incluido este protocolo.
 2. Consentir explícitamente las reglas de la Capa 0 y la Capa 1 mediante la firma del Acuerdo de Membresía.
 3. Se declara y se registra el estado inicial de membresía.
 4. _<Paso 4, p. ej. contar con una persona de acompañamiento y completar la orientación sobre seguridad y procesos de conflicto.>_
 5. _<Paso 5, p. ej. configurar las herramientas requeridas (billetera, cuentas, identidad).>_
-6. _<Paso 6, p. ej. unirse a los canales de comunicación exclusivos para miembros.>_
-7. _<Paso 7, p. ej. recibir los permisos necesarios para participar en la gobernanza.>_
-8. _<Paso 8, p. ej. finalización de la incorporación registrada — el estado de membresía cambia a Miembro Pleno.>_
+6. _<Paso 6, p. ej. recibir los accesos que tienen todos los miembros: canales de miembros, llave de la sala comunitaria.>_
+
+### Convertirse en Miembro Pleno
+
+1. _<Miembro Pleno, paso 1, p. ej. la prueba termina con una decisión positiva (ver Prueba y Evaluación).>_
+2. _<Miembro Pleno, paso 2, p. ej. firmar el ejemplar del Acuerdo de Membresía para Miembros Plenos, con los derechos y obligaciones nuevos.>_
+3. _<Miembro Pleno, paso 3, p. ej. nuevo estado de membresía registrado.>_
+4. _<Miembro Pleno, paso 4, p. ej. recibir los accesos propios de la membresía plena: permisos de gobernanza, llave de la biblioteca comunitaria.>_
+5. _<Miembro Pleno, paso 5, p. ej. recibir una introducción a lo nuevo: presentar propuestas, votar, reglas de la biblioteca.>_
 
 ## Estado Inicial de Membresía
 
@@ -83,8 +91,8 @@ Indica los estados de membresía por los que transita un miembro durante la inco
 
 </details>
 
-- Tras la revisión y el consentimiento (paso 3): _<p. ej. Miembro en Prueba.>_
-- Al completar la incorporación: _<p. ej. Miembro Pleno (automático al completar).>_
+- Tras la revisión y el consentimiento (Convertirse en Miembro en Prueba, paso 3): _<p. ej. Miembro en Prueba.>_
+- Al final de la prueba: _<p. ej. Miembro Pleno, una vez registrados la decisión positiva y el nuevo estado.>_
 
 ## Prueba y Evaluación
 
@@ -105,7 +113,7 @@ Define la duración, los criterios de evaluación, la decisión de transición, 
 </details>
 
 - **Duración:** _<p. ej. 30 días desde la firma del Acuerdo de Membresía.>_
-- **Criterios de evaluación:** _<p. ej. todos los pasos de incorporación completados y registrados.>_
+- **Criterios de evaluación:** _<p. ej. todos los pasos para Miembros en Prueba completados y registrados; mínimo de participación cumplido.>_
 - **Decisión de transición:** _<p. ej. automática al completar; o por votación.>_
 - **Periodo de gracia:** _<p. ej. X días adicionales si la incorporación no se completa a tiempo.>_
 - **Fallo en completar:** _<p. ej. proceso de salida activado automáticamente tras agotarse el periodo total.>_
@@ -130,11 +138,11 @@ El registro de finalización es la evidencia de que un miembro consintió a una 
 <details data-kind="instructions">
 <summary>Cómo completar esta sección</summary>
 
-Indica dónde se guarda el registro de finalización, qué captura (marca de tiempo, versiones de artefactos consentidos) y la regla de retención.
+Indica dónde se guarda el registro de finalización, qué captura en cada cambio de estado de membresía (marca de tiempo, nuevo estado, versiones de artefactos consentidos) y la regla de retención.
 
 </details>
 
-_<Descripción del registro de finalización de la incorporación — dónde se almacena, qué captura y que se retiene permanentemente después de la salida.>_
+_<Descripción del registro de finalización de la incorporación — dónde se almacena, qué captura en cada cambio de estado de membresía y que se retiene permanentemente después de la salida.>_
 
 ---
 

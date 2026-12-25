@@ -45,25 +45,33 @@ A associação começa somente por meio deste processo de integração. Associa�
 <details data-kind="rationale">
 <summary>Por que transformar o processo em uma sequência fixa?</summary>
 
-O consentimento à governança só significa algo se a pessoa membro de fato conheceu a governança. Uma sequência fixa — revisão, consentimento, configuração técnica — garante que toda Pessoa Membro Plena cruzou o mesmo limiar na mesma ordem, de modo que ninguém entre nos direitos plenos sem ter encontrado as restrições que vêm junto com eles.
+O consentimento à governança só significa algo se a pessoa membro de fato conheceu a governança. Uma sequência fixa — revisão, consentimento, estado registrado, acesso — garante que todas as pessoas cruzem o mesmo limiar na mesma ordem. Uma lista por estado de associação mantém os acessos alinhados com os direitos, de modo que ninguém tenha as chaves de um estado em que ainda não entrou e ninguém deixe de receber algo a que tem direito.
 
 </details>
 
 <details data-kind="instructions">
 <summary>Como preencher</summary>
 
-As três primeiras etapas são exigidas pelo padrão (§3.2.2); mantenha-as. Depois liste, em ordem, as demais etapas que cada novo membro precisa concluir para passar de candidato a Membro Pleno, incluindo ferramentas e acessos.
+Escreva uma lista para cada estado de associação em que uma pessoa entra e inclua apenas o que é novo nesse estado. As três primeiras etapas para se tornar Membro em Período de Experiência são exigidas pelo padrão (§3.2.2); mantenha-as. Dê os acessos somente depois que o novo estado for registrado. O Registro de Estados de Associação define os direitos de cada estado; as etapas aqui os colocam em prática. Os acessos que pertencem a um papel ficam no Registro de Papéis, não aqui. Se as pessoas puderem entrar em outros estados, acrescente uma lista para cada um.
 
 </details>
+
+### Tornar-se Membro em Período de Experiência
 
 1. Revisar todos os artefatos RCOS-Core da comunidade (Camadas 0–6), incluindo este protocolo.
 2. Consentir explicitamente com as regras da Camada 0 e da Camada 1 ao assinar o Acordo de Associação.
 3. O estado inicial de associação é declarado e registrado.
 4. _<Etapa 4, ex. contar com uma pessoa de acompanhamento e concluir a orientação sobre segurança e processos de conflito.>_
 5. _<Etapa 5, ex. configurar as ferramentas necessárias (carteira, contas, identidade).>_
-6. _<Etapa 6, ex. entrar nos canais de comunicação exclusivos para membros.>_
-7. _<Etapa 7, ex. receber as permissões necessárias para participar da governança.>_
-8. _<Etapa 8, ex. conclusão da integração registrada — o estado de associação transita para Membro Pleno.>_
+6. _<Etapa 6, ex. receber os acessos que todos os membros têm: canais dos membros, chave da sala comunitária.>_
+
+### Tornar-se Membro Pleno
+
+1. _<Membro Pleno, etapa 1, ex. o período de experiência termina com uma decisão positiva (ver Período de Experiência e Avaliação).>_
+2. _<Membro Pleno, etapa 2, ex. assinar a via do Acordo de Associação para Membros Plenos, com os direitos e obrigações que são novos.>_
+3. _<Membro Pleno, etapa 3, ex. novo estado de associação registrado.>_
+4. _<Membro Pleno, etapa 4, ex. receber os acessos próprios da associação plena: permissões de governança, chave da biblioteca comunitária.>_
+5. _<Membro Pleno, etapa 5, ex. receber uma introdução ao que é novo: apresentar propostas, votar, regras da biblioteca.>_
 
 ## Estado Inicial de Associação
 
@@ -83,8 +91,8 @@ Declare os estados de associação pelos quais uma pessoa membro transita durant
 
 </details>
 
-- Após revisão e consentimento (etapa 3): _<ex. Membro em Período de Experiência.>_
-- Ao concluir a integração: _<ex. Membro Pleno (automático ao concluir).>_
+- Após revisão e consentimento (Tornar-se Membro em Período de Experiência, etapa 3): _<ex. Membro em Período de Experiência.>_
+- Ao final do período de experiência: _<ex. Membro Pleno, assim que a decisão positiva e o novo estado forem registrados.>_
 
 ## Período de Experiência e Avaliação
 
@@ -105,7 +113,7 @@ Defina a duração, os critérios de avaliação, a decisão de transição, o p
 </details>
 
 - **Duração:** _<ex. 30 dias a partir da assinatura do Acordo de Associação.>_
-- **Critérios de avaliação:** _<ex. todas as etapas de integração concluídas e registradas.>_
+- **Critérios de avaliação:** _<ex. todas as etapas para Membros em Período de Experiência concluídas e registradas; mínimo de participação cumprido.>_
 - **Decisão de transição:** _<ex. automática ao concluir; ou baseada em votação.>_
 - **Período de carência:** _<ex. mais X dias se a integração não for concluída no prazo.>_
 - **Falha em concluir:** _<ex. processo de saída acionado automaticamente após o término do período total.>_
@@ -130,11 +138,11 @@ O registro de conclusão é a evidência de que uma pessoa membro consentiu com 
 <details data-kind="instructions">
 <summary>Como preencher</summary>
 
-Declare onde o registro de conclusão é mantido, o que ele captura (carimbo de data/hora, versões dos artefatos consentidos) e a regra de retenção.
+Declare onde o registro de conclusão é mantido, o que ele captura a cada mudança de estado de associação (carimbo de data/hora, novo estado, versões dos artefatos consentidos) e a regra de retenção.
 
 </details>
 
-_<Descrição do registro de conclusão da integração — onde fica, o que captura e que é retido permanentemente após a saída.>_
+_<Descrição do registro de conclusão da integração — onde fica, o que captura a cada mudança de estado de associação e que é retido permanentemente após a saída.>_
 
 ---
 

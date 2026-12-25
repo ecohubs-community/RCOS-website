@@ -117,7 +117,7 @@ templates:
       - Does everyone sign at the same point, or can signing happen at different stages — and which state does each signing give?
       - How does the person see, before they sign, which state they are agreeing to enter?
     examples:
-      - Anyone who signs this agreement after their application is approved becomes a Trial Member on the day they sign. When their onboarding completion is recorded, they sign the copy for Full Members, which lists the rights and obligations that are new to them. Signing alone never makes someone a Full Member.
+      - Anyone who signs this agreement after their application is approved becomes a Trial Member on the day they sign. When their trial ends with a positive decision, they sign the copy for Full Members, which lists the rights and obligations that are new to them. Signing alone never makes someone a Full Member; the new state also has to be recorded.
   - key: membership-agreement.member-rights
     question: What are each member's rights, in proportion to what we ask of them?
     prompts:
@@ -176,13 +176,13 @@ templates:
   - key: onboarding-protocol.onboarding-steps
     question: What actually happens between "I'd like to join" and "I'm in"?
     prompts:
-      - What are the steps, in order, from an approved application to full membership?
+      - What are the steps, in order, to become a Trial Member — and which further steps lead to Full Member?
       - At which step does someone read all our governance documents, and how do we know they have?
       - At which step do they explicitly agree to our identity constraints and our membership rules — and how?
       - At which step is their starting membership state declared, and by whom? (What that state allows is its own question.)
-      - Which accounts, tools and channels are set up, by whom, and at which step?
+      - Which accounts, tools, channels and keys does someone get in each membership state, from whom, and at which step?
     examples:
-      - 1. The applicant reads all our governance documents with a buddy, who answers their questions. 2. They confirm in writing that they consent to our identity constraints and the Membership Agreement, and the membership steward declares them a Trial Member. 3. The admin sets up their member account and adds them to the members' chat. 4. When their trial ends with a positive decision, completion is recorded and they become a Full Member.
+      - 'Becoming a Trial Member: 1. The applicant reads all our governance documents with a buddy, who answers their questions. 2. They confirm in writing that they consent to our identity constraints and the Membership Agreement, and the membership steward declares and records them as a Trial Member. 3. The admin sets up their member account, adds them to the members'' chat and gives them a key to the community room, which all members use. Becoming a Full Member: 1. The trial ends with a positive decision. 2. They sign the Membership Agreement for Full Members, and the membership steward records the new state. 3. They get what is new for them: voting access and a key to the community library, with an introduction to its rules.'
   - key: onboarding-protocol.initial-membership-state
     question: What is someone on their first day — and what can they do yet?
     prompts:
@@ -191,7 +191,7 @@ templates:
       - What can they do yet on their first day, and what has to wait? (The rights of each state are set in the Membership State Registry.)
       - How do we make sure no access or right is given before the step that unlocks it?
     examples:
-      - On the day they sign the Membership Agreement, an approved applicant becomes a Trial Member, with the rights the Membership State Registry gives that state. They become a Full Member automatically on the day their onboarding completion is recorded. There is no other route to Full Member, and no Full Member access is given before that day.
+      - On the day they sign the Membership Agreement, an approved applicant becomes a Trial Member, with the rights the Membership State Registry gives that state. They become a Full Member on the day the membership steward records the new state, after a positive decision at the end of the trial. There is no other route to Full Member, and no Full Member access is given before that day.
   - key: onboarding-protocol.trial-and-evaluation
     question: How long is someone new on trial, what are they judged on, who decides — and what happens if it does not work out?
     prompts:
@@ -202,7 +202,7 @@ templates:
       - If the trial does not end in full membership, what happens — can it be extended, for how long and how often, and when does exit begin?
       - After an exit at the end of a trial, how long before someone may apply again?
     examples:
-      - The trial lasts 6 months from the day the person signs, and every member obligation applies in full. They are judged on having completed every onboarding step and met the participation minimum in at least 5 of the 6 months. At the end, the full members decide by consent at a general meeting. If the criteria are not met, the trial can be extended once by up to 3 months; after that, the exit process begins, and the person may reapply after 12 months.
+      - The trial lasts 6 months from the day the person signs, and every member obligation applies in full. They are judged on having completed every Trial Member step and met the participation minimum in at least 5 of the 6 months. At the end, the full members decide by consent at a general meeting. If the criteria are not met, the trial can be extended once by up to 3 months; after that, the exit process begins, and the person may reapply after 12 months.
   - key: onboarding-protocol.completion-record
     question: How do we record that someone has finished joining, and what does the record keep?
     prompts:
@@ -210,7 +210,7 @@ templates:
       - What does it capture — at least the date, and the exact version of every document the person agreed to?
       - How long is it kept, including after the person leaves?
     examples:
-      - The membership steward records completion in the members' register on the day the last onboarding step is done. The entry holds the date, the person's name, their new membership state, and the version number of each document they consented to. Entries are never deleted; after someone leaves, their entry stays, marked with the exit date.
+      - 'The membership steward records each change of state in the members'' register on the day it happens: first Trial Member, later Full Member. Each entry holds the date, the person''s name, their new membership state, and the version number of each document they consented to. Entries are never deleted; after someone leaves, their entries stay, marked with the exit date.'
   - key: onboarding-protocol.ratification-record
     question: Who adopted this onboarding process, when, and how was it decided?
   - key: exit-protocol.voluntary-exit
@@ -264,6 +264,6 @@ templates:
       - How do we make sure nobody holds two states at once?
       - How do we make sure nobody claims a right, or is held to an obligation, that their current state does not give?
     examples:
-      - 'Applicant: may attend open meetings; must give honest information; enters by applying, leaves on the admission decision. Trial Member: may join all meetings and speak, cannot vote or hold roles; follows the work rota; enters on signing, leaves on the trial decision. Full Member: votes and holds roles; contributes monthly and shares costs; enters when onboarding is recorded, leaves on exit. Exited Member: keeps access to their own records, has no obligations; may reapply as an Applicant. Each person holds exactly one state at a time.'
+      - 'Applicant: may attend open meetings; must give honest information; enters by applying, leaves on the admission decision. Trial Member: may join all meetings and speak, cannot vote or hold roles; follows the work rota; enters on signing, leaves on the trial decision. Full Member: votes and holds roles; contributes monthly and shares costs; enters when the new state is recorded after the trial, leaves on exit. Exited Member: keeps access to their own records, has no obligations; may reapply as an Applicant. Each person holds exactly one state at a time.'
   - key: membership-state-registry.ratification-record
     question: Who adopted the membership states, when, and how was it decided?

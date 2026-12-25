@@ -3764,9 +3764,9 @@
       examples:
         - >-
           Anyone who signs this agreement after their application is approved becomes a Trial Member
-          on the day they sign. When their onboarding completion is recorded, they sign the copy for
-          Full Members, which lists the rights and obligations that are new to them. Signing alone
-          never makes someone a Full Member.
+          on the day they sign. When their trial ends with a positive decision, they sign the copy
+          for Full Members, which lists the rights and obligations that are new to them. Signing
+          alone never makes someone a Full Member; the new state also has to be recorded.
     de:
       title: Mitgliedschaftsstatus bei Unterzeichnung
       whyItMatters: >-
@@ -3801,9 +3801,10 @@
       examples:
         - >-
           Wer diese Vereinbarung unterschreibt, nachdem die Bewerbung angenommen wurde, wird am Tag
-          der Unterschrift Probemitglied. Ist der Abschluss des Onboardings festgehalten,
+          der Unterschrift Probemitglied. Endet die Probezeit mit einer positiven Entscheidung,
           unterschreibt die Person die Ausfertigung für Vollmitglieder, in der die für sie neuen
-          Rechte und Pflichten stehen. Eine Unterschrift allein macht niemanden zum Vollmitglied.
+          Rechte und Pflichten stehen. Eine Unterschrift allein macht niemanden zum Vollmitglied;
+          der neue Status muss auch festgehalten werden.
     es:
       title: Estado de Membresía al Firmar
       whyItMatters: >-
@@ -3835,9 +3836,10 @@
       examples:
         - >-
           Quien firma este acuerdo después de que se apruebe su solicitud se convierte en Miembro en
-          Prueba el día en que firma. Cuando se registra la finalización de su incorporación, firma
-          el ejemplar para Miembros Plenos, que enumera los derechos y obligaciones que son nuevos
-          para esa persona. La firma por sí sola nunca convierte a nadie en Miembro Pleno.
+          Prueba el día en que firma. Cuando su prueba termina con una decisión positiva, firma el
+          ejemplar para Miembros Plenos, que enumera los derechos y obligaciones que son nuevos para
+          esa persona. La firma por sí sola nunca convierte a nadie en Miembro Pleno; también hay
+          que registrar el nuevo estado.
     fr:
       title: État d'adhésion à la signature
       whyItMatters: >-
@@ -3871,10 +3873,10 @@
       examples:
         - >-
           Toute personne qui signe cet accord après l'approbation de sa candidature devient Membre à
-          l'essai le jour de sa signature. Lorsque l'achèvement de son intégration est enregistré,
+          l'essai le jour de sa signature. Lorsque son essai se termine par une décision positive,
           elle signe l'exemplaire pour Membres à part entière, qui liste les droits et obligations
           nouveaux pour elle. La signature seule ne fait jamais de quelqu'un un Membre à part
-          entière.
+          entière ; le nouvel état doit aussi être enregistré.
     pt-br:
       title: Estado de Associação na Assinatura
       whyItMatters: >-
@@ -3909,9 +3911,10 @@
       examples:
         - >-
           Quem assina este acordo depois que a sua candidatura é aprovada torna-se Membro em
-          Experiência no dia da assinatura. Quando a conclusão da sua integração é registrada, a
-          pessoa assina a via para Membros Plenos, que lista os direitos e obrigações que são novos
-          para ela. A assinatura, por si só, nunca torna alguém Membro Pleno.
+          Experiência no dia da assinatura. Quando o seu período de experiência termina com uma
+          decisão positiva, a pessoa assina a via para Membros Plenos, que lista os direitos e
+          obrigações que são novos para ela. A assinatura, por si só, nunca torna alguém Membro
+          Pleno; o novo estado também precisa ser registrado.
   disposition: authored
   dispositionNote: null
   optional: false
@@ -5269,9 +5272,9 @@
           leaves on the admission decision. Trial Member: may join all meetings and speak, cannot
           vote or hold roles; follows the work rota; enters on signing, leaves on the trial
           decision. Full Member: votes and holds roles; contributes monthly and shares costs; enters
-          when onboarding is recorded, leaves on exit. Exited Member: keeps access to their own
-          records, has no obligations; may reapply as an Applicant. Each person holds exactly one
-          state at a time.
+          when the new state is recorded after the trial, leaves on exit. Exited Member: keeps
+          access to their own records, has no obligations; may reapply as an Applicant. Each person
+          holds exactly one state at a time.
     de:
       title: Definierte Mitgliedschaftsstatus
       whyItMatters: >-
@@ -5335,10 +5338,10 @@
           Treffen teilnehmen und sprechen, kann nicht abstimmen und keine Rollen innehaben; hält
           sich an den Arbeitsplan; tritt mit der Unterschrift ein, geht mit der
           Probezeitentscheidung hinaus. Vollmitglied: stimmt ab und hat Rollen inne; bringt
-          monatlich Beiträge ein und teilt die Kosten; tritt ein, wenn das Onboarding festgehalten
-          ist, geht mit dem Austritt hinaus. Ausgetretenes Mitglied: behält den Zugang zu den
-          eigenen Aufzeichnungen, hat keine Pflichten; darf sich erneut als Bewerber:in bewerben.
-          Jede Person hat zu jedem Zeitpunkt genau einen Status.
+          monatlich Beiträge ein und teilt die Kosten; tritt ein, wenn der neue Status nach der
+          Probezeit festgehalten ist, geht mit dem Austritt hinaus. Ausgetretenes Mitglied: behält
+          den Zugang zu den eigenen Aufzeichnungen, hat keine Pflichten; darf sich erneut als
+          Bewerber:in bewerben. Jede Person hat zu jedem Zeitpunkt genau einen Status.
     es:
       title: Estados de Membresía Definidos
       whyItMatters: >-
@@ -5401,10 +5404,10 @@
           al solicitar, sale con la decisión de admisión. Miembro en Prueba: puede asistir a todas
           las reuniones y hablar, no puede votar ni ocupar roles; sigue la rotación de trabajo;
           entra al firmar, sale con la decisión de la prueba. Miembro Pleno: vota y ocupa roles;
-          contribuye cada mes y comparte los costos; entra cuando se registra la incorporación, sale
-          al salir. Miembro Saliente: conserva el acceso a sus propios registros, no tiene
-          obligaciones; puede volver a solicitar como Solicitante. Cada persona tiene exactamente un
-          estado a la vez.
+          contribuye cada mes y comparte los costos; entra cuando se registra el nuevo estado tras
+          la prueba, sale al salir. Miembro Saliente: conserva el acceso a sus propios registros, no
+          tiene obligaciones; puede volver a solicitar como Solicitante. Cada persona tiene
+          exactamente un estado a la vez.
     fr:
       title: États de membre définis
       whyItMatters: >-
@@ -5470,9 +5473,9 @@
           toutes les réunions et y prendre la parole, ne peut pas voter ni occuper de rôles ; suit
           le planning de travail ; entre à la signature, sort à la décision d'essai. Membre à part
           entière : vote et occupe des rôles ; contribue chaque mois et partage les coûts ; entre
-          lorsque l'intégration est enregistrée, sort à la sortie. Membre sorti : conserve l'accès à
-          ses propres archives, n'a aucune obligation ; peut candidater à nouveau comme Candidat.
-          Chaque personne détient exactement un état à la fois.
+          lorsque le nouvel état est enregistré après l'essai, sort à la sortie. Membre sorti :
+          conserve l'accès à ses propres archives, n'a aucune obligation ; peut candidater à nouveau
+          comme Candidat. Chaque personne détient exactement un état à la fois.
     pt-br:
       title: Estados de Associação Definidos
       whyItMatters: >-
@@ -5535,9 +5538,10 @@
           candidatar, sai com a decisão de admissão. Membro em Experiência: pode participar de todas
           as reuniões e falar, não pode votar nem ocupar papéis; segue a escala de trabalho; entra
           na assinatura, sai com a decisão sobre a experiência. Membro Pleno: vota e ocupa papéis;
-          contribui mensalmente e divide os custos; entra quando a integração é registrada, sai na
-          saída. Ex-Membro: mantém o acesso aos seus próprios registros, não tem obrigações; pode se
-          candidatar de novo como Candidato. Cada pessoa tem exatamente um estado por vez.
+          contribui mensalmente e divide os custos; entra quando o novo estado é registrado após o
+          período de experiência, sai na saída. Ex-Membro: mantém o acesso aos seus próprios
+          registros, não tem obrigações; pode se candidatar de novo como Candidato. Cada pessoa tem
+          exatamente um estado por vez.
   disposition: authored
   dispositionNote: null
   optional: false
@@ -5773,24 +5777,43 @@
       title: Onboarding Steps
       whyItMatters: >-
         Consent to governance only means something if the member has actually seen the governance. A
-        fixed sequence — review, consent, technical setup — ensures every Full Member crossed the
-        same threshold in the same order, so nobody slips into full rights without having
-        encountered the constraints that come with them.
+        fixed sequence — review, consent, recorded state, access — ensures everyone crosses the same
+        threshold in the same order. One list per membership state keeps access in step with rights,
+        so nobody holds the keys to a state they have not entered yet, and nobody misses something
+        they are entitled to.
       whatToDefine: >-
-        The first three steps are required by the standard (§3.2.2); keep them. Then list, in order,
-        the remaining steps every new member must complete to move from applicant to Full Member,
-        including any tooling and access.
+        Write one list for each membership state a person enters, and put only what is new in that
+        state on it. The first three steps to becoming a Trial Member are required by the standard
+        (§3.2.2); keep them. Give access only after the new state is recorded. Which rights a state
+        has is set in the Membership State Registry; the steps here put them into practice. Access
+        that belongs to a role goes in the Role Registry, not here. If people can enter further
+        states, add a list for each.
       placeholders:
         - >-
           Step 4, e.g. get an onboarding buddy and complete the orientation on safety and conflict
           processes.
         - Step 5, e.g. set up required tooling (wallet, accounts, identity).
-        - Step 6, e.g. join member-only communication channels.
-        - Step 7, e.g. be granted any required permissions for governance participation.
-        - Step 8, e.g. onboarding completion recorded — membership state transitions to Full Member.
+        - >-
+          Step 6, e.g. receive the access every member has: member channels, key to the community
+          room.
+        - >-
+          Full Member, step 1, e.g. the trial ends with a positive decision (see Trial and
+          Evaluation).
+        - >-
+          Full Member, step 2, e.g. sign the Membership Agreement copy for Full Members, with the
+          rights and obligations that are new.
+        - Full Member, step 3, e.g. new membership state recorded.
+        - >-
+          Full Member, step 4, e.g. receive the access that comes with full membership: governance
+          permissions, key to the community library.
+        - >-
+          Full Member, step 5, e.g. get an introduction to what is new: submitting proposals,
+          voting, library rules.
       question: What actually happens between "I'd like to join" and "I'm in"?
       prompts:
-        - What are the steps, in order, from an approved application to full membership?
+        - >-
+          What are the steps, in order, to become a Trial Member — and which further steps lead to
+          Full Member?
         - >-
           At which step does someone read all our governance documents, and how do we know they
           have?
@@ -5800,41 +5823,63 @@
         - >-
           At which step is their starting membership state declared, and by whom? (What that state
           allows is its own question.)
-        - Which accounts, tools and channels are set up, by whom, and at which step?
+        - >-
+          Which accounts, tools, channels and keys does someone get in each membership state, from
+          whom, and at which step?
       examples:
         - >-
-          1. The applicant reads all our governance documents with a buddy, who answers their
-          questions. 2. They confirm in writing that they consent to our identity constraints and
-          the Membership Agreement, and the membership steward declares them a Trial Member. 3. The
-          admin sets up their member account and adds them to the members' chat. 4. When their trial
-          ends with a positive decision, completion is recorded and they become a Full Member.
+          Becoming a Trial Member: 1. The applicant reads all our governance documents with a buddy,
+          who answers their questions. 2. They confirm in writing that they consent to our identity
+          constraints and the Membership Agreement, and the membership steward declares and records
+          them as a Trial Member. 3. The admin sets up their member account, adds them to the
+          members' chat and gives them a key to the community room, which all members use. Becoming
+          a Full Member: 1. The trial ends with a positive decision. 2. They sign the Membership
+          Agreement for Full Members, and the membership steward records the new state. 3. They get
+          what is new for them: voting access and a key to the community library, with an
+          introduction to its rules.
     de:
       title: Onboarding-Schritte
       whyItMatters: >-
         Zustimmung zu Governance bedeutet nur dann etwas, wenn das Mitglied die Governance
-        tatsächlich gesehen hat. Eine feste Abfolge — Prüfung, Zustimmung, technisches Setup —
-        stellt sicher, dass jedes Vollmitglied die gleiche Schwelle in der gleichen Reihenfolge
-        überschritten hat, sodass niemand volle Rechte erhält, ohne die damit verbundenen
-        Einschränkungen kennengelernt zu haben.
+        tatsächlich gesehen hat. Eine feste Abfolge — Prüfung, Zustimmung, dokumentierter Status,
+        Zugang — stellt sicher, dass alle die gleiche Schwelle in der gleichen Reihenfolge
+        überschreiten. Eine Liste pro Mitgliedschaftsstatus hält Zugänge und Rechte im
+        Gleichschritt, sodass niemand die Schlüssel zu einem Status hat, in den er oder sie noch
+        nicht eingetreten ist, und niemandem etwas entgeht, das ihm oder ihr zusteht.
       whatToDefine: >-
-        Die ersten drei Schritte verlangt der Standard (§3.2.2); behalte sie bei. Liste danach der
-        Reihe nach die weiteren Schritte auf, die jedes neue Mitglied auf dem Weg von der Bewerbung
-        zum Vollmitglied abschließen muss, einschließlich Werkzeugen und Zugängen.
+        Schreibe für jeden Mitgliedschaftsstatus, in den eine Person eintritt, eine eigene Liste und
+        nimm nur auf, was in diesem Status neu ist. Die ersten drei Schritte zum Probemitglied
+        verlangt der Standard (§3.2.2); behalte sie bei. Gib Zugänge erst, wenn der neue Status
+        dokumentiert ist. Welche Rechte ein Status hat, legt das Mitgliedschaftsstatus-Register
+        fest; die Schritte hier setzen sie in die Praxis um. Zugänge, die zu einer Rolle gehören,
+        stehen im Rollenverzeichnis, nicht hier. Können Menschen in weitere Status eintreten,
+        ergänze für jeden eine Liste.
       placeholders:
         - >-
           Schritt 4, z. B. eine Onboarding-Begleitung bekommen und die Einführung in Sicherheits-
           und Konfliktprozesse abschließen.
         - Schritt 5, z. B. erforderliche Werkzeuge einrichten (Wallet, Konten, Identität).
-        - Schritt 6, z. B. den mitgliederexklusiven Kommunikationskanälen beitreten.
-        - Schritt 7, z. B. erforderliche Berechtigungen für die Governance-Teilnahme erhalten.
         - >-
-          Schritt 8, z. B. Onboarding-Abschluss dokumentiert — Mitgliedschaftsstatus wechselt zu
-          Vollmitglied.
+          Schritt 6, z. B. die Zugänge erhalten, die alle Mitglieder haben: Mitgliederkanäle,
+          Schlüssel zum Gemeinschaftsraum.
+        - >-
+          Vollmitglied, Schritt 1, z. B. die Probezeit endet mit einer positiven Entscheidung (siehe
+          Probezeit und Bewertung).
+        - >-
+          Vollmitglied, Schritt 2, z. B. die Ausfertigung der Mitgliedschaftsvereinbarung für
+          Vollmitglieder unterschreiben, mit den neuen Rechten und Pflichten.
+        - Vollmitglied, Schritt 3, z. B. neuer Mitgliedschaftsstatus dokumentiert.
+        - >-
+          Vollmitglied, Schritt 4, z. B. die Zugänge erhalten, die zur Vollmitgliedschaft gehören:
+          Governance-Berechtigungen, Schlüssel zur Gemeinschaftsbibliothek.
+        - >-
+          Vollmitglied, Schritt 5, z. B. eine Einführung in das Neue bekommen: Vorschläge
+          einreichen, abstimmen, Bibliotheksregeln.
       question: Was passiert tatsächlich zwischen „Ich würde gern beitreten“ und „Ich bin dabei“?
       prompts:
         - >-
-          Was sind die Schritte, in ihrer Reihenfolge, von einer angenommenen Bewerbung bis zur
-          Vollmitgliedschaft?
+          Was sind die Schritte, in ihrer Reihenfolge, um Probemitglied zu werden – und welche
+          weiteren Schritte führen zur Vollmitgliedschaft?
         - >-
           In welchem Schritt liest jemand alle unsere Governance-Dokumente, und woran erkennen wir,
           dass es passiert ist?
@@ -5844,40 +5889,65 @@
         - >-
           In welchem Schritt wird ihr anfänglicher Mitgliedschaftsstatus festgelegt, und von wem?
           (Was dieser Status erlaubt, ist eine eigene Frage.)
-        - Welche Konten, Tools und Kanäle werden eingerichtet, von wem, und in welchem Schritt?
+        - >-
+          Welche Konten, Tools, Kanäle und Schlüssel bekommt jemand in jedem Mitgliedschaftsstatus,
+          von wem, und in welchem Schritt?
       examples:
         - >-
-          1. Die bewerbende Person liest alle unsere Governance-Dokumente gemeinsam mit einer
-          Begleitperson, die ihre Fragen beantwortet. 2. Sie bestätigt schriftlich, dass sie unseren
-          Identitätsbeschränkungen und der Mitgliedschaftsvereinbarung zustimmt, und der
-          Mitgliedschafts-Steward erklärt sie zum Probemitglied. 3. Die Administration richtet ihr
-          Mitgliedskonto ein und nimmt sie in den Mitglieder-Chat auf. 4. Wenn ihre Probezeit mit
-          einer positiven Entscheidung endet, wird der Abschluss festgehalten und sie wird
-          Vollmitglied.
+          Probemitglied werden: 1. Die bewerbende Person liest alle unsere Governance-Dokumente
+          gemeinsam mit einer Begleitperson, die ihre Fragen beantwortet. 2. Sie bestätigt
+          schriftlich, dass sie unseren Identitätsbeschränkungen und der Mitgliedschaftsvereinbarung
+          zustimmt, und der Mitgliedschafts-Steward erklärt sie zum Probemitglied und hält das fest.
+          3. Die Administration richtet ihr Mitgliedskonto ein, nimmt sie in den Mitglieder-Chat auf
+          und gibt ihr einen Schlüssel zum Gemeinschaftsraum, den alle Mitglieder nutzen.
+          Vollmitglied werden: 1. Die Probezeit endet mit einer positiven Entscheidung. 2. Die
+          Person unterschreibt die Mitgliedschaftsvereinbarung für Vollmitglieder, und der
+          Mitgliedschafts-Steward hält den neuen Status fest. 3. Sie bekommt, was für sie neu ist:
+          Zugang zu Abstimmungen und einen Schlüssel zur Gemeinschaftsbibliothek, mit einer
+          Einführung in deren Regeln.
     es:
       title: Pasos de Incorporación
       whyItMatters: >-
         El consentimiento a la gobernanza solo tiene sentido si el miembro realmente ha visto la
-        gobernanza. Una secuencia fija — revisión, consentimiento, configuración técnica — garantiza
-        que cada Miembro Pleno cruzó el mismo umbral en el mismo orden, de modo que nadie accede a
-        derechos plenos sin haber conocido las restricciones que los acompañan.
+        gobernanza. Una secuencia fija — revisión, consentimiento, estado registrado, acceso —
+        garantiza que todas las personas crucen el mismo umbral en el mismo orden. Una lista por
+        estado de membresía mantiene los accesos alineados con los derechos, de modo que nadie tenga
+        las llaves de un estado en el que aún no ha entrado y nadie se pierda algo que le
+        corresponde.
       whatToDefine: >-
-        El estándar exige los tres primeros pasos (§3.2.2); mantenlos. Después enumera, en orden,
-        los demás pasos que cada nuevo miembro debe completar para pasar de solicitante a Miembro
-        Pleno, incluidas las herramientas y los accesos.
+        Escribe una lista por cada estado de membresía en el que entra una persona, e incluye solo
+        lo que es nuevo en ese estado. El estándar exige los tres primeros pasos para convertirse en
+        Miembro en Prueba (§3.2.2); mantenlos. Da los accesos solo después de registrar el nuevo
+        estado. El Registro de Estados de Membresía fija qué derechos tiene cada estado; los pasos
+        de aquí los ponen en práctica. Los accesos que corresponden a un rol van en el Registro de
+        Roles, no aquí. Si las personas pueden entrar en otros estados, añade una lista para cada
+        uno.
       placeholders:
         - >-
           Paso 4, p. ej. contar con una persona de acompañamiento y completar la orientación sobre
           seguridad y procesos de conflicto.
         - Paso 5, p. ej. configurar las herramientas requeridas (billetera, cuentas, identidad).
-        - Paso 6, p. ej. unirse a los canales de comunicación exclusivos para miembros.
-        - Paso 7, p. ej. recibir los permisos necesarios para participar en la gobernanza.
         - >-
-          Paso 8, p. ej. finalización de la incorporación registrada — el estado de membresía cambia
-          a Miembro Pleno.
+          Paso 6, p. ej. recibir los accesos que tienen todos los miembros: canales de miembros,
+          llave de la sala comunitaria.
+        - >-
+          Miembro Pleno, paso 1, p. ej. la prueba termina con una decisión positiva (ver Prueba y
+          Evaluación).
+        - >-
+          Miembro Pleno, paso 2, p. ej. firmar el ejemplar del Acuerdo de Membresía para Miembros
+          Plenos, con los derechos y obligaciones nuevos.
+        - Miembro Pleno, paso 3, p. ej. nuevo estado de membresía registrado.
+        - >-
+          Miembro Pleno, paso 4, p. ej. recibir los accesos propios de la membresía plena: permisos
+          de gobernanza, llave de la biblioteca comunitaria.
+        - >-
+          Miembro Pleno, paso 5, p. ej. recibir una introducción a lo nuevo: presentar propuestas,
+          votar, reglas de la biblioteca.
       question: ¿Qué pasa realmente entre «me gustaría unirme» y «ya estoy dentro»?
       prompts:
-        - ¿Cuáles son los pasos, en orden, desde una solicitud aprobada hasta la membresía plena?
+        - >-
+          ¿Cuáles son los pasos, en orden, para convertirse en Miembro en Prueba, y qué pasos
+          adicionales llevan a Miembro Pleno?
         - >-
           ¿En qué paso lee alguien todos nuestros documentos de gobernanza, y cómo sabemos que lo ha
           hecho?
@@ -5887,45 +5957,63 @@
         - >-
           ¿En qué paso se declara su estado de membresía inicial, y quién lo hace? (Lo que ese
           estado permite es una pregunta aparte.)
-        - ¿Qué cuentas, herramientas y canales se configuran, quién lo hace y en qué paso?
+        - >-
+          ¿Qué cuentas, herramientas, canales y llaves recibe alguien en cada estado de membresía,
+          de quién y en qué paso?
       examples:
         - >-
-          1. La persona solicitante lee todos nuestros documentos de gobernanza con un acompañante,
-          que responde a sus preguntas. 2. Confirma por escrito que consiente nuestras restricciones
-          de identidad y el Acuerdo de Membresía, y la persona responsable de membresía la declara
-          Miembro en Prueba. 3. La administración crea su cuenta de miembro y la añade al chat de
-          miembros. 4. Cuando su prueba termina con una decisión positiva, se registra la
-          finalización y pasa a ser Miembro Pleno.
+          Convertirse en Miembro en Prueba: 1. La persona solicitante lee todos nuestros documentos
+          de gobernanza con un acompañante, que responde a sus preguntas. 2. Confirma por escrito
+          que consiente nuestras restricciones de identidad y el Acuerdo de Membresía, y la persona
+          responsable de membresía la declara y registra como Miembro en Prueba. 3. La
+          administración crea su cuenta de miembro, la añade al chat de miembros y le da una llave
+          de la sala comunitaria, que usan todos los miembros. Convertirse en Miembro Pleno: 1. La
+          prueba termina con una decisión positiva. 2. Firma el Acuerdo de Membresía para Miembros
+          Plenos, y la persona responsable de membresía registra el nuevo estado. 3. Recibe lo que
+          es nuevo para ella: acceso a las votaciones y una llave de la biblioteca comunitaria, con
+          una introducción a sus reglas.
     fr:
       title: Étapes d'intégration
       whyItMatters: >-
         Le consentement à la gouvernance n'a de sens que si le membre a réellement vu la
-        gouvernance. Une séquence fixe — examen, consentement, configuration technique — garantit
-        que chaque Membre à part entière a franchi le même seuil dans le même ordre, de sorte que
-        personne n'accède aux pleins droits sans avoir pris connaissance des contraintes qui les
-        accompagnent.
+        gouvernance. Une séquence fixe — examen, consentement, état enregistré, accès — garantit que
+        chaque personne franchit le même seuil dans le même ordre. Une liste par état d'adhésion
+        maintient les accès en phase avec les droits, de sorte que personne ne détient les clés d'un
+        état dans lequel il n'est pas encore entré, et que personne ne passe à côté de ce qui lui
+        revient.
       whatToDefine: >-
-        Les trois premières étapes sont exigées par le standard (§3.2.2) ; conserve-les. Liste
-        ensuite, dans l'ordre, les autres étapes que chaque nouveau membre doit accomplir pour
-        passer de la candidature au statut de Membre à part entière, y compris les outils et les
-        accès.
+        Rédige une liste pour chaque état d'adhésion dans lequel une personne entre, et n'y mets que
+        ce qui est nouveau dans cet état. Les trois premières étapes pour devenir Membre en période
+        d'essai sont exigées par le standard (§3.2.2) ; conserve-les. N'accorde les accès qu'une
+        fois le nouvel état enregistré. Le Registre des états d'adhésion fixe les droits de chaque
+        état ; les étapes ci-dessous les mettent en pratique. Les accès liés à un rôle vont dans le
+        Registre des rôles, pas ici. Si d'autres états sont possibles, ajoute une liste pour chacun.
       placeholders:
         - >-
           Étape 4, p. ex. être accompagné·e par un parrain ou une marraine et suivre l'orientation
           sur la sécurité et les processus de conflit.
         - Étape 5, p. ex. configurer les outils requis (portefeuille, comptes, identité).
-        - Étape 6, p. ex. rejoindre les canaux de communication réservés aux membres.
         - >-
-          Étape 7, p. ex. se voir accorder les permissions nécessaires à la participation à la
-          gouvernance.
+          Étape 6, p. ex. recevoir les accès dont disposent tous les membres : canaux des membres,
+          clé de la salle commune.
         - >-
-          Étape 8, p. ex. achèvement de l'intégration enregistré — l'état d'adhésion passe à Membre
-          à part entière.
+          Membre à part entière, étape 1, p. ex. la période d'essai se termine par une décision
+          positive (voir Période d'essai et évaluation).
+        - >-
+          Membre à part entière, étape 2, p. ex. signer l'exemplaire de l'Accord d'adhésion pour
+          Membres à part entière, avec les nouveaux droits et obligations.
+        - Membre à part entière, étape 3, p. ex. nouvel état d'adhésion enregistré.
+        - >-
+          Membre à part entière, étape 4, p. ex. recevoir les accès liés à l'adhésion à part entière
+          : permissions de gouvernance, clé de la bibliothèque commune.
+        - >-
+          Membre à part entière, étape 5, p. ex. être initié·e à ce qui est nouveau : soumettre des
+          propositions, voter, règles de la bibliothèque.
       question: Que se passe-t-il concrètement entre « j'aimerais adhérer » et « j'en fais partie » ?
       prompts:
         - >-
-          Quelles sont les étapes, dans l'ordre, entre une candidature approuvée et l'adhésion à
-          part entière ?
+          Quelles sont les étapes, dans l'ordre, pour devenir Membre à l'essai — et quelles étapes
+          supplémentaires mènent au statut de Membre à part entière ?
         - >-
           À quelle étape quelqu'un lit-il tous nos documents de gouvernance, et comment savons-nous
           qu'il l'a fait ?
@@ -5935,39 +6023,63 @@
         - >-
           À quelle étape son état d'adhésion initial est-il déclaré, et par qui ? (Ce que cet état
           permet fait l'objet de sa propre question.)
-        - Quels comptes, outils et canaux sont mis en place, par qui, et à quelle étape ?
+        - >-
+          Quels comptes, outils, canaux et clés quelqu'un reçoit-il dans chaque état d'adhésion, de
+          qui, et à quelle étape ?
       examples:
         - >-
-          1. Le candidat lit tous nos documents de gouvernance avec un parrain, qui répond à ses
-          questions. 2. Il confirme par écrit qu'il consent à nos contraintes d'identité et à
-          l'Accord d'adhésion, et la personne référente des adhésions le déclare Membre à l'essai.
-          3. L'administrateur crée son compte de membre et l'ajoute au chat des membres. 4. Lorsque
-          son essai se termine par une décision positive, l'achèvement est enregistré et il devient
-          Membre à part entière.
+          Devenir Membre à l'essai : 1. Le candidat lit tous nos documents de gouvernance avec un
+          parrain, qui répond à ses questions. 2. Il confirme par écrit qu'il consent à nos
+          contraintes d'identité et à l'Accord d'adhésion, et la personne référente des adhésions le
+          déclare et l'enregistre comme Membre à l'essai. 3. L'administrateur crée son compte de
+          membre, l'ajoute au chat des membres et lui remet une clé de la salle commune, que tous
+          les membres utilisent. Devenir Membre à part entière : 1. L'essai se termine par une
+          décision positive. 2. Il signe l'Accord d'adhésion pour Membres à part entière, et la
+          personne référente des adhésions enregistre le nouvel état. 3. Il reçoit ce qui est
+          nouveau pour lui : l'accès aux votes et une clé de la bibliothèque commune, avec une
+          présentation de ses règles.
     pt-br:
       title: Etapas de Integração
       whyItMatters: >-
         O consentimento à governança só significa algo se a pessoa membro de fato conheceu a
-        governança. Uma sequência fixa — revisão, consentimento, configuração técnica — garante que
-        toda Pessoa Membro Plena cruzou o mesmo limiar na mesma ordem, de modo que ninguém entre nos
-        direitos plenos sem ter encontrado as restrições que vêm junto com eles.
+        governança. Uma sequência fixa — revisão, consentimento, estado registrado, acesso — garante
+        que todas as pessoas cruzem o mesmo limiar na mesma ordem. Uma lista por estado de
+        associação mantém os acessos alinhados com os direitos, de modo que ninguém tenha as chaves
+        de um estado em que ainda não entrou e ninguém deixe de receber algo a que tem direito.
       whatToDefine: >-
-        As três primeiras etapas são exigidas pelo padrão (§3.2.2); mantenha-as. Depois liste, em
-        ordem, as demais etapas que cada novo membro precisa concluir para passar de candidato a
-        Membro Pleno, incluindo ferramentas e acessos.
+        Escreva uma lista para cada estado de associação em que uma pessoa entra e inclua apenas o
+        que é novo nesse estado. As três primeiras etapas para se tornar Membro em Período de
+        Experiência são exigidas pelo padrão (§3.2.2); mantenha-as. Dê os acessos somente depois que
+        o novo estado for registrado. O Registro de Estados de Associação define os direitos de cada
+        estado; as etapas aqui os colocam em prática. Os acessos que pertencem a um papel ficam no
+        Registro de Papéis, não aqui. Se as pessoas puderem entrar em outros estados, acrescente uma
+        lista para cada um.
       placeholders:
         - >-
           Etapa 4, ex. contar com uma pessoa de acompanhamento e concluir a orientação sobre
           segurança e processos de conflito.
         - Etapa 5, ex. configurar as ferramentas necessárias (carteira, contas, identidade).
-        - Etapa 6, ex. entrar nos canais de comunicação exclusivos para membros.
-        - Etapa 7, ex. receber as permissões necessárias para participar da governança.
         - >-
-          Etapa 8, ex. conclusão da integração registrada — o estado de associação transita para
-          Membro Pleno.
+          Etapa 6, ex. receber os acessos que todos os membros têm: canais dos membros, chave da
+          sala comunitária.
+        - >-
+          Membro Pleno, etapa 1, ex. o período de experiência termina com uma decisão positiva (ver
+          Período de Experiência e Avaliação).
+        - >-
+          Membro Pleno, etapa 2, ex. assinar a via do Acordo de Associação para Membros Plenos, com
+          os direitos e obrigações que são novos.
+        - Membro Pleno, etapa 3, ex. novo estado de associação registrado.
+        - >-
+          Membro Pleno, etapa 4, ex. receber os acessos próprios da associação plena: permissões de
+          governança, chave da biblioteca comunitária.
+        - >-
+          Membro Pleno, etapa 5, ex. receber uma introdução ao que é novo: apresentar propostas,
+          votar, regras da biblioteca.
       question: O que acontece de fato entre "eu gostaria de entrar" e "estou dentro"?
       prompts:
-        - Quais são as etapas, em ordem, desde uma candidatura aprovada até a membresia plena?
+        - >-
+          Quais são as etapas, em ordem, para se tornar Membro em Experiência — e quais etapas
+          adicionais levam a Membro Pleno?
         - >-
           Em qual etapa a pessoa lê todos os nossos documentos de governança, e como sabemos que ela
           leu?
@@ -5977,16 +6089,21 @@
         - >-
           Em qual etapa o seu estado de membresia inicial é declarado, e por quem? (O que esse
           estado permite é uma pergunta própria.)
-        - Quais contas, ferramentas e canais são criados, por quem, e em qual etapa?
+        - >-
+          Quais contas, ferramentas, canais e chaves alguém recebe em cada estado de membresia, de
+          quem, e em qual etapa?
       examples:
         - >-
-          1. A pessoa candidata lê todos os nossos documentos de governança com uma pessoa de apoio,
-          que responde às suas perguntas. 2. Ela confirma por escrito que consente com as nossas
-          restrições de identidade e com o Acordo de Membresia, e a pessoa responsável pela
-          membresia a declara Membro em Experiência. 3. Quem administra os nossos sistemas cria a
-          sua conta de membro e a adiciona ao chat dos membros. 4. Quando o seu período de
-          experiência termina com uma decisão positiva, a conclusão é registrada e ela se torna
-          Membro Pleno.
+          Tornar-se Membro em Experiência: 1. A pessoa candidata lê todos os nossos documentos de
+          governança com uma pessoa de apoio, que responde às suas perguntas. 2. Ela confirma por
+          escrito que consente com as nossas restrições de identidade e com o Acordo de Membresia, e
+          a pessoa responsável pela membresia a declara e registra como Membro em Experiência. 3.
+          Quem administra os nossos sistemas cria a sua conta de membro, a adiciona ao chat dos
+          membros e lhe dá uma chave da sala comunitária, que todos os membros usam. Tornar-se
+          Membro Pleno: 1. O período de experiência termina com uma decisão positiva. 2. Ela assina
+          o Acordo de Membresia para Membros Plenos, e a pessoa responsável pela membresia registra
+          o novo estado. 3. Ela recebe o que é novo para ela: acesso às votações e uma chave da
+          biblioteca comunitária, com uma introdução às suas regras.
   disposition: authored
   dispositionNote: null
   optional: false
@@ -6013,7 +6130,7 @@
         triggers each transition. Reference the Membership State Registry.
       placeholders:
         - e.g. Trial Member.
-        - e.g. Full Member (automatic upon completion).
+        - e.g. Full Member, once the positive decision and the new state are recorded.
       question: What is someone on their first day — and what can they do yet?
       prompts:
         - >-
@@ -6028,8 +6145,9 @@
         - >-
           On the day they sign the Membership Agreement, an approved applicant becomes a Trial
           Member, with the rights the Membership State Registry gives that state. They become a Full
-          Member automatically on the day their onboarding completion is recorded. There is no other
-          route to Full Member, and no Full Member access is given before that day.
+          Member on the day the membership steward records the new state, after a positive decision
+          at the end of the trial. There is no other route to Full Member, and no Full Member access
+          is given before that day.
     de:
       title: Anfänglicher Mitgliedschaftsstatus
       whyItMatters: >-
@@ -6043,7 +6161,9 @@
         was jeden Übergang auslöst. Verweise auf das Mitgliedschaftsstatus-Register.
       placeholders:
         - z. B. Probemitglied.
-        - z. B. Vollmitglied (automatisch bei Abschluss).
+        - >-
+          z. B. Vollmitglied, sobald die positive Entscheidung und der neue Status dokumentiert
+          sind.
       question: Was ist jemand an seinem ersten Tag – und was darf diese Person schon?
       prompts:
         - >-
@@ -6062,10 +6182,10 @@
         - >-
           An dem Tag, an dem eine angenommene Bewerberin oder ein angenommener Bewerber die
           Mitgliedschaftsvereinbarung unterschreibt, wird die Person Probemitglied, mit den Rechten,
-          die das Mitgliedschaftsstatus-Register diesem Status gibt. Vollmitglied wird sie
-          automatisch an dem Tag, an dem der Abschluss ihres Onboardings festgehalten wird. Es gibt
-          keinen anderen Weg zur Vollmitgliedschaft, und kein Zugang für Vollmitglieder wird vor
-          diesem Tag gegeben.
+          die das Mitgliedschaftsstatus-Register diesem Status gibt. Vollmitglied wird sie an dem
+          Tag, an dem der Mitgliedschafts-Steward nach einer positiven Entscheidung am Ende der
+          Probezeit den neuen Status festhält. Es gibt keinen anderen Weg zur Vollmitgliedschaft,
+          und kein Zugang für Vollmitglieder wird vor diesem Tag gegeben.
     es:
       title: Estado Inicial de Membresía
       whyItMatters: >-
@@ -6078,7 +6198,7 @@
         qué desencadena cada transición. Consulta el Registro de Estados de Membresía.
       placeholders:
         - p. ej. Miembro en Prueba.
-        - p. ej. Miembro Pleno (automático al completar).
+        - p. ej. Miembro Pleno, una vez registrados la decisión positiva y el nuevo estado.
       question: ¿Qué es alguien en su primer día, y qué puede hacer ya?
       prompts:
         - >-
@@ -6095,9 +6215,10 @@
         - >-
           El día en que firma el Acuerdo de Membresía, una persona cuya solicitud fue aprobada se
           convierte en Miembro en Prueba, con los derechos que el Registro de Estados de Membresía
-          da a ese estado. Se convierte en Miembro Pleno automáticamente el día en que se registra
-          la finalización de su incorporación. No hay otra vía para llegar a Miembro Pleno, y no se
-          concede ningún acceso de Miembro Pleno antes de ese día.
+          da a ese estado. Se convierte en Miembro Pleno el día en que la persona responsable de
+          membresía registra el nuevo estado, tras una decisión positiva al final de la prueba. No
+          hay otra vía para llegar a Miembro Pleno, y no se concede ningún acceso de Miembro Pleno
+          antes de ese día.
     fr:
       title: État d'adhésion initial
       whyItMatters: >-
@@ -6110,7 +6231,7 @@
         qui déclenche chaque transition. Réfère-toi au Registre des états d'adhésion.
       placeholders:
         - p. ex. Membre en période d'essai.
-        - p. ex. Membre à part entière (automatique à l'achèvement).
+        - p. ex. Membre à part entière, une fois la décision positive et le nouvel état enregistrés.
       question: Qu'est quelqu'un lors de son premier jour — et que peut-il déjà faire ?
       prompts:
         - >-
@@ -6129,10 +6250,10 @@
         - >-
           Le jour où elle signe l'Accord d'adhésion, une personne dont la candidature a été
           approuvée devient Membre à l'essai, avec les droits que le Registre des états d'adhésion
-          attribue à cet état. Elle devient automatiquement Membre à part entière le jour où
-          l'achèvement de son intégration est enregistré. Il n'existe aucune autre voie vers le
-          statut de Membre à part entière, et aucun accès de Membre à part entière n'est accordé
-          avant ce jour.
+          attribue à cet état. Elle devient Membre à part entière le jour où la personne référente
+          des adhésions enregistre le nouvel état, après une décision positive à la fin de l'essai.
+          Il n'existe aucune autre voie vers le statut de Membre à part entière, et aucun accès de
+          Membre à part entière n'est accordé avant ce jour.
     pt-br:
       title: Estado Inicial de Associação
       whyItMatters: >-
@@ -6145,7 +6266,7 @@
         e o que dispara cada transição. Faça referência ao Registro de Estados de Associação.
       placeholders:
         - ex. Membro em Período de Experiência.
-        - ex. Membro Pleno (automático ao concluir).
+        - ex. Membro Pleno, assim que a decisão positiva e o novo estado forem registrados.
       question: O que alguém é no seu primeiro dia — e o que já pode fazer?
       prompts:
         - >-
@@ -6160,9 +6281,10 @@
         - >-
           No dia em que assina o Acordo de Membresia, uma pessoa com candidatura aprovada se torna
           Membro em Experiência, com os direitos que o Registro de Estados de Membresia dá a esse
-          estado. Ela se torna Membro Pleno automaticamente no dia em que a conclusão da sua
-          integração é registrada. Não existe outro caminho para Membro Pleno, e nenhum acesso de
-          Membro Pleno é concedido antes desse dia.
+          estado. Ela se torna Membro Pleno no dia em que a pessoa responsável pela membresia
+          registra o novo estado, depois de uma decisão positiva no fim do período de experiência.
+          Não existe outro caminho para Membro Pleno, e nenhum acesso de Membro Pleno é concedido
+          antes desse dia.
   disposition: authored
   dispositionNote: null
   optional: false
@@ -6188,7 +6310,7 @@
         and any extension rules. Trial rights are defined in the Membership State Registry.
       placeholders:
         - e.g. 30 days from signing the Membership Agreement.
-        - e.g. all onboarding steps completed and recorded.
+        - e.g. all Trial Member steps completed and recorded; participation minimum met.
         - e.g. automatic on completion; or vote-based.
         - e.g. additional X days if onboarding not complete on time.
         - e.g. exit process triggered automatically after total period elapses.
@@ -6215,7 +6337,7 @@
       examples:
         - >-
           The trial lasts 6 months from the day the person signs, and every member obligation
-          applies in full. They are judged on having completed every onboarding step and met the
+          applies in full. They are judged on having completed every Trial Member step and met the
           participation minimum in at least 5 of the 6 months. At the end, the full members decide
           by consent at a general meeting. If the criteria are not met, the trial can be extended
           once by up to 3 months; after that, the exit process begins, and the person may reapply
@@ -6234,7 +6356,9 @@
         definiert.
       placeholders:
         - z. B. 30 Tage ab Unterzeichnung der Mitgliedschaftsvereinbarung.
-        - z. B. alle Onboarding-Schritte abgeschlossen und dokumentiert.
+        - >-
+          z. B. alle Schritte für Probemitglieder abgeschlossen und dokumentiert; Teilnahmeminimum
+          erreicht.
         - z. B. automatisch bei Abschluss; oder abstimmungsbasiert.
         - z. B. zusätzliche X Tage, falls Onboarding nicht rechtzeitig abgeschlossen.
         - z. B. Austrittsprozess wird automatisch nach Ablauf der Gesamtfrist ausgelöst.
@@ -6265,11 +6389,11 @@
       examples:
         - >-
           Die Probezeit dauert 6 Monate ab dem Tag der Unterschrift, und jede Mitgliedspflicht gilt
-          vollständig. Gemessen wird daran, dass alle Onboarding-Schritte abgeschlossen sind und das
-          Teilnahmeminimum in mindestens 5 der 6 Monate erreicht wurde. Am Ende entscheiden die
-          Vollmitglieder im Konsent in einer Vollversammlung. Sind die Kriterien nicht erfüllt, kann
-          die Probezeit einmal um bis zu 3 Monate verlängert werden; danach beginnt der
-          Austrittsprozess, und die Person darf sich nach 12 Monaten erneut bewerben.
+          vollständig. Gemessen wird daran, dass alle Schritte für Probemitglieder abgeschlossen
+          sind und das Teilnahmeminimum in mindestens 5 der 6 Monate erreicht wurde. Am Ende
+          entscheiden die Vollmitglieder im Konsent in einer Vollversammlung. Sind die Kriterien
+          nicht erfüllt, kann die Probezeit einmal um bis zu 3 Monate verlängert werden; danach
+          beginnt der Austrittsprozess, und die Person darf sich nach 12 Monaten erneut bewerben.
     es:
       title: Prueba y Evaluación
       whyItMatters: >-
@@ -6283,7 +6407,9 @@
         prueba se definen en el Registro de Estados de Membresía.
       placeholders:
         - p. ej. 30 días desde la firma del Acuerdo de Membresía.
-        - p. ej. todos los pasos de incorporación completados y registrados.
+        - >-
+          p. ej. todos los pasos para Miembros en Prueba completados y registrados; mínimo de
+          participación cumplido.
         - p. ej. automática al completar; o por votación.
         - p. ej. X días adicionales si la incorporación no se completa a tiempo.
         - p. ej. proceso de salida activado automáticamente tras agotarse el periodo total.
@@ -6314,12 +6440,12 @@
       examples:
         - >-
           La prueba dura 6 meses desde el día en que la persona firma, y todas las obligaciones de
-          miembro se aplican por completo. Se la evalúa por haber completado todos los pasos de
-          incorporación y haber cumplido el mínimo de participación en al menos 5 de los 6 meses. Al
-          final, los miembros plenos deciden por consentimiento en una asamblea general. Si no se
-          cumplen los criterios, la prueba se puede extender una vez por hasta 3 meses; después de
-          eso empieza el proceso de salida, y la persona puede volver a solicitar al cabo de 12
-          meses.
+          miembro se aplican por completo. Se la evalúa por haber completado todos los pasos para
+          Miembros en Prueba y haber cumplido el mínimo de participación en al menos 5 de los 6
+          meses. Al final, los miembros plenos deciden por consentimiento en una asamblea general.
+          Si no se cumplen los criterios, la prueba se puede extender una vez por hasta 3 meses;
+          después de eso empieza el proceso de salida, y la persona puede volver a solicitar al cabo
+          de 12 meses.
     fr:
       title: Période d'essai et évaluation
       whyItMatters: >-
@@ -6334,7 +6460,9 @@
         période d'essai sont définis dans le Registre des états d'adhésion.
       placeholders:
         - p. ex. 30 jours à compter de la signature de l'Accord d'adhésion.
-        - p. ex. toutes les étapes d'intégration accomplies et enregistrées.
+        - >-
+          p. ex. toutes les étapes prévues pour les Membres en période d'essai accomplies et
+          enregistrées ; minimum de participation atteint.
         - p. ex. automatique à l'achèvement ; ou par vote.
         - p. ex. X jours supplémentaires si l'intégration n'est pas terminée dans les temps.
         - p. ex. processus de sortie déclenché automatiquement à l'expiration de la période totale.
@@ -6370,11 +6498,11 @@
         - >-
           L'essai dure 6 mois à compter du jour de la signature, et toutes les obligations des
           membres s'appliquent intégralement. La personne est évaluée sur l'accomplissement de
-          chaque étape d'intégration et sur le respect du minimum de participation pendant au moins
-          5 des 6 mois. À la fin, les membres à part entière décident par consentement en assemblée
-          générale. Si les critères ne sont pas remplis, l'essai peut être prolongé une fois de 3
-          mois au maximum ; après cela, le processus de sortie commence, et la personne peut
-          candidater à nouveau après 12 mois.
+          chaque étape prévue pour les Membres à l'essai et sur le respect du minimum de
+          participation pendant au moins 5 des 6 mois. À la fin, les membres à part entière décident
+          par consentement en assemblée générale. Si les critères ne sont pas remplis, l'essai peut
+          être prolongé une fois de 3 mois au maximum ; après cela, le processus de sortie commence,
+          et la personne peut candidater à nouveau après 12 mois.
     pt-br:
       title: Período de Experiência e Avaliação
       whyItMatters: >-
@@ -6389,7 +6517,9 @@
         experiência são definidos no Registro de Estados de Associação.
       placeholders:
         - ex. 30 dias a partir da assinatura do Acordo de Associação.
-        - ex. todas as etapas de integração concluídas e registradas.
+        - >-
+          ex. todas as etapas para Membros em Período de Experiência concluídas e registradas;
+          mínimo de participação cumprido.
         - ex. automática ao concluir; ou baseada em votação.
         - ex. mais X dias se a integração não for concluída no prazo.
         - ex. processo de saída acionado automaticamente após o término do período total.
@@ -6419,11 +6549,11 @@
         - >-
           O período de experiência dura 6 meses a partir do dia em que a pessoa assina, e todas as
           obrigações de membro valem integralmente. A avaliação considera ter concluído todas as
-          etapas de integração e ter cumprido o mínimo de participação em pelo menos 5 dos 6 meses.
-          No fim, os membros plenos decidem por consentimento em assembleia geral. Se os critérios
-          não forem cumpridos, o período de experiência pode ser prorrogado uma vez por até 3 meses;
-          depois disso, começa o processo de saída, e a pessoa pode se candidatar de novo após 12
-          meses.
+          etapas para Membros em Experiência e ter cumprido o mínimo de participação em pelo menos 5
+          dos 6 meses. No fim, os membros plenos decidem por consentimento em assembleia geral. Se
+          os critérios não forem cumpridos, o período de experiência pode ser prorrogado uma vez por
+          até 3 meses; depois disso, começa o processo de saída, e a pessoa pode se candidatar de
+          novo após 12 meses.
   disposition: authored
   dispositionNote: null
   optional: false
@@ -6446,12 +6576,12 @@
         years later, "what exactly did they agree to?" — which is the only question that matters
         when a dispute arrives.
       whatToDefine: >-
-        State where the completion record is kept, what it captures (timestamp, artifact versions
-        consented to), and the retention rule.
+        State where the completion record is kept, what it captures at each change of membership
+        state (timestamp, new state, artifact versions consented to), and the retention rule.
       placeholders:
         - >-
-          Description of the onboarding completion record — where it lives, what it captures, and
-          that it is retained permanently after exit.
+          Description of the onboarding completion record — where it lives, what it captures at each
+          change of membership state, and that it is retained permanently after exit.
       question: How do we record that someone has finished joining, and what does the record keep?
       prompts:
         - Where is the completion record kept, and who writes it?
@@ -6461,10 +6591,11 @@
         - How long is it kept, including after the person leaves?
       examples:
         - >-
-          The membership steward records completion in the members' register on the day the last
-          onboarding step is done. The entry holds the date, the person's name, their new membership
-          state, and the version number of each document they consented to. Entries are never
-          deleted; after someone leaves, their entry stays, marked with the exit date.
+          The membership steward records each change of state in the members' register on the day it
+          happens: first Trial Member, later Full Member. Each entry holds the date, the person's
+          name, their new membership state, and the version number of each document they consented
+          to. Entries are never deleted; after someone leaves, their entries stay, marked with the
+          exit date.
     de:
       title: Abschlussnachweis
       whyItMatters: >-
@@ -6474,12 +6605,14 @@
         Person zugestimmt?" — und das ist die einzige Frage, die zählt, wenn ein Streitfall
         eintritt.
       whatToDefine: >-
-        Gib an, wo der Abschlussnachweis aufbewahrt wird, was er erfasst (Zeitstempel, Versionen der
-        zugestimmten Artefakte) und welche Aufbewahrungsregel gilt.
+        Gib an, wo der Abschlussnachweis aufbewahrt wird, was er bei jedem Wechsel des
+        Mitgliedschaftsstatus erfasst (Zeitstempel, neuer Status, Versionen der zugestimmten
+        Artefakte) und welche Aufbewahrungsregel gilt.
       placeholders:
         - >-
-          Beschreibung des Onboarding-Abschlussnachweises — wo er gespeichert ist, was er erfasst
-          und dass er auch nach einem Austritt dauerhaft aufbewahrt wird.
+          Beschreibung des Onboarding-Abschlussnachweises — wo er gespeichert ist, was er bei jedem
+          Wechsel des Mitgliedschaftsstatus erfasst und dass er auch nach einem Austritt dauerhaft
+          aufbewahrt wird.
       question: >-
         Wie halten wir fest, dass jemand den Beitritt abgeschlossen hat, und was bewahrt dieser
         Nachweis auf?
@@ -6491,11 +6624,11 @@
         - Wie lange wird er aufbewahrt, auch nachdem die Person gegangen ist?
       examples:
         - >-
-          Der Mitgliedschafts-Steward hält den Abschluss am Tag des letzten Onboarding-Schritts im
-          Mitgliederregister fest. Der Eintrag enthält das Datum, den Namen der Person, ihren neuen
-          Mitgliedschaftsstatus und die Versionsnummer jedes Dokuments, dem sie zugestimmt hat.
-          Einträge werden nie gelöscht; nachdem jemand gegangen ist, bleibt der Eintrag bestehen und
-          wird mit dem Austrittsdatum markiert.
+          Der Mitgliedschafts-Steward hält jeden Statuswechsel an dem Tag, an dem er stattfindet, im
+          Mitgliederregister fest: zuerst Probemitglied, später Vollmitglied. Jeder Eintrag enthält
+          das Datum, den Namen der Person, ihren neuen Mitgliedschaftsstatus und die Versionsnummer
+          jedes Dokuments, dem sie zugestimmt hat. Einträge werden nie gelöscht; nachdem jemand
+          gegangen ist, bleiben die Einträge bestehen und werden mit dem Austrittsdatum markiert.
     es:
       title: Registro de Finalización
       whyItMatters: >-
@@ -6504,12 +6637,14 @@
         responder, meses o años después, "¿a qué exactamente accedió?" — que es la única pregunta
         que importa cuando llega una disputa.
       whatToDefine: >-
-        Indica dónde se guarda el registro de finalización, qué captura (marca de tiempo, versiones
-        de artefactos consentidos) y la regla de retención.
+        Indica dónde se guarda el registro de finalización, qué captura en cada cambio de estado de
+        membresía (marca de tiempo, nuevo estado, versiones de artefactos consentidos) y la regla de
+        retención.
       placeholders:
         - >-
           Descripción del registro de finalización de la incorporación — dónde se almacena, qué
-          captura y que se retiene permanentemente después de la salida.
+          captura en cada cambio de estado de membresía y que se retiene permanentemente después de
+          la salida.
       question: ¿Cómo registramos que alguien ha terminado de incorporarse, y qué guarda ese registro?
       prompts:
         - ¿Dónde se guarda el registro de finalización, y quién lo escribe?
@@ -6519,11 +6654,11 @@
         - ¿Cuánto tiempo se conserva, incluso después de que la persona se vaya?
       examples:
         - >-
-          La persona responsable de membresía registra la finalización en el registro de miembros el
-          día en que se completa el último paso de incorporación. La entrada contiene la fecha, el
-          nombre de la persona, su nuevo estado de membresía y el número de versión de cada
-          documento que consintió. Las entradas nunca se borran; después de que alguien se va, su
-          entrada permanece, marcada con la fecha de salida.
+          La persona responsable de membresía registra cada cambio de estado en el registro de
+          miembros el día en que ocurre: primero Miembro en Prueba, después Miembro Pleno. Cada
+          entrada contiene la fecha, el nombre de la persona, su nuevo estado de membresía y el
+          número de versión de cada documento que consintió. Las entradas nunca se borran; después
+          de que alguien se va, sus entradas permanecen, marcadas con la fecha de salida.
     fr:
       title: Dossier d'achèvement
       whyItMatters: >-
@@ -6532,12 +6667,14 @@
         mois ou des années plus tard, à la question « à quoi exactement a-t-il consenti ? » — qui
         est la seule question qui compte lorsqu'un litige survient.
       whatToDefine: >-
-        Indique où le dossier d'achèvement est conservé, ce qu'il capture (horodatage, versions des
-        artefacts auxquelles le membre a consenti), et la règle de conservation.
+        Indique où le dossier d'achèvement est conservé, ce qu'il capture à chaque changement d'état
+        d'adhésion (horodatage, nouvel état, versions des artefacts auxquelles le membre a
+        consenti), et la règle de conservation.
       placeholders:
         - >-
-          Description du dossier d'achèvement de l'intégration — où il est stocké, ce qu'il capture,
-          et qu'il est conservé de manière permanente après la sortie.
+          Description du dossier d'achèvement de l'intégration — où il est stocké, ce qu'il capture
+          à chaque changement d'état d'adhésion, et qu'il est conservé de manière permanente après
+          la sortie.
       question: >-
         Comment enregistrons-nous que quelqu'un a terminé son adhésion, et que conserve cette trace
         ?
@@ -6549,11 +6686,12 @@
         - Combien de temps est-elle conservée, y compris après le départ de la personne ?
       examples:
         - >-
-          La personne référente des adhésions enregistre l'achèvement dans le registre des membres
-          le jour où la dernière étape d'intégration est accomplie. L'entrée contient la date, le
-          nom de la personne, son nouvel état d'adhésion, et le numéro de version de chaque document
-          auquel elle a consenti. Les entrées ne sont jamais supprimées ; après le départ de
-          quelqu'un, son entrée reste, marquée de la date de sortie.
+          La personne référente des adhésions enregistre chaque changement d'état dans le registre
+          des membres le jour où il a lieu : d'abord Membre à l'essai, puis Membre à part entière.
+          Chaque entrée contient la date, le nom de la personne, son nouvel état d'adhésion, et le
+          numéro de version de chaque document auquel elle a consenti. Les entrées ne sont jamais
+          supprimées ; après le départ de quelqu'un, ses entrées restent, marquées de la date de
+          sortie.
     pt-br:
       title: Registro de Conclusão
       whyItMatters: >-
@@ -6562,12 +6700,13 @@
         responder, meses ou anos depois, "com o que exatamente ela concordou?" — que é a única
         pergunta que importa quando surge uma disputa.
       whatToDefine: >-
-        Declare onde o registro de conclusão é mantido, o que ele captura (carimbo de data/hora,
-        versões dos artefatos consentidos) e a regra de retenção.
+        Declare onde o registro de conclusão é mantido, o que ele captura a cada mudança de estado
+        de associação (carimbo de data/hora, novo estado, versões dos artefatos consentidos) e a
+        regra de retenção.
       placeholders:
         - >-
-          Descrição do registro de conclusão da integração — onde fica, o que captura e que é retido
-          permanentemente após a saída.
+          Descrição do registro de conclusão da integração — onde fica, o que captura a cada mudança
+          de estado de associação e que é retido permanentemente após a saída.
       question: Como registramos que alguém terminou de entrar, e o que esse registro guarda?
       prompts:
         - Onde o registro de conclusão é guardado, e quem o escreve?
@@ -6577,11 +6716,11 @@
         - Por quanto tempo ele é guardado, inclusive depois que a pessoa sai?
       examples:
         - >-
-          A pessoa responsável pela membresia registra a conclusão no registro de membros no dia em
-          que a última etapa de integração é cumprida. A entrada guarda a data, o nome da pessoa, o
-          seu novo estado de membresia e o número de versão de cada documento com o qual ela
-          consentiu. Entradas nunca são apagadas; depois que alguém sai, a sua entrada permanece,
-          marcada com a data de saída.
+          A pessoa responsável pela membresia registra cada mudança de estado no registro de membros
+          no dia em que ela acontece: primeiro Membro em Experiência, depois Membro Pleno. Cada
+          entrada guarda a data, o nome da pessoa, o seu novo estado de membresia e o número de
+          versão de cada documento com o qual ela consentiu. Entradas nunca são apagadas; depois que
+          alguém sai, as suas entradas permanecem, marcadas com a data de saída.
   disposition: authored
   dispositionNote: null
   optional: false
