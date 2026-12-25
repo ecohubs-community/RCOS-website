@@ -2,9 +2,7 @@
 
 # Reglamento de Tesorería
 
-- **Generado:** 2026-11-06
-- **Fuente (versión más reciente):** [https://rcos.ecohubs.community/es/articles/rcos-templates/layer-3/treasury-ruleset](https://rcos.ecohubs.community/es/articles/rcos-templates/layer-3/treasury-ruleset)
-- **Todas las plantillas RCOS:** [https://rcos.ecohubs.community/es/articles/rcos-templates](https://rcos.ecohubs.community/es/articles/rcos-templates)
+- **Plantilla:** basada en [RCOS-Core v0.1](https://rcos.ecohubs.community/es/standard/core/0.1) (plantilla del 2026-12-25, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
 
 ---
 - **Capa:** 3 — Sistema Económico y de Recursos

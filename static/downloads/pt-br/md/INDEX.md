@@ -1,11 +1,10 @@
 # Modelos RCOS
 
-- **Gerado em:** 2026-12-25
-- **Fonte (versão mais recente):** [https://rcos.ecohubs.community/pt-br/articles/rcos-templates](https://rcos.ecohubs.community/pt-br/articles/rcos-templates)
+- **Modelos:** baseados no [RCOS-Core v0.1](https://rcos.ecohubs.community/pt-br/standard/core/0.1) (versão de 2026-12-25, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
 
 Este pacote contém todos os modelos RCOS, prontos para copiar e adaptar à sua comunidade.
 
-Estes modelos contêm apenas o que você vai preencher. A versão com explicações acrescenta uma justificativa (por que cada seção existe) e instruções (como preenchê-la); baixe-a na página de modelos.
+Estes modelos contêm apenas o que você vai preencher. A versão com explicações acrescenta uma justificativa (por que cada seção existe) e instruções (como preenchê-la); baixe-a na [página de modelos](https://rcos.ecohubs.community/pt-br/templates).
 
 ## Modelos
 

@@ -2,9 +2,7 @@
 
 # Protocolo de Integração
 
-- **Gerado em:** 2026-12-25
-- **Fonte (versão mais recente):** [https://rcos.ecohubs.community/pt-br/articles/rcos-templates/layer-1/onboarding-protocol](https://rcos.ecohubs.community/pt-br/articles/rcos-templates/layer-1/onboarding-protocol)
-- **Todos os modelos RCOS:** [https://rcos.ecohubs.community/pt-br/articles/rcos-templates](https://rcos.ecohubs.community/pt-br/articles/rcos-templates)
+- **Modelo:** baseado no [RCOS-Core v0.1](https://rcos.ecohubs.community/pt-br/standard/core/0.1) (modelo de 2026-12-25, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
 
 ---
 - **Camada:** 1 — Sistema de Associação

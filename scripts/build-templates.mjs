@@ -35,7 +35,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import matter from 'gray-matter';
-import { getStrings, SUPPORTED_LOCALES } from './i18n.mjs';
+import { CORE_VERSION, getStrings, SUPPORTED_LOCALES } from './i18n.mjs';
 import { escapeTemplatePlaceholders } from '../src/lib/server/template-markdown.js';
 import { buildArticles } from './content/build-articles.mjs';
 
@@ -183,54 +183,41 @@ function bundledName(group, ext) {
 
 /** ---- preambles & body transforms ---- */
 
-function articleUrl(relPath, locale) {
-	const noExt = relPath.replace(/\.md$/, '');
-	const localePrefix = locale === DEFAULT_LOCALE ? '' : `/${locale}`;
-	return `${SITE_URL}${localePrefix}/articles/rcos-templates/${noExt}`;
+const LICENSE_LINK = '[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)';
+
+/** Absolute URL of a site page in the reader's language. */
+function siteUrl(pathname, locale) {
+	return `${SITE_URL}${locale === DEFAULT_LOCALE ? '' : `/${locale}`}${pathname}`;
 }
 
-function templatesIndexUrl(locale) {
-	const localePrefix = locale === DEFAULT_LOCALE ? '' : `/${locale}`;
-	return `${SITE_URL}${localePrefix}/articles/rcos-templates`;
+/**
+ * What the file was made from: RCOS-Core version, date and license. Adopted
+ * documents keep this line, so it must not read like the community's own
+ * version or adoption date (those are in the Ratification Record).
+ */
+function basisLine(label, text, locale) {
+	const core = `[RCOS-Core v${CORE_VERSION}](${siteUrl(`/standard/core/${CORE_VERSION}`, locale)})`;
+	const filled = text
+		.replace('{core}', core)
+		.replace('{date}', today)
+		.replace('{license}', LICENSE_LINK);
+	return `- **${label}${locale === 'fr' ? ' ' : ''}:** ${filled}`;
 }
 
-function preambleForMd({ title, sourceUrl, locale, isFallback }) {
+function preamble({ title, format, locale, isFallback }) {
 	const s = getStrings(locale);
+	// pandoc embeds the logo; markdown downloads stay plain text.
+	const logo = format === 'md' ? '' : `![RCOS](${LOGO_PNG}){width=64px}  `;
 	const lines = [
-		`**${s.siteName}**`,
+		`${logo}**${s.siteName}**`,
 		``,
 		`# ${title}`,
 		``,
-		`- **${s.generated}:** ${today}`,
-		`- **${s.source}:** [${sourceUrl}](${sourceUrl})`,
-		`- **${s.allTemplates}:** [${templatesIndexUrl(locale)}](${templatesIndexUrl(locale)})`
+		basisLine(s.templateLabel, s.templateBasis, locale)
 	];
 	if (isFallback) lines.push(``, `> _${s.translatedFromEnglish}_`);
 	lines.push(``, `---`, ``);
 	return lines.join('\n');
-}
-
-// pandoc input: commonmark+attributes+raw_html
-function preambleForPandoc({ title, sourceUrl, locale, isFallback }) {
-	const s = getStrings(locale);
-	const lines = [
-		`![RCOS](${LOGO_PNG}){width=64px}  **${s.siteName}**`,
-		``,
-		`# ${title}`,
-		``,
-		`- **${s.generated}:** ${today}`,
-		`- **${s.source}:** <${sourceUrl}>`,
-		`- **${s.allTemplates}:** <${templatesIndexUrl(locale)}>`
-	];
-	if (isFallback) lines.push(``, `> _${s.translatedFromEnglish}_`);
-	lines.push(``, `---`, ``);
-	return lines.join('\n');
-}
-
-function preambleForFormat({ title, sourceUrl, format, locale, isFallback }) {
-	return format === 'md'
-		? preambleForMd({ title, sourceUrl, locale, isFallback })
-		: preambleForPandoc({ title, sourceUrl, locale, isFallback });
 }
 
 function absolutizeLinks(body, locale) {
@@ -344,17 +331,10 @@ async function generateOne({ group, locale, format, variant }) {
 
 	const data = group.translations[locale]?.data ?? group.translations[DEFAULT_LOCALE]?.data ?? {};
 	const title = data.title || path.basename(group.relPath, '.md');
-	const sourceUrl = articleUrl(group.relPath, locale);
 
-	const preamble = preambleForFormat({
-		title,
-		sourceUrl,
-		format,
-		locale,
-		isFallback: chosen.isFallback
-	});
+	const header = preamble({ title, format, locale, isFallback: chosen.isFallback });
 	const transformedBody = bodyForFormat(chosen.body, format, locale, variant.explanations);
-	const fullMd = `${preamble}${transformedBody}`;
+	const fullMd = `${header}${transformedBody}`;
 
 	const outPath = path.join(OUT_DIR, fileRel(group, locale, format, variant));
 	await mkdir(path.dirname(outPath), { recursive: true });
@@ -383,12 +363,13 @@ async function buildIndexMd(groups, locale, format, variant) {
 	const lines = [
 		`# ${s.bundleHeading}`,
 		``,
-		`- **${s.generated}:** ${today}`,
-		`- **${s.source}:** [${templatesIndexUrl(locale)}](${templatesIndexUrl(locale)})`,
+		basisLine(s.bundleSectionHeading, s.bundleBasis, locale),
 		``,
 		s.bundleIntro,
 		``,
-		variant.explanations ? s.bundleNote : s.bundleNotePlain,
+		variant.explanations
+			? s.bundleNote
+			: s.bundleNotePlain.replace('{templatesUrl}', siteUrl('/templates', locale)),
 		``,
 		`## ${s.bundleSectionHeading}`,
 		``

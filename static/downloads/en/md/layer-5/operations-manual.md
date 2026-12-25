@@ -2,9 +2,7 @@
 
 # Operations Manual
 
-- **Generated:** 2026-11-06
-- **Source (latest version):** [https://rcos.ecohubs.community/articles/rcos-templates/layer-5/operations-manual](https://rcos.ecohubs.community/articles/rcos-templates/layer-5/operations-manual)
-- **All RCOS templates:** [https://rcos.ecohubs.community/articles/rcos-templates](https://rcos.ecohubs.community/articles/rcos-templates)
+- **Template:** based on [RCOS-Core v0.1](https://rcos.ecohubs.community/standard/core/0.1) (template dated 2026-12-25, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
 
 ---
 - **Layer:** 5 — Operations & Coordination
