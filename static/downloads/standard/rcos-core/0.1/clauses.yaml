@@ -776,6 +776,7 @@
   disposition: defined_by_section
   referencedBy:
     - membership-agreement.consent-acknowledgment
+    - membership-agreement.signatures
     - onboarding-protocol.onboarding-steps
     - onboarding-protocol.initial-membership-state
   owner: onboarding-protocol.onboarding-steps

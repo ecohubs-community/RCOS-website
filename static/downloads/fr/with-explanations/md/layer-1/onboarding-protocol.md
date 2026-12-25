@@ -2,7 +2,7 @@
 
 # Protocole d'intégration
 
-- **Généré:** 2026-11-06
+- **Généré:** 2026-12-25
 - **Source (version la plus récente):** [https://rcos.ecohubs.community/fr/articles/rcos-templates/layer-1/onboarding-protocol](https://rcos.ecohubs.community/fr/articles/rcos-templates/layer-1/onboarding-protocol)
 - **Tous les modèles RCOS:** [https://rcos.ecohubs.community/fr/articles/rcos-templates](https://rcos.ecohubs.community/fr/articles/rcos-templates)
 
@@ -29,7 +29,7 @@ L'admission est le moment où un inconnu devient lié par — et protégé par �
 <details data-kind="instructions">
 <summary>Comment remplir cette section</summary>
 
-Énonce les conditions explicites sous lesquelles un candidat peut être admis. Chaque critère doit être vérifiable à partir de la candidature elle-même ou d'une vérification externe.
+Énonce les conditions explicites dans lesquelles une personne candidate peut être admise. Chaque critère devrait pouvoir être vérifié à partir de la candidature elle-même ou d'une vérification externe. Les phrases sous la liste viennent du standard ; conserve-les.
 
 </details>
 
@@ -37,6 +37,8 @@ L'admission est le moment où un inconnu devient lié par — et protégé par �
 2. _<Critère 2, p. ex. volonté de contribuer activement dans au moins une catégorie reconnue.>_
 3. _<Critère 3, p. ex. aucune sortie forcée ou rejet au cours des X derniers mois.>_
 4. _<Critère 4, p. ex. formulaire de candidature rempli de bonne foi — pas de déclaration trompeuse.>_
+
+L'adhésion ne commence que par ce processus d'intégration. L'adhésion informelle, implicite ou rétroactive n'est pas permise.
 
 ## Étapes d'intégration
 
@@ -52,16 +54,18 @@ Le consentement à la gouvernance n'a de sens que si le membre a réellement vu 
 <details data-kind="instructions">
 <summary>Comment remplir cette section</summary>
 
-Liste les étapes ordonnées que chaque nouveau membre doit accomplir pour passer de candidat à Membre à part entière. Inclus les étapes de consentement explicite et tout provisionnement d'outils ou d'accès nécessaire.
+Les trois premières étapes sont exigées par le standard (§3.2.2) ; conserve-les. Liste ensuite, dans l'ordre, les autres étapes que chaque nouveau membre doit accomplir pour passer de la candidature au statut de Membre à part entière, y compris les outils et les accès.
 
 </details>
 
-1. _<Étape 1, p. ex. examiner tous les artefacts des Couches 0 à 6 et ce protocole d'intégration.>_
-2. _<Étape 2, p. ex. consentir explicitement à l'Accord d'adhésion et aux contraintes d'identité de la Couche 0.>_
-3. _<Étape 3, p. ex. configurer les outils requis (portefeuille, comptes, identité).>_
-4. _<Étape 4, p. ex. rejoindre les canaux de communication réservés aux membres.>_
-5. _<Étape 5, p. ex. se voir accorder les permissions nécessaires à la participation à la gouvernance.>_
-6. _<Étape 6, p. ex. achèvement de l'intégration enregistré — l'état d'adhésion passe à Membre à part entière.>_
+1. Examiner tous les artefacts RCOS-Core de la communauté (Couches 0 à 6), y compris ce protocole.
+2. Consentir explicitement aux règles de la Couche 0 et de la Couche 1 en signant l'Accord d'adhésion.
+3. L'état d'adhésion initial est déclaré et enregistré.
+4. _<Étape 4, p. ex. être accompagné·e par un parrain ou une marraine et suivre l'orientation sur la sécurité et les processus de conflit.>_
+5. _<Étape 5, p. ex. configurer les outils requis (portefeuille, comptes, identité).>_
+6. _<Étape 6, p. ex. rejoindre les canaux de communication réservés aux membres.>_
+7. _<Étape 7, p. ex. se voir accorder les permissions nécessaires à la participation à la gouvernance.>_
+8. _<Étape 8, p. ex. achèvement de l'intégration enregistré — l'état d'adhésion passe à Membre à part entière.>_
 
 ## État d'adhésion initial
 
@@ -81,7 +85,7 @@ Indique les états d'adhésion par lesquels un membre transite pendant l'intégr
 
 </details>
 
-- À l'approbation : _<p. ex. Membre en période d'essai.>_
+- Après examen et consentement (étape 3) : _<p. ex. Membre en période d'essai.>_
 - À la fin de l'intégration : _<p. ex. Membre à part entière (automatique à l'achèvement).>_
 
 ## Période d'essai et évaluation
@@ -102,14 +106,17 @@ Définis la durée, les critères d'évaluation, la décision de transition, le 
 
 </details>
 
-- **Durée :** _<p. ex. 30 jours à compter de l'approbation.>_
+- **Durée :** _<p. ex. 30 jours à compter de la signature de l'Accord d'adhésion.>_
 - **Critères d'évaluation :** _<p. ex. toutes les étapes d'intégration accomplies et enregistrées.>_
 - **Décision de transition :** _<p. ex. automatique à l'achèvement ; ou par vote.>_
 - **Délai de grâce :** _<p. ex. X jours supplémentaires si l'intégration n'est pas terminée dans les temps.>_
 - **Non-achèvement :** _<p. ex. processus de sortie déclenché automatiquement à l'expiration de la période totale.>_
 - **Prolongation :** _<p. ex. une prolongation unique de X jours sur demande.>_
 - **Droits pendant la période d'essai :** _<référence au Registre des états d'adhésion.>_
+- **Obligations pendant la période d'essai :** _<référence à l'Accord d'adhésion pour les membres en période d'essai ; chaque obligation est explicite, même lorsque les droits sont limités.>_
 - **Blocage de recandidature :** _<p. ex. les membres sortis pour intégration incomplète ne peuvent pas recandidater pendant X mois.>_
+
+Une période d'essai ne se poursuit jamais sans décision. Si elle ne mène pas à l'adhésion complète, le processus de sortie ou de prolongation défini ci-dessus commence.
 
 ## Dossier d'achèvement
 

@@ -165,7 +165,7 @@
 - key: exit-protocol
   sourceId: 0e61a813
   layer: 1
-  order: 2
+  order: 3
   i18n:
     en:
       title: Exit & Separation Protocol
@@ -206,33 +206,38 @@
 - key: membership-agreement
   sourceId: 15fe28a6
   layer: 1
-  order: 0
+  order: 2
   i18n:
     en:
       title: Membership Agreement
       summary: >-
-        Signed (or explicitly acknowledged) by every member at the time of admission. Defines the
-        rights and obligations of each membership state.
+        Signed (or explicitly acknowledged) by every person when they enter a membership state.
+        Spells out the rights and obligations of that state, so each member holds everything they
+        agree to in one document.
     de:
       title: Mitgliedschaftsvereinbarung
       summary: >-
-        Wird von jedem Mitglied zum Zeitpunkt der Aufnahme unterschrieben (oder ausdrücklich
-        bestätigt). Definiert die Rechte und Pflichten jedes Mitgliedschaftsstatus.
+        Wird von jeder Person unterschrieben (oder ausdrücklich bestätigt), wenn sie in einen
+        Mitgliedschaftsstatus eintritt. Führt die Rechte und Pflichten dieses Status aus, sodass
+        jedes Mitglied alles, dem es zustimmt, in einem Dokument in der Hand hat.
     es:
       title: Acuerdo de Membresía
       summary: >-
-        Firmado (o reconocido explícitamente) por cada miembro en el momento de su admisión. Define
-        los derechos y obligaciones de cada estado de membresía.
+        Lo firma (o reconoce explícitamente) cada persona cuando entra en un estado de membresía.
+        Desarrolla los derechos y obligaciones de ese estado, de modo que cada miembro tenga en un
+        solo documento todo lo que acepta.
     fr:
       title: Accord d'adhésion
       summary: >-
-        Signé (ou explicitement reconnu) par chaque membre au moment de l'admission. Définit les
-        droits et obligations de chaque état d'adhésion.
+        Signé (ou explicitement reconnu) par chaque personne lorsqu'elle entre dans un état
+        d'adhésion. Détaille les droits et obligations de cet état, de sorte que chaque membre
+        dispose dans un seul document de tout ce qu'il accepte.
     pt-br:
       title: Acordo de Associação
       summary: >-
-        Assinado (ou explicitamente reconhecido) por cada membro no momento da admissão. Define os
-        direitos e obrigações de cada estado de associação.
+        Assinado (ou explicitamente reconhecido) por cada pessoa quando entra em um estado de
+        associação. Detalha os direitos e obrigações desse estado, para que cada membro tenha em um
+        só documento tudo aquilo com que concorda.
   mandatory: true
   sectionKeys:
     - membership-agreement.membership-state-on-signing
@@ -241,39 +246,43 @@
     - membership-agreement.participation-and-contribution-expectations
     - membership-agreement.due-process-reference
     - membership-agreement.consent-acknowledgment
+    - membership-agreement.signatures
     - membership-agreement.ratification-record
 - key: membership-state-registry
   sourceId: b6d4e7f9
   layer: 1
-  order: 3
+  order: 0
   i18n:
     en:
       title: Membership State Registry
       summary: >-
-        Lists every membership state your community recognizes, with the rights and obligations of
-        each and how people move between them. Each person holds exactly one state at a time.
+        Lists every membership state your community recognizes, with the rights, obligations, and
+        limitations of each and how people move between them. Each person holds exactly one state at
+        a time.
     de:
       title: Mitgliedschaftsstatus-Register
       summary: >-
-        Listet jeden Mitgliedschaftsstatus auf, den eure Gemeinschaft kennt, mit seinen Rechten und
-        Pflichten und den Wegen zwischen den Status. Jede Person hat zu jedem Zeitpunkt genau einen
-        Status.
+        Listet jeden Mitgliedschaftsstatus auf, den eure Gemeinschaft kennt, mit seinen Rechten,
+        Pflichten und Einschränkungen und den Wegen zwischen den Status. Jede Person hat zu jedem
+        Zeitpunkt genau einen Status.
     es:
       title: Registro de Estados de Membresía
       summary: >-
-        Enumera cada estado de membresía que reconoce tu comunidad, con los derechos y obligaciones
-        de cada uno y cómo se pasa de uno a otro. Cada persona tiene exactamente un estado a la vez.
+        Enumera cada estado de membresía que reconoce tu comunidad, con los derechos, obligaciones y
+        limitaciones de cada uno y cómo se pasa de uno a otro. Cada persona tiene exactamente un
+        estado a la vez.
     fr:
       title: Registre des états de membre
       summary: >-
-        Répertorie chaque état de membre que reconnaît ta communauté, avec les droits et obligations
-        de chacun et la manière de passer de l'un à l'autre. Chaque personne a exactement un état à
-        la fois.
+        Répertorie chaque état de membre que reconnaît ta communauté, avec les droits, obligations
+        et limitations de chacun et la manière de passer de l'un à l'autre. Chaque personne a
+        exactement un état à la fois.
     pt-br:
       title: Registro de Estados de Associação
       summary: >-
-        Lista cada estado de associação que sua comunidade reconhece, com os direitos e obrigações
-        de cada um e como se passa de um para outro. Cada pessoa tem exatamente um estado por vez.
+        Lista cada estado de associação que sua comunidade reconhece, com os direitos, obrigações e
+        limitações de cada um e como se passa de um para outro. Cada pessoa tem exatamente um estado
+        por vez.
   mandatory: true
   sectionKeys:
     - membership-state-registry.defined-membership-states

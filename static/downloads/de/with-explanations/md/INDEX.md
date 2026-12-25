@@ -1,6 +1,6 @@
 # RCOS-Vorlagen
 
-- **Generiert:** 2026-11-02
+- **Generiert:** 2026-12-25
 - **Quelle (aktuelle Version):** [https://rcos.ecohubs.community/de/articles/rcos-templates](https://rcos.ecohubs.community/de/articles/rcos-templates)
 
 Dieses Bündel enthält alle RCOS-Vorlagen, bereit zum Kopieren und Anpassen für eure Gemeinschaft.
@@ -18,10 +18,10 @@ Jede Vorlage enthält einen Begründungsblock (warum der Abschnitt existiert) un
 
 ### layer-1
 
-1. [Mitgliedschaftsvereinbarung](layer-1/01_membership-agreement.md)
+1. [Mitgliedschaftsstatus-Register](layer-1/01_membership-state-registry.md)
 2. [Onboarding-Protokoll](layer-1/02_onboarding-protocol.md)
-3. [Austritts- & Trennungsprotokoll](layer-1/03_exit-protocol.md)
-4. [Mitgliedschaftsstatus-Register](layer-1/04_membership-state-registry.md)
+3. [Mitgliedschaftsvereinbarung](layer-1/03_membership-agreement.md)
+4. [Austritts- & Trennungsprotokoll](layer-1/04_exit-protocol.md)
 
 ### layer-2
 

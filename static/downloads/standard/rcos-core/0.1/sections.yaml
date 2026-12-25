@@ -2680,11 +2680,14 @@
         right to withdraw consent is what makes every other act of consent real. Retaining
         contribution history separately ensures that leaving does not erase the work the person did.
       whatToDefine: >-
-        Describe the channel for submitting exit, time-to-revocation of access, what records are
-        retained, and the resulting state transition.
+        The first two points come from the standard; keep them. Then describe the channel for
+        submitting exit, time-to-revocation of access, what records are retained, and the resulting
+        state transition. You can ask for a handover, but it cannot be a condition for leaving.
       placeholders:
         - How a member submits a voluntary exit; reasons optional.
-        - Notice period or handover expectation, if any.
+        - >-
+          Handover request, if any (e.g. two weeks to hand over roles); it does not delay or prevent
+          the exit.
         - Time-to-revocation of access (e.g. within 24 hours of confirmation).
         - What is retained — contribution history, recognition records — and what is removed.
         - Resulting state transition (e.g. to Exited Member).
@@ -2716,14 +2719,18 @@
         erst real macht. Die separate Aufbewahrung der Beitragshistorie stellt sicher, dass ein
         Austritt die geleistete Arbeit nicht auslöscht.
       whatToDefine: >-
-        Beschreibe den Kanal für die Einreichung des Austritts, die Frist bis zum Entzug des
-        Zugangs, welche Aufzeichnungen aufbewahrt werden und den resultierenden Statusübergang.
+        Die ersten beiden Punkte stammen aus dem Standard; behalte sie bei. Beschreibe danach den
+        Kanal für die Einreichung des Austritts, die Frist bis zum Entzug des Zugangs, welche
+        Aufzeichnungen aufbewahrt werden und den resultierenden Statusübergang. Ihr könnt um eine
+        Übergabe bitten, sie darf aber keine Bedingung für den Austritt sein.
       placeholders:
         - Wie ein Mitglied einen freiwilligen Austritt einreicht; Gründe optional.
-        - Kündigungsfrist oder Übergabeerwartung, falls vorhanden.
+        - >-
+          Bitte um Übergabe, falls gewünscht (z. B. zwei Wochen für die Übergabe von Rollen); sie
+          verzögert oder verhindert den Austritt nicht.
         - Frist bis zum Entzug des Zugangs (z. B. innerhalb von 24 Stunden nach Bestätigung).
         - Was aufbewahrt wird — Beitragshistorie, Anerkennungsnachweise — und was entfernt wird.
-        - Resultierender Statusübergang (z. B. zu „Ausgetretenes Mitglied").
+        - Resultierender Statusübergang (z. B. zu „Ausgetretenes Mitglied“).
         - Wo und wie der Austritt mit Zeitstempel erfasst wird.
       question: >-
         Wie kann jemand gehen, wann er will – ohne dafür bestraft zu werden oder mehr zu verlieren
@@ -2756,11 +2763,15 @@
         acto de consentimiento. Conservar el historial de contribuciones por separado garantiza que
         irse no borre el trabajo que la persona realizó.
       whatToDefine: >-
-        Describe el canal para solicitar la salida, el tiempo hasta la revocación de acceso, qué
-        registros se conservan y la transición de estado resultante.
+        Los dos primeros puntos provienen del estándar; mantenlos. Después describe el canal para
+        solicitar la salida, el tiempo hasta la revocación de acceso, qué registros se conservan y
+        la transición de estado resultante. Puedes pedir un traspaso, pero no puede ser una
+        condición para salir.
       placeholders:
         - Cómo un miembro solicita una salida voluntaria; motivos opcionales.
-        - Período de preaviso o expectativa de traspaso, si corresponde.
+        - >-
+          Petición de traspaso, si la hay (p. ej., dos semanas para traspasar roles); no retrasa ni
+          impide la salida.
         - >-
           Tiempo hasta la revocación de acceso (p. ej., dentro de las 24 horas posteriores a la
           confirmación).
@@ -2797,11 +2808,15 @@
         consentement réel. Conserver l'historique des contributions séparément garantit que partir
         n'efface pas le travail accompli par la personne.
       whatToDefine: >-
-        Décris le canal de soumission de la sortie, le délai de révocation des accès, les données
-        conservées et la transition d'état résultante.
+        Les deux premiers points viennent du standard ; conserve-les. Décris ensuite le canal de
+        soumission de la sortie, le délai de révocation des accès, les données conservées et la
+        transition d'état résultante. Vous pouvez demander une passation, mais elle ne peut pas être
+        une condition pour partir.
       placeholders:
         - Comment un membre soumet une sortie volontaire ; les raisons sont facultatives.
-        - Délai de préavis ou attente de passation, le cas échéant.
+        - >-
+          Demande de passation, le cas échéant (par ex. deux semaines pour transmettre les rôles) ;
+          elle ne retarde ni n'empêche la sortie.
         - Délai de révocation des accès (par ex. dans les 24 heures suivant la confirmation).
         - >-
           Ce qui est conservé — historique des contributions, registres de reconnaissance — et ce
@@ -2838,11 +2853,15 @@
         outro ato de consentimento. Reter o histórico de contribuições separadamente garante que
         sair não apague o trabalho que a pessoa realizou.
       whatToDefine: >-
-        Descreva o canal para submeter a saída, o tempo até a revogação de acesso, quais registros
-        são retidos e a transição de estado resultante.
+        Os dois primeiros pontos vêm do padrão; mantenha-os. Depois descreva o canal para submeter a
+        saída, o tempo até a revogação de acesso, quais registros são retidos e a transição de
+        estado resultante. Vocês podem pedir uma transferência de responsabilidades, mas ela não
+        pode ser condição para sair.
       placeholders:
         - Como um membro submete uma saída voluntária; motivos opcionais.
-        - Período de aviso prévio ou expectativa de transferência de responsabilidades, se houver.
+        - >-
+          Pedido de transferência de responsabilidades, se houver (por exemplo, duas semanas para
+          repassar papéis); ele não atrasa nem impede a saída.
         - Tempo até a revogação do acesso (por exemplo, dentro de 24 horas após a confirmação).
         - >-
           O que é retido — histórico de contribuições, registros de reconhecimento — e o que é
@@ -2891,13 +2910,9 @@
         window — turns removal from an act of power into an act of governance that can be reviewed
         and contested.
       whatToDefine: >-
-        State that forced exit can only follow a concluded Layer 4 accountability process. Define
-        notification, access revocation, retained records, re-application block, and decision-record
-        privacy.
+        The first two points come from the standard; keep them. Then define notification, access
+        revocation, retained records, re-application block, and decision-record privacy.
       placeholders:
-        - >-
-          Forced exit may only result from a concluded Layer 4 accountability process with a
-          documented decision.
         - >-
           Affected member must be notified in writing with reason and decision-record reference
           before access is revoked.
@@ -2936,14 +2951,10 @@
         Bewerbung — verwandelt den Ausschluss von einem Machtakt in einen Akt der Governance, der
         überprüft und angefochten werden kann.
       whatToDefine: >-
-        Lege fest, dass ein erzwungener Austritt nur nach einem abgeschlossenen
-        Rechenschaftsverfahren der Schicht 4 erfolgen kann. Definiere Benachrichtigung,
-        Zugangsentzug, aufbewahrte Aufzeichnungen, Sperrfrist für erneute Bewerbung und Datenschutz
-        des Entscheidungsprotokolls.
+        Die ersten beiden Punkte stammen aus dem Standard; behalte sie bei. Lege danach
+        Benachrichtigung, Zugangsentzug, aufbewahrte Aufzeichnungen, Sperrfrist für erneute
+        Bewerbung und Datenschutz des Entscheidungsprotokolls fest.
       placeholders:
-        - >-
-          Ein erzwungener Austritt darf nur aus einem abgeschlossenen Rechenschaftsverfahren der
-          Schicht 4 mit dokumentierter Entscheidung resultieren.
         - >-
           Das betroffene Mitglied muss schriftlich mit Begründung und Verweis auf das
           Entscheidungsprotokoll benachrichtigt werden, bevor der Zugang entzogen wird.
@@ -2988,15 +2999,12 @@
         notificación y un período mínimo de bloqueo para re-solicitud — convierte la expulsión de un
         acto de poder en un acto de gobernanza que puede ser revisado e impugnado.
       whatToDefine: >-
-        Indica que la salida forzada solo puede seguir a un proceso de rendición de cuentas
-        concluido en la Capa 4. Define la notificación, la revocación de acceso, los registros
-        conservados, el bloqueo de re-solicitud y la privacidad del registro de decisión.
+        Los dos primeros puntos provienen del estándar; mantenlos. Después define la notificación,
+        la revocación de acceso, los registros conservados, el bloqueo de re-solicitud y la
+        privacidad del registro de decisión.
       placeholders:
         - >-
-          La salida forzada solo PUEDE resultar de un proceso de rendición de cuentas concluido en
-          la Capa 4 con una decisión documentada.
-        - >-
-          El miembro afectado DEBE ser notificado por escrito con el motivo y la referencia al
+          El miembro afectado debe ser notificado por escrito con el motivo y la referencia al
           registro de decisión antes de que se revoque el acceso.
         - >-
           Tiempo hasta la revocación de acceso (p. ej., dentro de las 24 horas posteriores a la
@@ -3040,15 +3048,12 @@
         l'exclusion d'un acte de pouvoir en un acte de gouvernance qui peut être examiné et
         contesté.
       whatToDefine: >-
-        Indique que la sortie forcée ne peut résulter que d'un processus de responsabilité conclu en
-        Couche 4. Définis la notification, la révocation des accès, les données conservées, le
-        blocage de nouvelle candidature et la confidentialité du dossier de décision.
+        Les deux premiers points viennent du standard ; conserve-les. Définis ensuite la
+        notification, la révocation des accès, les données conservées, le blocage de nouvelle
+        candidature et la confidentialité du dossier de décision.
       placeholders:
         - >-
-          La sortie forcée ne PEUT résulter que d'un processus de responsabilité conclu en Couche 4
-          avec une décision documentée.
-        - >-
-          Le membre concerné DOIT être notifié par écrit avec le motif et la référence du dossier de
+          Le membre concerné doit être notifié par écrit avec le motif et la référence du dossier de
           décision avant que les accès ne soient révoqués.
         - Délai de révocation des accès (par ex. dans les 24 heures suivant la décision).
         - Ce qui est conservé, ce qui est supprimé.
@@ -3090,15 +3095,11 @@
         notificação e uma janela mínima de reaplicação — transforma a remoção de um ato de poder em
         um ato de governança que pode ser revisado e contestado.
       whatToDefine: >-
-        Declare que a saída forçada só pode seguir um processo de responsabilização concluído na
-        Camada 4. Defina notificação, revogação de acesso, registros retidos, bloqueio de
-        reaplicação e privacidade do registro da decisão.
+        Os dois primeiros pontos vêm do padrão; mantenha-os. Depois defina notificação, revogação de
+        acesso, registros retidos, bloqueio de reaplicação e privacidade do registro da decisão.
       placeholders:
         - >-
-          A saída forçada só pode resultar de um processo de responsabilização concluído na Camada 4
-          com uma decisão documentada.
-        - >-
-          O membro afetado DEVE ser notificado por escrito com o motivo e a referência ao registro
+          O membro afetado deve ser notificado por escrito com o motivo e a referência ao registro
           da decisão antes que o acesso seja revogado.
         - Tempo até a revogação do acesso (por exemplo, dentro de 24 horas após a decisão).
         - O que é retido, o que é removido.
@@ -3154,7 +3155,7 @@
       whatToDefine: >-
         Either define suspension explicitly (entry conditions, time limits, rights during
         suspension, review mechanism, exit) or state that no formal suspension exists. Do not leave
-        this section ambiguous.
+        this section ambiguous. The last sentence comes from the standard; keep it in both cases.
       placeholders:
         - >-
           Either: define suspension state with entry conditions, maximum duration, rights during
@@ -3193,7 +3194,8 @@
       whatToDefine: >-
         Definiere die Suspendierung entweder explizit (Eintrittsbedingungen, Zeitlimits, Rechte
         während der Suspendierung, Überprüfungsmechanismus, Ende) oder stelle fest, dass keine
-        formale Suspendierung existiert. Lass diesen Abschnitt nicht mehrdeutig.
+        formale Suspendierung existiert. Lass diesen Abschnitt nicht mehrdeutig. Der letzte Satz
+        stammt aus dem Standard; behalte ihn in beiden Fällen bei.
       placeholders:
         - >-
           Entweder: Definiere den Suspendierungsstatus mit Eintrittsbedingungen, Höchstdauer,
@@ -3239,7 +3241,8 @@
       whatToDefine: >-
         Define la suspensión explícitamente (condiciones de entrada, límites temporales, derechos
         durante la suspensión, mecanismo de revisión, salida) o indica que no existe una suspensión
-        formal. No dejes esta sección ambigua.
+        formal. No dejes esta sección ambigua. La última frase proviene del estándar; mantenla en
+        ambos casos.
       placeholders:
         - >-
           O bien: define el estado de suspensión con condiciones de entrada, duración máxima,
@@ -3279,7 +3282,8 @@
       whatToDefine: >-
         Soit tu définis explicitement la suspension (conditions d'entrée, limites de durée, droits
         pendant la suspension, mécanisme de révision, sortie), soit tu indiques qu'aucune suspension
-        formelle n'existe. Ne laisse pas cette section ambiguë.
+        formelle n'existe. Ne laisse pas cette section ambiguë. La dernière phrase vient du standard
+        ; conserve-la dans les deux cas.
       placeholders:
         - >-
           Soit : définis l'état de suspension avec les conditions d'entrée, la durée maximale, les
@@ -3324,7 +3328,7 @@
       whatToDefine: >-
         Defina a suspensão explicitamente (condições de entrada, limites de tempo, direitos durante
         a suspensão, mecanismo de revisão, saída) ou declare que não existe suspensão formal. Não
-        deixe esta seção ambígua.
+        deixe esta seção ambígua. A última frase vem do padrão; mantenha-a nos dois casos.
       placeholders:
         - >-
           Ou: defina o estado de suspensão com condições de entrada, duração máxima, direitos
@@ -3375,14 +3379,21 @@
         something breaks or someone abuses access they no longer should have.
       whatToDefine: >-
         Provide a checklist applied to both voluntary and forced exits. Include role vacation, task
-        release, financial-instrument access removal, platform admin revocation, and resolution of
-        outstanding obligations.
+        release, financial-instrument access removal, platform admin revocation, return of shared
+        property, money owed in either direction, and resolution of outstanding obligations. For
+        each step, say by when it is done: before the exit date, on it, or within X days after it.
       placeholders:
         - Roles held must be vacated and documented in the Role Registry.
         - Ongoing tasks must be released or handed over.
         - Treasury / wallet / signing access must be removed.
         - All administrative access to platforms must be revoked.
-        - Outstanding obligations resolved or transferred before exit is finalised where possible.
+        - >-
+          Shared property (keys, tools, equipment) returned; private belongings removed, e.g. within
+          60 days after the exit date.
+        - Money owed in either direction settled, e.g. within 90 days after the exit date.
+        - >-
+          Shared property (keys, tools, equipment) returned; private belongings removed, e.g. within
+          60 days after the exit date.
       question: >-
         When someone leaves, what happens to their roles, tasks, access and anything they hold for
         us — agreed before anyone leaves?
@@ -3420,13 +3431,21 @@
       whatToDefine: >-
         Erstelle eine Checkliste, die sowohl bei freiwilligem als auch bei erzwungenem Austritt
         angewendet wird. Berücksichtige Rollenabgabe, Aufgabenfreigabe, Entzug des Zugangs zu
-        Finanzinstrumenten, Entzug von Plattform-Administrationsrechten und Klärung offener
-        Verpflichtungen.
+        Finanzinstrumenten, Entzug von Plattform-Administrationsrechten, Rückgabe gemeinsamen
+        Eigentums, Geldforderungen in beide Richtungen und Klärung offener Verpflichtungen. Gib für
+        jeden Schritt an, bis wann er erledigt ist: vor dem Austrittsdatum, am Austrittsdatum oder
+        innerhalb von X Tagen danach.
       placeholders:
         - Gehaltene Rollen müssen abgegeben und im Rollenregister dokumentiert werden.
         - Laufende Aufgaben müssen freigegeben oder übergeben werden.
         - Zugang zu Kasse / Wallet / Signaturrechten muss entzogen werden.
         - Alle Administrationsrechte auf Plattformen müssen widerrufen werden.
+        - >-
+          Gemeinsames Eigentum (Schlüssel, Werkzeuge, Ausrüstung) zurückgegeben; private Gegenstände
+          abgeholt, z. B. innerhalb von 60 Tagen nach dem Austrittsdatum.
+        - >-
+          Geldforderungen in beide Richtungen beglichen, z. B. innerhalb von 90 Tagen nach dem
+          Austrittsdatum.
         - >-
           Offene Verpflichtungen werden nach Möglichkeit geklärt oder übertragen, bevor der Austritt
           abgeschlossen wird.
@@ -3471,13 +3490,21 @@
       whatToDefine: >-
         Proporciona una lista de verificación que se aplique tanto a salidas voluntarias como
         forzadas. Incluye la desocupación de roles, la liberación de tareas, la eliminación de
-        acceso a instrumentos financieros, la revocación de administración de plataformas y la
-        resolución de obligaciones pendientes.
+        acceso a instrumentos financieros, la revocación de administración de plataformas, la
+        devolución de bienes compartidos, el dinero adeudado en ambas direcciones y la resolución de
+        obligaciones pendientes. Para cada paso, indica cuándo debe estar hecho: antes de la fecha
+        de salida, en esa fecha o dentro de los X días posteriores.
       placeholders:
         - Los roles ocupados DEBEN ser desocupados y documentados en el Registro de Roles.
         - Las tareas en curso DEBEN ser liberadas o traspasadas.
         - El acceso a tesorería / billetera / firma DEBE ser eliminado.
         - Todo acceso administrativo a plataformas DEBE ser revocado.
+        - >-
+          Bienes compartidos (llaves, herramientas, equipo) devueltos; pertenencias privadas
+          retiradas, p. ej., en los 60 días posteriores a la fecha de salida.
+        - >-
+          Dinero adeudado en ambas direcciones liquidado, p. ej., en los 90 días posteriores a la
+          fecha de salida.
         - >-
           Las obligaciones pendientes DEBEN ser resueltas o transferidas antes de que se finalice la
           salida, cuando sea posible.
@@ -3521,13 +3548,21 @@
       whatToDefine: >-
         Fournis une liste de vérification applicable aux sorties volontaires et forcées. Inclus la
         libération des rôles, le transfert des tâches, la suppression des accès aux instruments
-        financiers, la révocation des droits d'administration des plateformes et la résolution des
-        obligations en cours.
+        financiers, la révocation des droits d'administration des plateformes, la restitution des
+        biens partagés, l'argent dû dans un sens ou dans l'autre et la résolution des obligations en
+        cours. Pour chaque étape, indique quand elle est faite : avant la date de sortie, à cette
+        date, ou dans les X jours qui suivent.
       placeholders:
         - Les rôles détenus DOIVENT être libérés et documentés dans le Registre des rôles.
         - Les tâches en cours DOIVENT être libérées ou transférées.
         - Les accès à la trésorerie / au portefeuille / à la signature DOIVENT être supprimés.
         - Tous les accès administratifs aux plateformes DOIVENT être révoqués.
+        - >-
+          Biens partagés (clés, outils, équipement) restitués ; effets personnels retirés, par ex.
+          dans les 60 jours suivant la date de sortie.
+        - >-
+          Argent dû dans un sens ou dans l'autre réglé, par ex. dans les 90 jours suivant la date de
+          sortie.
         - >-
           Les obligations en cours sont résolues ou transférées avant la finalisation de la sortie
           dans la mesure du possible.
@@ -3572,12 +3607,21 @@
       whatToDefine: >-
         Forneça uma lista de verificação aplicada tanto às saídas voluntárias quanto às forçadas.
         Inclua a desocupação de papéis, liberação de tarefas, remoção de acesso a instrumentos
-        financeiros, revogação de administração em plataformas e resolução de obrigações pendentes.
+        financeiros, revogação de administração em plataformas, devolução de bens compartilhados,
+        dinheiro devido em qualquer direção e resolução de obrigações pendentes. Para cada etapa,
+        diga quando ela deve estar concluída: antes da data de saída, nessa data ou em até X dias
+        depois.
       placeholders:
         - Os papéis ocupados DEVEM ser desocupados e documentados no Registro de Papéis.
         - As tarefas em andamento DEVEM ser liberadas ou transferidas.
         - O acesso à tesouraria / carteira / assinatura DEVE ser removido.
         - Todo acesso administrativo às plataformas DEVE ser revogado.
+        - >-
+          Bens compartilhados (chaves, ferramentas, equipamentos) devolvidos; pertences pessoais
+          retirados, por exemplo, em até 60 dias após a data de saída.
+        - >-
+          Dinheiro devido em qualquer direção quitado, por exemplo, em até 90 dias após a data de
+          saída.
         - >-
           Obrigações pendentes resolvidas ou transferidas antes que a saída seja finalizada, sempre
           que possível.
@@ -3671,12 +3715,16 @@
         expected of them. Naming it at the moment of consent prevents ambiguity later about what
         they actually signed up for.
       whatToDefine: >-
-        State which membership state(s) a new member enters at signing (e.g. Trial Member, Full
-        Member, or any custom state defined in your Membership State Registry).
+        Adopt one agreement text for the whole community, then prepare one copy per state that
+        people enter by signing — usually one for Trial Member and one for Full Member — with the
+        rights and obligations of that state filled in. When a member moves to a state with other
+        rights or obligations, they sign the copy for the new state. The standard requires explicit
+        consent at onboarding; signing again at a later change of state is a recommendation, so that
+        nobody takes on obligations they were never shown.
       placeholders:
-        - >-
-          Membership state assigned at signing — e.g. Trial Member on application approval; Full
-          Member on onboarding completion.
+        - exactly one state from the Membership State Registry, e.g. Trial Member.
+        - e.g. on the day of signing, after the application is approved.
+        - e.g. the Full Member copy, once the trial ends with a positive decision.
       question: What is someone agreeing to be, at the moment they sign?
       prompts:
         - >-
@@ -3689,8 +3737,9 @@
       examples:
         - >-
           Anyone who signs this agreement after their application is approved becomes a Trial Member
-          on the day they sign. They become a Full Member only when their onboarding completion is
-          recorded; signing alone never makes someone a Full Member.
+          on the day they sign. When their onboarding completion is recorded, they sign the copy for
+          Full Members, which lists the rights and obligations that are new to them. Signing alone
+          never makes someone a Full Member.
     de:
       title: Mitgliedschaftsstatus bei Unterzeichnung
       whyItMatters: >-
@@ -3699,13 +3748,18 @@
         kann und was von ihr erwartet wird. Den Status im Moment der Zustimmung zu benennen,
         verhindert spätere Unklarheiten darüber, wofür sie sich eigentlich angemeldet hat.
       whatToDefine: >-
-        Gib an, in welchen Mitgliedschaftsstatus ein neues Mitglied bei Unterzeichnung eintritt (z.
-        B. Probemitglied, Vollmitglied oder ein anderer im Mitgliedschaftsstatus-Register
-        definierter Status).
+        Verabschiedet einen Vereinbarungstext für die ganze Gemeinschaft und bereitet dann eine
+        Ausfertigung pro Status vor, in den Menschen durch Unterschrift eintreten — meist eine für
+        Probemitglieder und eine für Vollmitglieder — jeweils mit den Rechten und Pflichten dieses
+        Status. Wechselt ein Mitglied in einen Status mit anderen Rechten oder Pflichten,
+        unterschreibt es die Ausfertigung für den neuen Status. Der Standard verlangt die
+        ausdrückliche Zustimmung beim Onboarding; bei einem späteren Statuswechsel erneut zu
+        unterschreiben ist eine Empfehlung, damit niemand Pflichten übernimmt, die ihm nie gezeigt
+        wurden.
       placeholders:
-        - >-
-          Mitgliedschaftsstatus bei Unterzeichnung — z. B. Probemitglied nach Genehmigung der
-          Bewerbung; Vollmitglied nach Abschluss des Onboardings.
+        - genau ein Status aus dem Mitgliedschaftsstatus-Register, z. B. Probemitglied.
+        - z. B. am Tag der Unterschrift, nach Genehmigung der Bewerbung.
+        - z. B. die für Vollmitglieder, sobald die Probezeit mit einer positiven Entscheidung endet.
       question: >-
         Was ist jemand in dem Moment, in dem unterschrieben wird – welchem Status wird damit
         zugestimmt?
@@ -3720,9 +3774,9 @@
       examples:
         - >-
           Wer diese Vereinbarung unterschreibt, nachdem die Bewerbung angenommen wurde, wird am Tag
-          der Unterschrift Probemitglied. Vollmitglied wird eine Person erst, wenn der Abschluss
-          ihres Onboardings festgehalten ist; eine Unterschrift allein macht niemanden zum
-          Vollmitglied.
+          der Unterschrift Probemitglied. Ist der Abschluss des Onboardings festgehalten,
+          unterschreibt die Person die Ausfertigung für Vollmitglieder, in der die für sie neuen
+          Rechte und Pflichten stehen. Eine Unterschrift allein macht niemanden zum Vollmitglied.
     es:
       title: Estado de Membresía al Firmar
       whyItMatters: >-
@@ -3731,13 +3785,17 @@
         lo que se espera de ella. Nombrarlo en el momento del consentimiento evita ambigüedades
         posteriores sobre lo que realmente aceptó.
       whatToDefine: >-
-        Indica qué estado(s) de membresía recibe un nuevo miembro al firmar (p. ej., Miembro en
-        Prueba, Miembro Pleno, o cualquier estado personalizado definido en tu Registro de Estados
-        de Membresía).
+        Adopta un solo texto de acuerdo para toda la comunidad y prepara después un ejemplar por
+        cada estado en el que se entra mediante firma — normalmente uno para Miembro en Prueba y
+        otro para Miembro Pleno — con los derechos y obligaciones de ese estado. Cuando un miembro
+        pasa a un estado con otros derechos u obligaciones, firma el ejemplar del nuevo estado. El
+        estándar exige el consentimiento explícito en la incorporación; volver a firmar en un cambio
+        de estado posterior es una recomendación, para que nadie asuma obligaciones que nunca se le
+        mostraron.
       placeholders:
-        - >-
-          Estado de membresía asignado al firmar — p. ej., Miembro en Prueba tras la aprobación de
-          la solicitud; Miembro Pleno tras completar la incorporación.
+        - exactamente un estado del Registro de Estados de Membresía, p. ej., Miembro en Prueba.
+        - p. ej., el día de la firma, tras la aprobación de la solicitud.
+        - p. ej., el de Miembro Pleno, cuando la prueba termine con una decisión positiva.
       question: ¿Qué acepta ser alguien en el momento en que firma?
       prompts:
         - >-
@@ -3750,9 +3808,9 @@
       examples:
         - >-
           Quien firma este acuerdo después de que se apruebe su solicitud se convierte en Miembro en
-          Prueba el día en que firma. Solo se convierte en Miembro Pleno cuando se registra la
-          finalización de su incorporación; la firma por sí sola nunca convierte a nadie en Miembro
-          Pleno.
+          Prueba el día en que firma. Cuando se registra la finalización de su incorporación, firma
+          el ejemplar para Miembros Plenos, que enumera los derechos y obligaciones que son nuevos
+          para esa persona. La firma por sí sola nunca convierte a nadie en Miembro Pleno.
     fr:
       title: État d'adhésion à la signature
       whyItMatters: >-
@@ -3761,13 +3819,19 @@
         peut faire et ce qu'on attend d'elle. Le nommer au moment du consentement évite toute
         ambiguïté ultérieure sur ce à quoi elle s'est réellement engagée.
       whatToDefine: >-
-        Indique quel(s) état(s) d'adhésion un nouveau membre obtient à la signature (par ex. Membre
-        à l'essai, Membre à part entière, ou tout état personnalisé défini dans ton Registre des
-        états d'adhésion).
+        Adoptez un seul texte d'accord pour toute la communauté, puis préparez un exemplaire par
+        état dans lequel on entre en signant — en général un pour Membre à l'essai et un pour Membre
+        à part entière — avec les droits et obligations de cet état. Lorsqu'un membre passe à un
+        état comportant d'autres droits ou obligations, il signe l'exemplaire du nouvel état. Le
+        standard exige un consentement explicite lors de l'intégration ; signer à nouveau lors d'un
+        changement d'état ultérieur est une recommandation, afin que personne n'assume des
+        obligations qui ne lui ont jamais été présentées.
       placeholders:
+        - exactement un état du Registre des états d'adhésion, par ex. Membre à l'essai.
+        - par ex. le jour de la signature, après approbation de la candidature.
         - >-
-          État d'adhésion attribué à la signature — par ex. Membre à l'essai après approbation de la
-          candidature ; Membre à part entière après achèvement de l'intégration.
+          par ex. celui de Membre à part entière, lorsque l'essai se termine par une décision
+          positive.
       question: Qu'est-ce que quelqu'un accepte d'être au moment où il signe ?
       prompts:
         - >-
@@ -3780,9 +3844,10 @@
       examples:
         - >-
           Toute personne qui signe cet accord après l'approbation de sa candidature devient Membre à
-          l'essai le jour de sa signature. Elle ne devient Membre à part entière que lorsque
-          l'achèvement de son intégration est enregistré ; la signature seule ne fait jamais de
-          quelqu'un un Membre à part entière.
+          l'essai le jour de sa signature. Lorsque l'achèvement de son intégration est enregistré,
+          elle signe l'exemplaire pour Membres à part entière, qui liste les droits et obligations
+          nouveaux pour elle. La signature seule ne fait jamais de quelqu'un un Membre à part
+          entière.
     pt-br:
       title: Estado de Associação na Assinatura
       whyItMatters: >-
@@ -3791,13 +3856,20 @@
         ela pode fazer e o que se espera dela. Nomeá-lo no momento do consentimento evita
         ambiguidade posterior sobre aquilo com que ela realmente concordou.
       whatToDefine: >-
-        Indique em qual(is) estado(s) de associação um novo membro entra no momento da assinatura
-        (por exemplo, Membro Experimental, Membro Pleno ou qualquer estado personalizado definido no
-        Registro de Estados de Associação).
+        Adotem um único texto de acordo para toda a comunidade e preparem uma via para cada estado
+        em que se entra por assinatura — normalmente uma para Membro Experimental e uma para Membro
+        Pleno — com os direitos e obrigações desse estado. Quando um membro passa para um estado com
+        outros direitos ou obrigações, ele assina a via do novo estado. O padrão exige consentimento
+        explícito na integração; assinar de novo em uma mudança de estado posterior é uma
+        recomendação, para que ninguém assuma obrigações que nunca lhe foram mostradas.
       placeholders:
         - >-
-          Estado de associação atribuído na assinatura — por exemplo, Membro Experimental na
-          aprovação da candidatura; Membro Pleno na conclusão da integração.
+          exatamente um estado do Registro de Estados de Associação, por exemplo, Membro
+          Experimental.
+        - por exemplo, no dia da assinatura, após a aprovação da candidatura.
+        - >-
+          por exemplo, a de Membro Pleno, quando o período de experiência terminar com uma decisão
+          positiva.
       question: Com o que alguém está concordando em ser, no momento em que assina?
       prompts:
         - >-
@@ -3810,8 +3882,9 @@
       examples:
         - >-
           Quem assina este acordo depois que a sua candidatura é aprovada torna-se Membro em
-          Experiência no dia da assinatura. Essa pessoa só se torna Membro Pleno quando a conclusão
-          da sua integração é registrada; a assinatura, por si só, nunca torna alguém Membro Pleno.
+          Experiência no dia da assinatura. Quando a conclusão da sua integração é registrada, a
+          pessoa assina a via para Membros Plenos, que lista os direitos e obrigações que são novos
+          para ela. A assinatura, por si só, nunca torna alguém Membro Pleno.
   disposition: authored
   dispositionNote: null
   optional: false
@@ -3832,22 +3905,19 @@
         members are asked to carry. Without this list, obligations become open-ended demands with no
         reciprocal protection.
       whatToDefine: >-
-        List concrete rights granted to each membership state. Reference the Decision Matrix (Layer
-        2) for voting rights, the Role Registry (Layer 5) for role eligibility, and Layer 4 for
-        due-process guarantees.
+        Spell out the rights the Membership State Registry gives to the state named above. Do not
+        replace the list with a link: the person signing should hold everything they agree to, also
+        on paper. Change both documents in the same decision, so they stay in step. Rights 1 to 3
+        follow from the standard; keep them. Reference the Decision Matrix (Layer 2) for voting
+        rights, the Role Registry (Layer 5) for role eligibility, and Layer 4 for due-process
+        guarantees.
       placeholders:
-        - Right 1, e.g. the right to vote on all decisions as defined in the Decision Matrix.
-        - Right 2, e.g. the right to access all member-only channels, calls, and community records.
-        - Right 3, e.g. the right to hold roles as defined in the Role Registry.
-        - Right 4, e.g. the right to earn recognition through recognized contributions.
-        - Right 5, e.g. the right to propose changes through the governance process.
-        - >-
-          Right 6, e.g. the right to raise a conflict through the Conflict Resolution Ladder without
-          retaliation.
-        - Right 7, e.g. the right to exit the community voluntarily at any time.
-        - >-
-          Right 8, e.g. the right to due process before any forced exit, suspension, or access
-          restriction.
+        - version
+        - Right 4, e.g. the right to access all member-only channels, calls, and community records.
+        - Right 5, e.g. the right to vote on all decisions as defined in the Decision Matrix.
+        - Right 6, e.g. the right to hold roles as defined in the Role Registry.
+        - Right 7, e.g. the right to earn recognition through recognized contributions.
+        - Right 8, e.g. the right to propose changes through the governance process.
       question: What are each member's rights, in proportion to what we ask of them?
       prompts:
         - 'For each membership state: which rights does a member in that state hold?'
@@ -3876,26 +3946,23 @@
         zu den Pflichten, die den Mitgliedern auferlegt werden. Ohne diese Liste werden Pflichten zu
         unbegrenzten Forderungen ohne gegenseitigen Schutz.
       whatToDefine: >-
-        Liste konkrete Rechte auf, die jedem Mitgliedschaftsstatus gewährt werden. Verweise auf die
-        Entscheidungsmatrix (Schicht 2) für Stimmrechte, das Rollenregister (Schicht 5) für
-        Rollenberechtigung und Schicht 4 für Verfahrensgarantien.
+        Führe die Rechte aus, die das Mitgliedschaftsstatus-Register dem oben genannten Status gibt.
+        Ersetze die Liste nicht durch einen Link: Wer unterschreibt, sollte alles, dem er oder sie
+        zustimmt, in der Hand haben, auch auf Papier. Ändert beide Dokumente in derselben
+        Entscheidung, damit sie übereinstimmen. Die Rechte 1 bis 3 folgen aus dem Standard; behalte
+        sie bei. Verweise auf die Entscheidungsmatrix (Schicht 2) für Stimmrechte, das
+        Rollenregister (Schicht 5) für Rollenberechtigung und Schicht 4 für Verfahrensgarantien.
       placeholders:
+        - Version
         - >-
-          Recht 1, z. B. das Recht, bei allen Entscheidungen gemäß der Entscheidungsmatrix
-          abzustimmen.
-        - >-
-          Recht 2, z. B. das Recht auf Zugang zu allen mitgliederexklusiven Kanälen, Calls und
+          Recht 4, z. B. das Recht auf Zugang zu allen mitgliederexklusiven Kanälen, Calls und
           Gemeinschaftsunterlagen.
-        - Recht 3, z. B. das Recht, Rollen gemäß dem Rollenregister zu übernehmen.
-        - Recht 4, z. B. das Recht, Anerkennung durch anerkannte Beiträge zu erhalten.
-        - Recht 5, z. B. das Recht, Änderungen über den Governance-Prozess vorzuschlagen.
         - >-
-          Recht 6, z. B. das Recht, einen Konflikt über die Konfliktlösungsstufen ohne Vergeltung
-          anzusprechen.
-        - Recht 7, z. B. das Recht, die Gemeinschaft jederzeit freiwillig zu verlassen.
-        - >-
-          Recht 8, z. B. das Recht auf ein ordentliches Verfahren vor jedem erzwungenen Austritt,
-          jeder Suspendierung oder Zugangsbeschränkung.
+          Recht 5, z. B. das Recht, bei allen Entscheidungen gemäß der Entscheidungsmatrix
+          abzustimmen.
+        - Recht 6, z. B. das Recht, Rollen gemäß dem Rollenregister zu übernehmen.
+        - Recht 7, z. B. das Recht, Anerkennung durch anerkannte Beiträge zu erhalten.
+        - Recht 8, z. B. das Recht, Änderungen über den Governance-Prozess vorzuschlagen.
       question: Welche Rechte hat jedes Mitglied – im Verhältnis zu dem, was wir von ihm verlangen?
       prompts:
         - 'Für jeden Mitgliedschaftsstatus: Welche Rechte hat ein Mitglied in diesem Status?'
@@ -3927,30 +3994,25 @@
         con las obligaciones que se pide a los miembros que asuman. Sin esta lista, las obligaciones
         se convierten en demandas abiertas sin protección recíproca.
       whatToDefine: >-
-        Enumera los derechos concretos otorgados a cada estado de membresía. Consulta la Matriz de
+        Desarrolla los derechos que el Registro de Estados de Membresía da al estado indicado
+        arriba. No sustituyas la lista por un enlace: quien firma debería tener en sus manos todo lo
+        que acepta, también en papel. Cambia ambos documentos en la misma decisión para que sigan
+        coincidiendo. Los derechos 1 a 3 se derivan del estándar; mantenlos. Consulta la Matriz de
         Decisiones (Capa 2) para los derechos de voto, el Registro de Roles (Capa 5) para la
         elegibilidad de roles, y la Capa 4 para las garantías de debido proceso.
       placeholders:
+        - versión
         - >-
-          Derecho 1, p. ej., el derecho a votar en todas las decisiones según lo definido en la
-          Matriz de Decisiones.
-        - >-
-          Derecho 2, p. ej., el derecho a acceder a todos los canales, llamadas y registros
+          Derecho 4, p. ej., el derecho a acceder a todos los canales, llamadas y registros
           exclusivos para miembros.
-        - Derecho 3, p. ej., el derecho a ocupar roles según lo definido en el Registro de Roles.
         - >-
-          Derecho 4, p. ej., el derecho a obtener reconocimiento a través de contribuciones
+          Derecho 5, p. ej., el derecho a votar en todas las decisiones según lo definido en la
+          Matriz de Decisiones.
+        - Derecho 6, p. ej., el derecho a ocupar roles según lo definido en el Registro de Roles.
+        - >-
+          Derecho 7, p. ej., el derecho a obtener reconocimiento a través de contribuciones
           reconocidas.
-        - Derecho 5, p. ej., el derecho a proponer cambios a través del proceso de gobernanza.
-        - >-
-          Derecho 6, p. ej., el derecho a plantear un conflicto a través de la Escalera de
-          Resolución de Conflictos sin represalias.
-        - >-
-          Derecho 7, p. ej., el derecho a salir de la comunidad voluntariamente en cualquier
-          momento.
-        - >-
-          Derecho 8, p. ej., el derecho al debido proceso antes de cualquier salida forzada,
-          suspensión o restricción de acceso.
+        - Derecho 8, p. ej., el derecho a proponer cambios a través del proceso de gobernanza.
       question: ¿Cuáles son los derechos de cada miembro, en proporción a lo que le pedimos?
       prompts:
         - 'Para cada estado de membresía: ¿qué derechos tiene un miembro en ese estado?'
@@ -3981,26 +4043,24 @@
         obligations que les membres sont invités à assumer. Sans cette liste, les obligations
         deviennent des exigences ouvertes sans protection réciproque.
       whatToDefine: >-
-        Liste les droits concrets accordés à chaque état d'adhésion. Réfère-toi à la Matrice de
-        décision (Couche 2) pour les droits de vote, au Registre des rôles (Couche 5) pour
-        l'éligibilité aux rôles, et à la Couche 4 pour les garanties de procédure régulière.
+        Détaille les droits que le Registre des états d'adhésion donne à l'état indiqué ci-dessus.
+        Ne remplace pas la liste par un lien : la personne qui signe devrait avoir en main tout ce
+        qu'elle accepte, y compris sur papier. Modifiez les deux documents dans la même décision
+        pour qu'ils restent alignés. Les droits 1 à 3 découlent du standard ; conserve-les.
+        Réfère-toi à la Matrice de décision (Couche 2) pour les droits de vote, au Registre des
+        rôles (Couche 5) pour l'éligibilité aux rôles, et à la Couche 4 pour les garanties de
+        procédure régulière.
       placeholders:
+        - version
         - >-
-          Droit 1, par ex. le droit de voter sur toutes les décisions telles que définies dans la
-          Matrice de décision.
-        - >-
-          Droit 2, par ex. le droit d'accéder à tous les canaux, appels et documents réservés aux
+          Droit 4, par ex. le droit d'accéder à tous les canaux, appels et documents réservés aux
           membres.
-        - Droit 3, par ex. le droit d'occuper des rôles tels que définis dans le Registre des rôles.
-        - Droit 4, par ex. le droit d'obtenir une reconnaissance via des contributions reconnues.
-        - Droit 5, par ex. le droit de proposer des changements via le processus de gouvernance.
         - >-
-          Droit 6, par ex. le droit de signaler un conflit via l'Échelle de résolution des conflits
-          sans représailles.
-        - Droit 7, par ex. le droit de quitter la communauté volontairement à tout moment.
-        - >-
-          Droit 8, par ex. le droit à une procédure régulière avant toute exclusion forcée,
-          suspension ou restriction d'accès.
+          Droit 5, par ex. le droit de voter sur toutes les décisions telles que définies dans la
+          Matrice de décision.
+        - Droit 6, par ex. le droit d'occuper des rôles tels que définis dans le Registre des rôles.
+        - Droit 7, par ex. le droit d'obtenir une reconnaissance via des contributions reconnues.
+        - Droit 8, par ex. le droit de proposer des changements via le processus de gouvernance.
       question: Quels sont les droits de chaque membre, en proportion de ce que nous leur demandons ?
       prompts:
         - 'Pour chaque état d''adhésion : quels droits un membre dans cet état détient-il ?'
@@ -4031,32 +4091,27 @@
         às obrigações que se pede aos membros que carreguem. Sem essa lista, as obrigações se tornam
         exigências em aberto, sem proteção recíproca.
       whatToDefine: >-
-        Liste direitos concretos concedidos a cada estado de associação. Faça referência à Matriz de
-        Decisão (Camada 2) para os direitos de voto, ao Registro de Papéis (Camada 5) para a
-        elegibilidade a papéis e à Camada 4 para as garantias de devido processo.
+        Detalhe os direitos que o Registro de Estados de Associação dá ao estado indicado acima. Não
+        substitua a lista por um link: quem assina deveria ter em mãos tudo aquilo com que concorda,
+        também em papel. Alterem os dois documentos na mesma decisão, para que continuem alinhados.
+        Os direitos 1 a 3 decorrem do padrão; mantenha-os. Faça referência à Matriz de Decisão
+        (Camada 2) para os direitos de voto, ao Registro de Papéis (Camada 5) para a elegibilidade a
+        papéis e à Camada 4 para as garantias de devido processo.
       placeholders:
+        - versão
         - >-
-          Direito 1, por exemplo, o direito de votar em todas as decisões definidas na Matriz de
-          Decisão.
-        - >-
-          Direito 2, por exemplo, o direito de acessar todos os canais exclusivos para membros,
+          Direito 4, por exemplo, o direito de acessar todos os canais exclusivos para membros,
           chamadas e registros da comunidade.
         - >-
-          Direito 3, por exemplo, o direito de ocupar papéis conforme definido no Registro de
+          Direito 5, por exemplo, o direito de votar em todas as decisões definidas na Matriz de
+          Decisão.
+        - >-
+          Direito 6, por exemplo, o direito de ocupar papéis conforme definido no Registro de
           Papéis.
         - >-
-          Direito 4, por exemplo, o direito de obter reconhecimento por meio de contribuições
+          Direito 7, por exemplo, o direito de obter reconhecimento por meio de contribuições
           reconhecidas.
-        - Direito 5, por exemplo, o direito de propor mudanças por meio do processo de governança.
-        - >-
-          Direito 6, por exemplo, o direito de apresentar um conflito por meio da Escada de
-          Resolução de Conflitos sem sofrer retaliação.
-        - >-
-          Direito 7, por exemplo, o direito de sair da comunidade voluntariamente a qualquer
-          momento.
-        - >-
-          Direito 8, por exemplo, o direito ao devido processo antes de qualquer saída forçada,
-          suspensão ou restrição de acesso.
+        - Direito 8, por exemplo, o direito de propor mudanças por meio do processo de governança.
       question: Quais são os direitos de cada membro, em proporção ao que pedimos dele?
       prompts:
         - 'Para cada estado de membresia: quais direitos tem um membro nesse estado?'
@@ -4101,24 +4156,37 @@
         one to a corresponding right, keeps the ask bounded and contestable. A member must always be
         able to tell whether they are meeting the agreement or being asked for something beyond it.
       whatToDefine: >-
-        List concrete, bounded obligations. Each obligation must be testable: a member must be able
-        to know whether they are meeting it. Avoid vague duties.
+        Spell out the obligations the Membership State Registry gives to the state named above. Each
+        obligation must be testable: a member must be able to know whether they are meeting it. For
+        each one, say where it stops, and name the documented right that belongs to it: what the
+        member needs to fulfil it, or what they receive in return. An obligation with an empty
+        column is not ready to be adopted. Avoid vague duties.
       placeholders:
-        - Obligation 1, e.g. adhere to all Layer 0 identity constraints and invariants at all times.
+        - Obligation 1, e.g. contribute to the community in at least one recognized category.
+        - e.g. 8 hours per month.
+        - e.g. choose freely among the recognized categories.
+        - Obligation 2, e.g. adhere to all Layer 0 identity constraints and invariants.
+        - e.g. the versions in force, as published to all members.
+        - e.g. read all Layer 0 artifacts and propose changes to them.
         - >-
-          Obligation 2, e.g. contribute to the community in at least one recognized category per
-          defined period.
-        - >-
-          Obligation 3, e.g. participate in conflict resolution processes when named as a party or
-          requested as a witness.
+          Obligation 3, e.g. participate in conflict resolution when named as a party or requested
+          as a witness.
+        - e.g. until that process is concluded.
+        - e.g. be heard and bring a support person.
         - Obligation 4, e.g. complete onboarding before exercising Full Member rights.
+        - e.g. within the trial period.
+        - e.g. access to all artifacts and an onboarding buddy.
         - Obligation 5, e.g. notify the community before extended absence.
+        - e.g. absences longer than X weeks.
+        - e.g. contribution expectations paused for the notified period.
         - >-
           Obligation 6, e.g. not misrepresent the community, its members, or its governance
           externally.
-        - >-
-          Obligation 7, e.g. not exercise authority beyond what is explicitly assigned through the
-          governance system.
+        - e.g. statements made in the name of the community.
+        - e.g. speak freely in one's own name.
+        - Obligation 7, e.g. not exercise authority beyond what is explicitly assigned.
+        - e.g. the authority listed in the Authority Registry.
+        - e.g. see at any time who holds which authority.
       question: What does the community expect of each member — and where does that expectation stop?
       prompts:
         - >-
@@ -4149,26 +4217,38 @@
         anfechtbar. Ein Mitglied muss immer erkennen können, ob es die Vereinbarung erfüllt oder ob
         etwas verlangt wird, das darüber hinausgeht.
       whatToDefine: >-
-        Liste konkrete, begrenzte Pflichten auf. Jede Pflicht muss überprüfbar sein: Ein Mitglied
-        muss erkennen können, ob es sie erfüllt. Vermeide vage Anforderungen.
+        Führe die Pflichten aus, die das Mitgliedschaftsstatus-Register dem oben genannten Status
+        gibt. Jede Pflicht muss überprüfbar sein: Ein Mitglied muss erkennen können, ob es sie
+        erfüllt. Gib für jede an, wo sie endet, und nenne das dokumentierte Recht, das dazugehört:
+        was das Mitglied braucht, um sie zu erfüllen, oder was es im Gegenzug bekommt. Eine Pflicht
+        mit einer leeren Spalte ist noch nicht reif für die Verabschiedung. Vermeide vage
+        Anforderungen.
       placeholders:
-        - >-
-          Pflicht 1, z. B. alle Identitätsvorgaben und Invarianten der Schicht 0 jederzeit
-          einhalten.
-        - >-
-          Pflicht 2, z. B. in mindestens einer anerkannten Kategorie pro definiertem Zeitraum zur
-          Gemeinschaft beitragen.
+        - Pflicht 1, z. B. in mindestens einer anerkannten Kategorie zur Gemeinschaft beitragen.
+        - z. B. 8 Stunden pro Monat.
+        - z. B. frei unter den anerkannten Kategorien wählen.
+        - Pflicht 2, z. B. alle Identitätsvorgaben und Invarianten der Schicht 0 einhalten.
+        - z. B. die geltenden Fassungen, wie für alle Mitglieder veröffentlicht.
+        - z. B. alle Artefakte der Schicht 0 lesen und Änderungen daran vorschlagen.
         - >-
           Pflicht 3, z. B. an Konfliktlösungsverfahren teilnehmen, wenn als Partei benannt oder als
           Zeuge angefragt.
+        - z. B. bis dieses Verfahren abgeschlossen ist.
+        - z. B. angehört werden und eine Begleitperson mitbringen.
         - Pflicht 4, z. B. das Onboarding abschließen, bevor Vollmitgliedsrechte ausgeübt werden.
+        - z. B. innerhalb der Probezeit.
+        - z. B. Zugang zu allen Artefakten und eine Onboarding-Begleitung.
         - Pflicht 5, z. B. die Gemeinschaft vor längerer Abwesenheit benachrichtigen.
+        - z. B. Abwesenheiten von mehr als X Wochen.
+        - z. B. Beitragserwartungen ruhen für den gemeldeten Zeitraum.
         - >-
           Pflicht 6, z. B. die Gemeinschaft, ihre Mitglieder oder ihre Governance nach außen nicht
           falsch darstellen.
-        - >-
-          Pflicht 7, z. B. keine Befugnisse ausüben, die nicht ausdrücklich durch das
-          Governance-System zugewiesen wurden.
+        - z. B. Aussagen im Namen der Gemeinschaft.
+        - z. B. im eigenen Namen frei sprechen.
+        - Pflicht 7, z. B. keine Befugnisse ausüben, die nicht ausdrücklich zugewiesen wurden.
+        - z. B. die im Autoritätsregister gelisteten Befugnisse.
+        - z. B. jederzeit einsehen, wer welche Befugnisse hat.
       question: Was erwartet die Gemeinschaft von jedem Mitglied – und wo hört diese Erwartung auf?
       prompts:
         - >-
@@ -4200,28 +4280,41 @@
         lo que se pide acotado e impugnable. Un miembro siempre debe poder saber si está cumpliendo
         el acuerdo o si se le está pidiendo algo que lo excede.
       whatToDefine: >-
-        Enumera obligaciones concretas y acotadas. Cada obligación debe ser verificable: un miembro
-        debe poder saber si la está cumpliendo. Evita deberes vagos.
+        Desarrolla las obligaciones que el Registro de Estados de Membresía da al estado indicado
+        arriba. Cada obligación debe ser verificable: un miembro debe poder saber si la está
+        cumpliendo. Para cada una, indica dónde termina y nombra el derecho documentado que le
+        corresponde: lo que el miembro necesita para cumplirla o lo que recibe a cambio. Una
+        obligación con una columna vacía no está lista para adoptarse. Evita deberes vagos.
       placeholders:
+        - Obligación 1, p. ej., contribuir a la comunidad en al menos una categoría reconocida.
+        - p. ej., 8 horas al mes.
+        - p. ej., elegir libremente entre las categorías reconocidas.
         - >-
-          Obligación 1, p. ej., cumplir en todo momento con todas las restricciones de identidad e
-          invariantes de la Capa 0.
+          Obligación 2, p. ej., cumplir con todas las restricciones de identidad e invariantes de la
+          Capa 0.
+        - p. ej., las versiones vigentes, tal como se publican para todos los miembros.
+        - p. ej., leer todos los artefactos de la Capa 0 y proponer cambios.
         - >-
-          Obligación 2, p. ej., contribuir a la comunidad en al menos una categoría reconocida por
-          período definido.
-        - >-
-          Obligación 3, p. ej., participar en los procesos de resolución de conflictos cuando sea
-          nombrado como parte o solicitado como testigo.
+          Obligación 3, p. ej., participar en la resolución de conflictos cuando sea nombrado como
+          parte o solicitado como testigo.
+        - p. ej., hasta que concluya ese proceso.
+        - p. ej., ser escuchado y llevar una persona de apoyo.
         - >-
           Obligación 4, p. ej., completar la incorporación antes de ejercer los derechos de Miembro
           Pleno.
+        - p. ej., dentro del periodo de prueba.
+        - p. ej., acceso a todos los artefactos y una persona de acompañamiento.
         - Obligación 5, p. ej., notificar a la comunidad antes de una ausencia prolongada.
+        - p. ej., ausencias de más de X semanas.
+        - p. ej., expectativas de contribución en pausa durante el periodo notificado.
         - >-
           Obligación 6, p. ej., no tergiversar a la comunidad, sus miembros o su gobernanza ante el
           exterior.
-        - >-
-          Obligación 7, p. ej., no ejercer autoridad más allá de lo explícitamente asignado a través
-          del sistema de gobernanza.
+        - p. ej., declaraciones hechas en nombre de la comunidad.
+        - p. ej., hablar libremente en nombre propio.
+        - Obligación 7, p. ej., no ejercer autoridad más allá de la asignada explícitamente.
+        - p. ej., la autoridad que figura en el Registro de Autoridad.
+        - p. ej., ver en todo momento quién tiene qué autoridad.
       question: ¿Qué espera la comunidad de cada miembro, y dónde termina esa expectativa?
       prompts:
         - >-
@@ -4252,28 +4345,44 @@
         correspondant, maintient la demande bornée et contestable. Un membre doit toujours pouvoir
         déterminer s'il respecte l'accord ou si on lui demande quelque chose qui va au-delà.
       whatToDefine: >-
-        Liste des obligations concrètes et bornées. Chaque obligation doit être vérifiable : un
-        membre doit pouvoir savoir s'il la remplit. Évite les devoirs vagues.
+        Détaille les obligations que le Registre des états d'adhésion donne à l'état indiqué
+        ci-dessus. Chaque obligation doit être vérifiable : un membre doit pouvoir savoir s'il la
+        remplit. Pour chacune, indique où elle s'arrête et nomme le droit documenté qui lui
+        correspond : ce dont le membre a besoin pour la remplir, ou ce qu'il reçoit en retour. Une
+        obligation dont une colonne est vide n'est pas prête à être adoptée. Évite les devoirs
+        vagues.
       placeholders:
+        - Obligation 1, par ex. contribuer à la communauté dans au moins une catégorie reconnue.
+        - par ex. 8 heures par mois.
+        - par ex. choisir librement parmi les catégories reconnues.
         - >-
-          Obligation 1, par ex. respecter en permanence toutes les contraintes d'identité et
-          invariants de la Couche 0.
+          Obligation 2, par ex. respecter toutes les contraintes d'identité et invariants de la
+          Couche 0.
+        - par ex. les versions en vigueur, telles que publiées pour tous les membres.
+        - par ex. lire tous les artefacts de la Couche 0 et proposer des changements.
         - >-
-          Obligation 2, par ex. contribuer à la communauté dans au moins une catégorie reconnue par
-          période définie.
-        - >-
-          Obligation 3, par ex. participer aux processus de résolution des conflits lorsqu'on est
-          nommé comme partie ou sollicité comme témoin.
+          Obligation 3, par ex. participer à la résolution des conflits lorsqu'on est nommé comme
+          partie ou sollicité comme témoin.
+        - par ex. jusqu'à la conclusion de ce processus.
+        - par ex. être entendu·e et venir avec une personne de soutien.
         - >-
           Obligation 4, par ex. terminer l'intégration avant d'exercer les droits de Membre à part
           entière.
+        - par ex. pendant la période d'essai.
+        - par ex. accès à tous les artefacts et un parrain ou une marraine d'intégration.
         - Obligation 5, par ex. prévenir la communauté avant une absence prolongée.
+        - par ex. absences de plus de X semaines.
+        - par ex. attentes de contribution suspendues pour la période annoncée.
         - >-
           Obligation 6, par ex. ne pas déformer l'image de la communauté, de ses membres ou de sa
           gouvernance à l'extérieur.
+        - par ex. déclarations faites au nom de la communauté.
+        - par ex. s'exprimer librement en son propre nom.
         - >-
           Obligation 7, par ex. ne pas exercer d'autorité au-delà de ce qui est explicitement
-          attribué par le système de gouvernance.
+          attribué.
+        - par ex. l'autorité inscrite dans le Registre des autorités.
+        - par ex. voir à tout moment qui détient quelle autorité.
       question: Qu'attend la communauté de chaque membre — et où cette attente s'arrête-t-elle ?
       prompts:
         - >-
@@ -4306,28 +4415,43 @@
         pedido delimitado e contestável. Um membro precisa sempre conseguir distinguir se está
         cumprindo o acordo ou se está sendo demandado para algo além dele.
       whatToDefine: >-
-        Liste obrigações concretas e delimitadas. Cada obrigação deve ser verificável: um membro
-        precisa conseguir saber se está cumprindo-a. Evite deveres vagos.
+        Detalhe as obrigações que o Registro de Estados de Associação dá ao estado indicado acima.
+        Cada obrigação deve ser verificável: um membro precisa conseguir saber se a está cumprindo.
+        Para cada uma, diga onde ela termina e nomeie o direito documentado que lhe corresponde: o
+        que o membro precisa para cumpri-la ou o que recebe em troca. Uma obrigação com uma coluna
+        vazia não está pronta para ser adotada. Evite deveres vagos.
       placeholders:
         - >-
-          Obrigação 1, por exemplo, aderir a todas as restrições e invariantes de identidade da
-          Camada 0 em todos os momentos.
+          Obrigação 1, por exemplo, contribuir para a comunidade em pelo menos uma categoria
+          reconhecida.
+        - por exemplo, 8 horas por mês.
+        - por exemplo, escolher livremente entre as categorias reconhecidas.
         - >-
-          Obrigação 2, por exemplo, contribuir para a comunidade em pelo menos uma categoria
-          reconhecida por período definido.
+          Obrigação 2, por exemplo, respeitar todas as restrições de identidade e invariantes da
+          Camada 0.
+        - por exemplo, as versões em vigor, conforme publicadas para todos os membros.
+        - por exemplo, ler todos os artefatos da Camada 0 e propor mudanças neles.
         - >-
-          Obrigação 3, por exemplo, participar dos processos de resolução de conflitos quando
-          nomeado como parte ou solicitado como testemunha.
+          Obrigação 3, por exemplo, participar da resolução de conflitos quando nomeado como parte
+          ou solicitado como testemunha.
+        - por exemplo, até a conclusão desse processo.
+        - por exemplo, ser ouvido e levar uma pessoa de apoio.
         - >-
           Obrigação 4, por exemplo, concluir a integração antes de exercer os direitos de Membro
           Pleno.
+        - por exemplo, dentro do período de experiência.
+        - por exemplo, acesso a todos os artefatos e uma pessoa de acompanhamento.
         - Obrigação 5, por exemplo, notificar a comunidade antes de uma ausência prolongada.
+        - por exemplo, ausências de mais de X semanas.
+        - por exemplo, expectativas de contribuição suspensas pelo período notificado.
         - >-
           Obrigação 6, por exemplo, não deturpar externamente a comunidade, seus membros ou sua
           governança.
-        - >-
-          Obrigação 7, por exemplo, não exercer autoridade além daquilo que foi explicitamente
-          atribuído pelo sistema de governança.
+        - por exemplo, declarações feitas em nome da comunidade.
+        - por exemplo, falar livremente em nome próprio.
+        - Obrigação 7, por exemplo, não exercer autoridade além da que foi explicitamente atribuída.
+        - por exemplo, a autoridade listada no Registro de Autoridade.
+        - por exemplo, ver a qualquer momento quem tem qual autoridade.
       question: O que a comunidade espera de cada membro — e onde essa expectativa termina?
       prompts:
         - 'Para cada obrigação: o que exatamente se pede, e como um membro saberia se está cumprindo?'
@@ -4383,9 +4507,7 @@
         - >-
           e.g. notification required before absences longer than X months; expectations paused for
           the notified period up to a maximum.
-        - >-
-          e.g. absence of recognized contribution for X consecutive months without prior notice
-          triggers an accountability check (Layer 4).
+        - e.g. no recognized contribution for X consecutive months without prior notice
       question: >-
         What counts as participation, how much is enough, may someone send a stand-in — and what
         happens when someone stops?
@@ -4418,7 +4540,8 @@
         Abwesenheit und stillem Rückzug früh genug sichtbar, um darauf reagieren zu können.
       whatToDefine: >-
         Gib ein messbares Minimum an (Häufigkeit × Kategorie), Vertretungs- und Abwesenheitsregeln
-        sowie den Auslöser, der ein nicht teilnehmendes Mitglied in einen Ebene-4-Prozess überführt.
+        sowie den Auslöser, der ein nicht teilnehmendes Mitglied in einen Schicht-4-Prozess
+        überführt.
       placeholders:
         - >-
           z. B. mindestens ein anerkannter Beitrag pro 6 Monate, in einer beliebigen anerkannten
@@ -4430,9 +4553,7 @@
         - >-
           z. B. Benachrichtigung erforderlich bei Abwesenheiten länger als X Monate; Erwartungen
           werden für den gemeldeten Zeitraum bis zu einem Maximum pausiert.
-        - >-
-          z. B. Fehlen anerkannter Beiträge über X aufeinanderfolgende Monate ohne vorherige
-          Mitteilung löst eine Rechenschaftsprüfung (Schicht 4) aus.
+        - z. B. kein anerkannter Beitrag über X aufeinanderfolgende Monate ohne vorherige Mitteilung
       question: >-
         Was zählt als Teilnahme, wie viel ist genug, darf jemand eine Vertretung schicken – und was
         passiert, wenn jemand aufhört?
@@ -4479,9 +4600,7 @@
         - >-
           p. ej., se requiere notificación antes de ausencias superiores a X meses; las expectativas
           se pausan durante el período notificado hasta un máximo.
-        - >-
-          p. ej., la ausencia de contribución reconocida durante X meses consecutivos sin aviso
-          previo activa una verificación de rendición de cuentas (Capa 4).
+        - p. ej., ninguna contribución reconocida durante X meses consecutivos sin aviso previo
       question: >-
         ¿Qué cuenta como participación, cuánto es suficiente, puede alguien enviar a un sustituto, y
         qué pasa cuando alguien deja de hacerlo?
@@ -4530,9 +4649,7 @@
         - >-
           par ex. notification requise avant toute absence de plus de X mois ; les attentes sont
           suspendues pour la période notifiée, jusqu'à un maximum.
-        - >-
-          par ex. l'absence de contribution reconnue pendant X mois consécutifs sans préavis
-          déclenche un contrôle de redevabilité (Couche 4).
+        - par ex. aucune contribution reconnue pendant X mois consécutifs sans préavis
       question: >-
         Qu'est-ce qui compte comme participation, combien suffit, quelqu'un peut-il envoyer un
         remplaçant — et que se passe-t-il quand quelqu'un s'arrête ?
@@ -4581,9 +4698,7 @@
         - >-
           por exemplo, notificação obrigatória antes de ausências superiores a X meses; expectativas
           suspensas pelo período notificado até um limite máximo.
-        - >-
-          por exemplo, ausência de contribuição reconhecida por X meses consecutivos sem aviso
-          prévio aciona uma verificação de responsabilização (Camada 4).
+        - por exemplo, nenhuma contribuição reconhecida por X meses consecutivos sem aviso prévio
       question: >-
         O que conta como participação, quanto é suficiente, alguém pode mandar um substituto — e o
         que acontece quando alguém para?
@@ -4780,9 +4895,11 @@
         artifact versions in force that day, and gives the community a defensible record that the
         agreement was entered freely and knowingly.
       whatToDefine: >-
-        Describe the act of consent (signature, in-app acknowledgment, etc.), and what artifact
-        versions the member is consenting to at that moment.
-      placeholders: []
+        Keep the statement and list the exact versions the member consents to. If consent is given
+        by another act than a signature (e.g. an in-app acknowledgment), describe that act here; it
+        has to record the person, the versions, and the date.
+      placeholders:
+        - each artifact with its version, or a link to the exact versions.
       question: How does someone show they have read and agreed to all of this?
       prompts:
         - >-
@@ -4809,9 +4926,12 @@
         Gemeinschaft einen belastbaren Nachweis, dass die Vereinbarung freiwillig und wissentlich
         eingegangen wurde.
       whatToDefine: >-
-        Beschreibe den Akt der Zustimmung (Unterschrift, In-App-Bestätigung usw.) und welche
-        Artefaktversionen das Mitglied zu diesem Zeitpunkt anerkennt.
-      placeholders: []
+        Behalte die Erklärung bei und liste die genauen Versionen auf, denen das Mitglied zustimmt.
+        Wird die Zustimmung durch einen anderen Akt als eine Unterschrift gegeben (z. B. eine
+        In-App-Bestätigung), beschreibe ihn hier; er muss die Person, die Versionen und das Datum
+        festhalten.
+      placeholders:
+        - jedes Artefakt mit seiner Version oder ein Link zu den genauen Versionen.
       question: Wie zeigt jemand, dass er all das gelesen hat und ihm zustimmt?
       prompts:
         - >-
@@ -4838,9 +4958,11 @@
         las versiones específicas de los artefactos vigentes ese día, y da a la comunidad un
         registro defendible de que el acuerdo fue celebrado libre y conscientemente.
       whatToDefine: >-
-        Describe el acto de consentimiento (firma, reconocimiento en la aplicación, etc.) y a qué
-        versiones de los artefactos está consintiendo el miembro en ese momento.
-      placeholders: []
+        Mantén la declaración y enumera las versiones exactas a las que consiente el miembro. Si el
+        consentimiento se da con un acto distinto de la firma (p. ej., un reconocimiento en la
+        aplicación), descríbelo aquí; tiene que registrar la persona, las versiones y la fecha.
+      placeholders:
+        - cada artefacto con su versión, o un enlace a las versiones exactas.
       question: ¿Cómo demuestra alguien que ha leído y aceptado todo esto?
       prompts:
         - >-
@@ -4867,9 +4989,12 @@
         spécifiques des artefacts en vigueur ce jour-là, et fournit à la communauté une preuve
         défendable que l'accord a été conclu librement et en connaissance de cause.
       whatToDefine: >-
-        Décris l'acte de consentement (signature, reconnaissance dans l'application, etc.), et à
-        quelles versions d'artefacts le membre consent à ce moment-là.
-      placeholders: []
+        Conserve la déclaration et liste les versions exactes auxquelles le membre consent. Si le
+        consentement est donné par un autre acte qu'une signature (par ex. une reconnaissance dans
+        l'application), décris cet acte ici ; il doit consigner la personne, les versions et la
+        date.
+      placeholders:
+        - chaque artefact avec sa version, ou un lien vers les versions exactes.
       question: Comment quelqu'un montre-t-il qu'il a lu et accepté tout cela ?
       prompts:
         - >-
@@ -4896,9 +5021,11 @@
         específicas dos artefatos vigentes naquele dia, e dá à comunidade um registro defensável de
         que o acordo foi firmado livre e conscientemente.
       whatToDefine: >-
-        Descreva o ato de consentimento (assinatura, reconhecimento no aplicativo etc.) e a quais
-        versões dos artefatos o membro está consentindo naquele momento.
-      placeholders: []
+        Mantenha a declaração e liste as versões exatas com as quais o membro consente. Se o
+        consentimento for dado por outro ato que não a assinatura (por exemplo, um reconhecimento no
+        aplicativo), descreva-o aqui; ele precisa registrar a pessoa, as versões e a data.
+      placeholders:
+        - cada artefato com sua versão, ou um link para as versões exatas.
       question: Como alguém demonstra que leu e concordou com tudo isso?
       prompts:
         - >-
@@ -4921,9 +5048,92 @@
   dispositionNote: null
   optional: false
   ownsClauses: []
-- key: membership-agreement.ratification-record
+- key: membership-agreement.signatures
   artifact: membership-agreement
   order: 6
+  clauseRefs:
+    - 3.2.2
+  i18n:
+    en:
+      title: Signatures
+      whyItMatters: >-
+        The agreement binds in two directions: the member takes on obligations, and the community
+        grants rights. Two signatures and a date make that mutual and show which versions applied
+        when consent was given. The Ratification Record below is something else: it shows when the
+        community adopted this text, not who agreed to it.
+      whatToDefine: >-
+        Use one signature block per person and copy. Name the role that signs for the community. The
+        member receives a signed copy; the community keeps one with the onboarding completion
+        record. If you collect consent digitally, record the same fields in your tool.
+      placeholders: []
+      question: Who signs, for whom, and on which date?
+    de:
+      title: Unterschriften
+      whyItMatters: >-
+        Die Vereinbarung bindet in beide Richtungen: Das Mitglied übernimmt Pflichten, und die
+        Gemeinschaft gewährt Rechte. Zwei Unterschriften und ein Datum machen das gegenseitig und
+        zeigen, welche Versionen bei der Zustimmung galten. Das Ratifizierungsprotokoll weiter unten
+        ist etwas anderes: Es zeigt, wann die Gemeinschaft diesen Text verabschiedet hat, nicht, wer
+        ihm zugestimmt hat.
+      whatToDefine: >-
+        Verwende einen Unterschriftenblock pro Person und Ausfertigung. Nenne die Rolle, die für die
+        Gemeinschaft unterschreibt. Das Mitglied erhält eine unterschriebene Ausfertigung; die
+        Gemeinschaft bewahrt eine zusammen mit dem Onboarding-Abschlussnachweis auf. Wenn ihr die
+        Zustimmung digital einholt, haltet dieselben Felder in eurem Werkzeug fest.
+      placeholders: []
+      question: Wer unterschreibt, für wen und an welchem Tag?
+    es:
+      title: Firmas
+      whyItMatters: >-
+        El acuerdo vincula en dos direcciones: el miembro asume obligaciones y la comunidad otorga
+        derechos. Dos firmas y una fecha lo hacen mutuo y muestran qué versiones se aplicaban cuando
+        se dio el consentimiento. El Registro de Ratificación de más abajo es otra cosa: muestra
+        cuándo adoptó la comunidad este texto, no quién lo aceptó.
+      whatToDefine: >-
+        Usa un bloque de firmas por persona y ejemplar. Nombra el rol que firma por la comunidad. El
+        miembro recibe un ejemplar firmado; la comunidad conserva otro junto con el registro de
+        finalización de la incorporación. Si recoges el consentimiento de forma digital, registra
+        los mismos campos en tu herramienta.
+      placeholders: []
+      question: ¿Quién firma, en nombre de quién y en qué fecha?
+    fr:
+      title: Signatures
+      whyItMatters: >-
+        L'accord engage dans les deux sens : le membre assume des obligations, et la communauté
+        accorde des droits. Deux signatures et une date rendent cet engagement mutuel et montrent
+        quelles versions s'appliquaient au moment du consentement. Le Registre de ratification
+        ci-dessous est autre chose : il montre quand la communauté a adopté ce texte, pas qui l'a
+        accepté.
+      whatToDefine: >-
+        Utilise un bloc de signatures par personne et par exemplaire. Nomme le rôle qui signe pour
+        la communauté. Le membre reçoit un exemplaire signé ; la communauté en conserve un avec le
+        dossier d'achèvement de l'intégration. Si vous recueillez le consentement sous forme
+        numérique, consignez les mêmes champs dans votre outil.
+      placeholders: []
+      question: Qui signe, au nom de qui et à quelle date ?
+    pt-br:
+      title: Assinaturas
+      whyItMatters: >-
+        O acordo vincula em duas direções: o membro assume obrigações, e a comunidade concede
+        direitos. Duas assinaturas e uma data tornam isso mútuo e mostram quais versões valiam
+        quando o consentimento foi dado. O Registro de Ratificação abaixo é outra coisa: ele mostra
+        quando a comunidade adotou este texto, não quem concordou com ele.
+      whatToDefine: >-
+        Use um bloco de assinaturas por pessoa e por via. Nomeie o papel que assina pela comunidade.
+        O membro recebe uma via assinada; a comunidade guarda outra junto com o registro de
+        conclusão da integração. Se vocês coletam o consentimento digitalmente, registrem os mesmos
+        campos na ferramenta de vocês.
+      placeholders: []
+      question: Quem assina, em nome de quem e em que data?
+  disposition: instance_record
+  dispositionNote: >-
+    The signature block of one person's copy: name, date, signature on both sides. One is filled in
+    per person and membership state; how consent is given is defined in `consent-acknowledgment`.
+  optional: false
+  ownsClauses: []
+- key: membership-agreement.ratification-record
+  artifact: membership-agreement
+  order: 7
   clauseRefs: []
   i18n:
     en:
@@ -4980,29 +5190,37 @@
         auditable at a glance — you can see every door into and out of the community, and what each
         one grants. If two documents ever disagree, this registry is the tiebreaker.
       whatToDefine: >-
-        Define every membership state your community recognizes (e.g. Applicant, Trial Member, Full
-        Member, Exited Member). For each, list rights, obligations, entry condition, and exit
-        condition. Keep states mutually exclusive — no individual may hold two states
-        simultaneously.
+        The four named states are the minimum the standard requires. Keep them, and add a row only
+        for a state you really use (e.g. Suspended Member). For each state, list rights,
+        obligations, limitations (what a person in this state cannot do yet, or no longer), entry
+        condition, and exit condition. Keep states mutually exclusive — no individual may hold two
+        states simultaneously. Keep each cell short: the Membership Agreement spells out the rights
+        and obligations in full for the state a person signs up to.
       placeholders:
-        - State 1, e.g. Applicant
         - rights
         - obligations
+        - limitations
         - entry
         - exit
-        - State 2, e.g. Trial Member
         - rights
         - obligations
+        - limitations
         - entry
         - exit
-        - State 3, e.g. Full Member
         - rights
         - obligations
+        - limitations
         - entry
         - exit
-        - State 4, e.g. Exited Member
         - rights
         - obligations
+        - limitations
+        - entry
+        - exit
+        - Further state, if any, e.g. Suspended Member
+        - rights
+        - obligations
+        - limitations
         - entry
         - exit
       question: >-
@@ -5036,29 +5254,38 @@
         Gemeinschaft und was jede davon gewährt. Falls zwei Dokumente jemals widersprüchlich sind,
         ist dieses Register der Schiedsrichter.
       whatToDefine: >-
-        Definiert jeden Mitgliedschaftsstatus, den eure Gemeinschaft anerkennt (z. B. Bewerber·in,
-        Probemitglied, Vollmitglied, Ausgetretenes Mitglied). Listet für jeden Status Rechte,
-        Pflichten, Eintrittsbedingung und Austrittsbedingung auf. Haltet die Status gegenseitig
-        ausschließend — keine Person darf zwei Status gleichzeitig innehaben.
+        Die vier benannten Status sind das Minimum, das der Standard verlangt. Behaltet sie bei und
+        ergänzt nur dann eine Zeile, wenn ihr einen weiteren Status wirklich nutzt (z. B.
+        Suspendiertes Mitglied). Listet für jeden Status Rechte, Pflichten, Einschränkungen (was
+        eine Person in diesem Status noch nicht oder nicht mehr kann), Eintrittsbedingung und
+        Austrittsbedingung auf. Haltet die Status gegenseitig ausschließend — keine Person darf zwei
+        Status gleichzeitig innehaben. Haltet jede Zelle kurz: Die Mitgliedschaftsvereinbarung führt
+        die Rechte und Pflichten des Status, für den jemand unterschreibt, vollständig aus.
       placeholders:
-        - Status 1, z. B. Bewerber·in
         - Rechte
         - Pflichten
+        - Einschränkungen
         - Eintritt
         - Austritt
-        - Status 2, z. B. Probemitglied
         - Rechte
         - Pflichten
+        - Einschränkungen
         - Eintritt
         - Austritt
-        - Status 3, z. B. Vollmitglied
         - Rechte
         - Pflichten
+        - Einschränkungen
         - Eintritt
         - Austritt
-        - Status 4, z. B. Ausgetretenes Mitglied
         - Rechte
         - Pflichten
+        - Einschränkungen
+        - Eintritt
+        - Austritt
+        - Weiterer Status, falls vorhanden, z. B. Suspendiertes Mitglied
+        - Rechte
+        - Pflichten
+        - Einschränkungen
         - Eintritt
         - Austritt
       question: >-
@@ -5094,29 +5321,38 @@
         salida de la comunidad, y lo que cada una otorga. Si dos documentos alguna vez se
         contradicen, este registro es el que prevalece.
       whatToDefine: >-
-        Define cada estado de membresía que tu comunidad reconoce (p. ej., Solicitante, Miembro en
-        Prueba, Miembro Pleno, Miembro Saliente). Para cada uno, enumera derechos, obligaciones,
-        condición de entrada y condición de salida. Mantén los estados mutuamente excluyentes —
-        ninguna persona puede tener dos estados simultáneamente.
+        Los cuatro estados con nombre son el mínimo que exige el estándar. Mantenlos y añade una
+        fila solo para un estado que realmente uses (p. ej., Miembro Suspendido). Para cada estado,
+        enumera derechos, obligaciones, limitaciones (lo que una persona en este estado todavía no
+        puede hacer, o ya no puede), condición de entrada y condición de salida. Mantén los estados
+        mutuamente excluyentes — ninguna persona puede tener dos estados simultáneamente. Que cada
+        celda sea breve: el Acuerdo de Membresía desarrolla por completo los derechos y obligaciones
+        del estado para el que firma una persona.
       placeholders:
-        - Estado 1, p. ej. Solicitante
         - derechos
         - obligaciones
+        - limitaciones
         - entrada
         - salida
-        - Estado 2, p. ej. Miembro en Prueba
         - derechos
         - obligaciones
+        - limitaciones
         - entrada
         - salida
-        - Estado 3, p. ej. Miembro Pleno
         - derechos
         - obligaciones
+        - limitaciones
         - entrada
         - salida
-        - Estado 4, p. ej. Miembro Saliente
         - derechos
         - obligaciones
+        - limitaciones
+        - entrada
+        - salida
+        - Otro estado, si lo hay, p. ej. Miembro Suspendido
+        - derechos
+        - obligaciones
+        - limitaciones
         - entrada
         - salida
       question: >-
@@ -5151,29 +5387,38 @@
         et de sortie de la communauté, et ce que chacune accorde. Si deux documents se contredisent,
         ce registre fait foi.
       whatToDefine: >-
-        Définis chaque état de membre que ta communauté reconnaît (par ex. Candidat·e, Membre en
-        période d'essai, Membre à part entière, Membre sorti·e). Pour chacun, liste les droits, les
-        obligations, la condition d'entrée et la condition de sortie. Les états doivent être
-        mutuellement exclusifs — aucune personne ne peut détenir deux états simultanément.
+        Les quatre états nommés sont le minimum exigé par le standard. Conserve-les et n'ajoute une
+        ligne que pour un état que vous utilisez vraiment (par ex. Membre suspendu·e). Pour chaque
+        état, liste les droits, les obligations, les limitations (ce qu'une personne dans cet état
+        ne peut pas encore faire, ou ne peut plus faire), la condition d'entrée et la condition de
+        sortie. Les états doivent être mutuellement exclusifs — aucune personne ne peut détenir deux
+        états simultanément. Garde chaque cellule courte : l'Accord d'adhésion détaille en entier
+        les droits et obligations de l'état pour lequel une personne signe.
       placeholders:
-        - État 1, par ex. Candidat·e
         - droits
         - obligations
+        - limitations
         - entrée
         - sortie
-        - État 2, par ex. Membre en période d'essai
         - droits
         - obligations
+        - limitations
         - entrée
         - sortie
-        - État 3, par ex. Membre à part entière
         - droits
         - obligations
+        - limitations
         - entrée
         - sortie
-        - État 4, par ex. Membre sorti·e
         - droits
         - obligations
+        - limitations
+        - entrée
+        - sortie
+        - Autre état, le cas échéant, par ex. Membre suspendu·e
+        - droits
+        - obligations
+        - limitations
         - entrée
         - sortie
       question: >-
@@ -5210,29 +5455,38 @@
         comunidade, e o que cada uma concede. Se dois documentos algum dia discordarem, este
         registro é o desempate.
       whatToDefine: >-
-        Defina cada estado de associação que sua comunidade reconhece (por exemplo, Candidato,
-        Membro em Período de Experiência, Membro Pleno, Membro Egresso). Para cada um, liste
-        direitos, obrigações, condição de entrada e condição de saída. Mantenha os estados
-        mutuamente exclusivos — nenhuma pessoa pode estar em dois estados ao mesmo tempo.
+        Os quatro estados nomeados são o mínimo que o padrão exige. Mantenha-os e acrescente uma
+        linha somente para um estado que vocês realmente usem (por exemplo, Membro Suspenso). Para
+        cada estado, liste direitos, obrigações, limitações (o que uma pessoa nesse estado ainda não
+        pode fazer, ou não pode mais), condição de entrada e condição de saída. Mantenha os estados
+        mutuamente exclusivos — nenhuma pessoa pode estar em dois estados ao mesmo tempo. Deixe cada
+        célula curta: o Acordo de Associação detalha por completo os direitos e obrigações do estado
+        para o qual a pessoa assina.
       placeholders:
-        - Estado 1, por exemplo, Candidato
         - direitos
         - obrigações
+        - limitações
         - entrada
         - saída
-        - Estado 2, por exemplo, Membro em Período de Experiência
         - direitos
         - obrigações
+        - limitações
         - entrada
         - saída
-        - Estado 3, por exemplo, Membro Pleno
         - direitos
         - obrigações
+        - limitações
         - entrada
         - saída
-        - Estado 4, por exemplo, Membro Egresso
         - direitos
         - obrigações
+        - limitações
+        - entrada
+        - saída
+        - Outro estado, se houver, por exemplo, Membro Suspenso
+        - direitos
+        - obrigações
+        - limitações
         - entrada
         - saída
       question: >-
@@ -5323,7 +5577,8 @@
         rejection defensible on grounds the community can point to.
       whatToDefine: >-
         State the explicit conditions under which an applicant may be admitted. Each criterion
-        should be testable from the application itself or from an external check.
+        should be testable from the application itself or from an external check. The sentences
+        below the list come from the standard; keep them.
       placeholders:
         - Criterion 1, e.g. alignment with the primary purpose and Layer 0 identity constraints.
         - Criterion 2, e.g. willingness to actively contribute in at least one recognized category.
@@ -5349,7 +5604,7 @@
       whatToDefine: >-
         Formuliere die expliziten Bedingungen, unter denen eine bewerbende Person aufgenommen werden
         kann. Jedes Kriterium sollte anhand der Bewerbung selbst oder einer externen Prüfung
-        überprüfbar sein.
+        überprüfbar sein. Die Sätze unter der Liste stammen aus dem Standard; behalte sie bei.
       placeholders:
         - >-
           Kriterium 1, z. B. Übereinstimmung mit dem Hauptzweck und den Identitätsbeschränkungen aus
@@ -5381,9 +5636,9 @@
         un acto de gobernanza, no un favor social, y hacen que un rechazo sea defendible con
         fundamentos que la comunidad puede señalar.
       whatToDefine: >-
-        Indica las condiciones explícitas bajo las cuales un solicitante puede ser admitido. Cada
-        criterio debería ser verificable a partir de la propia solicitud o mediante una comprobación
-        externa.
+        Indica las condiciones explícitas bajo las cuales se puede admitir a una persona
+        solicitante. Cada criterio debería poder comprobarse a partir de la propia solicitud o de
+        una verificación externa. Las frases debajo de la lista provienen del estándar; mantenlas.
       placeholders:
         - >-
           Criterio 1, p. ej. alineación con el propósito principal y las restricciones de identidad
@@ -5415,8 +5670,9 @@
         une faveur sociale, et rendent un refus défendable sur des bases que la communauté peut
         invoquer.
       whatToDefine: >-
-        Énonce les conditions explicites sous lesquelles un candidat peut être admis. Chaque critère
-        doit être vérifiable à partir de la candidature elle-même ou d'une vérification externe.
+        Énonce les conditions explicites dans lesquelles une personne candidate peut être admise.
+        Chaque critère devrait pouvoir être vérifié à partir de la candidature elle-même ou d'une
+        vérification externe. Les phrases sous la liste viennent du standard ; conserve-les.
       placeholders:
         - >-
           Critère 1, p. ex. alignement avec l'objectif principal et les contraintes d'identité de la
@@ -5449,7 +5705,8 @@
         fundamentos que a comunidade pode apontar.
       whatToDefine: >-
         Declare as condições explícitas sob as quais uma pessoa candidata pode ser admitida. Cada
-        critério deve ser verificável a partir da própria candidatura ou de uma checagem externa.
+        critério deveria poder ser verificado a partir da própria candidatura ou de uma checagem
+        externa. As frases abaixo da lista vêm do padrão; mantenha-as.
       placeholders:
         - >-
           Critério 1, ex. alinhamento com o propósito principal e com as restrições de identidade da
@@ -5493,17 +5750,17 @@
         same threshold in the same order, so nobody slips into full rights without having
         encountered the constraints that come with them.
       whatToDefine: >-
-        List the ordered steps every new member must complete to move from applicant to Full Member.
-        Include explicit consent steps and any tooling/access provisioning required.
+        The first three steps are required by the standard (§3.2.2); keep them. Then list, in order,
+        the remaining steps every new member must complete to move from applicant to Full Member,
+        including any tooling and access.
       placeholders:
-        - Step 1, e.g. review all Layer 0–6 artifacts and this onboarding protocol.
         - >-
-          Step 2, e.g. explicitly consent to the Membership Agreement and Layer 0 identity
-          constraints.
-        - Step 3, e.g. set up required tooling (wallet, accounts, identity).
-        - Step 4, e.g. join member-only communication channels.
-        - Step 5, e.g. be granted any required permissions for governance participation.
-        - Step 6, e.g. onboarding completion recorded — membership state transitions to Full Member.
+          Step 4, e.g. get an onboarding buddy and complete the orientation on safety and conflict
+          processes.
+        - Step 5, e.g. set up required tooling (wallet, accounts, identity).
+        - Step 6, e.g. join member-only communication channels.
+        - Step 7, e.g. be granted any required permissions for governance participation.
+        - Step 8, e.g. onboarding completion recorded — membership state transitions to Full Member.
       question: What actually happens between "I'd like to join" and "I'm in"?
       prompts:
         - What are the steps, in order, from an approved application to full membership?
@@ -5533,21 +5790,18 @@
         überschritten hat, sodass niemand volle Rechte erhält, ohne die damit verbundenen
         Einschränkungen kennengelernt zu haben.
       whatToDefine: >-
-        Liste die geordneten Schritte auf, die jedes neue Mitglied durchlaufen muss, um von der
-        bewerbenden zur vollwertigen Person zu werden. Füge explizite Zustimmungsschritte und alle
-        erforderlichen Werkzeug-/Zugangsbereitstellungen hinzu.
+        Die ersten drei Schritte verlangt der Standard (§3.2.2); behalte sie bei. Liste danach der
+        Reihe nach die weiteren Schritte auf, die jedes neue Mitglied auf dem Weg von der Bewerbung
+        zum Vollmitglied abschließen muss, einschließlich Werkzeugen und Zugängen.
       placeholders:
         - >-
-          Schritt 1, z. B. alle Artefakte der Schichten 0–6 und dieses Onboarding-Protokoll
-          durchsehen.
+          Schritt 4, z. B. eine Onboarding-Begleitung bekommen und die Einführung in Sicherheits-
+          und Konfliktprozesse abschließen.
+        - Schritt 5, z. B. erforderliche Werkzeuge einrichten (Wallet, Konten, Identität).
+        - Schritt 6, z. B. den mitgliederexklusiven Kommunikationskanälen beitreten.
+        - Schritt 7, z. B. erforderliche Berechtigungen für die Governance-Teilnahme erhalten.
         - >-
-          Schritt 2, z. B. der Mitgliedschaftsvereinbarung und den Identitätsbeschränkungen aus
-          Schicht 0 ausdrücklich zustimmen.
-        - Schritt 3, z. B. erforderliche Werkzeuge einrichten (Wallet, Konten, Identität).
-        - Schritt 4, z. B. den mitgliederexklusiven Kommunikationskanälen beitreten.
-        - Schritt 5, z. B. erforderliche Berechtigungen für die Governance-Teilnahme erhalten.
-        - >-
-          Schritt 6, z. B. Onboarding-Abschluss dokumentiert — Mitgliedschaftsstatus wechselt zu
+          Schritt 8, z. B. Onboarding-Abschluss dokumentiert — Mitgliedschaftsstatus wechselt zu
           Vollmitglied.
       question: Was passiert tatsächlich zwischen „Ich würde gern beitreten“ und „Ich bin dabei“?
       prompts:
@@ -5581,21 +5835,18 @@
         que cada Miembro Pleno cruzó el mismo umbral en el mismo orden, de modo que nadie accede a
         derechos plenos sin haber conocido las restricciones que los acompañan.
       whatToDefine: >-
-        Enumera los pasos ordenados que cada nuevo miembro debe completar para pasar de solicitante
-        a Miembro Pleno. Incluye pasos explícitos de consentimiento y cualquier aprovisionamiento de
-        herramientas o acceso requerido.
+        El estándar exige los tres primeros pasos (§3.2.2); mantenlos. Después enumera, en orden,
+        los demás pasos que cada nuevo miembro debe completar para pasar de solicitante a Miembro
+        Pleno, incluidas las herramientas y los accesos.
       placeholders:
         - >-
-          Paso 1, p. ej. revisar todos los artefactos de las Capas 0–6 y este protocolo de
-          incorporación.
+          Paso 4, p. ej. contar con una persona de acompañamiento y completar la orientación sobre
+          seguridad y procesos de conflicto.
+        - Paso 5, p. ej. configurar las herramientas requeridas (billetera, cuentas, identidad).
+        - Paso 6, p. ej. unirse a los canales de comunicación exclusivos para miembros.
+        - Paso 7, p. ej. recibir los permisos necesarios para participar en la gobernanza.
         - >-
-          Paso 2, p. ej. consentir explícitamente el Acuerdo de Membresía y las restricciones de
-          identidad de la Capa 0.
-        - Paso 3, p. ej. configurar las herramientas requeridas (billetera, cuentas, identidad).
-        - Paso 4, p. ej. unirse a los canales de comunicación exclusivos para miembros.
-        - Paso 5, p. ej. recibir los permisos necesarios para participar en la gobernanza.
-        - >-
-          Paso 6, p. ej. finalización de la incorporación registrada — el estado de membresía cambia
+          Paso 8, p. ej. finalización de la incorporación registrada — el estado de membresía cambia
           a Miembro Pleno.
       question: ¿Qué pasa realmente entre «me gustaría unirme» y «ya estoy dentro»?
       prompts:
@@ -5627,23 +5878,21 @@
         personne n'accède aux pleins droits sans avoir pris connaissance des contraintes qui les
         accompagnent.
       whatToDefine: >-
-        Liste les étapes ordonnées que chaque nouveau membre doit accomplir pour passer de candidat
-        à Membre à part entière. Inclus les étapes de consentement explicite et tout provisionnement
-        d'outils ou d'accès nécessaire.
+        Les trois premières étapes sont exigées par le standard (§3.2.2) ; conserve-les. Liste
+        ensuite, dans l'ordre, les autres étapes que chaque nouveau membre doit accomplir pour
+        passer de la candidature au statut de Membre à part entière, y compris les outils et les
+        accès.
       placeholders:
         - >-
-          Étape 1, p. ex. examiner tous les artefacts des Couches 0 à 6 et ce protocole
-          d'intégration.
+          Étape 4, p. ex. être accompagné·e par un parrain ou une marraine et suivre l'orientation
+          sur la sécurité et les processus de conflit.
+        - Étape 5, p. ex. configurer les outils requis (portefeuille, comptes, identité).
+        - Étape 6, p. ex. rejoindre les canaux de communication réservés aux membres.
         - >-
-          Étape 2, p. ex. consentir explicitement à l'Accord d'adhésion et aux contraintes
-          d'identité de la Couche 0.
-        - Étape 3, p. ex. configurer les outils requis (portefeuille, comptes, identité).
-        - Étape 4, p. ex. rejoindre les canaux de communication réservés aux membres.
-        - >-
-          Étape 5, p. ex. se voir accorder les permissions nécessaires à la participation à la
+          Étape 7, p. ex. se voir accorder les permissions nécessaires à la participation à la
           gouvernance.
         - >-
-          Étape 6, p. ex. achèvement de l'intégration enregistré — l'état d'adhésion passe à Membre
+          Étape 8, p. ex. achèvement de l'intégration enregistré — l'état d'adhésion passe à Membre
           à part entière.
       question: Que se passe-t-il concrètement entre « j'aimerais adhérer » et « j'en fais partie » ?
       prompts:
@@ -5676,19 +5925,18 @@
         toda Pessoa Membro Plena cruzou o mesmo limiar na mesma ordem, de modo que ninguém entre nos
         direitos plenos sem ter encontrado as restrições que vêm junto com eles.
       whatToDefine: >-
-        Liste as etapas ordenadas que toda pessoa nova membro DEVE completar para passar de
-        candidata a Membro Pleno. Inclua etapas explícitas de consentimento e qualquer provisão de
-        ferramentas/acessos necessária.
+        As três primeiras etapas são exigidas pelo padrão (§3.2.2); mantenha-as. Depois liste, em
+        ordem, as demais etapas que cada novo membro precisa concluir para passar de candidato a
+        Membro Pleno, incluindo ferramentas e acessos.
       placeholders:
-        - Etapa 1, ex. revisar todos os artefatos das Camadas 0–6 e este protocolo de integração.
         - >-
-          Etapa 2, ex. consentir explicitamente com o Acordo de Associação e com as restrições de
-          identidade da Camada 0.
-        - Etapa 3, ex. configurar as ferramentas necessárias (carteira, contas, identidade).
-        - Etapa 4, ex. entrar nos canais de comunicação exclusivos para membros.
-        - Etapa 5, ex. receber as permissões necessárias para participar da governança.
+          Etapa 4, ex. contar com uma pessoa de acompanhamento e concluir a orientação sobre
+          segurança e processos de conflito.
+        - Etapa 5, ex. configurar as ferramentas necessárias (carteira, contas, identidade).
+        - Etapa 6, ex. entrar nos canais de comunicação exclusivos para membros.
+        - Etapa 7, ex. receber as permissões necessárias para participar da governança.
         - >-
-          Etapa 6, ex. conclusão da integração registrada — o estado de associação transita para
+          Etapa 8, ex. conclusão da integração registrada — o estado de associação transita para
           Membro Pleno.
       question: O que acontece de fato entre "eu gostaria de entrar" e "estou dentro"?
       prompts:
@@ -5751,10 +5999,10 @@
         - How do we make sure no access or right is given before the step that unlocks it?
       examples:
         - >-
-          When their application is approved, a new person becomes a Trial Member, with the rights
-          the Membership State Registry gives that state. They become a Full Member automatically on
-          the day their onboarding completion is recorded. There is no other route to Full Member,
-          and no Full Member access is given before that day.
+          On the day they sign the Membership Agreement, an approved applicant becomes a Trial
+          Member, with the rights the Membership State Registry gives that state. They become a Full
+          Member automatically on the day their onboarding completion is recorded. There is no other
+          route to Full Member, and no Full Member access is given before that day.
     de:
       title: Anfänglicher Mitgliedschaftsstatus
       whyItMatters: >-
@@ -5785,11 +6033,12 @@
           es freischaltet?
       examples:
         - >-
-          Wird eine Bewerbung angenommen, wird die neue Person Probemitglied, mit den Rechten, die
-          das Mitgliedschaftsstatus-Register diesem Status gibt. Vollmitglied wird sie automatisch
-          an dem Tag, an dem der Abschluss ihres Onboardings festgehalten wird. Es gibt keinen
-          anderen Weg zur Vollmitgliedschaft, und kein Zugang für Vollmitglieder wird vor diesem Tag
-          gegeben.
+          An dem Tag, an dem eine angenommene Bewerberin oder ein angenommener Bewerber die
+          Mitgliedschaftsvereinbarung unterschreibt, wird die Person Probemitglied, mit den Rechten,
+          die das Mitgliedschaftsstatus-Register diesem Status gibt. Vollmitglied wird sie
+          automatisch an dem Tag, an dem der Abschluss ihres Onboardings festgehalten wird. Es gibt
+          keinen anderen Weg zur Vollmitgliedschaft, und kein Zugang für Vollmitglieder wird vor
+          diesem Tag gegeben.
     es:
       title: Estado Inicial de Membresía
       whyItMatters: >-
@@ -5817,11 +6066,11 @@
           desbloquea?
       examples:
         - >-
-          Cuando se aprueba su solicitud, una persona nueva se convierte en Miembro en Prueba, con
-          los derechos que el Registro de Estados de Membresía da a ese estado. Se convierte en
-          Miembro Pleno automáticamente el día en que se registra la finalización de su
-          incorporación. No hay otra vía para llegar a Miembro Pleno, y no se concede ningún acceso
-          de Miembro Pleno antes de ese día.
+          El día en que firma el Acuerdo de Membresía, una persona cuya solicitud fue aprobada se
+          convierte en Miembro en Prueba, con los derechos que el Registro de Estados de Membresía
+          da a ese estado. Se convierte en Miembro Pleno automáticamente el día en que se registra
+          la finalización de su incorporación. No hay otra vía para llegar a Miembro Pleno, y no se
+          concede ningún acceso de Miembro Pleno antes de ese día.
     fr:
       title: État d'adhésion initial
       whyItMatters: >-
@@ -5851,11 +6100,12 @@
           débloque ?
       examples:
         - >-
-          Lorsque sa candidature est approuvée, une nouvelle personne devient Membre à l'essai, avec
-          les droits que le Registre des états d'adhésion attribue à cet état. Elle devient
-          automatiquement Membre à part entière le jour où l'achèvement de son intégration est
-          enregistré. Il n'existe aucune autre voie vers le statut de Membre à part entière, et
-          aucun accès de Membre à part entière n'est accordé avant ce jour.
+          Le jour où elle signe l'Accord d'adhésion, une personne dont la candidature a été
+          approuvée devient Membre à l'essai, avec les droits que le Registre des états d'adhésion
+          attribue à cet état. Elle devient automatiquement Membre à part entière le jour où
+          l'achèvement de son intégration est enregistré. Il n'existe aucune autre voie vers le
+          statut de Membre à part entière, et aucun accès de Membre à part entière n'est accordé
+          avant ce jour.
     pt-br:
       title: Estado Inicial de Associação
       whyItMatters: >-
@@ -5881,11 +6131,11 @@
         - Como garantimos que nenhum acesso ou direito seja concedido antes da etapa que o libera?
       examples:
         - >-
-          Quando a sua candidatura é aprovada, uma pessoa nova se torna Membro em Experiência, com
-          os direitos que o Registro de Estados de Membresia dá a esse estado. Ela se torna Membro
-          Pleno automaticamente no dia em que a conclusão da sua integração é registrada. Não existe
-          outro caminho para Membro Pleno, e nenhum acesso de Membro Pleno é concedido antes desse
-          dia.
+          No dia em que assina o Acordo de Membresia, uma pessoa com candidatura aprovada se torna
+          Membro em Experiência, com os direitos que o Registro de Estados de Membresia dá a esse
+          estado. Ela se torna Membro Pleno automaticamente no dia em que a conclusão da sua
+          integração é registrada. Não existe outro caminho para Membro Pleno, e nenhum acesso de
+          Membro Pleno é concedido antes desse dia.
   disposition: authored
   dispositionNote: null
   optional: false
@@ -5910,13 +6160,16 @@
         Define the duration, evaluation criteria, transition decision, grace period, failure path,
         and any extension rules. Trial rights are defined in the Membership State Registry.
       placeholders:
-        - e.g. 30 days from approval.
+        - e.g. 30 days from signing the Membership Agreement.
         - e.g. all onboarding steps completed and recorded.
         - e.g. automatic on completion; or vote-based.
         - e.g. additional X days if onboarding not complete on time.
         - e.g. exit process triggered automatically after total period elapses.
         - e.g. one-time X-day extension on request.
         - reference Membership State Registry.
+        - >-
+          reference Membership Agreement for Trial Members; every obligation is explicit, even where
+          rights are limited.
         - e.g. members exited due to incomplete onboarding may not reapply for X months.
       question: >-
         How long is someone new on trial, what are they judged on, who decides — and what happens if
@@ -5953,13 +6206,16 @@
         und etwaige Verlängerungsregeln fest. Proberechte werden im Mitgliedschaftsstatus-Register
         definiert.
       placeholders:
-        - z. B. 30 Tage ab Genehmigung.
+        - z. B. 30 Tage ab Unterzeichnung der Mitgliedschaftsvereinbarung.
         - z. B. alle Onboarding-Schritte abgeschlossen und dokumentiert.
         - z. B. automatisch bei Abschluss; oder abstimmungsbasiert.
         - z. B. zusätzliche X Tage, falls Onboarding nicht rechtzeitig abgeschlossen.
         - z. B. Austrittsprozess wird automatisch nach Ablauf der Gesamtfrist ausgelöst.
         - z. B. einmalige X-Tage-Verlängerung auf Anfrage.
         - Verweis auf das Mitgliedschaftsstatus-Register.
+        - >-
+          Verweis auf die Mitgliedschaftsvereinbarung für Probemitglieder; jede Pflicht ist
+          explizit, auch wenn Rechte eingeschränkt sind.
         - >-
           z. B. Mitglieder, die wegen unvollständigem Onboarding ausgetreten sind, dürfen sich X
           Monate lang nicht erneut bewerben.
@@ -5999,13 +6255,16 @@
         gracia, el camino en caso de fallo y cualquier regla de extensión. Los derechos durante la
         prueba se definen en el Registro de Estados de Membresía.
       placeholders:
-        - p. ej. 30 días desde la aprobación.
+        - p. ej. 30 días desde la firma del Acuerdo de Membresía.
         - p. ej. todos los pasos de incorporación completados y registrados.
         - p. ej. automática al completar; o por votación.
         - p. ej. X días adicionales si la incorporación no se completa a tiempo.
         - p. ej. proceso de salida activado automáticamente tras agotarse el periodo total.
         - p. ej. extensión única de X días bajo solicitud.
         - consultar el Registro de Estados de Membresía.
+        - >-
+          consultar el Acuerdo de Membresía para Miembros en Prueba; cada obligación es explícita,
+          aunque los derechos estén limitados.
         - >-
           p. ej. los miembros que salieron por incorporación incompleta no pueden volver a solicitar
           durante X meses.
@@ -6047,13 +6306,16 @@
         le parcours en cas d'échec et les règles de prolongation éventuelles. Les droits pendant la
         période d'essai sont définis dans le Registre des états d'adhésion.
       placeholders:
-        - p. ex. 30 jours à compter de l'approbation.
+        - p. ex. 30 jours à compter de la signature de l'Accord d'adhésion.
         - p. ex. toutes les étapes d'intégration accomplies et enregistrées.
         - p. ex. automatique à l'achèvement ; ou par vote.
         - p. ex. X jours supplémentaires si l'intégration n'est pas terminée dans les temps.
         - p. ex. processus de sortie déclenché automatiquement à l'expiration de la période totale.
         - p. ex. une prolongation unique de X jours sur demande.
         - référence au Registre des états d'adhésion.
+        - >-
+          référence à l'Accord d'adhésion pour les membres en période d'essai ; chaque obligation
+          est explicite, même lorsque les droits sont limités.
         - >-
           p. ex. les membres sortis pour intégration incomplète ne peuvent pas recandidater pendant
           X mois.
@@ -6099,7 +6361,7 @@
         o caminho de falha e quaisquer regras de prorrogação. Os direitos durante o período de
         experiência são definidos no Registro de Estados de Associação.
       placeholders:
-        - ex. 30 dias a partir da aprovação.
+        - ex. 30 dias a partir da assinatura do Acordo de Associação.
         - ex. todas as etapas de integração concluídas e registradas.
         - ex. automática ao concluir; ou baseada em votação.
         - ex. mais X dias se a integração não for concluída no prazo.
@@ -6107,8 +6369,9 @@
         - ex. prorrogação única de X dias mediante solicitação.
         - faça referência ao Registro de Estados de Associação.
         - >-
-          ex. pessoas membros excluídas por integração incompleta NÃO PODEM se recandidatar por X
-          meses.
+          faça referência ao Acordo de Associação para membros em período de experiência; cada
+          obrigação é explícita, mesmo quando os direitos são limitados.
+        - ex. pessoas que saíram por integração incompleta não podem se recandidatar por X meses.
       question: >-
         Por quanto tempo alguém novo fica em experiência, por quais critérios é avaliado, quem
         decide — e o que acontece se não der certo?

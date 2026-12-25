@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-06",
+  "generated": "2026-12-25",
   "licence": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
   "attribution": "RCOS — Regenerative Community Operating System, EcoHubs",
   "standards": [
@@ -12,7 +12,7 @@
         "countable": 171,
         "artifacts": 22,
         "mandatoryArtifacts": 21,
-        "sections": 118,
+        "sections": 119,
         "authoredSections": 94,
         "optionalSections": 1,
         "sectionsWithoutClauses": 24,
@@ -22,32 +22,32 @@
   ],
   "files": {
     "rcos-core/0.1/clauses.yaml": {
-      "sha256": "294fbaa31575a7a27225547dad02dc81f1a04263f244ba33ba4e616715c67003",
-      "bytes": 273966
+      "sha256": "762962155fd6d536100316dc8f524c441ac015fab0fda9ebb3ec1208ec9a776a",
+      "bytes": 274004
     },
     "rcos-core/0.1/sections.yaml": {
-      "sha256": "067bc3819cae888fcd3e9f411e52e5a08706b74bf1b5538d53d7e13f80e44330",
-      "bytes": 1295820
+      "sha256": "0cbc222b7eba6ad9c92f8cc29ab6dbc993cd6e4c8090aec6b9a63691c1eaf680",
+      "bytes": 1315469
     },
     "rcos-core/0.1/artifacts.yaml": {
-      "sha256": "e8cbbbab619b53231edc217883a3601440a8952a8ba34c6651e5ee51f744e276",
-      "bytes": 42193
+      "sha256": "f26c306b80cd78bbca55456b5e99462ce568f998c12501b8daf09ffb32370a14",
+      "bytes": 42756
     },
     "rcos-core/0.1/glossary.yaml": {
       "sha256": "6d63d85757135aab4298484364330ec5266c758e8dd2f78c5e38516d16c2056e",
       "bytes": 42152
     },
     "rcos-core/0.1/specSections.yaml": {
-      "sha256": "5f1c12adb338df468d4366b0a756faeb97035df6892a239568b76c78cbb39714",
-      "bytes": 190677
+      "sha256": "47b32551a639b350e10c6132c0defe38ef43c0bf6f6ab98b66358f65635eb83b",
+      "bytes": 203883
     },
     "rcos-core/0.1/meta.yaml": {
-      "sha256": "1a55d98dca91135fd12b0003612f769e5cea95637313daaf1d315ef2a0dd0810",
+      "sha256": "7db19238b594c481e85497ed218878edc786aa54c27dc813eb52eec357f14d28",
       "bytes": 750
     },
     "rcos-core/0.1/schema.json": {
-      "sha256": "ad239c550aebd188cabfd913c915fb3e04967e23fa92053044072c2cbcb4af3c",
-      "bytes": 22925
+      "sha256": "0126e8d58875b21519b9ab9059def1109902451bc304000af9be75cbcfde5b24",
+      "bytes": 24930
     }
   }
 }

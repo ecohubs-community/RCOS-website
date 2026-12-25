@@ -2,16 +2,16 @@
 
 # Mitgliedschaftsvereinbarung
 
-- **Generiert:** 2026-11-06
+- **Generiert:** 2026-12-25
 - **Quelle (aktuelle Version):** [https://rcos.ecohubs.community/de/articles/rcos-templates/layer-1/membership-agreement](https://rcos.ecohubs.community/de/articles/rcos-templates/layer-1/membership-agreement)
 - **Alle RCOS-Vorlagen:** [https://rcos.ecohubs.community/de/articles/rcos-templates](https://rcos.ecohubs.community/de/articles/rcos-templates)
 
 ---
-- **Ebene:** 1 — Mitgliedschaftssystem
+- **Schicht:** 1 — Mitgliedschaftssystem
 - **Status:** Vorlage — an deine Gemeinschaft anpassen
 - **RCOS-Referenz:** [§3.4](https://rcos.ecohubs.community/de/standard/core/0.1/layer-1-membership-system#3.4), [§3.5](https://rcos.ecohubs.community/de/standard/core/0.1/layer-1-membership-system#3.5), [§3.8](https://rcos.ecohubs.community/de/standard/core/0.1/layer-1-membership-system#3.8)
 
-> Wird von jedem Mitglied zum Zeitpunkt der Aufnahme unterschrieben (oder ausdrücklich bestätigt). Definiert die Rechte und Pflichten jedes Mitgliedschaftsstatus.
+> Wird von jeder Person unterschrieben (oder ausdrücklich bestätigt), wenn sie in einen Mitgliedschaftsstatus eintritt. Führt die Rechte und Pflichten dieses Status aus, sodass jedes Mitglied alles, dem es zustimmt, in einem Dokument in der Hand hat.
 
 ---
 
@@ -29,11 +29,13 @@ Mitgliedschaft ist kein einfaches Ja oder Nein. Eine beitretende Person muss gen
 <details data-kind="instructions">
 <summary>Wie du diesen Abschnitt ausfüllst</summary>
 
-Gib an, in welchen Mitgliedschaftsstatus ein neues Mitglied bei Unterzeichnung eintritt (z. B. Probemitglied, Vollmitglied oder ein anderer im Mitgliedschaftsstatus-Register definierter Status).
+Verabschiedet einen Vereinbarungstext für die ganze Gemeinschaft und bereitet dann eine Ausfertigung pro Status vor, in den Menschen durch Unterschrift eintreten — meist eine für Probemitglieder und eine für Vollmitglieder — jeweils mit den Rechten und Pflichten dieses Status. Wechselt ein Mitglied in einen Status mit anderen Rechten oder Pflichten, unterschreibt es die Ausfertigung für den neuen Status. Der Standard verlangt die ausdrückliche Zustimmung beim Onboarding; bei einem späteren Statuswechsel erneut zu unterschreiben ist eine Empfehlung, damit niemand Pflichten übernimmt, die ihm nie gezeigt wurden.
 
 </details>
 
-_<Mitgliedschaftsstatus bei Unterzeichnung — z. B. Probemitglied nach Genehmigung der Bewerbung; Vollmitglied nach Abschluss des Onboardings.>_
+- **Diese Ausfertigung gilt für den Status:** _<genau ein Status aus dem Mitgliedschaftsstatus-Register, z. B. Probemitglied.>_
+- **Der Status beginnt:** _<z. B. am Tag der Unterschrift, nach Genehmigung der Bewerbung.>_
+- **Nächste zu unterschreibende Ausfertigung:** _<z. B. die für Vollmitglieder, sobald die Probezeit mit einer positiven Entscheidung endet.>_
 
 ## Rechte der Mitglieder
 
@@ -49,18 +51,20 @@ Rechte, die nicht schriftlich festgehalten sind, können stillschweigend entzoge
 <details data-kind="instructions">
 <summary>Wie du diesen Abschnitt ausfüllst</summary>
 
-Liste konkrete Rechte auf, die jedem Mitgliedschaftsstatus gewährt werden. Verweise auf die Entscheidungsmatrix (Schicht 2) für Stimmrechte, das Rollenregister (Schicht 5) für Rollenberechtigung und Schicht 4 für Verfahrensgarantien.
+Führe die Rechte aus, die das Mitgliedschaftsstatus-Register dem oben genannten Status gibt. Ersetze die Liste nicht durch einen Link: Wer unterschreibt, sollte alles, dem er oder sie zustimmt, in der Hand haben, auch auf Papier. Ändert beide Dokumente in derselben Entscheidung, damit sie übereinstimmen. Die Rechte 1 bis 3 folgen aus dem Standard; behalte sie bei. Verweise auf die Entscheidungsmatrix (Schicht 2) für Stimmrechte, das Rollenregister (Schicht 5) für Rollenberechtigung und Schicht 4 für Verfahrensgarantien.
 
 </details>
 
-1. _<Recht 1, z. B. das Recht, bei allen Entscheidungen gemäß der Entscheidungsmatrix abzustimmen.>_
-2. _<Recht 2, z. B. das Recht auf Zugang zu allen mitgliederexklusiven Kanälen, Calls und Gemeinschaftsunterlagen.>_
-3. _<Recht 3, z. B. das Recht, Rollen gemäß dem Rollenregister zu übernehmen.>_
-4. _<Recht 4, z. B. das Recht, Anerkennung durch anerkannte Beiträge zu erhalten.>_
-5. _<Recht 5, z. B. das Recht, Änderungen über den Governance-Prozess vorzuschlagen.>_
-6. _<Recht 6, z. B. das Recht, einen Konflikt über die Konfliktlösungsstufen ohne Vergeltung anzusprechen.>_
-7. _<Recht 7, z. B. das Recht, die Gemeinschaft jederzeit freiwillig zu verlassen.>_
-8. _<Recht 8, z. B. das Recht auf ein ordentliches Verfahren vor jedem erzwungenen Austritt, jeder Suspendierung oder Zugangsbeschränkung.>_
+Dies sind die Rechte des oben genannten Status, wie im Mitgliedschaftsstatus-Register, Version _<Version>_, festgelegt:
+
+1. Das Recht, die Gemeinschaft jederzeit zu verlassen.
+2. Das Recht auf ein ordentliches Verfahren vor jedem erzwungenen Austritt, jeder Suspendierung oder Zugangsbeschränkung.
+3. Das Recht, ein Anliegen oder einen Konflikt ohne Vergeltung anzusprechen.
+4. _<Recht 4, z. B. das Recht auf Zugang zu allen mitgliederexklusiven Kanälen, Calls und Gemeinschaftsunterlagen.>_
+5. _<Recht 5, z. B. das Recht, bei allen Entscheidungen gemäß der Entscheidungsmatrix abzustimmen.>_
+6. _<Recht 6, z. B. das Recht, Rollen gemäß dem Rollenregister zu übernehmen.>_
+7. _<Recht 7, z. B. das Recht, Anerkennung durch anerkannte Beiträge zu erhalten.>_
+8. _<Recht 8, z. B. das Recht, Änderungen über den Governance-Prozess vorzuschlagen.>_
 
 ## Pflichten der Mitglieder
 
@@ -76,17 +80,21 @@ Unbegrenzte Pflichten sind der Weg, auf dem Gemeinschaften in Ausbeutung abgleit
 <details data-kind="instructions">
 <summary>Wie du diesen Abschnitt ausfüllst</summary>
 
-Liste konkrete, begrenzte Pflichten auf. Jede Pflicht muss überprüfbar sein: Ein Mitglied muss erkennen können, ob es sie erfüllt. Vermeide vage Anforderungen.
+Führe die Pflichten aus, die das Mitgliedschaftsstatus-Register dem oben genannten Status gibt. Jede Pflicht muss überprüfbar sein: Ein Mitglied muss erkennen können, ob es sie erfüllt. Gib für jede an, wo sie endet, und nenne das dokumentierte Recht, das dazugehört: was das Mitglied braucht, um sie zu erfüllen, oder was es im Gegenzug bekommt. Eine Pflicht mit einer leeren Spalte ist noch nicht reif für die Verabschiedung. Vermeide vage Anforderungen.
 
 </details>
 
-1. _<Pflicht 1, z. B. alle Identitätsvorgaben und Invarianten der Schicht 0 jederzeit einhalten.>_
-2. _<Pflicht 2, z. B. in mindestens einer anerkannten Kategorie pro definiertem Zeitraum zur Gemeinschaft beitragen.>_
-3. _<Pflicht 3, z. B. an Konfliktlösungsverfahren teilnehmen, wenn als Partei benannt oder als Zeuge angefragt.>_
-4. _<Pflicht 4, z. B. das Onboarding abschließen, bevor Vollmitgliedsrechte ausgeübt werden.>_
-5. _<Pflicht 5, z. B. die Gemeinschaft vor längerer Abwesenheit benachrichtigen.>_
-6. _<Pflicht 6, z. B. die Gemeinschaft, ihre Mitglieder oder ihre Governance nach außen nicht falsch darstellen.>_
-7. _<Pflicht 7, z. B. keine Befugnisse ausüben, die nicht ausdrücklich durch das Governance-System zugewiesen wurden.>_
+| Pflicht | Grenze (wie viel, wie oft, bis wann) | Zugehöriges Recht |
+|---|---|---|
+| _<Pflicht 1, z. B. in mindestens einer anerkannten Kategorie zur Gemeinschaft beitragen.>_ | _<z. B. 8 Stunden pro Monat.>_ | _<z. B. frei unter den anerkannten Kategorien wählen.>_ |
+| _<Pflicht 2, z. B. alle Identitätsvorgaben und Invarianten der Schicht 0 einhalten.>_ | _<z. B. die geltenden Fassungen, wie für alle Mitglieder veröffentlicht.>_ | _<z. B. alle Artefakte der Schicht 0 lesen und Änderungen daran vorschlagen.>_ |
+| _<Pflicht 3, z. B. an Konfliktlösungsverfahren teilnehmen, wenn als Partei benannt oder als Zeuge angefragt.>_ | _<z. B. bis dieses Verfahren abgeschlossen ist.>_ | _<z. B. angehört werden und eine Begleitperson mitbringen.>_ |
+| _<Pflicht 4, z. B. das Onboarding abschließen, bevor Vollmitgliedsrechte ausgeübt werden.>_ | _<z. B. innerhalb der Probezeit.>_ | _<z. B. Zugang zu allen Artefakten und eine Onboarding-Begleitung.>_ |
+| _<Pflicht 5, z. B. die Gemeinschaft vor längerer Abwesenheit benachrichtigen.>_ | _<z. B. Abwesenheiten von mehr als X Wochen.>_ | _<z. B. Beitragserwartungen ruhen für den gemeldeten Zeitraum.>_ |
+| _<Pflicht 6, z. B. die Gemeinschaft, ihre Mitglieder oder ihre Governance nach außen nicht falsch darstellen.>_ | _<z. B. Aussagen im Namen der Gemeinschaft.>_ | _<z. B. im eigenen Namen frei sprechen.>_ |
+| _<Pflicht 7, z. B. keine Befugnisse ausüben, die nicht ausdrücklich zugewiesen wurden.>_ | _<z. B. die im Autoritätsregister gelisteten Befugnisse.>_ | _<z. B. jederzeit einsehen, wer welche Befugnisse hat.>_ |
+
+Keine Pflicht darf ohne ein entsprechendes, dokumentiertes Recht durchgesetzt werden. Keine Pflicht ist unbegrenzt: Was diese Vereinbarung nicht festlegt, kann nicht als Bedingung der Mitgliedschaft verlangt werden.
 
 ## Erwartungen an Teilnahme und Beitrag
 
@@ -102,7 +110,7 @@ Liste konkrete, begrenzte Pflichten auf. Jede Pflicht muss überprüfbar sein: E
 <details data-kind="instructions">
 <summary>Wie du diesen Abschnitt ausfüllst</summary>
 
-Gib ein messbares Minimum an (Häufigkeit × Kategorie), Vertretungs- und Abwesenheitsregeln sowie den Auslöser, der ein nicht teilnehmendes Mitglied in einen Ebene-4-Prozess überführt.
+Gib ein messbares Minimum an (Häufigkeit × Kategorie), Vertretungs- und Abwesenheitsregeln sowie den Auslöser, der ein nicht teilnehmendes Mitglied in einen Schicht-4-Prozess überführt.
 
 </details>
 
@@ -110,7 +118,7 @@ Gib ein messbares Minimum an (Häufigkeit × Kategorie), Vertretungs- und Abwese
 - **Anerkannte Kategorien:** _<Verweis auf das Binnenwirtschaftsprotokoll (Schicht 3).>_
 - **Vertretung:** _<z. B. ein Mitglied kann eine bestimmte Aufgabe delegieren, bleibt aber für die Erfüllung der Gesamtbeitragserwartungen verantwortlich.>_
 - **Längere Abwesenheit:** _<z. B. Benachrichtigung erforderlich bei Abwesenheiten länger als X Monate; Erwartungen werden für den gemeldeten Zeitraum bis zu einem Maximum pausiert.>_
-- **Auslöser bei Nichtteilnahme:** _<z. B. Fehlen anerkannter Beiträge über X aufeinanderfolgende Monate ohne vorherige Mitteilung löst eine Rechenschaftsprüfung (Schicht 4) aus.>_
+- **Auslöser bei Nichtteilnahme:** _<z. B. kein anerkannter Beitrag über X aufeinanderfolgende Monate ohne vorherige Mitteilung>_ startet das in Schicht 4 festgelegte Rechenschaftsverfahren.
 
 ## Verweis auf ordentliches Verfahren
 
@@ -146,11 +154,42 @@ Zustimmung, die angenommen wird, ist Zustimmung, die später bestritten werden k
 <details data-kind="instructions">
 <summary>Wie du diesen Abschnitt ausfüllst</summary>
 
-Beschreibe den Akt der Zustimmung (Unterschrift, In-App-Bestätigung usw.) und welche Artefaktversionen das Mitglied zu diesem Zeitpunkt anerkennt.
+Behalte die Erklärung bei und liste die genauen Versionen auf, denen das Mitglied zustimmt. Wird die Zustimmung durch einen anderen Akt als eine Unterschrift gegeben (z. B. eine In-App-Bestätigung), beschreibe ihn hier; er muss die Person, die Versionen und das Datum festhalten.
 
 </details>
 
-Durch den Beitritt zur Gemeinschaft über den definierten Onboarding-Prozess stimmt das Mitglied ausdrücklich den Bedingungen dieser Vereinbarung und den zum Zeitpunkt der Aufnahme geltenden Ebene-0-Artefakten zu.
+Mit der Unterschrift unter diese Vereinbarung bestätigt das Mitglied, dass es alle RCOS-Core-Artefakte der Gemeinschaft durchgesehen hat, und stimmt ausdrücklich zu:
+
+- dieser Vereinbarung, für den oben genannten Mitgliedschaftsstatus;
+- den Artefakten der Schicht 0: Zweckcharta, Geltungsbereichserklärung, Invariantenregister und Register der Identitätsbeschränkungen;
+- den übrigen Artefakten der Schicht 1: Mitgliedschaftsstatus-Register, Onboarding-Protokoll und Austritts- & Trennungsprotokoll.
+
+Am Tag der Unterschrift geltende Versionen: _<jedes Artefakt mit seiner Version oder ein Link zu den genauen Versionen.>_
+
+## Unterschriften
+
+*RCOS-Klauseln: [3.2.2](https://rcos.ecohubs.community/de/standard/core/0.1/layer-1-membership-system#3.2.2)*
+
+<details data-kind="rationale">
+<summary>Warum auf beiden Seiten unterschreiben?</summary>
+
+Die Vereinbarung bindet in beide Richtungen: Das Mitglied übernimmt Pflichten, und die Gemeinschaft gewährt Rechte. Zwei Unterschriften und ein Datum machen das gegenseitig und zeigen, welche Versionen bei der Zustimmung galten. Das Ratifizierungsprotokoll weiter unten ist etwas anderes: Es zeigt, wann die Gemeinschaft diesen Text verabschiedet hat, nicht, wer ihm zugestimmt hat.
+
+</details>
+
+<details data-kind="instructions">
+<summary>Wie du diesen Abschnitt ausfüllst</summary>
+
+Verwende einen Unterschriftenblock pro Person und Ausfertigung. Nenne die Rolle, die für die Gemeinschaft unterschreibt. Das Mitglied erhält eine unterschriebene Ausfertigung; die Gemeinschaft bewahrt eine zusammen mit dem Onboarding-Abschlussnachweis auf. Wenn ihr die Zustimmung digital einholt, haltet dieselben Felder in eurem Werkzeug fest.
+
+</details>
+
+| | Mitglied | Für die Gemeinschaft |
+|---|----------|----------|
+| **Name** | ____________________________ | ____________________________ |
+| **Rolle** | — | ____________________________ |
+| **Datum** | ____________________________ | ____________________________ |
+| **Unterschrift** | ____________________________ | ____________________________ |
 
 ---
 

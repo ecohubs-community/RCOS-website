@@ -2,7 +2,7 @@
 
 # Onboarding Protocol
 
-- **Generated:** 2026-11-06
+- **Generated:** 2026-12-25
 - **Source (latest version):** [https://rcos.ecohubs.community/articles/rcos-templates/layer-1/onboarding-protocol](https://rcos.ecohubs.community/articles/rcos-templates/layer-1/onboarding-protocol)
 - **All RCOS templates:** [https://rcos.ecohubs.community/articles/rcos-templates](https://rcos.ecohubs.community/articles/rcos-templates)
 
@@ -24,36 +24,43 @@
 3. _<Criterion 3, e.g. no prior forced exit or rejection within the last X months.>_
 4. _<Criterion 4, e.g. completion of the application form in good faith — no misrepresentation.>_
 
+Membership starts only through this onboarding process. Informal, implicit, or retroactive membership is not permitted.
+
 ## Onboarding Steps
 
 *RCOS clauses: [3.2.1](https://rcos.ecohubs.community/standard/core/0.1/layer-1-membership-system#3.2.1), [3.2.2](https://rcos.ecohubs.community/standard/core/0.1/layer-1-membership-system#3.2.2)*
 
-1. _<Step 1, e.g. review all Layer 0–6 artifacts and this onboarding protocol.>_
-2. _<Step 2, e.g. explicitly consent to the Membership Agreement and Layer 0 identity constraints.>_
-3. _<Step 3, e.g. set up required tooling (wallet, accounts, identity).>_
-4. _<Step 4, e.g. join member-only communication channels.>_
-5. _<Step 5, e.g. be granted any required permissions for governance participation.>_
-6. _<Step 6, e.g. onboarding completion recorded — membership state transitions to Full Member.>_
+1. Review all RCOS-Core artifacts of the community (Layers 0–6), including this protocol.
+2. Explicitly consent to the Layer 0 and Layer 1 rules by signing the Membership Agreement.
+3. Have the initial membership state declared and recorded.
+4. _<Step 4, e.g. get an onboarding buddy and complete the orientation on safety and conflict processes.>_
+5. _<Step 5, e.g. set up required tooling (wallet, accounts, identity).>_
+6. _<Step 6, e.g. join member-only communication channels.>_
+7. _<Step 7, e.g. be granted any required permissions for governance participation.>_
+8. _<Step 8, e.g. onboarding completion recorded — membership state transitions to Full Member.>_
 
 ## Initial Membership State
 
 *RCOS clauses: [3.1.2](https://rcos.ecohubs.community/standard/core/0.1/layer-1-membership-system#3.1.2), [3.1.4](https://rcos.ecohubs.community/standard/core/0.1/layer-1-membership-system#3.1.4), [3.2.2](https://rcos.ecohubs.community/standard/core/0.1/layer-1-membership-system#3.2.2)*
 
-- On approval: _<e.g. Trial Member.>_
+- After review and consent (step 3): _<e.g. Trial Member.>_
 - On onboarding completion: _<e.g. Full Member (automatic upon completion).>_
 
 ## Trial and Evaluation
 
 *RCOS clauses: [3.3.1](https://rcos.ecohubs.community/standard/core/0.1/layer-1-membership-system#3.3.1), [3.3.2](https://rcos.ecohubs.community/standard/core/0.1/layer-1-membership-system#3.3.2), [3.3.3](https://rcos.ecohubs.community/standard/core/0.1/layer-1-membership-system#3.3.3), [3.3.4](https://rcos.ecohubs.community/standard/core/0.1/layer-1-membership-system#3.3.4)*
 
-- **Duration:** _<e.g. 30 days from approval.>_
+- **Duration:** _<e.g. 30 days from signing the Membership Agreement.>_
 - **Evaluation criteria:** _<e.g. all onboarding steps completed and recorded.>_
 - **Transition decision:** _<e.g. automatic on completion; or vote-based.>_
 - **Grace period:** _<e.g. additional X days if onboarding not complete on time.>_
 - **Failure to complete:** _<e.g. exit process triggered automatically after total period elapses.>_
 - **Extension:** _<e.g. one-time X-day extension on request.>_
 - **Rights during trial:** _<reference Membership State Registry.>_
+- **Obligations during trial:** _<reference Membership Agreement for Trial Members; every obligation is explicit, even where rights are limited.>_
 - **Re-application block:** _<e.g. members exited due to incomplete onboarding may not reapply for X months.>_
+
+A trial never continues without a decision. If it does not lead to full membership, the exit or extension process defined above starts.
 
 ## Completion Record
 

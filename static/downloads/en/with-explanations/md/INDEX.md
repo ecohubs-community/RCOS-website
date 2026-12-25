@@ -1,6 +1,6 @@
 # RCOS Templates
 
-- **Generated:** 2026-11-02
+- **Generated:** 2026-12-25
 - **Source (latest version):** [https://rcos.ecohubs.community/articles/rcos-templates](https://rcos.ecohubs.community/articles/rcos-templates)
 
 This bundle contains every RCOS template, ready to copy and adapt for your community.
@@ -18,10 +18,10 @@ Each template includes a rationale block (why the section exists) and instructio
 
 ### layer-1
 
-1. [Membership Agreement](layer-1/01_membership-agreement.md)
+1. [Membership State Registry](layer-1/01_membership-state-registry.md)
 2. [Onboarding Protocol](layer-1/02_onboarding-protocol.md)
-3. [Exit & Separation Protocol](layer-1/03_exit-protocol.md)
-4. [Membership State Registry](layer-1/04_membership-state-registry.md)
+3. [Membership Agreement](layer-1/03_membership-agreement.md)
+4. [Exit & Separation Protocol](layer-1/04_exit-protocol.md)
 
 ### layer-2
 

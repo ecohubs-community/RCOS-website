@@ -2,7 +2,7 @@
 
 # Accord d'adhésion
 
-- **Généré:** 2026-11-06
+- **Généré:** 2026-12-25
 - **Source (version la plus récente):** [https://rcos.ecohubs.community/fr/articles/rcos-templates/layer-1/membership-agreement](https://rcos.ecohubs.community/fr/articles/rcos-templates/layer-1/membership-agreement)
 - **Tous les modèles RCOS:** [https://rcos.ecohubs.community/fr/articles/rcos-templates](https://rcos.ecohubs.community/fr/articles/rcos-templates)
 
@@ -11,7 +11,7 @@
 - **Statut :** Modèle — à adapter pour ta communauté
 - **Référence RCOS :** [§3.4](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-1-membership-system#3.4), [§3.5](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-1-membership-system#3.5), [§3.8](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-1-membership-system#3.8)
 
-> Signé (ou explicitement reconnu) par chaque membre au moment de l'admission. Définit les droits et obligations de chaque état d'adhésion.
+> Signé (ou explicitement reconnu) par chaque personne lorsqu'elle entre dans un état d'adhésion. Détaille les droits et obligations de cet état, de sorte que chaque membre dispose dans un seul document de tout ce qu'il accepte.
 
 ---
 
@@ -29,11 +29,13 @@ L'adhésion n'est pas un simple binaire. Une personne qui rejoint la communauté
 <details data-kind="instructions">
 <summary>Comment remplir cette section</summary>
 
-Indique quel(s) état(s) d'adhésion un nouveau membre obtient à la signature (par ex. Membre à l'essai, Membre à part entière, ou tout état personnalisé défini dans ton Registre des états d'adhésion).
+Adoptez un seul texte d'accord pour toute la communauté, puis préparez un exemplaire par état dans lequel on entre en signant — en général un pour Membre à l'essai et un pour Membre à part entière — avec les droits et obligations de cet état. Lorsqu'un membre passe à un état comportant d'autres droits ou obligations, il signe l'exemplaire du nouvel état. Le standard exige un consentement explicite lors de l'intégration ; signer à nouveau lors d'un changement d'état ultérieur est une recommandation, afin que personne n'assume des obligations qui ne lui ont jamais été présentées.
 
 </details>
 
-_<État d'adhésion attribué à la signature — par ex. Membre à l'essai après approbation de la candidature ; Membre à part entière après achèvement de l'intégration.>_
+- **Cet exemplaire s'applique à l'état :** _<exactement un état du Registre des états d'adhésion, par ex. Membre à l'essai.>_
+- **L'état commence :** _<par ex. le jour de la signature, après approbation de la candidature.>_
+- **Prochain exemplaire à signer :** _<par ex. celui de Membre à part entière, lorsque l'essai se termine par une décision positive.>_
 
 ## Droits des membres
 
@@ -49,18 +51,20 @@ Les droits qui ne sont pas écrits sont des droits qui peuvent être discrèteme
 <details data-kind="instructions">
 <summary>Comment remplir cette section</summary>
 
-Liste les droits concrets accordés à chaque état d'adhésion. Réfère-toi à la Matrice de décision (Couche 2) pour les droits de vote, au Registre des rôles (Couche 5) pour l'éligibilité aux rôles, et à la Couche 4 pour les garanties de procédure régulière.
+Détaille les droits que le Registre des états d'adhésion donne à l'état indiqué ci-dessus. Ne remplace pas la liste par un lien : la personne qui signe devrait avoir en main tout ce qu'elle accepte, y compris sur papier. Modifiez les deux documents dans la même décision pour qu'ils restent alignés. Les droits 1 à 3 découlent du standard ; conserve-les. Réfère-toi à la Matrice de décision (Couche 2) pour les droits de vote, au Registre des rôles (Couche 5) pour l'éligibilité aux rôles, et à la Couche 4 pour les garanties de procédure régulière.
 
 </details>
 
-1. _<Droit 1, par ex. le droit de voter sur toutes les décisions telles que définies dans la Matrice de décision.>_
-2. _<Droit 2, par ex. le droit d'accéder à tous les canaux, appels et documents réservés aux membres.>_
-3. _<Droit 3, par ex. le droit d'occuper des rôles tels que définis dans le Registre des rôles.>_
-4. _<Droit 4, par ex. le droit d'obtenir une reconnaissance via des contributions reconnues.>_
-5. _<Droit 5, par ex. le droit de proposer des changements via le processus de gouvernance.>_
-6. _<Droit 6, par ex. le droit de signaler un conflit via l'Échelle de résolution des conflits sans représailles.>_
-7. _<Droit 7, par ex. le droit de quitter la communauté volontairement à tout moment.>_
-8. _<Droit 8, par ex. le droit à une procédure régulière avant toute exclusion forcée, suspension ou restriction d'accès.>_
+Voici les droits de l'état indiqué ci-dessus, tels que fixés dans le Registre des états d'adhésion, version _<version>_ :
+
+1. Le droit de quitter la communauté à tout moment.
+2. Le droit à une procédure régulière avant toute exclusion forcée, suspension ou restriction d'accès.
+3. Le droit de signaler une préoccupation ou un conflit sans représailles.
+4. _<Droit 4, par ex. le droit d'accéder à tous les canaux, appels et documents réservés aux membres.>_
+5. _<Droit 5, par ex. le droit de voter sur toutes les décisions telles que définies dans la Matrice de décision.>_
+6. _<Droit 6, par ex. le droit d'occuper des rôles tels que définis dans le Registre des rôles.>_
+7. _<Droit 7, par ex. le droit d'obtenir une reconnaissance via des contributions reconnues.>_
+8. _<Droit 8, par ex. le droit de proposer des changements via le processus de gouvernance.>_
 
 ## Obligations des membres
 
@@ -76,17 +80,21 @@ Les obligations ouvertes sont le mécanisme par lequel les communautés glissent
 <details data-kind="instructions">
 <summary>Comment remplir cette section</summary>
 
-Liste des obligations concrètes et bornées. Chaque obligation doit être vérifiable : un membre doit pouvoir savoir s'il la remplit. Évite les devoirs vagues.
+Détaille les obligations que le Registre des états d'adhésion donne à l'état indiqué ci-dessus. Chaque obligation doit être vérifiable : un membre doit pouvoir savoir s'il la remplit. Pour chacune, indique où elle s'arrête et nomme le droit documenté qui lui correspond : ce dont le membre a besoin pour la remplir, ou ce qu'il reçoit en retour. Une obligation dont une colonne est vide n'est pas prête à être adoptée. Évite les devoirs vagues.
 
 </details>
 
-1. _<Obligation 1, par ex. respecter en permanence toutes les contraintes d'identité et invariants de la Couche 0.>_
-2. _<Obligation 2, par ex. contribuer à la communauté dans au moins une catégorie reconnue par période définie.>_
-3. _<Obligation 3, par ex. participer aux processus de résolution des conflits lorsqu'on est nommé comme partie ou sollicité comme témoin.>_
-4. _<Obligation 4, par ex. terminer l'intégration avant d'exercer les droits de Membre à part entière.>_
-5. _<Obligation 5, par ex. prévenir la communauté avant une absence prolongée.>_
-6. _<Obligation 6, par ex. ne pas déformer l'image de la communauté, de ses membres ou de sa gouvernance à l'extérieur.>_
-7. _<Obligation 7, par ex. ne pas exercer d'autorité au-delà de ce qui est explicitement attribué par le système de gouvernance.>_
+| Obligation | Limite (combien, à quelle fréquence, jusqu'à quand) | Droit correspondant |
+|---|---|---|
+| _<Obligation 1, par ex. contribuer à la communauté dans au moins une catégorie reconnue.>_ | _<par ex. 8 heures par mois.>_ | _<par ex. choisir librement parmi les catégories reconnues.>_ |
+| _<Obligation 2, par ex. respecter toutes les contraintes d'identité et invariants de la Couche 0.>_ | _<par ex. les versions en vigueur, telles que publiées pour tous les membres.>_ | _<par ex. lire tous les artefacts de la Couche 0 et proposer des changements.>_ |
+| _<Obligation 3, par ex. participer à la résolution des conflits lorsqu'on est nommé comme partie ou sollicité comme témoin.>_ | _<par ex. jusqu'à la conclusion de ce processus.>_ | _<par ex. être entendu·e et venir avec une personne de soutien.>_ |
+| _<Obligation 4, par ex. terminer l'intégration avant d'exercer les droits de Membre à part entière.>_ | _<par ex. pendant la période d'essai.>_ | _<par ex. accès à tous les artefacts et un parrain ou une marraine d'intégration.>_ |
+| _<Obligation 5, par ex. prévenir la communauté avant une absence prolongée.>_ | _<par ex. absences de plus de X semaines.>_ | _<par ex. attentes de contribution suspendues pour la période annoncée.>_ |
+| _<Obligation 6, par ex. ne pas déformer l'image de la communauté, de ses membres ou de sa gouvernance à l'extérieur.>_ | _<par ex. déclarations faites au nom de la communauté.>_ | _<par ex. s'exprimer librement en son propre nom.>_ |
+| _<Obligation 7, par ex. ne pas exercer d'autorité au-delà de ce qui est explicitement attribué.>_ | _<par ex. l'autorité inscrite dans le Registre des autorités.>_ | _<par ex. voir à tout moment qui détient quelle autorité.>_ |
+
+Aucune obligation ne peut être appliquée sans un droit correspondant et documenté. Aucune obligation n'est illimitée : ce que cet accord ne définit pas ne peut pas être exigé comme condition d'adhésion.
 
 ## Attentes en matière de participation et de contribution
 
@@ -110,7 +118,7 @@ Indique un minimum mesurable (fréquence × catégorie), les règles de substitu
 - **Catégories reconnues :** _<référence au Protocole d'économie interne (Couche 3).>_
 - **Substitution :** _<par ex. un membre peut déléguer une tâche spécifique mais reste responsable du respect des attentes globales de contribution.>_
 - **Absence prolongée :** _<par ex. notification requise avant toute absence de plus de X mois ; les attentes sont suspendues pour la période notifiée, jusqu'à un maximum.>_
-- **Déclencheur de non-participation :** _<par ex. l'absence de contribution reconnue pendant X mois consécutifs sans préavis déclenche un contrôle de redevabilité (Couche 4).>_
+- **Déclencheur de non-participation :** _<par ex. aucune contribution reconnue pendant X mois consécutifs sans préavis>_ ouvre le processus de redevabilité défini dans la Couche 4.
 
 ## Référence à la procédure régulière
 
@@ -146,11 +154,42 @@ Un consentement présumé est un consentement qui peut être nié ultérieuremen
 <details data-kind="instructions">
 <summary>Comment remplir cette section</summary>
 
-Décris l'acte de consentement (signature, reconnaissance dans l'application, etc.), et à quelles versions d'artefacts le membre consent à ce moment-là.
+Conserve la déclaration et liste les versions exactes auxquelles le membre consent. Si le consentement est donné par un autre acte qu'une signature (par ex. une reconnaissance dans l'application), décris cet acte ici ; il doit consigner la personne, les versions et la date.
 
 </details>
 
-En rejoignant la communauté via le processus d'intégration défini, le membre consent explicitement aux termes de cet accord et aux artefacts de la Couche 0 en vigueur au moment de l'admission.
+En signant cet accord, le membre confirme avoir examiné tous les artefacts RCOS-Core de la communauté et consent explicitement :
+
+- à cet accord, pour l'état d'adhésion indiqué ci-dessus ;
+- aux artefacts de la Couche 0 : Charte de raison d'être, Déclaration de périmètre, Registre des invariants et Registre des contraintes d'identité ;
+- aux autres artefacts de la Couche 1 : Registre des états de membre, Protocole d'intégration et Protocole de sortie et de séparation.
+
+Versions en vigueur à la date de signature : _<chaque artefact avec sa version, ou un lien vers les versions exactes.>_
+
+## Signatures
+
+*Clauses RCOS : [3.2.2](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-1-membership-system#3.2.2)*
+
+<details data-kind="rationale">
+<summary>Pourquoi signer des deux côtés ?</summary>
+
+L'accord engage dans les deux sens : le membre assume des obligations, et la communauté accorde des droits. Deux signatures et une date rendent cet engagement mutuel et montrent quelles versions s'appliquaient au moment du consentement. Le Registre de ratification ci-dessous est autre chose : il montre quand la communauté a adopté ce texte, pas qui l'a accepté.
+
+</details>
+
+<details data-kind="instructions">
+<summary>Comment remplir cette section</summary>
+
+Utilise un bloc de signatures par personne et par exemplaire. Nomme le rôle qui signe pour la communauté. Le membre reçoit un exemplaire signé ; la communauté en conserve un avec le dossier d'achèvement de l'intégration. Si vous recueillez le consentement sous forme numérique, consignez les mêmes champs dans votre outil.
+
+</details>
+
+| | Membre | Pour la communauté |
+|---|----------|----------|
+| **Nom** | ____________________________ | ____________________________ |
+| **Rôle** | — | ____________________________ |
+| **Date** | ____________________________ | ____________________________ |
+| **Signature** | ____________________________ | ____________________________ |
 
 ---
 

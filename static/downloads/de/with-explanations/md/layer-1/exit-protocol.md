@@ -2,7 +2,7 @@
 
 # Austritts- & Trennungsprotokoll
 
-- **Generiert:** 2026-11-06
+- **Generiert:** 2026-12-25
 - **Quelle (aktuelle Version):** [https://rcos.ecohubs.community/de/articles/rcos-templates/layer-1/exit-protocol](https://rcos.ecohubs.community/de/articles/rcos-templates/layer-1/exit-protocol)
 - **Alle RCOS-Vorlagen:** [https://rcos.ecohubs.community/de/articles/rcos-templates](https://rcos.ecohubs.community/de/articles/rcos-templates)
 
@@ -29,15 +29,17 @@ Eine Gemeinschaft, die schwer zu verlassen ist, ist keine Gemeinschaft — sie i
 <details data-kind="instructions">
 <summary>Wie du diesen Abschnitt ausfüllst</summary>
 
-Beschreibe den Kanal für die Einreichung des Austritts, die Frist bis zum Entzug des Zugangs, welche Aufzeichnungen aufbewahrt werden und den resultierenden Statusübergang.
+Die ersten beiden Punkte stammen aus dem Standard; behalte sie bei. Beschreibe danach den Kanal für die Einreichung des Austritts, die Frist bis zum Entzug des Zugangs, welche Aufzeichnungen aufbewahrt werden und den resultierenden Statusübergang. Ihr könnt um eine Übergabe bitten, sie darf aber keine Bedingung für den Austritt sein.
 
 </details>
 
+- Ein Mitglied kann die Gemeinschaft jederzeit verlassen. Der Austritt braucht keine Genehmigung und wird nie bestraft.
+- Mit dem Austritt enden nur die Rechte, die an die Mitgliedschaft gebunden sind. Alle anderen Rechte bleiben bestehen.
 - _<Wie ein Mitglied einen freiwilligen Austritt einreicht; Gründe optional.>_
-- _<Kündigungsfrist oder Übergabeerwartung, falls vorhanden.>_
+- _<Bitte um Übergabe, falls gewünscht (z. B. zwei Wochen für die Übergabe von Rollen); sie verzögert oder verhindert den Austritt nicht.>_
 - _<Frist bis zum Entzug des Zugangs (z. B. innerhalb von 24 Stunden nach Bestätigung).>_
 - _<Was aufbewahrt wird — Beitragshistorie, Anerkennungsnachweise — und was entfernt wird.>_
-- _<Resultierender Statusübergang (z. B. zu „Ausgetretenes Mitglied").>_
+- _<Resultierender Statusübergang (z. B. zu „Ausgetretenes Mitglied“).>_
 - _<Wo und wie der Austritt mit Zeitstempel erfasst wird.>_
 
 ## Erzwungener Austritt
@@ -54,11 +56,12 @@ Der Ausschluss ist die schärfste Macht, die eine Gemeinschaft über eine Person
 <details data-kind="instructions">
 <summary>Wie du diesen Abschnitt ausfüllst</summary>
 
-Lege fest, dass ein erzwungener Austritt nur nach einem abgeschlossenen Rechenschaftsverfahren der Schicht 4 erfolgen kann. Definiere Benachrichtigung, Zugangsentzug, aufbewahrte Aufzeichnungen, Sperrfrist für erneute Bewerbung und Datenschutz des Entscheidungsprotokolls.
+Die ersten beiden Punkte stammen aus dem Standard; behalte sie bei. Lege danach Benachrichtigung, Zugangsentzug, aufbewahrte Aufzeichnungen, Sperrfrist für erneute Bewerbung und Datenschutz des Entscheidungsprotokolls fest.
 
 </details>
 
-- _<Ein erzwungener Austritt darf nur aus einem abgeschlossenen Rechenschaftsverfahren der Schicht 4 mit dokumentierter Entscheidung resultieren.>_
+- Ein erzwungener Austritt ist nur das Ergebnis eines abgeschlossenen Rechenschaftsverfahrens der Schicht 4 mit dokumentierter Entscheidung.
+- Mit dem erzwungenen Austritt enden nur die Rechte, die an die Mitgliedschaft gebunden sind. Alle anderen Rechte bleiben bestehen.
 - _<Das betroffene Mitglied muss schriftlich mit Begründung und Verweis auf das Entscheidungsprotokoll benachrichtigt werden, bevor der Zugang entzogen wird.>_
 - _<Frist bis zum Entzug des Zugangs (z. B. innerhalb von 24 Stunden nach Entscheidung).>_
 - _<Was aufbewahrt wird, was entfernt wird.>_
@@ -79,11 +82,13 @@ Ein schlecht gestalteter Suspendierungsstatus ist schlimmer als keiner — er wi
 <details data-kind="instructions">
 <summary>Wie du diesen Abschnitt ausfüllst</summary>
 
-Definiere die Suspendierung entweder explizit (Eintrittsbedingungen, Zeitlimits, Rechte während der Suspendierung, Überprüfungsmechanismus, Ende) oder stelle fest, dass keine formale Suspendierung existiert. Lass diesen Abschnitt nicht mehrdeutig.
+Definiere die Suspendierung entweder explizit (Eintrittsbedingungen, Zeitlimits, Rechte während der Suspendierung, Überprüfungsmechanismus, Ende) oder stelle fest, dass keine formale Suspendierung existiert. Lass diesen Abschnitt nicht mehrdeutig. Der letzte Satz stammt aus dem Standard; behalte ihn in beiden Fällen bei.
 
 </details>
 
 _<Entweder: Definiere den Suspendierungsstatus mit Eintrittsbedingungen, Höchstdauer, Rechten während der Suspendierung, verpflichtendem Überprüfungsmechanismus und Ende; oder: stelle fest, dass eine formale Suspendierung derzeit nicht definiert ist.>_
+
+Eine Suspendierung dient nie als unbefristeter oder strafender Ersatz für einen Austritt.
 
 ## Trennung von Vermögenswerten, Rollen und Verantwortlichkeiten
 
@@ -99,7 +104,7 @@ Wenn jemand geht, wird jeder offene Faden — eine Rolle, die niemand abgegeben 
 <details data-kind="instructions">
 <summary>Wie du diesen Abschnitt ausfüllst</summary>
 
-Erstelle eine Checkliste, die sowohl bei freiwilligem als auch bei erzwungenem Austritt angewendet wird. Berücksichtige Rollenabgabe, Aufgabenfreigabe, Entzug des Zugangs zu Finanzinstrumenten, Entzug von Plattform-Administrationsrechten und Klärung offener Verpflichtungen.
+Erstelle eine Checkliste, die sowohl bei freiwilligem als auch bei erzwungenem Austritt angewendet wird. Berücksichtige Rollenabgabe, Aufgabenfreigabe, Entzug des Zugangs zu Finanzinstrumenten, Entzug von Plattform-Administrationsrechten, Rückgabe gemeinsamen Eigentums, Geldforderungen in beide Richtungen und Klärung offener Verpflichtungen. Gib für jeden Schritt an, bis wann er erledigt ist: vor dem Austrittsdatum, am Austrittsdatum oder innerhalb von X Tagen danach.
 
 </details>
 
@@ -109,6 +114,8 @@ Die folgenden Trennungsschritte gelten sowohl für freiwillige als auch für erz
 - _<Laufende Aufgaben müssen freigegeben oder übergeben werden.>_
 - _<Zugang zu Kasse / Wallet / Signaturrechten muss entzogen werden.>_
 - _<Alle Administrationsrechte auf Plattformen müssen widerrufen werden.>_
+- _<Gemeinsames Eigentum (Schlüssel, Werkzeuge, Ausrüstung) zurückgegeben; private Gegenstände abgeholt, z. B. innerhalb von 60 Tagen nach dem Austrittsdatum.>_
+- _<Geldforderungen in beide Richtungen beglichen, z. B. innerhalb von 90 Tagen nach dem Austrittsdatum.>_
 - _<Offene Verpflichtungen werden nach Möglichkeit geklärt oder übertragen, bevor der Austritt abgeschlossen wird.>_
 
 ---

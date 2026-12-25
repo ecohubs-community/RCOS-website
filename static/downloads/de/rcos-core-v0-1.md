@@ -2,7 +2,7 @@
 
 # RCOS-Kernspezifikation — v0.1
 
-- **Generiert:** 2026-12-04
+- **Generiert:** 2026-12-25
 - **Quelle (aktuelle Version):** [https://rcos.ecohubs.community/de/articles/rcos-core/v0-1](https://rcos.ecohubs.community/de/articles/rcos-core/v0-1)
 
 - Status: Entwurf
@@ -289,6 +289,7 @@ damit Fürsorge, Autonomie und Regeneration etwas Solides haben, worauf sie steh
 
 - [v0.1](https://rcos.ecohubs.community/de/standard/core/0.1) — Erste Version
   - 2026-12-04 (redaktionell, nicht normativ; keine Klausel geändert): Anhang B ergänzt Beispiele für die zehn übrigen verpflichtenden Artefakte, sodass nun jedes verpflichtende Artefakt eines hat, und ordnet alle Beispiele nach Schicht (B.1–B.22 neu nummeriert). Die Zeile zu Schicht 0 in Anhang C.3 nennt nun das Register der Identitätsbeschränkungen.
+  - 2026-12-25 (redaktionell, nicht normativ; keine Klausel geändert): Anhang B führt die Beispiele zu Schicht 1 in der Reihenfolge auf, in der sie gebraucht werden (B.5–B.8 neu nummeriert: Mitgliedschaftsstatus-Register, Onboarding-Protokoll, Mitgliedschaftsvereinbarung, Austritts- & Trennungsprotokoll), und ergänzt sie um Einschränkungen je Status, Aufnahmekriterien, Regeln für die Probezeit, Grenzen und zugehörige Rechte zu den Pflichten, Unterschriften und Suspendierung. Im Austrittsbeispiel hängt der freiwillige Austritt nicht mehr von einer 30-tägigen Frist ab.
 
 
 ---
@@ -1588,57 +1589,87 @@ Die Beispiele dienen nur zur Information und sollten nicht als vorgeschriebene F
 - Änderungsregel:
   - Konstitutionelle Entscheidung, wie bei Invarianten
 
-## B.5 Beispiel Mitgliedschaftsvereinbarung (Auszug)
+## B.5 Beispiel Mitgliedschaftsstatus-Register (Auszug)
 
-- Mitgliedschaftsstatus bei Unterzeichnung: Probe / Voll
-- Mitgliedsrechte (Beispiele):
-  - Zugang zu den als transparent definierten Entscheidungsprotokollen
-  - Teilnahmerechte gemäß Entscheidungstyp
-  - Ein definierter Austrittspfad zu jeder Zeit
-- Mitgliedspflichten (Beispiele):
-  - Beitragserwartungen gemäß Rolle und Mitgliedschaftsstatus
-  - Einhaltung der erklärten Invarianten und Sicherheitsregeln
-  - Teilnahme an Mindest-Onboarding- und Überprüfungsprozessen
-- Verweis auf ordnungsgemäßes Verfahren:
-  - „Jeder erzwungene Austritt oder Zugangsbeschränkung folgt dem Schicht 4 ordnungsgemäßen Verfahren und dem Austrittsprotokoll."
+| Status | Rechte | Pflichten | Einschränkungen | Eintrittsbedingung | Austrittsbedingung |
+|---|---|---|---|---|---|
+| Bewerber:in | Offene Treffen besuchen; alle RCOS-Core-Artefakte lesen | Wahrheitsgemäße Angaben machen; Onboarding-Schritte 1–2 abschließen | Keine Stimme, keine Rollen, keine Nutzung von Räumen nur für Mitglieder | Schriftliche Bewerbung zur Prüfung angenommen | Als Probemitglied aufgenommen, zurückgezogen oder mit Begründung abgelehnt |
+| Probemitglied | Gemeinsame Räume nutzen; operativen Kreisen beitreten; im Allgemeinen Kreis sprechen | 8 Beitragsstunden pro Monat; Onboarding abschließen | Keine Stimme bei strategischen oder konstitutionellen Entscheidungen; keine Rollen | Aufnahmeentscheidung dokumentiert und Vereinbarung für Probemitglieder unterschrieben | Übergangsentscheidung nach 3 Monaten: Vollmitglied, eine Verlängerung um bis zu 3 Monate oder Austritt |
+| Vollmitglied | Alle Teilnahmerechte laut Entscheidungsmatrix; kann jede Rolle übernehmen | 12 Beitragsstunden pro Monat; Invarianten und Identitätsbeschränkungen einhalten | Höchstens 2 Rollen gleichzeitig | Positive Übergangsentscheidung dokumentiert und Vereinbarung für Vollmitglieder unterschrieben | Freiwilliger Austritt oder erzwungener Austritt nach dem Austritts- & Trennungsprotokoll |
+| Suspendiertes Mitglied (optional) | Wohn- und Austrittsrechte bleiben | Am vereinbarten Reparaturplan mitwirken | Keine Rollen oder Stimmen | Entscheidung der Verantwortlichkeits-Prüfung, für höchstens 3 Monate | Prüfungsdatum: Rechte wiederhergestellt oder Prozess für erzwungenen Austritt beginnt |
+| Ausgetretenes Mitglied | Zugang zu eigenen Unterlagen; Begleichung ausstehender Zahlungen | Schlüssel und gemeinsames Eigentum zurückgeben | Keine Stimmen, keine Rollen, kein Zugang zu Räumen nur für Mitglieder | Austrittsdatum dokumentiert | Keine; ein Wiedereintritt beginnt erneut als Bewerber:in |
+
+- Registereintrag (pro Person): Name, aktueller Status, seit (Datum), Link zum Entscheidungsprotokoll
+- Jede Person hat zu jedem Zeitpunkt genau einen Status
 
 ## B.6 Beispiel Onboarding-Protokoll (Auszug)
 
-1. Zugang zu RCOS-Artefakten (Schicht 0–6) und lokalen Modulen bereitstellen
-2. Ausdrückliche Zustimmung zu Schicht 0 und Schicht 1 Artefakten bestätigen
-3. Initialen Mitgliedschaftsstatus und Onboarding-Buddy zuweisen
-4. Orientierung zu Sicherheits- und Konfliktprozessen abschließen
-5. Geltungsbereichsgrenzen und was außerhalb des Geltungsbereichs liegt besprechen
-6. Onboarding-Abschluss im Mitgliedschaftsregister dokumentieren
+- Aufnahmekriterien:
+  - Stimmt dem Hauptzweck und den Identitätsbeschränkungen schriftlich zu
+  - Kann während der Probezeit 8 Stunden pro Monat beitragen
+  - Kein erzwungener Austritt aus der Gemeinschaft in den letzten 12 Monaten
+- Aufnahmeentscheidung:
+  - Allgemeiner Kreis, wie in der Entscheidungsmatrix festgelegt; eine Ablehnung wird begründet
+  - Einen anderen Weg gibt es nicht: Lange hier zu wohnen oder zu arbeiten macht niemanden zum Mitglied
+- Onboarding-Schritte:
+  1. Alle RCOS-Core-Artefakte (Schichten 0–6) und lokale Module durchsehen
+  2. Den Regeln von Schicht 0 und Schicht 1 durch Unterzeichnung der Mitgliedschaftsvereinbarung für Probemitglieder ausdrücklich zustimmen
+  3. Anfänglichen Mitgliedschaftsstatus (Probemitglied) festlegen und dokumentieren; Onboarding-Buddy zuweisen
+  4. Orientierung zu Sicherheits- und Konfliktprozessen abschließen
+  5. Geltungsbereichsgrenzen und was außerhalb des Geltungsbereichs liegt besprechen
+  6. Onboarding-Abschluss im Mitgliedschaftsstatus-Register dokumentieren, mit Datum und den Artefaktversionen, denen zugestimmt wurde
+- Probezeit:
+  - Dauer: 3 Monate ab Unterschrift
+  - Bewertungskriterien: Onboarding abgeschlossen; 8 Beitragsstunden pro Monat dokumentiert; kein offener Rechenschaftsfall
+  - Übergangsentscheidung: Allgemeiner Kreis, vor Ablauf der 3 Monate
+  - Bei nicht positiver Entscheidung: eine Verlängerung um bis zu 3 Monate oder Austritt nach dem Austritts- & Trennungsprotokoll
 
-## B.7 Beispiel Austritts- & Trennungsprotokoll (Auszug)
+## B.7 Beispiel Mitgliedschaftsvereinbarung (Auszug)
+
+- Mitgliedschaftsstatus bei Unterzeichnung: Probemitglied
+  - Vollmitglieder unterschreiben nach einer positiven Übergangsentscheidung eine eigene Ausfertigung; sie enthält 12 Beitragsstunden pro Monat, das Stimmrecht und das Recht, Rollen zu übernehmen
+- Rechte eines Probemitglieds (wie im Mitgliedschaftsstatus-Register, B.5):
+  - Gemeinsame Räume nutzen, operativen Kreisen beitreten und im Allgemeinen Kreis sprechen
+  - Alle RCOS-Core-Artefakte und die als transparent definierten Entscheidungsprotokolle lesen
+  - Ein Anliegen ohne Vergeltung ansprechen; jederzeit gehen; ordnungsgemäßes Verfahren vor jedem erzwungenen Austritt und jeder Zugangsbeschränkung
+- Pflichten eines Probemitglieds:
+
+| Pflicht | Grenze | Zugehöriges Recht |
+|---|---|---|
+| Zur Gemeinschaft beitragen | 8 Stunden pro Monat, in einer beliebigen anerkannten Kategorie | Aufgaben in den operativen Kreisen wählen; gemeinsame Räume nutzen |
+| Onboarding abschließen | Schritte 4–6, innerhalb der 3-monatigen Probezeit | Onboarding-Buddy; Zugang zu allen Artefakten |
+| Invarianten, Identitätsbeschränkungen und Sicherheitsregeln einhalten | Die geltenden Fassungen, wie für alle Mitglieder veröffentlicht | Einführung, bevor die Regeln gelten; Änderungen vorschlagen |
+
+- Teilnahme:
+  - Vertretung: Mitglieder können Aufgaben tauschen; eine Bezahlung Außenstehender ersetzt die eigenen Stunden nicht
+  - Abwesenheit: Die Stunden ruhen bis zu 3 Monate, wenn die für Mitgliedschaft verantwortliche Person vorher informiert wird
+  - Unter den Erwartungen in 3 aufeinanderfolgenden Monaten: Verfahren nach dem Rechenschaftsprotokoll
+- Verweis auf ordnungsgemäßes Verfahren:
+  - „Jeder erzwungene Austritt und jede Zugangsbeschränkung folgt dem ordnungsgemäßen Verfahren der Schicht 4 und dem Austrittsprotokoll.“
+- Zustimmung:
+  - „Ich habe alle RCOS-Core-Artefakte durchgesehen und stimme dieser Vereinbarung sowie den Regeln von Schicht 0 und Schicht 1 in den hier aufgeführten Versionen ausdrücklich zu.“
+- Unterschriften:
+  - Mitglied: Name, Datum, Unterschrift
+  - Für die Gemeinschaft (für Mitgliedschaft verantwortliche Person): Name, Datum, Unterschrift
+
+## B.8 Beispiel Austritts- & Trennungsprotokoll (Auszug)
 
 - Freiwilliger Austritt:
-  - Schriftliche Mitteilung an die für Mitgliedschaft verantwortliche Person; der Austritt wird 30 Tage später wirksam oder früher nach Vereinbarung
-  - Keine Begründung nötig; keine Austrittsgebühr oder Strafe
+  - Jederzeit möglich durch schriftliche Mitteilung an die für Mitgliedschaft verantwortliche Person; keine Genehmigung oder Begründung nötig; keine Austrittsgebühr oder Strafe
+  - Das Mitglied bestimmt das Austrittsdatum; 30 Tage für die Übergabe werden erbeten, nicht verlangt
 - Trennung:
-  - Vor dem Austrittsdatum: Rollen übergeben wie im Rollenregister beschrieben; offene Aufgaben neu verteilt
+  - Vor dem Austrittsdatum, soweit die Zeit reicht: Rollen übergeben wie im Rollenregister beschrieben; offene Aufgaben neu verteilt
   - Am Austrittsdatum: Schlüssel, Konten und gemeinsame Werkzeuge zurückgegeben oder gesperrt; Zeitguthaben verfallen (kein Geldwert)
   - Innerhalb von 60 Tagen nach dem Austrittsdatum: private Gegenstände entfernt; gemeinsame Vermögenswerte bleiben bei der Gemeinschaft
   - Innerhalb von 90 Tagen nach dem Austrittsdatum: offene Erstattungen beglichen
 - Erzwungener Austritt:
   - Nur nach Abschluss der Verantwortlichkeits-Prüfung und eines etwaigen Einspruchs (Konfliktlösungsleiter, Stufen 4–6)
   - Entschieden vom Allgemeinen Kreis wie in der Entscheidungsmatrix festgelegt; das Mitglied erhält Entscheidung und Begründung schriftlich
+- Suspendierung:
+  - Nur durch Entscheidung der Verantwortlichkeits-Prüfung, für höchstens 3 Monate, mit einem von Anfang an festgelegten Prüfungsdatum
+  - Endet mit der Wiederherstellung der Rechte oder dem Beginn des Prozesses für erzwungenen Austritt; sie kann in derselben Sache nicht erneuert werden
 - Nach dem Austritt:
   - Status als Ausgetretenes Mitglied dokumentiert; Rechte, die nicht an die Mitgliedschaft gebunden sind (eigene Unterlagen, ausstehende Zahlungen), bleiben bestehen
-
-## B.8 Beispiel Mitgliedschaftsstatus-Register (Auszug)
-
-| Status | Rechte | Pflichten | Eintrittsbedingung | Austrittsbedingung |
-|---|---|---|---|---|
-| Bewerber:in | Offene Treffen besuchen; alle Artefakte von Schicht 0 und Schicht 1 lesen | Onboarding-Schritte 1–2 abschließen | Schriftliche Bewerbung zur Prüfung angenommen | Als Probemitglied aufgenommen, zurückgezogen oder mit Begründung abgelehnt |
-| Probemitglied | Gemeinsame Räume nutzen; operativen Kreisen beitreten; im Allgemeinen Kreis sprechen, keine Stimme bei strategischen oder konstitutionellen Entscheidungen | 8 Beitragsstunden pro Monat; Onboarding abschließen | Onboarding abgeschlossen und Aufnahmeentscheidung dokumentiert | Übergangsentscheidung nach 3 Monaten: Vollmitglied, eine Verlängerung um bis zu 3 Monate oder Austritt |
-| Vollmitglied | Alle Teilnahmerechte laut Entscheidungsmatrix; kann jede Rolle übernehmen | 12 Beitragsstunden pro Monat; Invarianten und Identitätsbeschränkungen einhalten | Positive Übergangsentscheidung dokumentiert | Freiwilliger Austritt oder erzwungener Austritt nach dem Austritts- & Trennungsprotokoll |
-| Suspendiertes Mitglied (optional) | Wohn- und Austrittsrechte bleiben; keine Rollen oder Stimmen | Am vereinbarten Reparaturplan mitwirken | Entscheidung der Verantwortlichkeits-Prüfung, für höchstens 3 Monate | Prüfungsdatum: Rechte wiederhergestellt oder Prozess für erzwungenen Austritt beginnt |
-| Ausgetretenes Mitglied | Zugang zu eigenen Unterlagen; Begleichung ausstehender Zahlungen | Schlüssel und gemeinsames Eigentum zurückgeben | Austrittsdatum dokumentiert | Keine; ein Wiedereintritt beginnt erneut als Bewerber:in |
-
-- Registereintrag (pro Person): Name, aktueller Status, seit (Datum), Link zum Entscheidungsprotokoll
-- Jede Person hat zu jedem Zeitpunkt genau einen Status
 
 ## B.9 Beispiel Entscheidungsmatrix (Auszug)
 

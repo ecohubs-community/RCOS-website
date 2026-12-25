@@ -2,7 +2,7 @@
 
 # Exit & Separation Protocol
 
-- **Generated:** 2026-11-06
+- **Generated:** 2026-12-25
 - **Source (latest version):** [https://rcos.ecohubs.community/articles/rcos-templates/layer-1/exit-protocol](https://rcos.ecohubs.community/articles/rcos-templates/layer-1/exit-protocol)
 - **All RCOS templates:** [https://rcos.ecohubs.community/articles/rcos-templates](https://rcos.ecohubs.community/articles/rcos-templates)
 
@@ -29,12 +29,14 @@ A community that is hard to leave is not a community — it is a trap. Voluntary
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-Describe the channel for submitting exit, time-to-revocation of access, what records are retained, and the resulting state transition.
+The first two points come from the standard; keep them. Then describe the channel for submitting exit, time-to-revocation of access, what records are retained, and the resulting state transition. You can ask for a handover, but it cannot be a condition for leaving.
 
 </details>
 
+- A member can leave the community at any time. Leaving needs no approval and is never punished.
+- Leaving ends only the rights tied to membership. All other rights remain.
 - _<How a member submits a voluntary exit; reasons optional.>_
-- _<Notice period or handover expectation, if any.>_
+- _<Handover request, if any (e.g. two weeks to hand over roles); it does not delay or prevent the exit.>_
 - _<Time-to-revocation of access (e.g. within 24 hours of confirmation).>_
 - _<What is retained — contribution history, recognition records — and what is removed.>_
 - _<Resulting state transition (e.g. to Exited Member).>_
@@ -54,11 +56,12 @@ Removal is the sharpest power the community holds over a person. If it can be ex
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-State that forced exit can only follow a concluded Layer 4 accountability process. Define notification, access revocation, retained records, re-application block, and decision-record privacy.
+The first two points come from the standard; keep them. Then define notification, access revocation, retained records, re-application block, and decision-record privacy.
 
 </details>
 
-- _<Forced exit may only result from a concluded Layer 4 accountability process with a documented decision.>_
+- Forced exit only results from a concluded Layer 4 accountability process with a documented decision.
+- Forced exit ends only the rights tied to membership. All other rights remain.
 - _<Affected member must be notified in writing with reason and decision-record reference before access is revoked.>_
 - _<Time-to-revocation of access (e.g. within 24 hours of decision).>_
 - _<What is retained, what is removed.>_
@@ -79,11 +82,13 @@ A poorly-designed suspension state is worse than none — it becomes a soft exit
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-Either define suspension explicitly (entry conditions, time limits, rights during suspension, review mechanism, exit) or state that no formal suspension exists. Do not leave this section ambiguous.
+Either define suspension explicitly (entry conditions, time limits, rights during suspension, review mechanism, exit) or state that no formal suspension exists. Do not leave this section ambiguous. The last sentence comes from the standard; keep it in both cases.
 
 </details>
 
 _<Either: define suspension state with entry conditions, maximum duration, rights during suspension, mandatory review mechanism, and exit; or: state that formal suspension is not currently defined.>_
+
+Suspension is never used as an indefinite or punitive substitute for exit.
 
 ## Asset, Role, and Responsibility Separation
 
@@ -99,7 +104,7 @@ When someone leaves, every unclosed thread — a role nobody vacated, a wallet k
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-Provide a checklist applied to both voluntary and forced exits. Include role vacation, task release, financial-instrument access removal, platform admin revocation, and resolution of outstanding obligations.
+Provide a checklist applied to both voluntary and forced exits. Include role vacation, task release, financial-instrument access removal, platform admin revocation, return of shared property, money owed in either direction, and resolution of outstanding obligations. For each step, say by when it is done: before the exit date, on it, or within X days after it.
 
 </details>
 
@@ -109,7 +114,9 @@ The following separation steps apply to both voluntary and forced exits:
 - _<Ongoing tasks must be released or handed over.>_
 - _<Treasury / wallet / signing access must be removed.>_
 - _<All administrative access to platforms must be revoked.>_
-- _<Outstanding obligations resolved or transferred before exit is finalised where possible.>_
+- _<Shared property (keys, tools, equipment) returned; private belongings removed, e.g. within 60 days after the exit date.>_
+- _<Money owed in either direction settled, e.g. within 90 days after the exit date.>_
+- _<Shared property (keys, tools, equipment) returned; private belongings removed, e.g. within 60 days after the exit date.>_
 
 ---
 
