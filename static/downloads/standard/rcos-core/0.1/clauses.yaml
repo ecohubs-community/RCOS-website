@@ -2396,8 +2396,7 @@
       gouvernés.
     pt-br: >-
       Para recursos privados, a comunidade NÃO DEVE exercer autoridade além do que está
-      explicitamente declarado no escopo, nos acordos de associação ou em outros artefatos
-      governados.
+      explicitamente declarado no escopo, nos acordos de filiação ou em outros artefatos governados.
   disposition: defined_by_section
   referencedBy:
     - internal-economy-protocol.commons-vs-private-classification

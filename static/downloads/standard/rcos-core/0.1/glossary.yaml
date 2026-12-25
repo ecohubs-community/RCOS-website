@@ -657,7 +657,7 @@
     pt-br:
       term: Membro
       definition: >-
-        Uma pessoa que entrou explicitamente na comunidade por meio do processo de associação
+        Uma pessoa que entrou explicitamente na comunidade por meio do processo de filiação
         definido.
   definedBy: membership-state-registry.defined-membership-states
 - key: optional-module
@@ -714,7 +714,7 @@
       term: Registro (Registry)
       definition: >-
         Um artefato que mantém um conjunto de entradas autoritativas (ex.: papéis, recursos, estados
-        de associação) com clareza sobre propriedade, regras de atualização e histórico de versões.
+        de filiação) com clareza sobre propriedade, regras de atualização e histórico de versões.
 - key: reference-implementation
   i18n:
     en:
