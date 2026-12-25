@@ -17,26 +17,34 @@
 
 *RCOS clauses: [6.1.1](https://rcos.ecohubs.community/standard/core/0.1/layer-4-conflict-repair-accountability#6.1.1), [6.1.2](https://rcos.ecohubs.community/standard/core/0.1/layer-4-conflict-repair-accountability#6.1.2), [6.1.3](https://rcos.ecohubs.community/standard/core/0.1/layer-4-conflict-repair-accountability#6.1.3), [6.1.4](https://rcos.ecohubs.community/standard/core/0.1/layer-4-conflict-repair-accountability#6.1.4), [6.1.5](https://rcos.ecohubs.community/standard/core/0.1/layer-4-conflict-repair-accountability#6.1.5), [6.5.3](https://rcos.ecohubs.community/standard/core/0.1/layer-4-conflict-repair-accountability#6.5.3), [6.6.4](https://rcos.ecohubs.community/standard/core/0.1/layer-4-conflict-repair-accountability#6.6.4), [6.7.1](https://rcos.ecohubs.community/standard/core/0.1/layer-4-conflict-repair-accountability#6.7.1)*
 
-| Class | Entry criteria | Entry point | Initial response window | Documentation |
+| Class | Entry criteria | Response priority and window | Resolution pathway (entry step) | Documentation and privacy |
 |---|---|---|---|---|
-| _<Interpersonal>_ | _<member-to-member friction>_ | _<Step 1>_ | _<window>_ | _<from which step>_ |
-| _<Role-based>_ | _<role-performance dispute>_ | _<...>_ | _<...>_ | _<...>_ |
-| _<Structural>_ | _<governance-process dispute>_ | _<...>_ | _<...>_ | _<...>_ |
-| _<Ethical / obligation breach>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
-| _<Safety-critical>_ | _<credible safety risk, coercion, abuse, or threats>_ | _<bypasses earlier steps>_ | _<short window>_ | _<from intake; immediate action permitted>_ |
+| **Interpersonal** — between individuals | _<e.g. member-to-member friction>_ | _<window>_ | _<Step 1>_ | _<from which step; who may see it>_ |
+| **Role-based** — authority, responsibility, or mandate disputes | _<e.g. role-performance dispute>_ | _<...>_ | _<...>_ | _<...>_ |
+| **Structural** — systemic incentives, rules, or resource allocation | _<e.g. governance-process dispute>_ | _<...>_ | _<...>_ | _<...>_ |
+| **Ethical or boundary violation** — violation of declared norms, scope, or safety boundaries | _<e.g. breach of a Membership Agreement obligation>_ | _<...>_ | _<...>_ | _<...>_ |
+| **Safety-critical** — credible safety risks, coercion, abuse, or threats | _<how a risk is judged credible>_ | _<short window>_ | _<bypasses earlier steps>_ | _<from intake; who may see it>_ |
 
-> Safety-critical conflicts override participation rights, role continuity, and operational convenience.
+> A conflict with credible safety risks, coercion, abuse, or threats is always classified as safety-critical and triggers the elevated safeguards below.
+> Physical, psychological, and child safety come before participation rights, role continuity, and reputational concerns.
+> Misclassifying a conflict, or avoiding classification, is a process failure and gets reviewed.
 
 ## Resolution Ladder Steps
 
 *RCOS clauses: [6.2.1](https://rcos.ecohubs.community/standard/core/0.1/layer-4-conflict-repair-accountability#6.2.1), [6.2.2](https://rcos.ecohubs.community/standard/core/0.1/layer-4-conflict-repair-accountability#6.2.2), [6.2.3](https://rcos.ecohubs.community/standard/core/0.1/layer-4-conflict-repair-accountability#6.2.3), [6.2.4](https://rcos.ecohubs.community/standard/core/0.1/layer-4-conflict-repair-accountability#6.2.4), [6.2.5](https://rcos.ecohubs.community/standard/core/0.1/layer-4-conflict-repair-accountability#6.2.5), [6.5.3](https://rcos.ecohubs.community/standard/core/0.1/layer-4-conflict-repair-accountability#6.5.3), [6.6.1](https://rcos.ecohubs.community/standard/core/0.1/layer-4-conflict-repair-accountability#6.6.1)*
+
+**Raising a conflict:** _<how and with whom a member raises a conflict; where it is logged; who acknowledges it and by when; how the parties are notified and invited to take part.>_
 
 1. **Direct conversation** — _<parties attempt to resolve privately; window; outcome rules.>_
 2. **Facilitated dialogue** — _<facilitator hosts conversation; confidentiality; window; outcome rules.>_
 3. **Accountability intake** — _<formal written record opened; submissions; window; outcome rules.>_
 4. **Accountability review** — _<structured review; both parties present; written recommendation; window; outcome rules.>_
 5. **Governance decision** — _<minimum-necessary disclosure to Full Members; deliberation period; vote mechanism and threshold.>_
-6. **Separation process** — _<coordinated with the Exit & Separation Protocol; minimum re-application block.>_
+6. **Separation process** — follows the Exit & Separation Protocol (Layer 1). _<Minimum re-application block.>_
+
+> Every member can use this process, regardless of social status, seniority, charisma, or closeness to decision-makers.
+> An unresolved conflict moves on through these steps and never bypasses the Decision Matrix (Layer 2).
+> Ignoring, suppressing, or normalizing an unresolved conflict is a violation of this system.
 
 ## Non-Response, Withdrawal, and Deadlock
 
@@ -78,13 +86,15 @@
 
 *RCOS clauses: [6.3.1](https://rcos.ecohubs.community/standard/core/0.1/layer-4-conflict-repair-accountability#6.3.1), [6.3.2](https://rcos.ecohubs.community/standard/core/0.1/layer-4-conflict-repair-accountability#6.3.2), [6.3.3](https://rcos.ecohubs.community/standard/core/0.1/layer-4-conflict-repair-accountability#6.3.3), [6.3.4](https://rcos.ecohubs.community/standard/core/0.1/layer-4-conflict-repair-accountability#6.3.4), [6.3.5](https://rcos.ecohubs.community/standard/core/0.1/layer-4-conflict-repair-accountability#6.3.5), [6.5.3](https://rcos.ecohubs.community/standard/core/0.1/layer-4-conflict-repair-accountability#6.5.3), [6.6.2](https://rcos.ecohubs.community/standard/core/0.1/layer-4-conflict-repair-accountability#6.6.2)*
 
-- **Anti-retaliation:** _<retaliation against a member raising a conflict in good faith is itself grounds for an accountability process.>_
+- **Anti-retaliation:** Nobody is retaliated against for raising a concern, requesting mediation, providing testimony or evidence, or taking part in a review or appeal. _<Consequence of retaliation, e.g. grounds for an accountability process.>_
 - **Bad-faith complaints:** _<deliberately false complaints may trigger an accountability process against the complainant.>_
 - **Facilitator conflict of interest:** _<see Facilitator Selection and Replacement.>_
-- **Process pause:** _<either party may pause once for up to X days by written notice.>_
-- **Safety-critical immediate action:** _<facilitator may recommend a temporary access restriction pending review; review window.>_
-- **Power differential — separate intake channel:** _<where a power differential exists, the affected member may submit intake directly to a body other than the standard Facilitator.>_
+- **Process pause:** _<either party may pause once for up to X days by written notice; not in safety-critical cases.>_
+- **Safety-critical immediate action:** _<which protective actions may be taken before the process is complete, e.g. temporary separation, restricted access, or role suspension; who decides; when they are reviewed.>_
+- **Power differential:** When one party has more power than the other, elevated safeguards always apply. _<Which ones, e.g. external facilitation, a separate intake channel, limits on role authority, or higher evidence standards before sanctions.>_
 - **Role suspension during review:** _<Full Members may temporarily suspend a role holder's delegated authority during review without constituting forced exit.>_
+
+> Safety safeguards come before participation rights, role continuity, and operational convenience.
 
 ---
 

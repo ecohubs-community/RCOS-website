@@ -9,7 +9,7 @@
 - **Statut :** Modèle — à adapter pour ta communauté
 - **Référence RCOS :** [§2.3](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-0-identity-scope#2.3), [§2.5](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-0-identity-scope#2.5)
 
-> Les invariants sont des contraintes qui NE DOIVENT PAS être violées tant qu'ils sont en vigueur. Aucune décision, aucun rôle, processus ou mesure d'urgence ne PEUT outrepasser un invariant. En cas de conflit entre un invariant et toute autre règle, l'invariant prévaut.
+> Liste chaque invariant de ta communauté : les contraintes strictes qui ne doivent pas être violées tant qu'elles sont en vigueur. Ce qui entre en conflit avec un invariant doit céder.
 
 ---
 
@@ -25,6 +25,10 @@
 | INV-004 | _<Énoncé de l'invariant.>_ | <AAAA-MM-JJ> | [lien] |
 | INV-005 | _<Énoncé de l'invariant.>_ | <AAAA-MM-JJ> | [lien] |
 | INV-006 | _<Énoncé de l'invariant, p. ex. La sécurité physique, psychologique et celle des enfants prévaut toujours sur les droits de participation, la continuité des rôles et les préoccupations de réputation.>_ | <AAAA-MM-JJ> | [lien] |
+
+- Les invariants s'appliquent à toutes les couches de RCOS.
+- Aucune décision, aucun rôle, aucun processus ni aucune mesure d'urgence ne peut outrepasser un invariant. En cas de conflit entre un invariant et toute autre règle, l'invariant prévaut.
+- Les invariants ne peuvent être ajoutés, modifiés ou supprimés que par une décision Constitutionnelle telle que définie dans la Matrice de décision (Couche 2), nécessitant _<seuil>_ et une période de ratification d'au moins _<durée>_. La modification est mise en œuvre selon le Protocole de changement (Couche 6) et enregistrée dans l'Historique des versions (Couche 6).
 
 ---
 

@@ -1,5 +1,5 @@
 lang: es
-sourceHash: 'e496a4e4'
+sourceHash: '405b448b'
 title: Núcleo RCOS
 intro: ''
 sections:
@@ -298,3 +298,4 @@ sections:
           - [v0.1](/standard/core/0.1) — Versión inicial
             - 2026-12-04 (editorial, no normativo; ninguna cláusula cambió): el Apéndice B añade ejemplos para los diez artefactos obligatorios restantes, de modo que ahora cada artefacto obligatorio tiene uno, y ordena todos los ejemplos por capa (B.1–B.22 renumerados). La fila de la Capa 0 en el Apéndice C.3 ahora incluye el Registro de Restricciones de Identidad.
             - 2026-12-25 (editorial, no normativo; ninguna cláusula cambió): el Apéndice B presenta los ejemplos de la Capa 1 en el orden en que se usan (B.5–B.8 renumerados: Registro de Estados de Membresía, Protocolo de Incorporación, Acuerdo de Membresía, Protocolo de Salida y Separación) y los completa con limitaciones por estado, criterios de admisión, reglas de la prueba, límites y derechos correspondientes para las obligaciones, firmas y suspensión. En el ejemplo de salida, la salida voluntaria ya no depende de un preaviso de 30 días.
+            - 2026-12-25 (editorial, no normativo; ninguna cláusula cambió): el Apéndice B completa los ejemplos de las Capas 2–6 (B.9, B.10, B.12–B.14, B.16–B.22) con elementos que el estándar exige y que faltaban en los ejemplos, como los recursos comunes y privados, las reservas y los límites de deuda, las clases de conflicto, el traspaso de roles, y el rechazo y la transición de los cambios. En B.21, un cambio en la Matriz de Decisiones es ahora una decisión constitucional, como exige la cláusula 4.1.4; en B.9, los roles los nombra el círculo al que pertenecen. El ejemplo de la Declaración de Alcance (B.2) incluye ahora también las actividades y responsabilidades, y la regla para todo lo que no figura en la lista.

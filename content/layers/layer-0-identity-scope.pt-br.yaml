@@ -1,5 +1,5 @@
 lang: pt-br
-sourceHash: '70c564af'
+sourceHash: '652c6e4f'
 title: Camada 0 - Identidade e Escopo
 head: '**Que problema esta comunidade existe para resolver?**'
 sections:
@@ -14,35 +14,45 @@ sections:
       Define o que a comunidade governa e pelo que é responsável.
       Propósito: prevenir a expansão silenciosa do escopo e a confusão de poder.
 
-      * **Ativos físicos (terra, edificações)**
-      * **Infraestrutura compartilhada**
-      * **Atividades econômicas**
-      * **Entidades jurídicas**
+      * **Ativos (terra, edificações, fundos, infraestrutura compartilhada, entidades jurídicas)**
+      * **Domínios de decisão**
+      * **Atividades e responsabilidades sob controle coletivo**
       * **Fronteiras geográficas ou digitais**
+      * **O que está explicitamente fora do escopo**
   invariants:
     title: '**Invariantes**'
     md: |-
       Inegociáveis explicitamente definidos.
-      Propósito: criar limites rígidos que nem mesmo o consenso pode sobrepor casualmente.
+      Propósito: criar limites rígidos que nenhuma decisão, papel ou medida emergencial pode sobrepor.
 
-      * **O que *não pode* ser mudado sem dissolução ou reinício**
+      * **O que *nunca* deve ser violado enquanto estiver em vigor**
+      * **Só muda pelo processo constitucional, nunca por uma decisão comum**
 
       #### Exemplos
 
       * "A terra não pode ser vendida"
       * "Esta comunidade é não-especulativa"
       * "Regras de segurança das crianças sobrepõem todas as outras decisões"
+  identity-constraints:
+    title: '**Restrições de identidade**'
+    md: |-
+      Limites declarados que afetam quem pode participar, como as pessoas se comportam ou como a comunidade é governada.
+      Propósito: nenhuma regra não escrita sobre quem pertence.
+
+      * **Limites éticos ou comportamentais**
+      * **Pré-requisitos de participação**
+      * **Restrições culturais ou ecológicas inegociáveis**
   artifacts:
     title: '**Artefatos**'
     md: |-
       * Carta de Propósito
-        * Propósito principal (1 frase)
+        * Exatamente um propósito principal
         * Propósitos secundários (lista delimitada)
         * Condições para mudança de propósito
       * Declaração de Escopo
-        * O que está dentro da governança
+        * O que está dentro da governança: ativos, domínios de decisão, atividades e responsabilidades
         * O que está fora da governança
-        * Interfaces com o mundo externo
+        * A regra padrão: o que não for declarado dentro do escopo está fora dele
       * Registro de Invariantes
         * Cada invariante, listado explicitamente
         * Que os invariantes se aplicam a todas as camadas e prevalecem sobre qualquer outra regra
@@ -55,13 +65,15 @@ sections:
     title: '**Invariantes da Camada**'
     md: |-
       * **Invariante 0.1: Propósito principal único**
-        Uma comunidade DEVE ter exatamente um propósito principal em qualquer momento dado.
+        Uma comunidade deve ter exatamente um propósito principal em qualquer momento dado.
       * **Invariante 0.2: Escopo governado explícito**
-        Todos os ativos, domínios e responsabilidades sob a governança da comunidade DEVEM ser explicitamente declarados.
+        Todos os ativos, domínios e responsabilidades sob a governança da comunidade devem ser explicitamente declarados.
       * **Invariante 0.3: Espaço não-governado declarado**
         Qualquer coisa não listada como "dentro do escopo" está explicitamente *fora do escopo* e não está sujeita à autoridade da comunidade.
       * **Invariante 0.4: Invariantes protegidos**
-        Invariantes declarados NÃO DEVEM ser mudados sem seguir o mais alto limiar constitucional ou dissolução.
+        Nenhuma decisão, papel ou medida emergencial pode se sobrepor a um invariante declarado. Os invariantes só mudam pelo processo de mudança constitucional.
+      * **Invariante 0.5: Sem restrições de identidade informais**
+        Restrições que afetam a participação, o comportamento ou a governança devem ser declaradas, testáveis e aplicadas somente por processos definidos.
 
       ## Regras de Explicitude
   must-be-explicit:
@@ -69,8 +81,10 @@ sections:
     md: |-
       * Propósito principal
       * Escopo governado (ativos, domínios, autoridade)
+      * O que está fora do escopo
       * Invariantes declarados
-      * Condições para mudança de propósito
+      * Restrições de identidade, e como são verificadas e aplicadas
+      * Condições para mudar o propósito, o escopo, um invariante ou uma restrição de identidade
 
       **Por quê:** ambiguidade aqui cria tomadas silenciosas de poder.
   may-be-explicit:

@@ -27,7 +27,7 @@ A vote without a predefined mechanism, threshold, and deliberation window is an 
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-State the voting platform, the threshold for each decision type, the deliberation period, the tie rule, the re-vote rule, and any delegated-authority spending or scope limit.
+State the voting platform, the threshold for each decision type, the deliberation period, the tie rule, the re-vote rule, and any delegated-authority spending or scope limit. The sentence below the list comes from the standard; keep it.
 
 </details>
 
@@ -40,6 +40,8 @@ State the voting platform, the threshold for each decision type, the deliberatio
 - **Reasoned objection:** _<define what qualifies as a reasoned objection — cite a specific consideration not raised during deliberation; general disagreement does not qualify.>_
 - **Delegated authority spending limit:** _<e.g. €0; or define a threshold under which delegated spending is allowed.>_
 - _<Other voting principles your community wants to declare.>_
+
+Collective decisions are made only through the mechanisms defined in this matrix, never through informal or ad hoc ones.
 
 ---
 
@@ -57,7 +59,7 @@ If the rules for who decides what live in people's heads, authority becomes what
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-For each decision domain (membership, treasury, platform, partnerships, governance, etc.), set the decision type, the authorized body, who is eligible to participate, the mechanism, threshold, blocking conditions, and escalation path.
+For each decision domain (membership, treasury, platform, partnerships, governance, etc.), set the decision type, the authorized body, who is eligible to participate, the mechanism, threshold, blocking conditions, and escalation path. The last two rows and the note on validity come from the standard; keep them. For those two rows, you only decide how the constitutional decision is made.
 
 </details>
 
@@ -66,8 +68,10 @@ For each decision domain (membership, treasury, platform, partnerships, governan
 | _<e.g. Membership admission>_ | _<Operational / Strategic / Constitutional>_ | _<role or body>_ | _<who participates>_ | _<vote / delegated>_ | _<threshold>_ | _<blocking conditions>_ | _<escalation path>_ |
 | _<e.g. Treasury spending — small>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
 | _<e.g. Treasury spending — large>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
-| _<e.g. Governance rule changes>_ | _<Constitutional>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
-| _<e.g. Primary purpose / invariant changes>_ | _<Constitutional>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
+| Changes to the governance system | Constitutional | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
+| Changes to purpose, scope, invariants, or identity constraints (Layer 0) | Constitutional | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
+
+> **Validity:** A decision made outside this matrix is invalid. Every member can read the matrix at any time.
 
 > **Operational role holders:** Each operational decision is executed by the named role holder responsible for that domain, acting within their defined scope per the Role Registry (Layer 5). Where a decision spans multiple domains, each role holder acts within their own scope.
 
@@ -85,15 +89,16 @@ Without a type, every decision gets handled at whatever speed and scrutiny happe
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-Define each decision type by what it covers, who executes it, what process it requires, and how disputes about classification are resolved.
+What each type covers comes from the standard; keep it. Add who executes each type, what process it requires, and where the line to Strategic runs in your community (e.g. an amount of money). Say who settles disputes about classification.
 
 </details>
 
-- **Operational** — _<day-to-day functioning within existing rules; executed by the relevant role holder without a vote.>_
-- **Strategic** — _<long-term direction, significant resource allocation, creation/removal of major structures; requires a Full Member vote with a defined deliberation period.>_
-- **Constitutional** — _<changes to Layer 0 (purpose, scope, invariants) or to the governance system itself; requires a Full Member vote, supermajority, and a ratification period.>_
+- **Operational** — day-to-day functioning and execution within existing rules. _<Process, e.g. executed by the relevant role holder without a vote.>_
+- **Strategic** — long-term direction, allocation of significant resources, or creation/removal of major structures. _<What counts as significant or major here, e.g. spending above €X; process, e.g. a Full Member vote with a defined deliberation period.>_
+- **Constitutional** — changes to Layer 0 (purpose, scope, invariants, identity constraints) or to the governance system itself. _<Process, e.g. a Full Member vote, supermajority, and a ratification period.>_
+- _<Who settles a dispute about the type of a decision.>_
 
-> If a decision cannot be clearly classified, it defaults to the higher-impact type.
+> Every collective decision has exactly one of these types. If it cannot be clearly classified, it defaults to the higher-impact type.
 
 ---
 

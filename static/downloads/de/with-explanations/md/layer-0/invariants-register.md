@@ -9,7 +9,7 @@
 - **Status:** Vorlage — für deine Gemeinschaft anpassen
 - **RCOS-Referenz:** [§2.3](https://rcos.ecohubs.community/de/standard/core/0.1/layer-0-identity-scope#2.3), [§2.5](https://rcos.ecohubs.community/de/standard/core/0.1/layer-0-identity-scope#2.5)
 
-> Invarianten sind Rahmenbedingungen, die DÜRFEN NICHT verletzt werden, solange sie in Kraft sind. Keine Entscheidung, Rolle, Prozess oder Notfallmaßnahme darf eine Invariante außer Kraft setzen. Entsteht ein Konflikt zwischen einer Invariante und einer anderen Regel, hat die Invariante Vorrang.
+> Listet jede Invariante eurer Gemeinschaft auf: die harten Grenzen, die nicht verletzt werden dürfen, solange sie in Kraft sind. Was einer Invariante widerspricht, muss weichen.
 
 ---
 
@@ -27,7 +27,7 @@ Invarianten sind der harte Boden des Systems — Dinge, die auch unter Druck, in
 <details data-kind="instructions">
 <summary>So füllst du das aus</summary>
 
-Jede Invariante ist eine harte Rahmenbedingung. Halte sie wenige, spezifisch und absolut — so formuliert, dass jede Verletzung eindeutig erkennbar ist. Häufige Kategorien: Zweckschutz, Rückverfolgbarkeit von Autorität, Austrittsrechte, ideologische Neutralität, Nicht-Extraktion, Sicherheitsvorrang.
+Jede Invariante ist eine harte Grenze. Haltet sie wenige, spezifisch und absolut — so formuliert, dass jede Verletzung eindeutig erkennbar ist. Häufige Kategorien: Zweckschutz, Rückverfolgbarkeit von Autorität, Austrittsrechte, ideologische Neutralität, Nicht-Extraktion, Sicherheitsvorrang. Die Regeln unter der Tabelle stammen aus dem Standard; behaltet sie bei und tragt den Schwellenwert und die Ratifizierungsfrist ein.
 
 </details>
 
@@ -39,6 +39,10 @@ Jede Invariante ist eine harte Rahmenbedingung. Halte sie wenige, spezifisch und
 | INV-004 | _<Invariantenaussage.>_ | <JJJJ-MM-TT> | [Link] |
 | INV-005 | _<Invariantenaussage.>_ | <JJJJ-MM-TT> | [Link] |
 | INV-006 | _<Invariantenaussage, z. B. Körperliche, psychische und Kindersicherheit haben stets Vorrang vor Teilnahmerechten, Rollenkontinuität und Reputationsbelangen.>_ | <JJJJ-MM-TT> | [Link] |
+
+- Invarianten gelten in allen Schichten von RCOS.
+- Keine Entscheidung, keine Rolle, kein Prozess und keine Notfallmaßnahme darf eine Invariante außer Kraft setzen. Widerspricht eine Invariante einer anderen Regel, hat die Invariante Vorrang.
+- Invarianten dürfen nur durch eine konstitutionelle Entscheidung gemäß der Entscheidungsmatrix (Schicht 2) hinzugefügt, geändert oder entfernt werden, die _<Schwellenwert>_ und eine Ratifizierungsfrist von mindestens _<Dauer>_ erfordert. Die Änderung wird über das Änderungsprotokoll (Schicht 6) umgesetzt und in der Versionshistorie (Schicht 6) festgehalten.
 
 ---
 

@@ -30,36 +30,40 @@ sections:
       - id: instructions
         kind: instructions
         summary: How to fill this in
-        body: List the specific events that obligate a Learning Log entry. State who owns the log and the synthesis cadence.
+        body: The first four events and the sentence below the list come from the standard; keep them and say what "major" means for you. Add further events, state who owns the log, and set the synthesis cadence.
       - id: m1
         kind: md
         md: 'An entry MUST be added when any of the following occur:'
       - id: m2
         kind: md
         md: |-
-          - _<A governance decision is reversed, rolled back, or found to contradict another adopted rule.>_
+          - A major failure. _<What counts, e.g. a breakdown that caused harm, confusion, or repeated process failure.>_
+          - A major adaptation. _<What counts, e.g. a change that significantly alters how a layer functions.>_
+          - A reversal. _<What counts, e.g. a decision that is reversed, rolled back, or found to contradict another adopted rule.>_
+          - A systemic learning. _<What counts, e.g. the same problem appears a second time in a different place.>_
           - _<An experiment concludes (success, failure, or early termination).>_
           - _<A conflict escalates to the governance step of the Conflict Resolution Ladder.>_
-          - _<A structural or systemic failure is identified that caused harm, confusion, or repeated process breakdown.>_
-          - _<A major adaptation to community operations is adopted that significantly changes how a layer functions.>_
           - _<A near-miss: a situation that could have caused significant harm but was caught before it did.>_
           - _<Any event the community collectively identifies as worth learning from.>_
       - id: m3
         kind: md
-        md: _<Minor operational adjustments, routine decisions, and individual issues fully resolved at the early steps of the Conflict Resolution Ladder do not require a Learning Log entry.>_
+        md: '> Major failures and adaptations are never erased or hidden. Repeated failure patterns lead to a structural review, not to individual blame.'
       - id: m4
         kind: md
-        md: '**Ownership:** _<role responsible for ensuring entries are created and maintained.>_'
+        md: _<Minor operational adjustments, routine decisions, and individual issues fully resolved at the early steps of the Conflict Resolution Ladder do not require a Learning Log entry.>_
       - id: m5
         kind: md
-        md: '**Synthesis cadence:** _<the Learning Log is reviewed at the Reflection & Learning meeting; named role prepares a brief synthesis of entries since the last review, noting recurring patterns.>_'
+        md: '**Ownership:** _<role responsible for ensuring entries are created and maintained.>_'
       - id: m6
         kind: md
-        md: '---'
+        md: '**Synthesis cadence:** _<the Learning Log is reviewed at the Reflection & Learning meeting; named role prepares a brief synthesis of entries since the last review, noting recurring patterns.>_'
       - id: m7
         kind: md
-        md: _No entries yet. First entry will be added when the first learnable event occurs._
+        md: '---'
       - id: m8
+        kind: md
+        md: _No entries yet. First entry will be added when the first learnable event occurs._
+      - id: m9
         kind: md
         md: '---'
   - id: entry-format
@@ -78,7 +82,7 @@ sections:
       - id: instructions
         kind: instructions
         summary: How to fill this in
-        body: Use the template below for every entry. Each field forces a different lens on the event; do not skip the follow-up owner.
+        body: Use the template below for every entry. Each field forces a different lens on the event; do not skip the follow-up owner. The sentence below the template comes from the standard; keep it.
       - id: m1
         kind: md
         md: |-
@@ -87,9 +91,12 @@ sections:
 
           - **Trigger:** <What happened that prompted this entry>
           - **Layers/artifacts implicated:** <e.g. Layer 2 — Governance Protocol>
-          - **What occurred:** <Short narrative>
-          - **Signals that triggered action:** <What made this visible as a problem>
-          - **What changed or was tried:** <Decision, experiment, or rule change>
+          - **What occurred and why it mattered:** <Short narrative>
+          - **Signals, evidence, or thresholds that triggered action:** <What made this visible as a problem>
+          - **What was changed, attempted, or stopped:** <Decision, experiment, or rule change>
           - **Outcome:** <Result after review, if known>
           - **Follow-up owner and due date:** <Name / role and date, or "none">
           ```
+      - id: m2
+        kind: md
+        md: '> Members can read entries according to the information access rules in the Operations Manual (Layer 5).'

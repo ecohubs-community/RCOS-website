@@ -24,8 +24,9 @@
 | _<e.g. Finance Steward>_ | _<scope>_ | _<limits — spending cap>_ | _<duration>_ | _<basis>_ |
 | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
 
-> **Conflict-of-interest recusal:** A role holder may not exercise their delegated authority in any decision where they have a direct personal interest. In such cases, the decision is escalated through the governance process.
+> **Conflict-of-interest recusal:** _<e.g. A role holder may not exercise their delegated authority in any decision where they have a direct personal interest. In such cases, the decision is escalated through the governance process.>_
 
+> All authority is assigned to a role, circle, or body in this registry. No individual or body may exercise authority outside its assigned scope.
 > Authority must not be derived from charisma, seniority, ownership, or informal influence.
 > Temporary or emergency authority must be explicitly defined, time-bounded, and subject to review.
 

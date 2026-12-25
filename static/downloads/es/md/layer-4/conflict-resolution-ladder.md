@@ -17,26 +17,34 @@
 
 *Cláusulas RCOS: [6.1.1](https://rcos.ecohubs.community/es/standard/core/0.1/layer-4-conflict-repair-accountability#6.1.1), [6.1.2](https://rcos.ecohubs.community/es/standard/core/0.1/layer-4-conflict-repair-accountability#6.1.2), [6.1.3](https://rcos.ecohubs.community/es/standard/core/0.1/layer-4-conflict-repair-accountability#6.1.3), [6.1.4](https://rcos.ecohubs.community/es/standard/core/0.1/layer-4-conflict-repair-accountability#6.1.4), [6.1.5](https://rcos.ecohubs.community/es/standard/core/0.1/layer-4-conflict-repair-accountability#6.1.5), [6.5.3](https://rcos.ecohubs.community/es/standard/core/0.1/layer-4-conflict-repair-accountability#6.5.3), [6.6.4](https://rcos.ecohubs.community/es/standard/core/0.1/layer-4-conflict-repair-accountability#6.6.4), [6.7.1](https://rcos.ecohubs.community/es/standard/core/0.1/layer-4-conflict-repair-accountability#6.7.1)*
 
-| Clase | Criterios de entrada | Punto de entrada | Ventana de respuesta inicial | Documentación |
+| Clase | Criterios de entrada | Prioridad y ventana de respuesta | Vía de resolución (paso de entrada) | Documentación y privacidad |
 |---|---|---|---|---|
-| _<Interpersonal>_ | _<fricción entre miembros>_ | _<Paso 1>_ | _<ventana>_ | _<desde qué paso>_ |
-| _<Basado en roles>_ | _<disputa sobre desempeño del rol>_ | _<...>_ | _<...>_ | _<...>_ |
-| _<Estructural>_ | _<disputa sobre procesos de gobernanza>_ | _<...>_ | _<...>_ | _<...>_ |
-| _<Ético / incumplimiento de obligaciones>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
-| _<Crítico para la seguridad>_ | _<riesgo de seguridad creíble, coerción, abuso o amenazas>_ | _<omite pasos anteriores>_ | _<ventana corta>_ | _<desde la admisión; acción inmediata permitida>_ |
+| **Interpersonal** — entre personas | _<p. ej. fricción entre miembros>_ | _<ventana>_ | _<Paso 1>_ | _<desde qué paso; quién puede verlo>_ |
+| **Basado en roles** — disputas de autoridad, responsabilidad o mandato | _<p. ej. disputa sobre desempeño del rol>_ | _<...>_ | _<...>_ | _<...>_ |
+| **Estructural** — incentivos sistémicos, reglas o asignación de recursos | _<p. ej. disputa sobre procesos de gobernanza>_ | _<...>_ | _<...>_ | _<...>_ |
+| **Violación ética o de límites** — violación de normas declaradas, del alcance o de límites de seguridad | _<p. ej. incumplimiento de una obligación del Acuerdo de Membresía>_ | _<...>_ | _<...>_ | _<...>_ |
+| **Crítico para la seguridad** — riesgos de seguridad creíbles, coerción, abuso o amenazas | _<cuándo se considera creíble un riesgo>_ | _<ventana corta>_ | _<omite pasos anteriores>_ | _<desde la admisión; quién puede verlo>_ |
 
-> Los conflictos críticos para la seguridad prevalecen sobre los derechos de participación, la continuidad de roles y la conveniencia operativa.
+> Un conflicto con riesgos de seguridad creíbles, coerción, abuso o amenazas siempre se clasifica como crítico para la seguridad y activa las salvaguardas reforzadas de más abajo.
+> La seguridad física, psicológica e infantil prevalece sobre los derechos de participación, la continuidad de roles y las preocupaciones de reputación.
+> Clasificar mal un conflicto, o evitar clasificarlo, es un fallo del proceso y se revisa.
 
 ## Pasos de la Escalera de Resolución
 
 *Cláusulas RCOS: [6.2.1](https://rcos.ecohubs.community/es/standard/core/0.1/layer-4-conflict-repair-accountability#6.2.1), [6.2.2](https://rcos.ecohubs.community/es/standard/core/0.1/layer-4-conflict-repair-accountability#6.2.2), [6.2.3](https://rcos.ecohubs.community/es/standard/core/0.1/layer-4-conflict-repair-accountability#6.2.3), [6.2.4](https://rcos.ecohubs.community/es/standard/core/0.1/layer-4-conflict-repair-accountability#6.2.4), [6.2.5](https://rcos.ecohubs.community/es/standard/core/0.1/layer-4-conflict-repair-accountability#6.2.5), [6.5.3](https://rcos.ecohubs.community/es/standard/core/0.1/layer-4-conflict-repair-accountability#6.5.3), [6.6.1](https://rcos.ecohubs.community/es/standard/core/0.1/layer-4-conflict-repair-accountability#6.6.1)*
+
+**Plantear un conflicto:** _<cómo y ante quién plantea un miembro un conflicto; dónde se registra; quién acusa recibo y en qué plazo; cómo se notifica a las partes y se las invita a participar.>_
 
 1. **Conversación directa** — _<las partes intentan resolver en privado; ventana; reglas de resultado.>_
 2. **Diálogo facilitado** — _<un facilitador conduce la conversación; confidencialidad; ventana; reglas de resultado.>_
 3. **Admisión de rendición de cuentas** — _<se abre un registro escrito formal; presentaciones; ventana; reglas de resultado.>_
 4. **Revisión de rendición de cuentas** — _<revisión estructurada; ambas partes presentes; recomendación escrita; ventana; reglas de resultado.>_
 5. **Decisión de gobernanza** — _<divulgación mínima necesaria a los Miembros Plenos; período de deliberación; mecanismo de votación y umbral.>_
-6. **Proceso de separación** — _<coordinado con el Protocolo de Salida y Separación; período mínimo de bloqueo para re-solicitud.>_
+6. **Proceso de separación** — sigue el Protocolo de Salida y Separación (Capa 1). _<Período mínimo de bloqueo para re-solicitud.>_
+
+> Todos los miembros pueden usar este proceso, sin importar su estatus social, antigüedad, carisma o cercanía a quienes toman decisiones.
+> Un conflicto no resuelto avanza por estos pasos y nunca elude la Matriz de Decisiones (Capa 2).
+> Ignorar, suprimir o normalizar un conflicto no resuelto es una violación de este sistema.
 
 ## Falta de Respuesta, Retiro y Punto Muerto
 
@@ -78,13 +86,15 @@
 
 *Cláusulas RCOS: [6.3.1](https://rcos.ecohubs.community/es/standard/core/0.1/layer-4-conflict-repair-accountability#6.3.1), [6.3.2](https://rcos.ecohubs.community/es/standard/core/0.1/layer-4-conflict-repair-accountability#6.3.2), [6.3.3](https://rcos.ecohubs.community/es/standard/core/0.1/layer-4-conflict-repair-accountability#6.3.3), [6.3.4](https://rcos.ecohubs.community/es/standard/core/0.1/layer-4-conflict-repair-accountability#6.3.4), [6.3.5](https://rcos.ecohubs.community/es/standard/core/0.1/layer-4-conflict-repair-accountability#6.3.5), [6.5.3](https://rcos.ecohubs.community/es/standard/core/0.1/layer-4-conflict-repair-accountability#6.5.3), [6.6.2](https://rcos.ecohubs.community/es/standard/core/0.1/layer-4-conflict-repair-accountability#6.6.2)*
 
-- **Anti-represalias:** _<las represalias contra un miembro que plantea un conflicto de buena fe son en sí mismas motivo para un proceso de rendición de cuentas.>_
+- **Anti-represalias:** Nadie sufre represalias por plantear una preocupación, solicitar mediación, aportar testimonio o pruebas, o participar en una revisión o apelación. _<Consecuencia de las represalias, p. ej. motivo para un proceso de rendición de cuentas.>_
 - **Quejas de mala fe:** _<las quejas deliberadamente falsas pueden desencadenar un proceso de rendición de cuentas contra el denunciante.>_
 - **Conflicto de interés del facilitador:** _<ver Selección y Sustitución del Facilitador.>_
-- **Pausa del proceso:** _<cualquiera de las partes puede pausar una vez por hasta X días mediante aviso escrito.>_
-- **Acción inmediata en casos críticos para la seguridad:** _<el facilitador puede recomendar una restricción temporal de acceso pendiente de revisión; ventana de revisión.>_
-- **Diferencial de poder — canal de admisión separado:** _<cuando existe un diferencial de poder, el miembro afectado puede presentar la admisión directamente a un órgano distinto al Facilitador estándar.>_
+- **Pausa del proceso:** _<cualquiera de las partes puede pausar una vez por hasta X días mediante aviso escrito; no en casos críticos para la seguridad.>_
+- **Acción inmediata en casos críticos para la seguridad:** _<qué medidas de protección pueden tomarse antes de completar el proceso, p. ej. separación temporal, acceso restringido o suspensión de rol; quién decide; cuándo se revisan.>_
+- **Diferencial de poder:** Cuando una parte tiene más poder que la otra, siempre se aplican salvaguardas reforzadas. _<Cuáles, p. ej. facilitación externa, un canal de admisión separado, límites a la autoridad del rol o estándares de prueba más altos antes de sancionar.>_
 - **Suspensión de rol durante la revisión:** _<los Miembros Plenos pueden suspender temporalmente la autoridad delegada de un titular de rol durante la revisión sin que esto constituya una salida forzada.>_
+
+> Las salvaguardas de seguridad prevalecen sobre los derechos de participación, la continuidad de roles y la conveniencia operativa.
 
 ---
 

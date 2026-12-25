@@ -19,31 +19,35 @@
 
 _<Qualquer Membro Pleno pode propor uma mudança em qualquer artefato RCOS. Declare o canal de submissão.>_ Toda proposta deve incluir:
 
-- _<Resumo da mudança.>_
-- _<Camadas e artefatos afetados (com links).>_
-- _<Tipo de decisão (Operacional / Estratégica / Constitucional).>_
-- _<Justificativa.>_
-- _<Riscos e mitigações.>_
-- _<Plano de reversão.>_
-- _<Data de vigência proposta.>_
+- _<Resumo da mudança e por que ela é necessária.>_
+- Artefatos, camadas e seções afetados (com links).
+- Se é uma mudança permanente ou um experimento com prazo definido.
+- Tipo de decisão e caminho de decisão autorizado (conforme a Matriz de Decisão, Camada 2).
+- Efeito pretendido, escopo e riscos conhecidos.
+- Data de vigência e período de transição, se houver.
+- O que precisa ser migrado em papéis, acordos ou registros existentes.
+- _<Plano de reversão e o que o acionaria.>_
 
 ## Como as Propostas São Classificadas
 
 *Cláusulas RCOS: [8.1.2](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-6-evolution-adaptation#8.1.2), [8.1.4](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-6-evolution-adaptation#8.1.4), [8.6.3](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-6-evolution-adaptation#8.6.3)*
 
 - **Operacional:** _<correções de redação, formatação, atualizações menores de conteúdo; não exige votação; executada pelo papel responsável dentro dos limites delegados.>_
-- **Estratégica:** _<mudanças no conteúdo das Camadas 1–5 que afetam direitos, processos ou estruturas dos membros.>_
-- **Constitucional:** _<mudanças na Camada 0 (propósito, escopo, invariantes) ou no próprio sistema de governança (Camada 2).>_
+- **Estratégica:** _<mudanças no conteúdo das Camadas 1, 3, 4 ou 5 que afetam direitos, processos ou estruturas dos membros.>_
+- **Constitucional:** mudanças na Camada 0 (propósito, escopo, invariantes, restrições de identidade) ou no próprio sistema de governança (Camada 2).
 
 > Se a classificação não for clara, ela é elevada por padrão ao tipo de maior impacto.
+> Toda proposta é uma mudança permanente ou um experimento com prazo definido. Os experimentos seguem a seção Experimentos, abaixo.
 
 ## Revisão e Deliberação
 
 *Cláusulas RCOS: [8.1.2](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-6-evolution-adaptation#8.1.2), [8.6.3](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-6-evolution-adaptation#8.6.3), [8.7.1](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-6-evolution-adaptation#8.7.1)*
 
-- **Operacional:** _<não exige deliberação.>_
+- **Operacional:** _<não exige deliberação; publicada X dias antes de entrar em vigor.>_
 - **Estratégica:** _<deliberação mínima de X dias; espaço de deliberação.>_
 - **Constitucional:** _<deliberação mínima de Y dias; período de ratificação de Z dias após a aprovação da votação.>_
+
+> Nenhuma mudança entra em vigor de forma instantânea ou implícita, e toda mudança pode ser revisada.
 
 ## Adoção e Publicação
 
@@ -53,8 +57,11 @@ Quando uma proposta é aprovada:
 
 1. _<Arquivo da proposta movido para o arquivo de propostas aprovadas em até X dias.>_
 2. _<Artefatos afetados atualizados em até X dias.>_
-3. _<Entrada de histórico de versão adicionada.>_
+3. Uma entrada é adicionada ao Histórico de Versões. _<Por quem, em até X dias.>_
 4. _<Campos de status atualizados nos artefatos afetados.>_
+5. _<Todos os membros são informados do que muda e a partir de quando.>_
+
+> Mudanças de regras informais, não documentadas ou "subentendidas" não são válidas.
 
 ## Rejeição
 
@@ -76,12 +83,19 @@ Quando uma mudança de regra afeta papéis, acordos ou registros existentes:
 - _<Os direitos dos membros existentes não podem ser reduzidos sem consentimento ou uma votação Constitucional.>_
 - _<Registros anteriores à mudança não são alterados retroativamente, a menos que isso faça parte explícita da proposta.>_
 - _<Um período de transição pode ser definido na própria proposta.>_
+- _<Como as regras antigas são retiradas: a partir de quando deixam de valer e se regras antigas e novas convivem por um tempo.>_
+
+**Mudanças irreversíveis ou de alto impacto** têm um período de deliberação ou revisão mais longo, um limiar de decisão mais alto quando apropriado e uma declaração explícita dos riscos. _<O que conta como alto impacto; quanto tempo a mais; qual limiar.>_
 
 ## Reversão
 
 *Cláusulas RCOS: [8.1.5](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-6-evolution-adaptation#8.1.5), [8.5.1](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-6-evolution-adaptation#8.5.1), [8.6.3](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-6-evolution-adaptation#8.6.3)*
 
+**Revisão das mudanças adotadas:** _<quando e por quem uma mudança adotada é avaliada, ex.: após X meses; o que leva a um ajuste ou a uma reversão, ex.: dano, instabilidade ou uma concentração de poder não intencional.>_
+
 _<Qualquer decisão aprovada pode ser revertida pelo mesmo processo que a original. Qualquer Membro Pleno pode acionar uma nova votação ao submeter uma objeção fundamentada por escrito que não foi considerada durante a deliberação original. A reversão usa o mesmo tipo de decisão da original.>_
+
+> Quando possível, uma mudança reversível é preferida a uma irreversível.
 
 ## Mudanças de Emergência
 
@@ -91,23 +105,26 @@ Uma mudança operacional de emergência pode ser feita por _<papel>_ apenas se t
 
 1. _<Ação imediata necessária para prevenir dano à segurança ou falha de plataforma.>_
 2. _<Uma votação dos Membros Plenos não pode ser convocada a tempo.>_
-3. _<A mudança não anula um invariante da Camada 0.>_
+3. A mudança não anula um invariante da Camada 0.
 
 Mudanças de emergência devem ser:
 
 - _<Relatadas a todos os Membros Plenos em até X horas.>_
-- _<Revisadas na próxima reunião comunitária.>_
-- _<Ratificadas por meio do tipo de decisão apropriado em até Y dias, ou revertidas automaticamente.>_
+- Limitadas no tempo desde o início. _<Duração máxima, ex.: X dias.>_
+- Revisadas posteriormente. _<Por quem e quando, ex.: na próxima reunião comunitária.>_
+- Ratificadas ou revertidas. _<Por qual tipo de decisão e em quantos dias; ex.: reversão automática após Y dias.>_
 
 ## Experimentos
 
 *Cláusulas RCOS: [8.3.1](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-6-evolution-adaptation#8.3.1), [8.3.2](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-6-evolution-adaptation#8.3.2), [8.3.3](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-6-evolution-adaptation#8.3.3), [8.3.4](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-6-evolution-adaptation#8.3.4), [8.3.5](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-6-evolution-adaptation#8.3.5), [8.7.3](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-6-evolution-adaptation#8.7.3)*
 
-_<Qualquer Membro Pleno pode propor um experimento com prazo definido por meio de decisão Estratégica. Veja o Modelo de Experimento para os campos obrigatórios.>_
+_<Quem pode propor um experimento e como ele é decidido, ex.: qualquer Membro Pleno por meio de decisão Estratégica; duração máxima, ex.: X meses. Veja o Modelo de Experimento para os campos obrigatórios.>_
 
-- _<Experimentos expiram automaticamente ao final de sua duração definida, a menos que sejam explicitamente renovados por uma nova proposta.>_
-- _<Todos os artefatos afetados por um experimento devem ser explicitamente rotulados como experimentais durante o período.>_
-- _<Suspensão por segurança: se um experimento introduzir um risco credível de segurança, coerção ou dano contínuo, uma suspensão de emergência pode ser invocada conforme Mudanças de Emergência acima.>_
+- Todo experimento define seu escopo (o que muda e o que não muda), sua duração e pontos de revisão, os critérios de sucesso e de falha, as condições e o processo de reversão, e quem pode iniciá-lo, estendê-lo, modificá-lo ou encerrá-lo.
+- Um experimento nunca anula um invariante da Camada 0 nem contorna as regras de governança da Camada 2.
+- Todos os artefatos afetados são explicitamente rotulados como experimentais.
+- Todo experimento tem uma data de expiração fixa e termina nela, a menos que uma decisão autorizada o renove.
+- Se um experimento trouxer risco de segurança, coerção ou dano contínuo, ele é suspenso ou encerrado imediatamente por uma ação de proteção e revisado depois. _<Quem pode tomar a ação de proteção.>_
 - _<Resultados e aprendizados são registrados no Registro de Aprendizado.>_
 
 ---

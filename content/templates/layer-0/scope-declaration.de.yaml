@@ -1,5 +1,5 @@
 lang: de
-sourceHash: '19b82e18'
+sourceHash: '2c6a6bf9'
 title: Geltungsbereichserklärung
 preamble: |-
   - **Schicht:** 0 — Identität & Geltungsbereich
@@ -33,7 +33,7 @@ sections:
         body: Beim Geltungsbereich geht es nicht nur um Dinge — es geht darum, welche Arten von Fragen die Gemeinschaft gemeinsam beantworten darf. Entscheidungsbereiche zu benennen macht unmissverständlich, wo kollektive Autorität gilt und wo eine Einzelperson oder eine externe Partei weiterhin entscheidet, und verhindert die stille Übernahme von Entscheidungsgebieten.
       instructions:
         summary: Wie du das ausfüllst
-        body: Liste die Kategorien von Entscheidungen auf, über die die Gemeinschaft Autorität hat. Diese entsprechen späteren Layern (Governance, Mitgliedschaft, Kasse usw.) — benenne sie auf einem Niveau, das klarmacht, welche Arten von Fragen die Gemeinschaft gemeinsam entscheidet.
+        body: Liste die Kategorien von Entscheidungen auf, über die die Gemeinschaft Autorität hat. Diese entsprechen späteren Schichten (Governance, Mitgliedschaft, Kasse usw.) — benenne sie auf einem Niveau, das klarmacht, welche Arten von Fragen die Gemeinschaft gemeinsam entscheidet.
       m1:
         md: |-
           1. _<Entscheidungsbereich 1, z. B. Governance-Regeln und Entscheidungsprozesse (Schicht 2).>_
@@ -63,7 +63,7 @@ sections:
         body: Eine unausgesprochene Grenze ist überhaupt keine Grenze. Explizit nicht erfasste Punkte schützen Mitglieder davor, dass die Gemeinschaft in ihr Privatleben und ihre Finanzen eingreift, und schützen externe Parteien davor, dass die Gemeinschaft Autorität über ihre Angelegenheiten beansprucht. Wenn etwas hier nicht benannt ist, gilt die Standardregel „nicht erfasst bedeutet außerhalb des Geltungsbereichs" weiterhin — aber die großen Punkte zu benennen, beseitigt jeden Raum für Diskussionen.
       instructions:
         summary: Wie du das ausfüllst
-        body: 'Liste die wichtigsten Grenzen auf: Dinge, von denen Leute annehmen könnten, dass sie erfasst sind, es aber nicht sind. Persönliche Finanzen, private Beziehungen, Infrastruktur Dritter, externe Projekte usw.'
+        body: 'Listet die wichtigsten Grenzen auf: Dinge, von denen Leute annehmen könnten, dass sie erfasst sind, es aber nicht sind. Persönliche Finanzen, private Beziehungen, Infrastruktur Dritter, externe Projekte usw. Wenn es zu einem Punkt eine Ausnahme gibt, schreibt sie in den Punkt hinein. Die beiden Regeln unter der Liste stammen aus dem Standard; behaltet sie bei. Den Geltungsbereich später zu ändern ist eine konstitutionelle Entscheidung (Schicht 2).'
       m1:
         md: |-
           1. _<Nicht erfasster Punkt 1, z. B. persönliches Einkommen und private Finanzen der Mitglieder.>_
@@ -71,6 +71,10 @@ sections:
           3. _<Nicht erfasster Punkt 3, z. B. zugrundeliegende Serverinfrastruktur und Verträge mit Drittanbietern.>_
           4. _<Nicht erfasster Punkt 4.>_
       m2:
+        md: |-
+          - Alles, was nicht ausdrücklich als erfasst deklariert ist, ist nicht erfasst.
+          - Die Gemeinschaft übt keine Autorität über Personen, Vermögenswerte oder Bereiche aus, die nicht erfasst sind.
+      m3:
         md: '---'
   ratification-record:
     title: Ratifizierungsprotokoll

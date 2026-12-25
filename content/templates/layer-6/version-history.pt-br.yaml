@@ -1,12 +1,12 @@
 lang: pt-br
-sourceHash: '522c9899'
+sourceHash: 'b7fbcbf0'
 title: Histórico de Versões
 preamble: |-
   - **Camada:** 6 — Evolução e Adaptação
   - **Status:** Modelo — adapte para sua comunidade; atualizado a cada mudança adotada
   - **Referência RCOS:** [§8.2](rcos:§8.2), [§8.6](rcos:§8.6)
 
-  > O registro autoritativo legível por humanos de todas as mudanças adotadas na implementação RCOS da sua comunidade. A versão atualmente ativa é a entrada mais recente no topo deste arquivo. Regras substituídas permanecem acessíveis via controle de versão.
+  > O registro autoritativo legível por humanos de todas as mudanças adotadas na implementação RCOS da sua comunidade. Ele mostra qual versão está em vigor e mantém acessíveis as regras substituídas, com as datas em que valeram.
 
   ---
 sections:
@@ -18,36 +18,48 @@ sections:
         body: Uma governança que não consegue apontar "o que mudou, quando e por quê" é indistinguível de uma governança ditada por quem fala mais alto. Um único livro-razão apenas-acréscimo de mudanças adotadas — com as versões substituídas preservadas no controle de versão — torna o estado atual das regras inequívoco e dá aos membros, auditores e futuros administradores uma forma de reconstruir o caminho que nos trouxe até aqui.
       instructions:
         summary: Como preencher isto
-        body: Use o modelo de entrada abaixo para cada mudança adotada. Novas entradas são adicionadas acima da mais recente. Não edite entradas históricas — correções são registradas como novas entradas.
+        body: Primeiro defina como as versões são numeradas, como os membros sabem qual está em vigor e onde ficam as versões substituídas. Depois use o modelo de entrada abaixo para cada mudança adotada; o padrão exige todos os campos, exceto o tipo de decisão, as camadas e os artefatos, que são úteis. Novas entradas são adicionadas acima da mais recente. Não edite entradas históricas — correções são registradas como novas entradas.
       m1:
+        md: |-
+          - **Identificadores de versão:** _<esquema de numeração, ex.: v1.0, v1.1, v2.0, e quando cada número aumenta.>_
+          - **Versão em vigor:** _<como é determinada, ex.: a entrada mais recente cuja data de vigência já foi alcançada.>_
+          - **Artefatos de referência:** _<quais documentos contam para a conformidade e onde estão.>_
+          - **Versões substituídas:** As regras substituídas permanecem acessíveis, junto com as datas em que estiveram em vigor. _<Onde são guardadas.>_
+      m2:
         md: |-
           ```markdown
           ## <versão> — <Título curto>
 
+          - **Adotado em:** <AAAA-MM-DD>
           - **Data de vigência:** <AAAA-MM-DD>
           - **Registro de decisão:** <link para o registro de decisão>
           - **Tipo de decisão:** <Operacional / Estratégica / Constitucional>
-          - **Mecanismo:** <mecanismo de votação / autoridade delegada>
+          - **Autoridade:** <papel ou órgão que decidiu>
+          - **Mecanismo e limiar:** <mecanismo de votação e limiar / autoridade delegada>
           - **Resumo:** <uma a três sentenças descrevendo o que mudou.>
           - **Camadas afetadas:** <ex.: Camada 2, Camada 5>
           - **Artefatos alterados:** <lista de artefatos>
-          - **Notas de migração:** <quaisquer regras de transição; "nenhuma" se não aplicável>
+          - **Migração e compatibilidade:** <regras de transição ou restrições de compatibilidade; "nenhuma" se não aplicável>
+          - **Substitui:** <versão anterior e as datas em que esteve em vigor>
           ```
-      m2:
+      m3:
         md: '---'
   current-version-v0-0-repository-initialized:
     title: 'Versão Atual: v0.0 — Repositório Inicializado'
     blocks:
       m1:
         md: |-
+          - **Adotado em:** N/A
           - **Data de vigência:** <AAAA-MM-DD>
           - **Registro de decisão:** N/A — estrutura inicial
           - **Tipo de decisão:** N/A
-          - **Mecanismo:** N/A
+          - **Autoridade:** N/A
+          - **Mecanismo e limiar:** N/A
           - **Resumo:** Modelos inicializados. Todos os artefatos são modelos — nenhuma regra foi adotada ainda.
           - **Camadas afetadas:** Todas (apenas estrutura inicial)
           - **Artefatos alterados:** Todos os arquivos criados como modelos
-          - **Notas de migração:** Nenhuma — estado inicial
+          - **Migração e compatibilidade:** Nenhuma — estado inicial
+          - **Substitui:** Nenhuma
       m2:
         md: '---'
       m3:

@@ -112,9 +112,9 @@ templates:
       - How many people have to agree, and who counts — all members, full members only, or those who vote?
       - How long must we wait between the decision and the change taking effect?
       - Where is the change recorded, so that the old and the new wording both stay visible?
-      - Do our secondary purposes need the same bar to change, or a lower one?
+      - Do we say plainly that changing a secondary purpose takes a constitutional decision too?
     examples:
-      - Changing the primary purpose is a constitutional decision. The proposal must be shared 30 days before the vote, and it passes only with at least two thirds of the votes cast by full members, with at least half of all full members voting. The change takes effect after a further 30 days and is recorded, together with the previous wording, in our version history. Secondary purposes can be changed by an ordinary community decision.
+      - Changing the primary purpose is a constitutional decision. The proposal must be shared 30 days before the vote, and it passes only with at least two thirds of the votes cast by full members, with at least half of all full members voting. The change takes effect after a further 30 days and is recorded, together with the previous wording, in our version history. The same applies to our secondary purposes.
   - key: purpose-charter.ratification-record
     question: Who adopted this charter, when, and how was it decided?
   - key: scope-declaration.in-scope-assets

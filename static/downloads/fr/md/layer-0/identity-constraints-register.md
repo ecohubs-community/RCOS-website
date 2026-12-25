@@ -17,18 +17,19 @@
 
 *Clauses RCOS : [2.4.1](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-0-identity-scope#2.4.1), [2.4.2](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-0-identity-scope#2.4.2), [2.4.3](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-0-identity-scope#2.4.3), [2.4.4](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-0-identity-scope#2.4.4)*
 
-1. _<Contrainte 1, p. ex. Les membres NE DOIVENT PAS agir de manière à concentrer le pouvoir, extraire de la valeur ou causer du tort aux personnes, à la terre ou à l'intégrité de la gouvernance.>_
-2. _<Contrainte 2, p. ex. La communauté NE PEUT PAS être utilisée comme véhicule de gain financier spéculatif — les mécanismes économiques internes existent pour reconnaître la contribution, pas pour générer du profit.>_
-3. _<Contrainte 3, p. ex. Aucun membre ou rôle NE PEUT revendiquer une autorité qui n'est pas explicitement accordée par le système de gouvernance.>_
-4. _<Contrainte 4, p. ex. La communauté NE DOIT PAS causer de dommage net durable aux écosystèmes locaux, à la terre ou à la biodiversité.>_
-5. _<Contrainte 5, p. ex. L'impact écologique DOIT être pris en compte dans toutes les décisions significatives concernant les ressources, la terre et les infrastructures.>_
-6. _<Contrainte 6, p. ex. La couche structurelle de la communauté DOIT rester non idéologique et non normative — elle fournit un cadre, pas un mode de vie prescrit.>_
-7. _<Contrainte 7, p. ex. Aucun système de croyance, spiritualité, culture ou idéologie politique spécifique NE PEUT être exigé comme condition d'adhésion ou de participation.>_
-8. _<Contrainte 8, p. ex. La diversité des approches de la vie régénérative est une caractéristique, pas un problème.>_
+| ID | Catégorie | Contrainte | Comment elle est vérifiée |
+|---|---|---|---|
+| IC-001 | _<p. ex. Limite comportementale>_ | _<p. ex. Aucun membre n'use de violence, de menaces ou d'intimidation envers quiconque dans la communauté.>_ | _<p. ex. Un incident signalé est examiné selon le Protocole de responsabilisation (Couche 4).>_ |
+| IC-002 | _<p. ex. Limite éthique>_ | _<p. ex. L'adhésion et les actifs partagés ne servent pas à un gain financier spéculatif.>_ | _<p. ex. La revue annuelle de la trésorerie contrôle les transferts et les ventes.>_ |
+| IC-003 | _<p. ex. Prérequis de participation>_ | _<p. ex. Chaque membre suit l'accueil sur la sécurité et les conflits avant la fin de la période d'essai.>_ | _<p. ex. L'achèvement est consigné dans le Registre des états de membre (Couche 1).>_ |
+| IC-004 | _<p. ex. Contrainte écologique>_ | _<p. ex. L'impact écologique est évalué avant chaque décision importante sur la terre, les ressources ou les infrastructures.>_ | _<p. ex. Le compte rendu de la décision contient l'évaluation.>_ |
+| IC-005 | _<p. ex. Contrainte culturelle>_ | _<p. ex. Aucun système de croyance, aucune spiritualité, culture ou idéologie politique n'est exigé pour l'adhésion ou la participation.>_ | _<p. ex. Les critères d'admission ne contiennent aucun critère de ce type.>_ |
 
 ## Application et vérifiabilité
 
 *Clauses RCOS : [2.4.3](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-0-identity-scope#2.4.3), [2.4.4](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-0-identity-scope#2.4.4)*
+
+Les contraintes d'identité sont appliquées uniquement par les processus définis ici, jamais de manière implicite ou informelle.
 
 - _<Comment les violations sont détectées et signalées.>_
 - _<Quel processus de Couche 4 traite les violations de quelle classe de contrainte.>_
@@ -38,7 +39,7 @@
 
 *Clauses RCOS : [2.4.1](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-0-identity-scope#2.4.1), [2.5.2](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-0-identity-scope#2.5.2)*
 
-Les contraintes d'identité ne PEUVENT être ajoutées, supprimées ou modifiées que par une décision constitutionnelle telle que définie dans la Matrice de décision (Couche 2), nécessitant _<seuil>_ et une période de ratification d'au moins _<durée>_. Tout changement DOIT être consigné dans l'Historique des versions (Couche 6).
+Les contraintes d'identité ne peuvent être ajoutées, supprimées ou modifiées que par une décision Constitutionnelle telle que définie dans la Matrice de décision (Couche 2), nécessitant _<seuil>_ et une période de ratification d'au moins _<durée>_. La modification est mise en œuvre selon le Protocole de changement (Couche 6) et enregistrée dans l'Historique des versions (Couche 6).
 
 ---
 

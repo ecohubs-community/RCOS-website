@@ -19,13 +19,16 @@
 
 Ein Eintrag MUSS erstellt werden, wenn eines der folgenden Ereignisse eintritt:
 
-- _<Eine Governance-Entscheidung wird rückgängig gemacht, zurückgenommen oder steht im Widerspruch zu einer anderen verabschiedeten Regel.>_
+- Ein größeres Versagen. _<Was zählt, z. B. ein Ausfall, der Schaden, Verwirrung oder wiederholten Prozesszusammenbruch verursacht hat.>_
+- Eine größere Anpassung. _<Was zählt, z. B. eine Änderung, die die Funktionsweise einer Schicht erheblich verändert.>_
+- Eine Rücknahme. _<Was zählt, z. B. eine Entscheidung, die rückgängig gemacht oder zurückgenommen wird oder einer anderen verabschiedeten Regel widerspricht.>_
+- Eine systemische Erkenntnis. _<Was zählt, z. B. dasselbe Problem taucht an anderer Stelle ein zweites Mal auf.>_
 - _<Ein Experiment wird abgeschlossen (Erfolg, Misserfolg oder vorzeitiger Abbruch).>_
 - _<Ein Konflikt eskaliert bis zur Governance-Stufe der Konfliktlösungsleiter.>_
-- _<Ein strukturelles oder systemisches Versagen wird identifiziert, das Schaden, Verwirrung oder wiederholten Prozesszusammenbruch verursacht hat.>_
-- _<Eine wesentliche Anpassung der Gemeinschaftsabläufe wird verabschiedet, die die Funktionsweise einer Schicht erheblich verändert.>_
 - _<Ein Beinahe-Vorfall: eine Situation, die erheblichen Schaden hätte verursachen können, aber rechtzeitig erkannt wurde.>_
 - _<Jedes Ereignis, das die Gemeinschaft gemeinsam als lernwürdig einstuft.>_
+
+> Größeres Versagen und größere Anpassungen werden nie gelöscht oder verborgen. Wiederholte Fehlermuster führen zu einer strukturellen Überprüfung, nicht zu individueller Schuldzuweisung.
 
 _<Kleinere betriebliche Anpassungen, Routineentscheidungen und individuelle Probleme, die in den frühen Stufen der Konfliktlösungsleiter vollständig gelöst werden, erfordern keinen Eintrag im Lernprotokoll.>_
 
@@ -48,9 +51,11 @@ _Noch keine Einträge. Der erste Eintrag wird hinzugefügt, wenn das erste lernr
 
 - **Auslöser:** <Was ist passiert, das diesen Eintrag veranlasst hat>
 - **Betroffene Schichten/Artefakte:** <z. B. Schicht 2 — Governance-Protokoll>
-- **Was geschehen ist:** <Kurze Beschreibung>
-- **Signale, die zum Handeln geführt haben:** <Woran das Problem sichtbar wurde>
-- **Was geändert oder versucht wurde:** <Entscheidung, Experiment oder Regeländerung>
+- **Was geschehen ist und warum es wichtig war:** <Kurze Beschreibung>
+- **Signale, Belege oder Schwellen, die zum Handeln geführt haben:** <Woran das Problem sichtbar wurde>
+- **Was geändert, versucht oder beendet wurde:** <Entscheidung, Experiment oder Regeländerung>
 - **Ergebnis:** <Resultat nach Überprüfung, falls bekannt>
 - **Verantwortliche*r für Nachverfolgung und Frist:** <Name / Rolle und Datum, oder „keine">
 ```
+
+> Mitglieder können Einträge gemäß den Regeln zum Informationszugang im Betriebshandbuch (Schicht 5) lesen.

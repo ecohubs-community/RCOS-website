@@ -27,11 +27,11 @@ Responsabilidades contínuas sem papéis explícitos viram trabalho invisível �
 <details data-kind="instructions">
 <summary>Como preencher</summary>
 
-Distinga papéis operacionais (que carregam autoridade delegada conforme a Matriz de Decisão) de papéis funcionais (com escopo de contribuição, sem autoridade especial de governança). Defina o que você usará como "em situação regular" para fins de elegibilidade.
+Distinga papéis operacionais (que carregam autoridade delegada conforme a Matriz de Decisão) de papéis funcionais (com escopo de contribuição, sem autoridade especial de governança). Defina o que você usará como "em situação regular" para fins de elegibilidade. As duas últimas frases do primeiro parágrafo vêm do padrão; mantenha-as.
 
 </details>
 
-Este registro define todos os papéis reconhecidos dentro da comunidade. Os papéis são **operacionais** (carregam autoridade delegada conforme a Matriz de Decisão) ou **funcionais** (com escopo de contribuição, sem autoridade especial de governança além dos direitos de Membro Pleno).
+Este registro define todos os papéis reconhecidos dentro da comunidade. Os papéis são **operacionais** (carregam autoridade delegada conforme a Matriz de Decisão) ou **funcionais** (com escopo de contribuição, sem autoridade especial de governança além dos direitos de Membro Pleno). Toda responsabilidade contínua pertence a um papel nomeado neste registro. Ninguém responde por uma responsabilidade que não esteja formalmente atribuída a um papel.
 
 > **"Em situação regular"** significa um Membro Pleno que cumpriu suas expectativas de participação no último _<período>_ e não está atualmente sujeito a um processo ativo de responsabilização ou revisão de conflito sob a Camada 4.
 
@@ -60,11 +60,11 @@ Papéis operacionais carregam poder real — podem agir sem uma votação da com
 <details data-kind="instructions">
 <summary>Como preencher</summary>
 
-Para cada papel operacional, preencha o modelo abaixo com escopo concreto, autoridade decisória, interfaces, elegibilidade, mandato, nomeação, revisão/remoção e requisitos de transição.
+Para cada papel operacional, preencha o modelo abaixo com escopo concreto, autoridade decisória, interfaces, elegibilidade, mandato, nomeação, revisão/remoção, como os problemas no papel são tratados e requisitos de transição. O padrão exige todos esses campos; escreva "nenhum" quando não houver critérios de elegibilidade ou mandato.
 
 </details>
 
-Papéis operacionais carregam autoridade delegada para agir dentro de limites explicitamente definidos sem uma votação de Membros Plenos, conforme definido na Matriz de Decisão (Camada 2). Todos os detentores de papéis operacionais são responsáveis perante os Membros Plenos coletivamente. Qualquer Membro Pleno PODE levantar uma preocupação sobre como um papel está sendo desempenhado; a reatribuição requer uma votação Estratégica.
+Papéis operacionais carregam autoridade delegada para agir dentro de limites explicitamente definidos sem uma votação de Membros Plenos, conforme definido na Matriz de Decisão (Camada 2). _<Perante quem os detentores são responsáveis, quem pode levantar uma preocupação e qual decisão reatribui um papel, ex.: responsáveis perante os Membros Plenos coletivamente; reatribuição pelo órgão que nomeou o detentor.>_
 
 ---
 
@@ -77,7 +77,8 @@ Papéis operacionais carregam autoridade delegada para agir dentro de limites ex
 - **Critérios de elegibilidade:** _<Membro Pleno em situação regular; quaisquer critérios adicionais.>_
 - **Mandato / rotação:** _<contínuo / rotativo / mandato fixo.>_
 - **Processo de nomeação:** _<como o papel é atribuído.>_
-- **Revisão e remoção:** _<como preocupações são levantadas; reatribuição via votação Estratégica.>_
+- **Revisão e remoção:** _<como, com que frequência e por quem o desempenho é revisado; como o detentor é removido.>_
+- **Baixo desempenho, sobrecarga ou falha do papel:** _<o que acontece e quem assume, ex.: uma conversa, menos escopo, uma substituição ou reatribuição.>_
 - **Transição:** _<o que DEVE ser transferido antes de deixar o cargo.>_
 
 ---
@@ -92,6 +93,7 @@ Papéis operacionais carregam autoridade delegada para agir dentro de limites ex
 - **Mandato / rotação:** _<...>_
 - **Processo de nomeação:** _<...>_
 - **Revisão e remoção:** _<...>_
+- **Baixo desempenho, sobrecarga ou falha do papel:** _<...>_
 - **Transição:** _<...>_
 
 ---
@@ -114,11 +116,11 @@ Nem toda contribuição precisa de autoridade delegada — a maior parte do trab
 <details data-kind="instructions">
 <summary>Como preencher</summary>
 
-Para cada papel funcional, defina propósito, escopo, interfaces, elegibilidade e transição. Papéis funcionais não requerem votação para serem assumidos — a declaração é suficiente.
+Para cada papel funcional, preencha os mesmos campos dos papéis operacionais. Como os membros assumem um papel funcional fica a seu critério; a declaração pode ser suficiente.
 
 </details>
 
-Papéis funcionais definem o escopo de contribuição de um membro. Eles não carregam autoridade delegada de governança além dos direitos de Membro Pleno. Qualquer Membro Pleno PODE assumir um papel funcional ao declará-lo; nenhuma votação é exigida. Os papéis podem ser deixados a qualquer momento mediante notificação.
+Papéis funcionais definem o escopo de contribuição de um membro. Eles não carregam autoridade delegada de governança além dos direitos de Membro Pleno. _<Como um membro assume ou deixa um papel funcional, ex.: ao declará-lo, sem votação.>_
 
 ---
 
@@ -131,7 +133,8 @@ Papéis funcionais definem o escopo de contribuição de um membro. Eles não ca
 - **Critérios de elegibilidade:** _<Membro Pleno; quaisquer preferências adicionais.>_
 - **Mandato / rotação:** _<contínuo até ser deixado.>_
 - **Processo de nomeação:** _<autodeclaração.>_
-- **Revisão e remoção:** _<PODE ser deixado a qualquer momento; substituição por conflito de interesse conforme a Camada 4, se relevante.>_
+- **Revisão e remoção:** _<como, com que frequência e por quem o papel é revisado; pode ser deixado a qualquer momento; substituição por conflito de interesse conforme a Camada 4, se relevante.>_
+- **Baixo desempenho, sobrecarga ou falha do papel:** _<...>_
 - **Transição:** _<compromissos ativos a serem informados.>_
 
 ---

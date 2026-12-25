@@ -1,5 +1,5 @@
 lang: de
-sourceHash: '1c85d47b'
+sourceHash: '764b9711'
 title: Schicht 3 – Wirtschafts- & Ressourcensystem
 head: '**Wie Werte innerhalb der Gemeinschaft fließen.**'
 sections:
@@ -25,18 +25,21 @@ sections:
   artifacts:
     title: '**Artefakte**'
     md: |-
-      * Protokoll für interne Wirtschaft (Legt fest, wie Beiträge anerkannt und ausgetauscht werden; nicht-monetär oder tokenbasiert, aber muss explizit sein)
+      * Protokoll für die interne Wirtschaft (Legt fest, wie Beiträge anerkannt und ausgetauscht werden; nicht-monetär oder tokenbasiert, aber muss explizit sein)
         * Was als Beitrag zählt
         * Wie Beiträge erfasst oder anerkannt werden
-        * Interne Einheiten (Zeitguthaben, EcoTokens, Punkte)
+        * Interne Einheiten, falls vorhanden (Zeitguthaben, EcoTokens, Punkte)
         * Grenzen zwischen Gemeingut und Privatem
         * Begrenzung von Anhäufung
-      * Kassenregelwerk (Legt fest, wie gemeinsame Ressourcen gehalten und ausgegeben werden; „Finanzrecht der Gemeinschaft")
+        * Schnittstellen für externe Einkünfte, falls vorhanden
+        * Wie Streitfälle gelöst und Aufzeichnungen korrigiert werden
+      * Kassensatzung (Legt fest, wie gemeinsame Ressourcen gehalten und ausgegeben werden; „Finanzrecht der Gemeinschaft")
         * Einnahmequellen
         * Ausgabenbefugnis nach Betragshöhe
         * Transparenzanforderungen
         * Rücklagenrichtlinien
         * Risiko- und Verschuldungsgrenzen
+        * Regeln zu Interessenkonflikten bei Ausgaben und Beschaffung
   layer-invariants:
     title: '**Schicht-Invarianten**'
     md: |-

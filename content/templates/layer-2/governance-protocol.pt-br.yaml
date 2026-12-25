@@ -1,5 +1,5 @@
 lang: pt-br
-sourceHash: '223f0d90'
+sourceHash: '66025000'
 title: Protocolo de Governança
 preamble: |-
   - **Camada:** 2 — Governança e Lógica de Decisão
@@ -18,13 +18,13 @@ sections:
         body: Um processo de decisão que aceita propostas informalmente — uma mensagem, uma sugestão verbal, uma ideia de um fundador — não tem como saber com confiabilidade o que está realmente em pauta. Exigir um formato padrão de submissão, um local de arquivamento e campos de conteúdo obrigatórios significa que toda proposta chega com as mesmas informações, visível para todo mundo, rastreável desde o primeiro dia.
       instructions:
         summary: Como preencher
-        body: Indique quem pode propor, onde as propostas são submetidas, os campos de conteúdo obrigatórios e como o tipo de decisão é determinado e contestado.
+        body: Indique quem pode propor, onde as propostas são submetidas, os campos de conteúdo obrigatórios e como o tipo de decisão é determinado e contestado. A regra para tipos pouco claros vem do padrão; mantenha-a.
       m1:
         md: |-
           - _<Decisões operacionais — tratadas pela pessoa responsável pelo papel correspondente, conforme o Registro de Papéis; não exigem proposta.>_
           - _<Decisões estratégicas e constitucionais — quem pode submeter e em qual plataforma.>_
           - _<Campos obrigatórios da proposta: resumo, camadas e artefatos afetados, tipo de decisão, justificativa, riscos e mitigações, plano de reversão, data efetiva proposta.>_
-          - _<O tipo de decisão é declarado pela pessoa proponente; em caso de dúvida, assume-se o tipo de maior impacto.>_
+          - Se o tipo de decisão não estiver claro, aplica-se o tipo de maior impacto. _<Quem declara o tipo, por exemplo, a pessoa proponente, e como ele pode ser contestado.>_
           - _<Regras de retirada — quando uma proposta pode ser retirada e como.>_
   review-and-deliberation:
     title: Análise e Deliberação
@@ -63,12 +63,13 @@ sections:
         body: Manter registro apenas das decisões aprovadas apaga o histórico de raciocínio — as pessoas membras perdem a noção do que já foi considerado e rejeitado, e os mesmos debates voltam à tona indefinidamente. Arquivar tanto propostas aprovadas quanto rejeitadas, com um prazo limite e um registro verificável de decisão, preserva a memória institucional e torna o sistema de governança auditável.
       instructions:
         summary: Como preencher
-        body: Indique as regras de retenção para propostas aprovadas e rejeitadas, o que conta como registro de decisão e a obrigação de atualização do histórico de versões.
+        body: Os dois primeiros pontos vêm do padrão; mantenha-os. Depois indique as regras de retenção para propostas aprovadas e rejeitadas e o que conta como registro de decisão.
       m1:
         md: |-
+          - Todas as ações de governança são documentadas conforme as regras de documentação do Manual de Operações (Camada 5).
+          - Toda mudança adotada em uma regra, um papel ou um artefato recebe uma entrada no Histórico de Versões (Camada 6).
           - _<Todas as propostas aprovadas e rejeitadas são arquivadas em até X dias após o encerramento da votação.>_
-          - _<O artefato da votação (por exemplo, link do Snapshot) serve como registro de decisão.>_
-          - _<O histórico de versões (Camada 6) é atualizado a cada proposta aprovada.>_
+          - _<O que serve como registro de decisão, por exemplo, a página da votação encerrada ou a ata, com tudo o que o Manual de Operações exige de um registro de decisão.>_
   appeal-and-review:
     title: Recurso e Revisão
     blocks:
@@ -106,15 +107,15 @@ sections:
         body: Todo sistema de governança falha em algum ponto — capturado por um subgrupo, congelado por vetos informais, desviado por uma pessoa responsável por um papel que silenciosamente expandiu seu escopo. Nomear os modos de falha específicos com antecedência, prever rotas de contestação que não possam sofrer retaliação e exigir uma revisão formal quando as falhas se acumulam é o que impede que a governança se esvazie lentamente sem ninguém perceber.
       instructions:
         summary: Como preencher
-        body: Para cada modo de falha nomeado, indique a salvaguarda. Inclua um gatilho que force uma revisão constitucional caso as falhas se acumulem.
+        body: Para cada modo de falha nomeado, indique a salvaguarda. O padrão nomeia os modos de falha, protege a contestação contra retaliação e exige uma revisão formal ou um processo constitucional quando as falhas persistem; mantenha essas partes e defina o que conta como persistente.
       m1:
         md: |-
           - **Concentração de poder:** _<como o protocolo impede autoridade unilateral acima do escopo operacional.>_
           - **Vetos informais:** _<regra de que apenas objeções escritas e fundamentadas, submetidas pelo processo definido, têm peso.>_
           - **Captura da decisão:** _<regra sobre quórum e abertura da votação.>_
           - **Perpetuação de fundadores/papéis:** _<regra de que nenhum papel concede autoridade permanente; pessoas fundadoras não detêm autoridade especial de governança além de seu estado de membresia.>_
-          - **Contestação sem retaliação:** _<referência às disposições antirretaliação da Camada 4.>_
-          - **Gatilho de falha persistente:** _<por exemplo, três ou mais falhas de governança em X meses acionam uma revisão constitucional.>_
+          - **Contestação sem retaliação:** Qualquer decisão ou mecanismo de governança pode ser contestado e revisado sem retaliação. Aplicam-se as proteções antirretaliação do Protocolo de Responsabilização (Camada 4).
+          - **Gatilho de falha persistente:** _<por exemplo, três ou mais falhas de governança em X meses>_ acionam uma revisão formal ou um processo constitucional. _<Quem inicia.>_
       m2:
         md: '---'
   ratification-record:

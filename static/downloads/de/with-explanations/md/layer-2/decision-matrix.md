@@ -27,7 +27,7 @@ Eine Abstimmung ohne vordefinierten Mechanismus, Schwelle und Beratungszeitraum 
 <details data-kind="instructions">
 <summary>Wie du diesen Abschnitt ausfüllst</summary>
 
-Lege die Abstimmungsplattform, die Schwelle für jeden Entscheidungstyp, den Beratungszeitraum, die Patt-Regel, die Regel für erneute Abstimmungen sowie etwaige delegierte Ausgabenlimits oder Zuständigkeitsgrenzen fest.
+Lege die Abstimmungsplattform, die Schwelle für jeden Entscheidungstyp, den Beratungszeitraum, die Patt-Regel, die Regel für erneute Abstimmungen sowie etwaige delegierte Ausgabenlimits oder Zuständigkeitsgrenzen fest. Der Satz unter der Liste stammt aus dem Standard; behalte ihn bei.
 
 </details>
 
@@ -40,6 +40,8 @@ Lege die Abstimmungsplattform, die Schwelle für jeden Entscheidungstyp, den Ber
 - **Begründeter Einwand:** _<Definiere, was als begründeter Einwand gilt — nenne eine konkrete Erwägung, die während der Beratung nicht vorgebracht wurde; allgemeine Ablehnung genügt nicht.>_
 - **Delegiertes Ausgabenlimit:** _<z. B. 0 €; oder definiere eine Schwelle, unterhalb derer delegierte Ausgaben zulässig sind.>_
 - _<Weitere Abstimmungsgrundsätze, die deine Gemeinschaft festlegen möchte.>_
+
+Kollektive Entscheidungen werden nur über die in dieser Matrix festgelegten Mechanismen getroffen, nie über informelle oder spontan gewählte.
 
 ---
 
@@ -57,7 +59,7 @@ Wenn die Regeln darüber, wer was entscheidet, nur in den Köpfen der Leute exis
 <details data-kind="instructions">
 <summary>Wie du diesen Abschnitt ausfüllst</summary>
 
-Lege für jeden Entscheidungsbereich (Mitgliedschaft, Finanzen, Plattform, Partnerschaften, Governance usw.) den Entscheidungstyp, das autorisierte Gremium, die teilnahmeberechtigten Personen, den Mechanismus, die Schwelle, Blockadebedingungen und den Eskalationspfad fest.
+Lege für jeden Entscheidungsbereich (Mitgliedschaft, Finanzen, Plattform, Partnerschaften, Governance usw.) den Entscheidungstyp, das autorisierte Gremium, die teilnahmeberechtigten Personen, den Mechanismus, die Schwelle, Blockadebedingungen und den Eskalationspfad fest. Die letzten beiden Zeilen und der Hinweis zur Gültigkeit stammen aus dem Standard; behalte sie bei. In diesen beiden Zeilen legt ihr nur fest, wie die konstitutionelle Entscheidung getroffen wird.
 
 </details>
 
@@ -66,8 +68,10 @@ Lege für jeden Entscheidungsbereich (Mitgliedschaft, Finanzen, Plattform, Partn
 | _<z. B. Mitgliedsaufnahme>_ | _<Operativ / Strategisch / Konstitutionell>_ | _<Rolle oder Gremium>_ | _<wer teilnimmt>_ | _<Abstimmung / delegiert>_ | _<Schwelle>_ | _<Blockadebedingungen>_ | _<Eskalationspfad>_ |
 | _<z. B. Finanzausgaben — klein>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
 | _<z. B. Finanzausgaben — groß>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
-| _<z. B. Änderungen an Governance-Regeln>_ | _<Konstitutionell>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
-| _<z. B. Änderungen am Hauptzweck / an Invarianten>_ | _<Konstitutionell>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
+| Änderungen am Governance-System | Konstitutionell | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
+| Änderungen an Zweck, Geltungsbereich, Invarianten oder Identitätsbeschränkungen (Schicht 0) | Konstitutionell | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
+
+> **Gültigkeit:** Eine Entscheidung, die außerhalb dieser Matrix getroffen wird, ist ungültig. Jedes Mitglied kann die Matrix jederzeit einsehen.
 
 > **Operative Rolleninhaber:** Jede operative Entscheidung wird von der benannten Rolleninhaberin ausgeführt, die für den jeweiligen Bereich zuständig ist, und zwar innerhalb ihres definierten Zuständigkeitsbereichs gemäß dem Rollenregister (Schicht 5). Wenn eine Entscheidung mehrere Bereiche betrifft, handelt jede Rolleninhaberin innerhalb ihres eigenen Zuständigkeitsbereichs.
 
@@ -85,15 +89,16 @@ Ohne einen Typ wird jede Entscheidung mit der Geschwindigkeit und Sorgfalt behan
 <details data-kind="instructions">
 <summary>Wie du diesen Abschnitt ausfüllst</summary>
 
-Definiere jeden Entscheidungstyp anhand seines Geltungsbereichs, wer ihn ausführt, welchen Prozess er erfordert und wie Streitigkeiten über die Klassifizierung gelöst werden.
+Was jeder Typ umfasst, stammt aus dem Standard; behalte es bei. Ergänze, wer den jeweiligen Typ ausführt, welchen Prozess er erfordert und wo in eurer Gemeinschaft die Grenze zu „Strategisch“ verläuft (z. B. ein Geldbetrag). Lege fest, wer Streitigkeiten über die Klassifizierung klärt.
 
 </details>
 
-- **Operativ** — _<Tagesgeschäft innerhalb bestehender Regeln; wird von der zuständigen Rolleninhaberin ohne Abstimmung ausgeführt.>_
-- **Strategisch** — _<langfristige Ausrichtung, bedeutende Ressourcenzuweisung, Schaffung/Abschaffung wesentlicher Strukturen; erfordert eine Abstimmung der Vollmitglieder mit definiertem Beratungszeitraum.>_
-- **Konstitutionell** — _<Änderungen an Schicht 0 (Zweck, Geltungsbereich, Invarianten) oder am Governance-System selbst; erfordert eine Abstimmung der Vollmitglieder, Supermehrheit und einen Ratifizierungszeitraum.>_
+- **Operativ** — Tagesgeschäft und Ausführung innerhalb bestehender Regeln. _<Prozess, z. B. wird von der zuständigen Rolleninhaberin ohne Abstimmung ausgeführt.>_
+- **Strategisch** — langfristige Ausrichtung, Zuweisung bedeutender Ressourcen oder Schaffung/Abschaffung wesentlicher Strukturen. _<Was hier als bedeutend oder wesentlich gilt, z. B. Ausgaben über X €; Prozess, z. B. Abstimmung der Vollmitglieder mit definiertem Beratungszeitraum.>_
+- **Konstitutionell** — Änderungen an Schicht 0 (Zweck, Geltungsbereich, Invarianten, Identitätsbeschränkungen) oder am Governance-System selbst. _<Prozess, z. B. Abstimmung der Vollmitglieder, Supermehrheit und Ratifizierungszeitraum.>_
+- _<Wer einen Streit über den Typ einer Entscheidung klärt.>_
 
-> Wenn eine Entscheidung nicht eindeutig klassifiziert werden kann, wird standardmäßig der Typ mit höherer Auswirkung angewandt.
+> Jede kollektive Entscheidung hat genau einen dieser Typen. Wenn sie nicht eindeutig klassifiziert werden kann, wird standardmäßig der Typ mit höherer Auswirkung angewandt.
 
 ---
 

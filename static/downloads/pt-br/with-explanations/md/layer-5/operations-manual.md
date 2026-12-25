@@ -27,11 +27,11 @@ Se um processo só existe na cabeça de uma pessoa, a comunidade depende dela ap
 <details data-kind="instructions">
 <summary>Como preencher</summary>
 
-Para cada processo crítico recorrente (acolhimento, saída, publicação de propostas, registro de contribuições, cadência de reuniões, gestão de tesouraria, revisão de acesso a plataformas), nomeie uma pessoa responsável e uma breve descrição.
+Para cada processo crítico recorrente (acolhimento, saída, publicação de propostas, registro de contribuições, cadência de reuniões, gestão de tesouraria, revisão de acesso a plataformas), nomeie uma pessoa responsável e indique o procedimento documentado. Se nenhum outro artefato descreve os passos, escreva-os aqui. A frase abaixo da tabela vem do padrão; mantenha-a.
 
 </details>
 
-| Processo | Quem | Detalhe |
+| Processo | Quem | Procedimento documentado |
 |---|---|---|
 | _<Acolhimento de membros>_ | _<papel>_ | _<ver Protocolo de Acolhimento (Camada 1)>_ |
 | _<Saída de membros>_ | _<papel>_ | _<ver Protocolo de Saída e Separação (Camada 1)>_ |
@@ -40,6 +40,8 @@ Para cada processo crítico recorrente (acolhimento, saída, publicação de pro
 | _<Reunião recorrente>_ | _<facilitador(a)>_ | _<publicação de pauta; notas; acompanhamento de ações>_ |
 | _<Gestão de tesouraria>_ | _<responsável financeiro>_ | _<ver Regulamento de Tesouraria (Camada 3)>_ |
 | _<Revisão de acesso a plataformas>_ | _<responsável por infraestrutura>_ | _<cadência de revisão; revogação de acesso de membros que saíram>_ |
+
+> Todo processo crítico é documentado de modo a continuar funcionando sem depender da memória, da boa vontade ou do conhecimento informal de pessoas específicas.
 
 ## Responsabilidades Temporárias e Ad-Hoc
 
@@ -55,17 +57,17 @@ Tarefas ad-hoc silenciosamente se cristalizam em trabalhos permanentes não remu
 <details data-kind="instructions">
 <summary>Como preencher</summary>
 
-Estabeleça que qualquer responsabilidade temporária DEVE ter prazo definido na atribuição, ser documentada, revisada antes da expiração e formalizada ou encerrada.
+O primeiro ponto e a última frase vêm do padrão; mantenha-os. Depois indique como as responsabilidades temporárias são documentadas e revisadas e sua duração máxima.
 
 </details>
 
 Quando uma tarefa ou responsabilidade for atribuída temporariamente, ela DEVE ser:
 
-- _<Explicitamente limitada no tempo desde o início (data final específica ou condição de conclusão).>_
+- Explicitamente limitada no tempo desde o início, com uma data final ou condição de conclusão específica.
 - _<Documentada como temporária no momento da atribuição.>_
-- _<Revisada antes da data final; convertida em papel formal ou encerrada.>_
+- _<Revisada antes da data final, e por quem.>_
 
-_<Duração máxima de qualquer responsabilidade temporária antes que precise ser formalmente atribuída ou encerrada — por exemplo, 90 dias.>_ Se uma responsabilidade temporária não tiver responsável após sua data final, ela expira; não é transferida implicitamente.
+_<Duração máxima de qualquer responsabilidade temporária — por exemplo, 90 dias.>_ Na data final, uma responsabilidade temporária se torna um papel formal no Registro de Papéis ou termina. Ela nunca se torna contínua por si só.
 
 ---
 
@@ -83,14 +85,14 @@ A maioria das falhas operacionais não acontece dentro de um papel, mas entre pa
 <details data-kind="instructions">
 <summary>Como preencher</summary>
 
-Para cada par de papéis que passa trabalho entre si, nomeie a transição e o tipo de trabalho transferido.
+Para cada par de papéis, domínios ou tipos de reunião que passa trabalho entre si, nomeie a transição e o tipo de trabalho transferido.
 
 </details>
 
 | De | Para | Transição |
 |---|---|---|
 | _<papel>_ | _<papel>_ | _<o que é entregue>_ |
-| _<papel>_ | _<papel>_ | _<...>_ |
+| _<ex.: reunião de operações>_ | _<ex.: reunião de governança>_ | _<ex.: temas que exigem uma decisão Estratégica>_ |
 
 ## Limites de Carga de Trabalho
 
@@ -106,15 +108,16 @@ Carga de coordenação sem limites é o modo padrão de falha de comunidades vol
 <details data-kind="instructions">
 <summary>Como preencher</summary>
 
-Defina limites para carga de reuniões, carga de papéis, expectativas de tempo de resposta e o caminho para renegociar responsabilidades.
+Defina limites para carga de reuniões e carga de papéis, expectativas de tempo de resposta e o caminho para renegociar responsabilidades. O padrão exige um limite tanto para a carga de reuniões quanto para a de papéis, e que a sobrecarga persistente vá para a revisão ou reparação da Camada 4; mantenha essa frase.
 
 </details>
 
 - **Carga de reuniões:** _<cadência das reuniões recorrentes e duração máxima; regras para reuniões extraordinárias.>_
-- **Carga de papéis:** _<limite, se houver; regra para sinalizar sobrecarga; janela de resolução.>_
+- **Carga de papéis:** _<limite do número de papéis, do escopo ou das horas esperadas por pessoa; regra para sinalizar sobrecarga.>_
 - **Expectativas de tempo de resposta:** _<assíncrono não urgente; operacional urgente; crítico para a segurança.>_
-- **Renegociação e alívio:** _<processo para redistribuir responsabilidades; janela de resolução.>_
-- **Sobrecarga persistente:** _<como a sobrecarga persistente, o risco de esgotamento, a não participação crônica ou a dependência de pessoas que assumem funções em excesso são detectados, e como são encaminhados ao processo de revisão ou reparação da Camada 4.>_
+- **Renegociação e alívio:** _<processo para redistribuir responsabilidades ou providenciar uma substituição; janela de resolução.>_
+- **Sobrecarga persistente:** A sobrecarga persistente, o risco de esgotamento, a não participação crônica ou a dependência de pessoas que assumem funções em excesso vão para o processo de revisão ou reparação da Camada 4. _<Como são detectados e quem os encaminha.>_
+- **Revisão destes limites:** _<com que frequência e por qual decisão são alterados.>_
 
 ## Continuidade Operacional
 
@@ -130,12 +133,14 @@ Uma comunidade que depende de uma pessoa insubstituível está a uma doença, um
 <details data-kind="instructions">
 <summary>Como preencher</summary>
 
-Nomeie os atuais pontos únicos de falha honestamente. Estabeleça a exigência de transição para cada papel e a cadência de revisão da continuidade.
+Nomeie os atuais pontos únicos de falha honestamente. Estabeleça a exigência de transição e a cobertura para cada papel e a cadência de revisão da continuidade. A primeira frase vem do padrão; mantenha-a.
 
 </details>
 
-- **Estado atual:** _<lista honesta de pontos únicos de falha; plano de recrutamento para reduzir a concentração.>_
+- Nenhuma operação essencial depende de uma única pessoa.
+- **Estado atual:** _<lista honesta de pontos únicos de falha; plano e data para eliminar cada um.>_
 - **Mecanismos de transição:** _<consulte as exigências de transição por papel no Registro de Papéis; a transição DEVE ser concluída antes que um papel seja desocupado.>_
+- **Cobertura:** _<quem pode assumir cada papel essencial, ou por que uma cobertura ainda não é viável.>_
 - **Cadência de revisão da continuidade:** _<trimestral; ad hoc em caso de mudança de papel.>_
 
 ## Fluxo de Informação e Antibloqueio de Acesso
@@ -152,17 +157,17 @@ Quem controla o acesso à informação controla a comunidade, querendo ou não. 
 <details data-kind="instructions">
 <summary>Como preencher</summary>
 
-Estabeleça quais registros são abertos a todos os Membros Plenos, a janela de resposta para solicitações de informação e a regra contra pontos únicos de acesso a informações relevantes para a governança.
+Estabeleça quais registros são abertos a quais membros, a janela de resposta para solicitações de informação e o que acontece quando o acesso é negado. O primeiro ponto vem do padrão; mantenha-o.
 
 </details>
 
+- Nenhum papel ou pessoa é o único ponto de acesso a informações de que outros precisam. A informação não depende de intermediários informais.
 - _<Decisões de governança acessíveis a todos os Membros Plenos.>_
 - _<Notas de reuniões publicadas em até X horas.>_
 - _<Estado de adesão e atribuições de papéis acessíveis.>_
 - _<Registros de contribuições acessíveis.>_
 - _<Janela de resposta para solicitações de informação.>_
 - _<Negar acesso a informações às quais os membros têm direito é um gatilho de responsabilização sob a Camada 4.>_
-- _<Nenhum papel ou indivíduo PODE ser o único ponto de acesso a informações requeridas por outros responsáveis por papéis.>_
 
 ---
 
@@ -180,17 +185,21 @@ Se ninguém consegue dizer onde mora a versão canônica de algo, não há vers�
 <details data-kind="instructions">
 <summary>Como preencher</summary>
 
-Para cada tipo de documento, nomeie a localização canônica, a pessoa responsável e a cadência de revisão.
+Para cada tipo de documento, nomeie a localização canônica, quem tem acesso, a pessoa responsável e a cadência de revisão. Depois indique quais registros têm acesso restrito. O que um registro de decisão contém vem do padrão; mantenha.
 
 </details>
 
-| Tipo de documento | Localização | Responsável | Cadência de revisão |
-|---|---|---|---|
-| _<Artefatos RCOS>_ | _<localização>_ | _<responsável>_ | _<cadência>_ |
-| _<Registro de membros>_ | _<localização>_ | _<responsável>_ | _<cadência>_ |
-| _<Notas de reuniões>_ | _<localização>_ | _<responsável>_ | _<cadência>_ |
-| _<Propostas de governança>_ | _<localização>_ | _<responsável>_ | _<cadência>_ |
-| _<Registros de contribuições>_ | _<localização>_ | _<responsável>_ | _<cadência>_ |
+| Tipo de documento | Localização | Acesso | Responsável | Cadência de revisão |
+|---|---|---|---|---|
+| _<Artefatos RCOS>_ | _<localização>_ | _<quem pode ler>_ | _<responsável>_ | _<cadência>_ |
+| _<Registro de membros>_ | _<localização>_ | _<quem pode ler>_ | _<responsável>_ | _<cadência>_ |
+| _<Notas de reuniões>_ | _<localização>_ | _<quem pode ler>_ | _<responsável>_ | _<cadência>_ |
+| _<Propostas de governança>_ | _<localização>_ | _<quem pode ler>_ | _<responsável>_ | _<cadência>_ |
+| _<Registros de contribuições>_ | _<localização>_ | _<quem pode ler>_ | _<responsável>_ | _<cadência>_ |
+
+- **Registros de decisão:** Todo registro de decisão mostra o tipo e o domínio da decisão, o papel ou órgão autorizado, o mecanismo e o limiar, o resultado e a data de vigência.
+- **Publicação:** _<quando os registros são publicados e quem é notificado.>_
+- **Registros restritos:** _<quais registros não são abertos a todos os membros, por quê e em que condições alguém obtém acesso.>_
 
 ---
 

@@ -17,26 +17,34 @@
 
 *Clauses RCOS : [6.1.1](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-4-conflict-repair-accountability#6.1.1), [6.1.2](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-4-conflict-repair-accountability#6.1.2), [6.1.3](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-4-conflict-repair-accountability#6.1.3), [6.1.4](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-4-conflict-repair-accountability#6.1.4), [6.1.5](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-4-conflict-repair-accountability#6.1.5), [6.5.3](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-4-conflict-repair-accountability#6.5.3), [6.6.4](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-4-conflict-repair-accountability#6.6.4), [6.7.1](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-4-conflict-repair-accountability#6.7.1)*
 
-| Classe | Critères d'entrée | Point d'entrée | Délai de réponse initial | Documentation |
+| Classe | Critères d'entrée | Priorité et délai de réponse | Voie de résolution (étape d'entrée) | Documentation et confidentialité |
 |---|---|---|---|---|
-| _<Interpersonnel>_ | _<friction entre membres>_ | _<Étape 1>_ | _<délai>_ | _<à partir de quelle étape>_ |
-| _<Lié au rôle>_ | _<différend sur l'exercice d'un rôle>_ | _<...>_ | _<...>_ | _<...>_ |
-| _<Structurel>_ | _<différend sur un processus de gouvernance>_ | _<...>_ | _<...>_ | _<...>_ |
-| _<Éthique / manquement à une obligation>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
-| _<Critique pour la sécurité>_ | _<risque crédible pour la sécurité, coercition, abus ou menaces>_ | _<contourne les étapes précédentes>_ | _<délai court>_ | _<dès la prise en charge ; action immédiate autorisée>_ |
+| **Interpersonnel** — entre personnes | _<p. ex. friction entre membres>_ | _<délai>_ | _<Étape 1>_ | _<à partir de quelle étape ; qui peut le consulter>_ |
+| **Lié au rôle** — différends sur l'autorité, la responsabilité ou le mandat | _<p. ex. différend sur l'exercice d'un rôle>_ | _<...>_ | _<...>_ | _<...>_ |
+| **Structurel** — incitations systémiques, règles ou allocation des ressources | _<p. ex. différend sur un processus de gouvernance>_ | _<...>_ | _<...>_ | _<...>_ |
+| **Violation éthique ou de limites** — violation des normes déclarées, du périmètre ou des limites de sécurité | _<p. ex. manquement à une obligation de l'Accord d'adhésion>_ | _<...>_ | _<...>_ | _<...>_ |
+| **Critique pour la sécurité** — risques crédibles pour la sécurité, coercition, abus ou menaces | _<quand un risque est jugé crédible>_ | _<délai court>_ | _<contourne les étapes précédentes>_ | _<dès la prise en charge ; qui peut le consulter>_ |
 
-> Les conflits critiques pour la sécurité priment sur les droits de participation, la continuité des rôles et la commodité opérationnelle.
+> Un conflit comportant des risques crédibles pour la sécurité, de la coercition, des abus ou des menaces est toujours classé comme critique pour la sécurité et déclenche les garde-fous renforcés ci-dessous.
+> La sécurité physique, psychologique et celle des enfants priment sur les droits de participation, la continuité des rôles et les questions de réputation.
+> Mal classer un conflit, ou éviter de le classer, est une défaillance du processus et donne lieu à un examen.
 
 ## Étapes de l'échelle de résolution
 
 *Clauses RCOS : [6.2.1](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-4-conflict-repair-accountability#6.2.1), [6.2.2](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-4-conflict-repair-accountability#6.2.2), [6.2.3](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-4-conflict-repair-accountability#6.2.3), [6.2.4](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-4-conflict-repair-accountability#6.2.4), [6.2.5](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-4-conflict-repair-accountability#6.2.5), [6.5.3](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-4-conflict-repair-accountability#6.5.3), [6.6.1](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-4-conflict-repair-accountability#6.6.1)*
+
+**Soulever un conflit :** _<comment et auprès de qui un membre soulève un conflit ; où il est enregistré ; qui en accuse réception et dans quel délai ; comment les parties sont informées et invitées à participer.>_
 
 1. **Conversation directe** — _<les parties tentent de résoudre en privé ; délai ; règles de résultat.>_
 2. **Dialogue facilité** — _<un·e facilitateur·rice anime la conversation ; confidentialité ; délai ; règles de résultat.>_
 3. **Prise en charge de la responsabilité** — _<ouverture d'un dossier écrit formel ; soumissions ; délai ; règles de résultat.>_
 4. **Examen de responsabilité** — _<examen structuré ; les deux parties présentes ; recommandation écrite ; délai ; règles de résultat.>_
 5. **Décision de gouvernance** — _<divulgation minimale nécessaire aux Membres Titulaires ; période de délibération ; mécanisme de vote et seuil.>_
-6. **Processus de séparation** — _<coordonné avec le Protocole de sortie et de séparation ; période minimale avant une nouvelle candidature.>_
+6. **Processus de séparation** — suit le Protocole de sortie et de séparation (Couche 1). _<Période minimale avant une nouvelle candidature.>_
+
+> Chaque membre peut utiliser ce processus, quels que soient son statut social, son ancienneté, son charisme ou sa proximité avec les personnes qui décident.
+> Un conflit non résolu poursuit ces étapes et ne contourne jamais la Matrice de décision (Couche 2).
+> Ignorer, étouffer ou normaliser un conflit non résolu est une violation de ce système.
 
 ## Non-réponse, retrait et impasse
 
@@ -78,13 +86,15 @@
 
 *Clauses RCOS : [6.3.1](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-4-conflict-repair-accountability#6.3.1), [6.3.2](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-4-conflict-repair-accountability#6.3.2), [6.3.3](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-4-conflict-repair-accountability#6.3.3), [6.3.4](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-4-conflict-repair-accountability#6.3.4), [6.3.5](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-4-conflict-repair-accountability#6.3.5), [6.5.3](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-4-conflict-repair-accountability#6.5.3), [6.6.2](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-4-conflict-repair-accountability#6.6.2)*
 
-- **Anti-représailles :** _<les représailles contre un membre soulevant un conflit de bonne foi constituent elles-mêmes un motif de processus de responsabilité.>_
+- **Anti-représailles :** Personne ne subit de représailles pour avoir soulevé une préoccupation, demandé une médiation, apporté un témoignage ou des preuves, ou participé à un examen ou à un appel. _<Conséquence des représailles, p. ex. motif de processus de responsabilisation.>_
 - **Plaintes de mauvaise foi :** _<les plaintes délibérément fausses peuvent déclencher un processus de responsabilité contre le ou la plaignant·e.>_
 - **Conflit d'intérêts du facilitateur ou de la facilitatrice :** _<voir Sélection et remplacement du facilitateur ou de la facilitatrice.>_
-- **Pause du processus :** _<chaque partie peut suspendre une fois pour une durée maximale de X jours par notification écrite.>_
-- **Action immédiate en cas de situation critique pour la sécurité :** _<le facilitateur ou la facilitatrice peut recommander une restriction d'accès temporaire en attendant l'examen ; délai d'examen.>_
-- **Différentiel de pouvoir — canal de prise en charge séparé :** _<lorsqu'un différentiel de pouvoir existe, le membre concerné peut soumettre sa prise en charge directement à une instance autre que le facilitateur ou la facilitatrice habituel·le.>_
+- **Pause du processus :** _<chaque partie peut suspendre une fois pour une durée maximale de X jours par notification écrite ; pas dans les cas critiques pour la sécurité.>_
+- **Action immédiate en cas de situation critique pour la sécurité :** _<quelles mesures de protection peuvent être prises avant la fin du processus, p. ex. séparation temporaire, accès restreint ou suspension de rôle ; qui décide ; quand elles sont réexaminées.>_
+- **Différentiel de pouvoir :** Lorsqu'une partie a plus de pouvoir que l'autre, des garde-fous renforcés s'appliquent toujours. _<Lesquels, p. ex. facilitation externe, canal de prise en charge séparé, limitation de l'autorité du rôle ou exigences de preuve plus élevées avant toute sanction.>_
 - **Suspension de rôle pendant l'examen :** _<les Membres Titulaires peuvent suspendre temporairement l'autorité déléguée d'un·e titulaire de rôle pendant l'examen sans que cela constitue une exclusion forcée.>_
+
+> Les garde-fous de sécurité priment sur les droits de participation, la continuité des rôles et la commodité opérationnelle.
 
 ---
 

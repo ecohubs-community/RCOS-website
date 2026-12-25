@@ -1,5 +1,5 @@
 lang: es
-sourceHash: '1c85d47b'
+sourceHash: '764b9711'
 title: Capa 3 - Sistema Económico y de Recursos
 head: '**Cómo fluye el valor dentro de la comunidad.**'
 sections:
@@ -28,15 +28,18 @@ sections:
       * Protocolo de Economía Interna (Define cómo se reconocen e intercambian las contribuciones; no monetario o basado en tokens, pero DEBE ser explícito)
         * Qué cuenta como contribución
         * Cómo se registran o reconocen las contribuciones
-        * Unidades internas (créditos de tiempo, EcoTokens, puntos)
+        * Unidades internas, si las hay (créditos de tiempo, EcoTokens, puntos)
         * Límites entre comunes y privados
         * Límites a la acumulación
-      * Conjunto de Reglas de Tesorería (Define cómo se mantienen y gastan los recursos compartidos; "ley financiera comunitaria")
+        * Interfaces de ingresos externos, si las hay
+        * Cómo se resuelven las disputas y se corrigen los registros
+      * Reglamento de Tesorería (Define cómo se mantienen y gastan los recursos compartidos; "ley financiera comunitaria")
         * Fuentes de ingresos
         * Autoridad de gasto por monto
         * Requisitos de transparencia
         * Políticas de reservas
         * Límites de riesgo y endeudamiento
+        * Reglas sobre conflictos de interés en gastos y compras
   layer-invariants:
     title: '**Invariantes de Capa**'
     md: |-

@@ -49,6 +49,9 @@
 3. _<Élément hors périmètre 3, p. ex. infrastructure serveur sous-jacente et contrats de services tiers.>_
 4. _<Élément hors périmètre 4.>_
 
+- Tout ce qui n'est pas explicitement déclaré dans le périmètre est hors périmètre.
+- La communauté n'exerce pas d'autorité sur les personnes, les actifs ou les domaines hors périmètre.
+
 ---
 
 ## Registre de ratification

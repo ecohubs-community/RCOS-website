@@ -9,7 +9,7 @@
 - **Status:** Template — adapt for your community; updated with each adopted change
 - **RCOS reference:** [§8.2](https://rcos.ecohubs.community/standard/core/0.1/layer-6-evolution-adaptation#8.2), [§8.6](https://rcos.ecohubs.community/standard/core/0.1/layer-6-evolution-adaptation#8.6)
 
-> The authoritative human-readable record of all adopted changes to your community's RCOS implementation. The currently active version is the most recent entry at the top of this file. Superseded rules remain accessible via version control.
+> The authoritative human-readable record of all adopted changes to your community's RCOS implementation. It shows which version is in force and keeps superseded rules accessible, with the dates during which they applied.
 
 ---
 
@@ -27,35 +27,46 @@ Governance that cannot point to "what changed, when, and why" is indistinguishab
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-Use the entry template below for every adopted change. New entries are prepended above the most recent. Do not edit historical entries — corrections are recorded as new entries.
+First define how versions are numbered, how members tell which one is in force, and where superseded versions are kept. Then use the entry template below for every adopted change; the standard requires all of its fields except the decision type, layers, and artifacts, which are useful to have. New entries are prepended above the most recent. Do not edit historical entries — corrections are recorded as new entries.
 
 </details>
+
+- **Version identifiers:** _<numbering scheme, e.g. v1.0, v1.1, v2.0, and when each number goes up.>_
+- **Version in force:** _<how it is determined, e.g. the most recent entry whose effective date has been reached.>_
+- **Authoritative artifacts:** _<which documents count for compliance, and where they are.>_
+- **Superseded versions:** Superseded rules stay accessible, together with the dates during which they were in force. _<Where they are kept.>_
 
 ```markdown
 ## <version> — <Short title>
 
+- **Adopted:** <YYYY-MM-DD>
 - **Effective date:** <YYYY-MM-DD>
 - **Decision record:** <link to decision record>
 - **Decision type:** <Operational / Strategic / Constitutional>
-- **Mechanism:** <vote mechanism / delegated authority>
+- **Authority:** <role or body that decided>
+- **Mechanism and threshold:** <vote mechanism and threshold / delegated authority>
 - **Summary:** <one to three sentences describing what changed.>
 - **Layers affected:** <e.g. Layer 2, Layer 5>
 - **Artifacts changed:** <list of artifacts>
-- **Migration notes:** <any transition rules; "none" if not applicable>
+- **Migration and compatibility:** <any transition rules or compatibility constraints; "none" if not applicable>
+- **Supersedes:** <previous version and the dates it was in force>
 ```
 
 ---
 
 ## Current Version: v0.0 — Repository Initialized
 
+- **Adopted:** N/A
 - **Effective date:** <YYYY-MM-DD>
 - **Decision record:** N/A — initial scaffold
 - **Decision type:** N/A
-- **Mechanism:** N/A
+- **Authority:** N/A
+- **Mechanism and threshold:** N/A
 - **Summary:** Templates initialized. All artifacts are templates — no rules are yet adopted.
 - **Layers affected:** All (scaffold only)
 - **Artifacts changed:** All files created as templates
-- **Migration notes:** None — initial state
+- **Migration and compatibility:** None — initial state
+- **Supersedes:** None
 
 ---
 

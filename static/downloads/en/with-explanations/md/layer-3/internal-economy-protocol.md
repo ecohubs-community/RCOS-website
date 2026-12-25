@@ -27,11 +27,11 @@ Unclassified resources are where quiet privatization happens — someone starts 
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-For each resource the community holds, declare classification (Commons / Private), name a steward, define access rules, and state transfer constraints. Unclassified resources must not be allocated, encumbered, monetized, or transferred until classified.
+For each resource the community holds, declare classification (Commons / Private), name a steward or owner, define access rules, and state transfer constraints. Then fill in one row of the second table for every commons resource. The rules at the end come from the standard; keep them.
 
 </details>
 
-| Resource | Classification | Steward | Access rules | Transfer constraints |
+| Resource | Classification | Steward or owner | Access rules | Transfer constraints |
 |---|---|---|---|---|
 | _<e.g. RCOS specification and artifacts>_ | _<Commons / Private>_ | _<steward role>_ | _<who reads / writes>_ | _<transfer constraints>_ |
 | _<e.g. Shared treasury>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
@@ -39,7 +39,14 @@ For each resource the community holds, declare classification (Commons / Private
 | _<e.g. Brand and social accounts>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
 | _<e.g. Land or physical infrastructure>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
 
-> Any unclassified resource must not be allocated, encumbered, monetized, or transferred until classification is completed.
+| Commons resource | Stewardship responsibilities | Who decides | Maintenance | Funding or contributions (if any) |
+|---|---|---|---|---|
+| _<e.g. Community website / domains>_ | _<what the steward takes care of>_ | _<role or body>_ | _<what must be maintained, how often>_ | _<source, or "none">_ |
+| _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
+
+> An unclassified resource is not allocated, encumbered, monetized, or transferred until it has been classified through an authorized decision.
+> Commons are never privatized through informal, implicit, or unilateral action.
+> The community has no authority over private resources beyond what the scope, the membership agreements, or other governed artifacts declare.
 
 ## Recognized Contribution Categories
 
@@ -55,7 +62,7 @@ If the community never says out loud which kinds of work it depends on, the invi
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-List the categories of contribution your community recognizes. Care, facilitation, stewardship, and informal participation are commonly under-recognized — name them explicitly if they apply.
+List the categories of contribution your community recognizes. Care, facilitation, stewardship, and informal participation are commonly under-recognized — name them explicitly if they apply. The sentence below the table comes from the standard; keep it.
 
 </details>
 
@@ -68,6 +75,8 @@ List the categories of contribution your community recognizes. Care, facilitatio
 | _<e.g. Care & Support>_ | _<examples>_ |
 | _<e.g. Stewardship>_ | _<examples>_ |
 | _<e.g. Informal Participation>_ | _<examples>_ |
+
+> The community does not depend on unpaid, invisible, or informal work to survive unless the obligations, recognition, or compensation for that work are defined.
 
 ## Contribution Recognition Mechanism
 
@@ -83,15 +92,17 @@ Without a defined mechanism, "who gets credit" becomes a matter of who is loudes
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-State what qualifies, how recognitions are recorded, who validates, what they unlock (or do not unlock), and how members dispute a record.
+State what qualifies, how recognitions are recorded, who validates, what they unlock (or do not unlock), and how members dispute a record. The sentence below the list comes from the standard; keep it.
 
 </details>
 
 - **What qualifies:** _<which activities count, and at whose declaration.>_
 - **How contributions are recorded:** _<structured channel; informal/self-reported channel.>_
 - **Who validates:** _<automatic / role holder / nomination process.>_
-- **Effect on access/privileges:** _<recognition affects internal-unit balance only; does not grant additional governance rights beyond the membership state.>_
+- **Effect on access, privileges, and obligations:** _<e.g. recognition affects the internal-unit balance only.>_
 - **Dispute:** _<window and process for contesting a record.>_
+
+> Recognition gives no decision authority, veto power, or governance influence beyond what Layer 2 defines.
 
 ## Internal Units
 
@@ -107,7 +118,7 @@ Internal units tend to grow powers no one voted for — decay, caps, transferabi
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-If your community uses internal units (XP, ECO, credits, etc.), define each unit's purpose, issuance, transferability, decay, cap, fraud prevention, and privacy. Explicitly state that units do not grant governance rights beyond the membership state.
+If your community uses internal units (XP, ECO, credits, etc.), define every property in the table for each unit. If it uses none, write that and delete the table. The sentence below the table comes from the standard; keep it.
 
 </details>
 
@@ -118,8 +129,8 @@ If your community uses internal units (XP, ECO, credits, etc.), define each unit
 | **Transferability** | _<...>_ | _<...>_ |
 | **Expiration / decay** | _<...>_ | _<...>_ |
 | **Hard cap** | _<...>_ | _<...>_ |
-| **Fraud prevention** | _<...>_ | _<...>_ |
-| **Privacy** | _<...>_ | _<...>_ |
+| **Fraud prevention, disputes, and correction** | _<...>_ | _<...>_ |
+| **Privacy and transparency** | _<who can see balances and transactions>_ | _<...>_ |
 
 > Internal units do not grant governance rights beyond what the membership state defines.
 
@@ -130,20 +141,22 @@ If your community uses internal units (XP, ECO, credits, etc.), define each unit
 <details data-kind="rationale">
 <summary>Why constrain accumulation at all?</summary>
 
-Any internal unit that can pile up without limit eventually becomes leverage — a few members with large balances gain informal sway the governance system never granted them. Stating accumulation rules explicitly, even when the current rule is "none yet," keeps the question open and forces a visible decision before concentration becomes a structural problem.
+Any internal unit that can pile up without limit eventually becomes leverage — a few members with large balances gain informal sway the governance system never granted them. Setting at least one limit, and watching a few agreed signs of concentration, forces a visible decision before concentration becomes a structural problem.
 
 </details>
 
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-State the current accumulation rule (cap, decay, none) and the rule that no internal unit may be converted into governance authority.
+If you use internal units, set at least one limit: a cap, decay, non-transferability, redistribution, or time-limited validity. In every case, name the signs of economic concentration you watch and how the limits are adjusted. The sentence below the list comes from the standard; keep it.
 
 </details>
 
-- _<Hard cap on internal units, if any.>_
-- _<Decay rule, if any.>_
-- _<Internal units cannot be converted into governance authority or used to bypass the Decision Matrix.>_
+- **Limits on internal units:** _<at least one if you use units, e.g. a hard cap of X or a decay of X% per month.>_
+- **Signs of concentration we watch:** _<e.g. one member holds more than X% of all units, or provides more than X% of income; how often it is checked and by whom.>_
+- **Adjusting the limits:** _<who reviews them when a sign appears, by when, and with which decision type.>_
+
+> Resources, credits, or debts never buy decision authority. They cannot be converted into governance authority, used to make members dependent, or used to bypass the Decision Matrix.
 
 ## External Income Interfaces
 

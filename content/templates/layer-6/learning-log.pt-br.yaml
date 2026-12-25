@@ -1,5 +1,5 @@
 lang: pt-br
-sourceHash: 'ae128422'
+sourceHash: '3ac0f7d4'
 title: Registro de Aprendizado
 preamble: |-
   - **Camada:** 6 — Evolução e Adaptação
@@ -18,29 +18,32 @@ sections:
         body: Se "deveríamos aprender com isso" for deixado ao critério individual, as lições mais difíceis — aquelas que envolvem conflito, fracasso ou constrangimento — são justamente as que têm maior probabilidade de não serem registradas. Nomear os eventos específicos que DEVEM gerar uma entrada tira essa decisão do calor do momento e garante que aprendizados desconfortáveis sejam capturados, em vez de silenciosamente descartados.
       instructions:
         summary: Como preencher esta seção
-        body: Liste os eventos específicos que obrigam uma entrada no Registro de Aprendizado. Indique quem é responsável pelo registro e a cadência de síntese.
+        body: Os quatro primeiros eventos e a frase abaixo da lista vêm do padrão; mantenha-os e diga o que "importante" significa para vocês. Acrescente outros eventos, indique quem é responsável pelo registro e defina a cadência de síntese.
       m1:
         md: 'Uma entrada DEVE ser adicionada quando ocorrer qualquer um dos seguintes eventos:'
       m2:
         md: |-
-          - _<Uma decisão de governança é revertida, desfeita ou identificada como contraditória a outra regra adotada.>_
+          - Uma falha importante. _<O que conta, ex.: um colapso que causou dano, confusão ou quebras repetidas de processo.>_
+          - Uma adaptação importante. _<O que conta, ex.: uma mudança que altera significativamente o funcionamento de uma camada.>_
+          - Uma reversão. _<O que conta, ex.: uma decisão revertida, desfeita ou que contradiz outra regra adotada.>_
+          - Um aprendizado sistêmico. _<O que conta, ex.: o mesmo problema aparece pela segunda vez em outro lugar.>_
           - _<Um experimento é concluído (sucesso, fracasso ou encerramento antecipado).>_
           - _<Um conflito escala para a etapa de governança da Escada de Resolução de Conflitos.>_
-          - _<Uma falha estrutural ou sistêmica é identificada e causou dano, confusão ou quebras repetidas de processo.>_
-          - _<Uma adaptação importante das operações da comunidade é adotada e altera significativamente o funcionamento de uma camada.>_
           - _<Um quase acidente: uma situação que poderia ter causado dano significativo, mas foi detectada antes que isso acontecesse.>_
           - _<Qualquer evento que a comunidade identifique coletivamente como digno de aprendizado.>_
       m3:
-        md: _<Ajustes operacionais menores, decisões rotineiras e questões individuais totalmente resolvidas nas etapas iniciais da Escada de Resolução de Conflitos não exigem uma entrada no Registro de Aprendizado.>_
+        md: '> Falhas e adaptações importantes nunca são apagadas nem escondidas. Padrões repetidos de falha levam a uma revisão estrutural, não à culpabilização de indivíduos.'
       m4:
-        md: '**Responsabilidade:** _<papel responsável por garantir que as entradas sejam criadas e mantidas.>_'
+        md: _<Ajustes operacionais menores, decisões rotineiras e questões individuais totalmente resolvidas nas etapas iniciais da Escada de Resolução de Conflitos não exigem uma entrada no Registro de Aprendizado.>_
       m5:
-        md: '**Cadência de síntese:** _<o Registro de Aprendizado é revisado na reunião de Reflexão e Aprendizado; o papel nomeado prepara uma breve síntese das entradas desde a última revisão, destacando padrões recorrentes.>_'
+        md: '**Responsabilidade:** _<papel responsável por garantir que as entradas sejam criadas e mantidas.>_'
       m6:
-        md: '---'
+        md: '**Cadência de síntese:** _<o Registro de Aprendizado é revisado na reunião de Reflexão e Aprendizado; o papel nomeado prepara uma breve síntese das entradas desde a última revisão, destacando padrões recorrentes.>_'
       m7:
-        md: _Nenhuma entrada ainda. A primeira entrada será adicionada quando ocorrer o primeiro evento passível de aprendizado._
+        md: '---'
       m8:
+        md: _Nenhuma entrada ainda. A primeira entrada será adicionada quando ocorrer o primeiro evento passível de aprendizado._
+      m9:
         md: '---'
   entry-format:
     title: Formato da Entrada
@@ -50,7 +53,7 @@ sections:
         body: A reflexão em formato livre é valiosa, mas não se agrega. Um esquema consistente — gatilho, sinais, o que mudou, resultado, responsável pelo acompanhamento — permite revisar anos de entradas em busca de padrões recorrentes e transformar incidentes isolados em evidência estrutural. Também obriga cada entrada a nomear um responsável, para que o aprendizado não pare em "nós percebemos".
       instructions:
         summary: Como preencher esta seção
-        body: Use o modelo abaixo para cada entrada. Cada campo impõe uma lente diferente sobre o evento; não pule o responsável pelo acompanhamento.
+        body: Use o modelo abaixo para cada entrada. Cada campo impõe uma lente diferente sobre o evento; não pule o responsável pelo acompanhamento. A frase abaixo do modelo vem do padrão; mantenha-a.
       m1:
         md: |-
           ```markdown
@@ -58,9 +61,11 @@ sections:
 
           - **Gatilho:** <O que aconteceu que motivou esta entrada>
           - **Camadas/artefatos envolvidos:** <ex.: Camada 2 — Protocolo de Governança>
-          - **O que ocorreu:** <Breve narrativa>
-          - **Sinais que motivaram a ação:** <O que tornou isso visível como um problema>
-          - **O que mudou ou foi tentado:** <Decisão, experimento ou alteração de regra>
+          - **O que ocorreu e por que foi importante:** <Breve narrativa>
+          - **Sinais, evidências ou limiares que motivaram a ação:** <O que tornou isso visível como um problema>
+          - **O que foi mudado, tentado ou interrompido:** <Decisão, experimento ou alteração de regra>
           - **Resultado:** <Resultado após a revisão, se conhecido>
           - **Responsável pelo acompanhamento e prazo:** <Nome / papel e data, ou "nenhum">
           ```
+      m2:
+        md: '> Os membros podem ler as entradas conforme as regras de acesso à informação do Manual de Operações (Camada 5).'

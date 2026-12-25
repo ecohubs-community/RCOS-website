@@ -27,11 +27,11 @@ Laufende Verantwortlichkeiten ohne explizite Rollen werden zu unsichtbarer Arbei
 <details data-kind="instructions">
 <summary>Wie ihr das ausfüllt</summary>
 
-Unterscheidet operative Rollen (mit delegierter Autorität gemäß der Entscheidungsmatrix) von funktionalen Rollen (beitragsbezogen, ohne besondere Governance-Autorität). Legt die Definition von „in gutem Status" fest, die ihr für die Berechtigung verwenden werdet.
+Unterscheidet operative Rollen (mit delegierter Autorität gemäß der Entscheidungsmatrix) von funktionalen Rollen (beitragsbezogen, ohne besondere Governance-Autorität). Legt die Definition von „in gutem Status“ fest, die ihr für die Berechtigung verwenden werdet. Die letzten beiden Sätze des ersten Absatzes stammen aus dem Standard; behaltet sie bei.
 
 </details>
 
-Dieses Verzeichnis definiert alle anerkannten Rollen innerhalb der Gemeinschaft. Rollen sind entweder **operativ** (mit delegierter Autorität gemäß der Entscheidungsmatrix) oder **funktional** (beitragsbezogen, ohne besondere Governance-Autorität über die Rechte als Vollmitglied hinaus).
+Dieses Verzeichnis definiert alle anerkannten Rollen innerhalb der Gemeinschaft. Rollen sind entweder **operativ** (mit delegierter Autorität gemäß der Entscheidungsmatrix) oder **funktional** (beitragsbezogen, ohne besondere Governance-Autorität über die Rechte als Vollmitglied hinaus). Jede fortlaufende Verantwortlichkeit gehört zu einer benannten Rolle in diesem Verzeichnis. Niemand wird für eine Verantwortlichkeit zur Rechenschaft gezogen, die keiner Rolle formell zugewiesen ist.
 
 > **„In gutem Status"** bedeutet ein Vollmitglied, das seine Mitwirkungserwartungen in den letzten _<Zeitraum>_ erfüllt hat und derzeit keinem aktiven Rechenschaftsprozess oder Konfliktprüfung nach Schicht 4 unterliegt.
 
@@ -60,11 +60,11 @@ Operative Rollen tragen echte Macht — sie können innerhalb ihres Zuständigke
 <details data-kind="instructions">
 <summary>Wie ihr das ausfüllt</summary>
 
-Füllt für jede operative Rolle die untenstehende Vorlage mit konkretem Zuständigkeitsbereich, Entscheidungsbefugnis, Schnittstellen, Berechtigungskriterien, Amtszeit, Ernennung, Überprüfung/Abberufung und Übergabeanforderungen aus.
+Füllt für jede operative Rolle die untenstehende Vorlage mit konkretem Zuständigkeitsbereich, Entscheidungsbefugnis, Schnittstellen, Berechtigungskriterien, Amtszeit, Ernennung, Überprüfung/Abberufung, dem Umgang mit Problemen in der Rolle und Übergabeanforderungen aus. Der Standard verlangt jedes dieser Felder; schreibt „keine“, wo es keine Berechtigungskriterien oder keine Amtszeit gibt.
 
 </details>
 
-Operative Rollen tragen delegierte Autorität, innerhalb explizit definierter Grenzen ohne Vollmitglieder-Abstimmung zu handeln, wie in der Entscheidungsmatrix (Schicht 2) festgelegt. Alle Inhaber\*innen operativer Rollen sind der Gesamtheit der Vollmitglieder rechenschaftspflichtig. Jedes Vollmitglied darf Bedenken darüber äußern, wie eine Rolle ausgeübt wird; eine Neubesetzung erfordert eine Strategische Abstimmung.
+Operative Rollen tragen delegierte Autorität, innerhalb explizit definierter Grenzen ohne Vollmitglieder-Abstimmung zu handeln, wie in der Entscheidungsmatrix (Schicht 2) festgelegt. _<Wem die Inhaber\*innen rechenschaftspflichtig sind, wer Bedenken äußern darf und welche Entscheidung eine Rolle neu besetzt, z. B. rechenschaftspflichtig gegenüber der Gesamtheit der Vollmitglieder; Neubesetzung durch das Gremium, das die Person ernannt hat.>_
 
 ---
 
@@ -77,7 +77,8 @@ Operative Rollen tragen delegierte Autorität, innerhalb explizit definierter Gr
 - **Berechtigungskriterien:** _<Vollmitglied in gutem Status; ggf. weitere Kriterien.>_
 - **Amtszeit / Rotation:** _<fortlaufend / rotierend / befristet.>_
 - **Ernennungsverfahren:** _<wie die Rolle besetzt wird.>_
-- **Überprüfung und Abberufung:** _<wie Bedenken vorgebracht werden; Neubesetzung per Strategischer Abstimmung.>_
+- **Überprüfung und Abberufung:** _<wie, wie oft und durch wen die Rollenausübung überprüft wird; wie die Person abberufen wird.>_
+- **Minderleistung, Überlastung oder Ausfall der Rolle:** _<was geschieht und wer einspringt, z. B. ein Gespräch, weniger Aufgaben, eine Vertretung oder Neubesetzung.>_
 - **Übergabe:** _<was vor dem Verlassen der Rolle übergeben werden muss.>_
 
 ---
@@ -92,6 +93,7 @@ Operative Rollen tragen delegierte Autorität, innerhalb explizit definierter Gr
 - **Amtszeit / Rotation:** _<...>_
 - **Ernennungsverfahren:** _<...>_
 - **Überprüfung und Abberufung:** _<...>_
+- **Minderleistung, Überlastung oder Ausfall der Rolle:** _<...>_
 - **Übergabe:** _<...>_
 
 ---
@@ -114,11 +116,11 @@ Nicht jeder Beitrag braucht delegierte Autorität — die meiste Arbeit dreht si
 <details data-kind="instructions">
 <summary>Wie ihr das ausfüllt</summary>
 
-Definiert für jede funktionale Rolle Zweck, Zuständigkeitsbereich, Schnittstellen, Berechtigung und Übergabe. Funktionale Rollen erfordern keine Abstimmung zur Übernahme — eine Erklärung genügt.
+Füllt für jede funktionale Rolle dieselben Felder aus wie für operative Rollen. Wie Mitglieder eine funktionale Rolle übernehmen, entscheidet ihr; eine Erklärung kann genügen.
 
 </details>
 
-Funktionale Rollen definieren den Beitragsbereich eines Mitglieds. Sie tragen keine delegierte Governance-Autorität über die Rechte als Vollmitglied hinaus. Jedes Vollmitglied kann eine funktionale Rolle durch Erklärung übernehmen; eine Abstimmung ist nicht erforderlich. Rollen können jederzeit durch Benachrichtigung niedergelegt werden.
+Funktionale Rollen definieren den Beitragsbereich eines Mitglieds. Sie tragen keine delegierte Governance-Autorität über die Rechte als Vollmitglied hinaus. _<Wie ein Mitglied eine funktionale Rolle übernimmt oder niederlegt, z. B. durch Erklärung, ohne Abstimmung.>_
 
 ---
 
@@ -131,7 +133,8 @@ Funktionale Rollen definieren den Beitragsbereich eines Mitglieds. Sie tragen ke
 - **Berechtigungskriterien:** _<Vollmitglied; ggf. weitere Präferenzen.>_
 - **Amtszeit / Rotation:** _<fortlaufend bis zur Niederlegung.>_
 - **Ernennungsverfahren:** _<Selbsterklärung.>_
-- **Überprüfung und Abberufung:** _<kann jederzeit niedergelegt werden; Befangenheitsvertretung gemäß Schicht 4 falls relevant.>_
+- **Überprüfung und Abberufung:** _<wie, wie oft und durch wen die Rolle überprüft wird; kann jederzeit niedergelegt werden; Befangenheitsvertretung gemäß Schicht 4 falls relevant.>_
+- **Minderleistung, Überlastung oder Ausfall der Rolle:** _<...>_
 - **Übergabe:** _<laufende Verpflichtungen einweisen.>_
 
 ---

@@ -19,6 +19,8 @@
 
 _<Your community's primary purpose, in one or two sentences.>_
 
+No action, decision, or allocation of resources may materially contradict this purpose.
+
 ## Secondary Purposes
 
 *RCOS clauses: [2.1.4](https://rcos.ecohubs.community/standard/core/0.1/layer-0-identity-scope#2.1.4)*
@@ -26,6 +28,8 @@ _<Your community's primary purpose, in one or two sentences.>_
 1. _<Secondary purpose 1.>_
 2. _<Secondary purpose 2.>_
 3. _<Secondary purpose 3.>_
+
+Secondary purposes must not conflict with or override the primary purpose. Where they do, the primary purpose prevails.
 
 ## Non-Goals and Exclusions
 
@@ -39,7 +43,7 @@ _<Your community's primary purpose, in one or two sentences.>_
 
 *RCOS clauses: [2.1.3](https://rcos.ecohubs.community/standard/core/0.1/layer-0-identity-scope#2.1.3)*
 
-The primary purpose may only be changed through a Constitutional decision as defined in the Decision Matrix (Layer 2), requiring _<threshold, e.g. supermajority of Full Members ≥⅔ of votes cast>_, followed by a ratification period of no less than _<duration, e.g. 30 days>_. Secondary purposes may be changed through a Strategic decision. Any change must be recorded in the Version History (Layer 6).
+The purpose, primary or secondary, may only be changed through a Constitutional decision as defined in the Decision Matrix (Layer 2), requiring _<threshold, e.g. supermajority of Full Members ≥⅔ of votes cast>_, followed by a ratification period of no less than _<duration, e.g. 30 days>_. The change is carried out through the Change Protocol (Layer 6) and recorded in the Version History (Layer 6).
 
 ---
 

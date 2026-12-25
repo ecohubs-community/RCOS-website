@@ -1,5 +1,5 @@
 lang: fr
-sourceHash: 1e9b7b71
+sourceHash: 2bb747f8
 sections:
   '2.1':
     inShort: Ta communauté a besoin d'une seule raison d'exister à laquelle toutes les autres décisions peuvent être confrontées.
@@ -91,9 +91,9 @@ templates:
       - Combien de personnes doivent être d'accord, et qui compte — tous les membres, les membres de plein droit seulement, ou celles qui votent ?
       - Combien de temps devons-nous attendre entre la décision et l'entrée en vigueur du changement ?
       - Où le changement est-il consigné, pour que l'ancienne et la nouvelle formulation restent toutes deux visibles ?
-      - Nos finalités secondaires exigent-elles le même seuil pour être changées, ou un seuil plus bas ?
+      - Disons-nous clairement que changer une finalité secondaire exige aussi une décision constitutionnelle ?
     examples:
-      - Changer la finalité première est une décision constitutionnelle. La proposition doit être partagée 30 jours avant le vote, et elle n'est adoptée qu'avec au moins deux tiers des voix exprimées par les membres de plein droit, avec au moins la moitié de tous les membres de plein droit qui votent. Le changement entre en vigueur après 30 jours supplémentaires et est consigné, avec la formulation précédente, dans notre historique des versions. Les finalités secondaires peuvent être changées par une décision communautaire ordinaire.
+      - Changer la finalité première est une décision constitutionnelle. La proposition doit être partagée 30 jours avant le vote, et elle n'est adoptée qu'avec au moins deux tiers des voix exprimées par les membres de plein droit, avec au moins la moitié de tous les membres de plein droit qui votent. Le changement entre en vigueur après 30 jours supplémentaires et est consigné, avec la formulation précédente, dans notre historique des versions. Il en va de même pour nos finalités secondaires.
   purpose-charter.ratification-record:
     question: Qui a adopté cette charte, quand, et comment la décision a-t-elle été prise ?
   scope-declaration.in-scope-assets:

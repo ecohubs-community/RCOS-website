@@ -67,15 +67,17 @@ When spending authority is vague, two failure modes appear: either every small d
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-Define spending tiers by amount and the decision type, authorized body, and mechanism for each. Multi-year contracts and debt should sit in their own (Constitutional) tier.
+Define spending tiers by amount and the decision type, authorized body, mechanism, and escalation path for each. Use the same limits and decision types as in the Decision Matrix (Layer 2). Multi-year contracts and debt should sit in their own (Constitutional) tier.
 
 </details>
 
-| Amount | Decision Type | Authorized Body | Mechanism |
-|---:|---|---|---|
-| _<Up to delegated limit (e.g. €X)>_ | _<Operational>_ | _<Finance Steward>_ | _<Delegated>_ |
-| _<Any amount above delegated limit>_ | _<Strategic>_ | _<Full Members>_ | _<Vote>_ |
-| _<Multi-year contracts, debt, or structural financial obligations>_ | _<Constitutional>_ | _<Full Members>_ | _<Supermajority + ratification>_ |
+| Amount | Decision Type | Authorized Body | Mechanism | Escalation |
+|---:|---|---|---|---|
+| _<Up to delegated limit (e.g. €X)>_ | _<Operational>_ | _<Finance Steward>_ | _<Delegated>_ | _<e.g. Full Members if contested>_ |
+| _<Any amount above delegated limit>_ | _<Strategic>_ | _<Full Members>_ | _<Vote>_ | _<...>_ |
+| _<Multi-year contracts, debt, or structural financial obligations>_ | _<Constitutional>_ | _<Full Members>_ | _<Supermajority + ratification>_ | _<...>_ |
+
+- **Recordkeeping:** _<what is recorded for every payment (amount, purpose, approval, receipt), by whom, and by when.>_
 
 ## Transparency and Reporting
 
@@ -91,13 +93,15 @@ Opacity in a treasury compounds: one missing disclosure invites another, and bef
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-State the visibility default for each treasury account. Where direct visibility is not possible (e.g. some bank accounts), define a periodic reporting cadence with a named owner.
+The first point and the limits on exceptions come from the standard; keep them. Then state how members can see each treasury account. Where direct visibility is not possible (e.g. some bank accounts), define a periodic reporting cadence with a named owner.
 
 </details>
 
-- _<Primary treasury (e.g. Safe multi-sig): all Full Members hold at minimum read access; real-time visibility.>_
+- Balances, income, spending, obligations, and commitments are visible to all members by default.
+- _<Primary treasury (e.g. Safe multi-sig): all members hold at minimum read access; real-time visibility.>_
 - _<Other declared accounts: direct multi-user read access if supported; otherwise periodic balance and transaction summary.>_
 - _<All spending decisions reference the linked governance record (vote ID or delegated decision log).>_
+- **Exceptions:** _<what is not visible, why, and until when; or "none".>_ Every exception has a reason and an end date and never stops members from checking that these rules are followed.
 
 ## Reserve, Risk, and Debt Constraints
 
@@ -106,21 +110,21 @@ State the visibility default for each treasury account. Where direct visibility 
 <details data-kind="rationale">
 <summary>Why block debt and long-term obligations by default?</summary>
 
-Debt and recurring commitments bind the community beyond the people currently in it — future members inherit the obligations. Forbidding them unless a Strategic vote explicitly authorizes keeps long-term constraints from being entered into casually, and preserves the option to stay lightweight.
+Debt and recurring commitments bind the community beyond the people currently in it — future members inherit the obligations. Forbidding them unless a vote of the members explicitly authorizes them keeps long-term constraints from being entered into casually, and preserves the option to stay lightweight.
 
 </details>
 
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-State the rules on debt, recurring obligations, contingency reserves, and off-treasury financial instruments. Default to "not allowed without Strategic vote" for anything that binds the future.
+State the rules on debt, recurring obligations, contingency reserves, and off-treasury financial instruments. Use the decision type you set for these obligations in the Spending Authority table. Default to "not allowed without that decision" for anything that binds the future.
 
 </details>
 
-- **Debt:** _<allowed only via Strategic vote.>_
-- **Long-term obligations:** _<recurring costs / contracts allowed only via Strategic vote.>_
+- **Debt:** _<allowed only via a Constitutional decision; upper limit.>_
+- **Long-term obligations:** _<multi-year contracts and recurring costs allowed only via a Constitutional decision.>_
 - **Contingency reserve:** _<reserve target, or state that one is not yet defined.>_
-- **Off-treasury instruments:** _<loans, investments, guarantees only via Strategic vote.>_
+- **Off-treasury instruments:** _<loans, investments, guarantees only via a Constitutional decision.>_
 
 ## Conflict-of-Interest Rules
 
@@ -136,12 +140,12 @@ Even well-intentioned people unconsciously tilt decisions toward their own inter
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-State the no-self-approval rule and the disclose-and-abstain rule for any member with a direct financial interest in a spending decision.
+State the no-self-approval rule and the disclose-and-abstain rule for any member with a direct financial interest in a spending or purchasing decision.
 
 </details>
 
 - _<Requesters may not approve their own spending requests.>_
-- _<Members with a direct financial interest in a spending decision must declare it and abstain.>_
+- _<Members with a direct financial interest in a spending or purchasing decision must declare it and abstain.>_
 - _<Treasury role holders may not authorize unilateral spending beyond the delegated limit.>_
 
 ---

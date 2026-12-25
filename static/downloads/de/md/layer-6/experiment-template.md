@@ -19,22 +19,23 @@
 
 - **Titel:** _<kurzer Experimentname.>_
 - **Vorschlagende Person:** _<Name des Mitglieds.>_
-- **Entscheidungstyp:** Strategisch
-- **Umfang:** _<was genau ausprobiert wird; welche Artefakte und Verhaltensweisen betroffen sind.>_
+- **Entscheidungstyp:** _<gemäß der Entscheidungsmatrix, z. B. Strategisch.>_
+- **Umfang:** _<was genau ausprobiert wird und was ausdrücklich unverändert bleibt; welche Artefakte und Verhaltensweisen betroffen sind.>_
 - **Dauer:** _<Startdatum — Enddatum; maximale Dauer gemäß Änderungsprotokoll.>_
 - **Überprüfungszeitpunkte:** _<mindestens ein Zwischencheck; gib Termine und Prüfgegenstände an.>_
 - **Erfolgskriterien:** _<beobachtbare Bedingungen, die eine dauerhafte Übernahme der Änderung rechtfertigen würden.>_
 - **Abbruchkriterien:** _<beobachtbare Bedingungen, die das Experiment vorzeitig beenden würden.>_
 - **Rollback-Bedingungen und -Prozess:** _<was ein Rollback auslöst und wie es durchgeführt wird.>_
 - **Autorisierter Entscheidungspfad:** _<wer das Experiment gemäß der Entscheidungsmatrix starten, verlängern, ändern oder beenden darf.>_
-- **Kennzeichnung:** _<alle vom Experiment betroffenen Artefakte müssen für die Dauer des Experiments ausdrücklich als experimentell gekennzeichnet werden.>_
-- **Sicherheitsaussetzung:** _<bestätige, dass eine Notaussetzung gemäß Änderungsprotokoll eingeleitet werden kann, wenn ein glaubhaftes Sicherheitsrisiko entsteht.>_
+- **Grenzen:** Dieses Experiment setzt keine Invariante der Schicht 0 außer Kraft und umgeht nicht die Governance-Regeln der Schicht 2.
+- **Kennzeichnung:** Alle vom Experiment betroffenen Artefakte sind für dessen Dauer ausdrücklich als experimentell gekennzeichnet.
+- **Sicherheitsaussetzung:** Verursacht das Experiment ein Sicherheitsrisiko, Zwang oder anhaltenden Schaden, wird es sofort ausgesetzt oder beendet und danach überprüft. _<Wer das darf, gemäß Änderungsprotokoll.>_
 
 ## Ablauf und Verlängerung
 
 *RCOS-Klauseln: [8.3.4](https://rcos.ecohubs.community/de/standard/core/0.1/layer-6-evolution-adaptation#8.3.4)*
 
-- _<Experimente laufen automatisch am Ende ihrer festgelegten Dauer ab, sofern sie nicht ausdrücklich durch einen neuen Vorschlag verlängert werden. Eine Verlängerung erfordert eine neue strategische Abstimmung.>_
+- Das Experiment endet an seinem Ablaufdatum, sofern es nicht durch eine autorisierte Entscheidung verlängert wird. _<Wie über eine Verlängerung entschieden wird, z. B. neuer Vorschlag und neue strategische Abstimmung.>_
 - _<Ergebnisse und Erkenntnisse werden im Lernprotokoll festgehalten.>_
 
 ---

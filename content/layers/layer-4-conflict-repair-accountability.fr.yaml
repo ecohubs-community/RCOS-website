@@ -1,5 +1,5 @@
 lang: fr
-sourceHash: 'c46a457d'
+sourceHash: '48d2d88b'
 title: Couche 4 – Conflit, réparation et responsabilité
 head: '**Ce qui se passe quand les choses se brisent.**'
 sections:
@@ -9,7 +9,8 @@ sections:
       * Interpersonnel
       * Lié aux rôles
       * Structurel
-      * Violations de limites éthiques
+      * Violations éthiques ou de limites
+      * Critique pour la sécurité : tout conflit présentant un risque crédible pour la sécurité, de la coercition, des abus ou des menaces, avec des garde-fous renforcés
   repair-mechanisms:
     title: Mécanismes de réparation
     md: |-
@@ -26,8 +27,8 @@ sections:
   artifacts:
     title: Artefacts
     md: |-
-      * Échelle de résolution des conflits
-      * Protocole de responsabilité
+      * Échelle de résolution des conflits : comment les conflits sont classés et escaladés, les étapes de résolution, la sélection des facilitateur·rices, l'accès aux registres et les garde-fous immédiats dans les cas critiques pour la sécurité
+      * Protocole de responsabilisation : enquête et décision, procédure équitable et protection contre les représailles, réparation et sanctions proportionnées, appels et lien avec la sortie et la séparation (Couche 1)
   layer-invariants:
     title: Invariants de la couche
     md: |-
@@ -41,26 +42,26 @@ sections:
         Les processus restauratifs DOIVENT être tentés avant les sanctions, sauf dans les cas critiques pour la sécurité.
 
       * **Invariant 4.4 : La sécurité prime sur la participation**
-        La sécurité physique, psychologique et celle des enfants priment sur tous les droits de participation.
+        La sécurité physique, psychologique et celle des enfants priment sur les droits de participation, la continuité des rôles et les préoccupations de réputation.
   explicitness-rules:
     title: Règles d'explicitation
     md: |-
       #### **DOIT être explicite**
 
       * Classification des conflits
-      * Processus minimal de réparation
-      * Mécanismes de protection
-      * Seuils de séparation
+      * Processus minimal de résolution et d'escalade
+      * Garde-fous et protection contre les représailles
+      * Seuils de sanction, de réparation et de séparation
 
       **Pourquoi :** l'évitement des conflits n'est pas de la neutralité ; c'est une défaillance structurelle.
 
       #### **PEUT être explicite**
 
       * Styles de médiation
-      * Sélection des facilitateurs
+      * Préférences de sélection des facilitateurs au-delà des garde-fous minimaux
       * Pratiques restauratives
 
       #### **DOIT rester optionnel**
 
       * Normes d'expression émotionnelle
-      * Cadrage thérapeutique ou spirituel
+      * Cadrage thérapeutique, spirituel ou idéologique

@@ -27,11 +27,11 @@ Si un proceso solo existe en la cabeza de una persona, la comunidad depende de q
 <details data-kind="instructions">
 <summary>Cómo rellenar esto</summary>
 
-Para cada proceso crítico recurrente (incorporación, salida, publicación de propuestas, registro de contribuciones, cadencia de reuniones, gestión de tesorería, revisión de accesos a plataformas), nombra un responsable y una breve descripción.
+Para cada proceso crítico recurrente (incorporación, salida, publicación de propuestas, registro de contribuciones, cadencia de reuniones, gestión de tesorería, revisión de accesos a plataformas), nombra un responsable y enlaza el procedimiento documentado. Si ningún otro artefacto describe los pasos, escríbelos aquí. La frase debajo de la tabla proviene del estándar; mantenla.
 
 </details>
 
-| Proceso | Quién | Detalle |
+| Proceso | Quién | Procedimiento documentado |
 |---|---|---|
 | _<Incorporación de miembros>_ | _<rol>_ | _<ver Protocolo de Incorporación (Capa 1)>_ |
 | _<Salida de miembros>_ | _<rol>_ | _<ver Protocolo de Salida y Separación (Capa 1)>_ |
@@ -40,6 +40,8 @@ Para cada proceso crítico recurrente (incorporación, salida, publicación de p
 | _<Reunión recurrente>_ | _<facilitador/a>_ | _<publicación de agenda; actas; seguimiento de acciones>_ |
 | _<Gestión de tesorería>_ | _<administrador/a de finanzas>_ | _<ver Reglamento de Tesorería (Capa 3)>_ |
 | _<Revisión de accesos a plataformas>_ | _<administrador/a de infraestructura>_ | _<cadencia de revisión; revocación de accesos para miembros que han salido>_ |
+
+> Todo proceso crítico está documentado de modo que siga funcionando sin depender de la memoria, la buena voluntad o el conocimiento informal de personas concretas.
 
 ## Responsabilidades Temporales y Ad-Hoc
 
@@ -55,17 +57,17 @@ Las tareas ad-hoc se solidifican silenciosamente en trabajos permanentes no remu
 <details data-kind="instructions">
 <summary>Cómo rellenar esto</summary>
 
-Establece que toda responsabilidad temporal DEBE estar acotada en el tiempo al asignarla, documentada, revisada antes del vencimiento, y formalizada o terminada.
+El primer punto y la última frase provienen del estándar; mantenlos. Después indica cómo se documentan y revisan las responsabilidades temporales y su duración máxima.
 
 </details>
 
 Cuando una tarea o responsabilidad se asigna temporalmente, DEBE:
 
-- _<Estar explícitamente acotada en el tiempo desde el inicio (fecha de fin específica o condición de finalización).>_
+- Estar explícitamente acotada en el tiempo desde el inicio, con una fecha de fin o una condición de finalización concreta.
 - _<Documentarse como temporal en el momento de la asignación.>_
-- _<Revisarse antes de la fecha de fin; convertirse en un rol formal o terminarse.>_
+- _<Revisarse antes de la fecha de fin, y por quién.>_
 
-_<Duración máxima de cualquier responsabilidad temporal antes de que DEBA asignarse formalmente o terminarse — p. ej. 90 días.>_ Si una responsabilidad temporal no tiene responsable después de su fecha de fin, caduca; no se transfiere implícitamente.
+_<Duración máxima de cualquier responsabilidad temporal — p. ej. 90 días.>_ En su fecha de fin, una responsabilidad temporal se convierte en un rol formal del Registro de Roles o termina. Nunca se vuelve continua por sí sola.
 
 ---
 
@@ -83,14 +85,14 @@ La mayoría de los fallos operativos no ocurren dentro de un rol sino entre role
 <details data-kind="instructions">
 <summary>Cómo rellenar esto</summary>
 
-Para cada par de roles que se pasan trabajo entre sí, nombra el traspaso y el tipo de trabajo transferido.
+Para cada par de roles, dominios o tipos de reunión que se pasan trabajo entre sí, nombra el traspaso y el tipo de trabajo transferido.
 
 </details>
 
 | De | A | Traspaso |
 |---|---|---|
 | _<rol>_ | _<rol>_ | _<qué se traspasa>_ |
-| _<rol>_ | _<rol>_ | _<...>_ |
+| _<p. ej. reunión de operaciones>_ | _<p. ej. reunión de gobernanza>_ | _<p. ej. temas que requieren una decisión Estratégica>_ |
 
 ## Límites de Carga de Trabajo
 
@@ -106,15 +108,16 @@ La carga de coordinación ilimitada es el modo de fallo predeterminado de las co
 <details data-kind="instructions">
 <summary>Cómo rellenar esto</summary>
 
-Establece límites para la carga de reuniones, carga de roles, expectativas de tiempo de respuesta, y el camino para renegociar responsabilidades.
+Establece límites para la carga de reuniones y la carga de roles, expectativas de tiempo de respuesta y el camino para renegociar responsabilidades. El estándar exige un límite tanto para la carga de reuniones como para la de roles, y que la sobrecarga persistente pase a la revisión o reparación de la Capa 4; mantén esa frase.
 
 </details>
 
 - **Carga de reuniones:** _<cadencia de reuniones recurrentes y duración máxima; reglas para reuniones extraordinarias.>_
-- **Carga de roles:** _<tope si lo hay; regla para señalar sobrecarga; plazo de resolución.>_
+- **Carga de roles:** _<límite del número de roles, el ámbito o las horas esperadas por persona; regla para señalar sobrecarga.>_
 - **Expectativas de tiempo de respuesta:** _<asíncrono no urgente; operativo urgente; crítico para la seguridad.>_
-- **Renegociación y alivio:** _<proceso para redistribuir responsabilidades; plazo de resolución.>_
-- **Sobrecarga persistente:** _<cómo se detecta la sobrecarga persistente, el riesgo de agotamiento, la no participación crónica o la dependencia de personas que sobrefuncionan, y cómo se deriva al proceso de revisión o reparación de la Capa 4.>_
+- **Renegociación y alivio:** _<proceso para redistribuir responsabilidades u organizar una sustitución; plazo de resolución.>_
+- **Sobrecarga persistente:** La sobrecarga persistente, el riesgo de agotamiento, la no participación crónica o la dependencia de personas que sobrefuncionan pasan al proceso de revisión o reparación de la Capa 4. _<Cómo se detectan y quién los deriva.>_
+- **Revisión de estos límites:** _<con qué frecuencia y mediante qué decisión se cambian.>_
 
 ## Continuidad Operativa
 
@@ -130,12 +133,14 @@ Una comunidad que depende de una persona irremplazable está a una enfermedad, u
 <details data-kind="instructions">
 <summary>Cómo rellenar esto</summary>
 
-Nombra honestamente los puntos únicos de fallo actuales. Establece el requisito de traspaso para cada rol y la cadencia de revisión de continuidad.
+Nombra honestamente los puntos únicos de fallo actuales. Establece el requisito de traspaso y el respaldo para cada rol y la cadencia de revisión de continuidad. La primera frase proviene del estándar; mantenla.
 
 </details>
 
-- **Estado actual:** _<lista honesta de puntos únicos de fallo; plan de reclutamiento para reducir la concentración.>_
+- Ninguna operación fundamental depende de una sola persona.
+- **Estado actual:** _<lista honesta de puntos únicos de fallo; plan y fecha para eliminar cada uno.>_
 - **Mecanismos de traspaso:** _<referencia a los requisitos de traspaso por rol en el Registro de Roles; el traspaso DEBE completarse antes de que un rol quede vacante.>_
+- **Respaldos:** _<quién puede sustituir en cada rol fundamental, o por qué aún no es viable un respaldo.>_
 - **Cadencia de revisión de continuidad:** _<trimestral; ad hoc ante cambio de rol.>_
 
 ## Flujo de Información y Anti-Monopolización
@@ -152,17 +157,17 @@ Quien controla el acceso a la información controla la comunidad, lo pretenda o 
 <details data-kind="instructions">
 <summary>Cómo rellenar esto</summary>
 
-Indica qué registros están abiertos a todos los Miembros Plenos, el plazo de respuesta para solicitudes de información, y la regla contra los puntos únicos de acceso para información relevante de gobernanza.
+Indica qué registros están abiertos a qué miembros, el plazo de respuesta para solicitudes de información y qué ocurre cuando se niega el acceso. El primer punto proviene del estándar; mantenlo.
 
 </details>
 
+- Ningún rol ni persona es el único punto de acceso a información que otros necesitan. La información no depende de intermediarios informales.
 - _<Decisiones de gobernanza accesibles para todos los Miembros Plenos.>_
 - _<Actas de reuniones publicadas en un plazo de X horas.>_
 - _<Estado de membresía y asignaciones de roles accesibles.>_
 - _<Registros de contribuciones accesibles.>_
 - _<Plazo de respuesta a solicitudes de información.>_
 - _<Retener el acceso a información a la que los miembros tienen derecho es un activador de rendición de cuentas según la Capa 4.>_
-- _<Ningún rol o individuo PUEDE ser el único punto de acceso para información requerida por otros titulares de roles.>_
 
 ---
 
@@ -180,17 +185,21 @@ Si nadie puede decir dónde está la versión canónica de algo, no hay versión
 <details data-kind="instructions">
 <summary>Cómo rellenar esto</summary>
 
-Para cada tipo de documento, nombra la ubicación canónica, el responsable y la cadencia de revisión.
+Para cada tipo de documento, nombra la ubicación canónica, quién tiene acceso, el responsable y la cadencia de revisión. Después indica qué registros tienen acceso restringido. Lo que contiene un registro de decisión proviene del estándar; mantenlo.
 
 </details>
 
-| Tipo de documento | Ubicación | Responsable | Cadencia de revisión |
-|---|---|---|---|
-| _<Artefactos RCOS>_ | _<ubicación>_ | _<responsable>_ | _<cadencia>_ |
-| _<Registro de miembros>_ | _<ubicación>_ | _<responsable>_ | _<cadencia>_ |
-| _<Actas de reuniones>_ | _<ubicación>_ | _<responsable>_ | _<cadencia>_ |
-| _<Propuestas de gobernanza>_ | _<ubicación>_ | _<responsable>_ | _<cadencia>_ |
-| _<Registros de contribuciones>_ | _<ubicación>_ | _<responsable>_ | _<cadencia>_ |
+| Tipo de documento | Ubicación | Acceso | Responsable | Cadencia de revisión |
+|---|---|---|---|---|
+| _<Artefactos RCOS>_ | _<ubicación>_ | _<quién puede leerlo>_ | _<responsable>_ | _<cadencia>_ |
+| _<Registro de miembros>_ | _<ubicación>_ | _<quién puede leerlo>_ | _<responsable>_ | _<cadencia>_ |
+| _<Actas de reuniones>_ | _<ubicación>_ | _<quién puede leerlo>_ | _<responsable>_ | _<cadencia>_ |
+| _<Propuestas de gobernanza>_ | _<ubicación>_ | _<quién puede leerlo>_ | _<responsable>_ | _<cadencia>_ |
+| _<Registros de contribuciones>_ | _<ubicación>_ | _<quién puede leerlo>_ | _<responsable>_ | _<cadencia>_ |
+
+- **Registros de decisión:** Cada registro de decisión muestra el tipo y el dominio de la decisión, el rol u órgano autorizado, el mecanismo y el umbral, el resultado y la fecha de entrada en vigor.
+- **Publicación:** _<cuándo se publican los registros y a quién se notifica.>_
+- **Registros restringidos:** _<qué registros no están abiertos a todos los miembros, por qué y en qué condiciones se obtiene acceso.>_
 
 ---
 

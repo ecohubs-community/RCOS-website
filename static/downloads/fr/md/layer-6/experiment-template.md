@@ -19,22 +19,23 @@
 
 - **Titre :** _<nom court de l'expérimentation.>_
 - **Proposeur :** _<nom du membre.>_
-- **Type de décision :** Stratégique
-- **Périmètre :** _<ce qui est exactement testé ; quels artefacts et comportements sont concernés.>_
+- **Type de décision :** _<selon la Matrice de décision, p. ex. Stratégique.>_
+- **Périmètre :** _<ce qui est exactement testé, et ce qui reste explicitement inchangé ; quels artefacts et comportements sont concernés.>_
 - **Durée :** _<date de début — date de fin ; durée maximale telle que définie par le Protocole de changement.>_
 - **Points de contrôle :** _<au minimum un bilan à mi-parcours ; précise les dates et ce qui est évalué.>_
 - **Critères de succès :** _<conditions observables qui justifieraient de rendre le changement permanent.>_
 - **Critères d'échec :** _<conditions observables qui mettraient fin à l'expérimentation de manière anticipée.>_
 - **Conditions et processus de retour arrière :** _<ce qui déclenche le retour arrière et comment il est exécuté.>_
 - **Chemin de décision autorisé :** _<qui peut démarrer, prolonger, modifier ou terminer l'expérimentation, selon la Matrice de décision.>_
-- **Étiquetage :** _<tous les artefacts concernés par l'expérimentation DOIVENT être explicitement étiquetés comme expérimentaux pendant toute la durée.>_
-- **Suspension de sécurité :** _<reconnaître qu'une suspension d'urgence PEUT être invoquée en vertu du Protocole de changement si un risque crédible pour la sécurité apparaît.>_
+- **Limites :** Cette expérimentation ne contrevient à aucun invariant de la Couche 0 et ne contourne pas les règles de gouvernance de la Couche 2.
+- **Étiquetage :** Tous les artefacts concernés par l'expérimentation sont explicitement étiquetés comme expérimentaux pendant toute sa durée.
+- **Suspension de sécurité :** Si l'expérimentation introduit un risque pour la sécurité, de la coercition ou un préjudice durable, elle est immédiatement suspendue ou arrêtée, puis examinée. _<Qui peut le faire, selon le Protocole de changement.>_
 
 ## Expiration et renouvellement
 
 *Clauses RCOS : [8.3.4](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-6-evolution-adaptation#8.3.4)*
 
-- _<Les expérimentations expirent automatiquement à la fin de leur durée définie, sauf renouvellement explicite via une nouvelle proposition. Le renouvellement nécessite un nouveau vote Stratégique.>_
+- L'expérimentation prend fin à sa date d'expiration, sauf si une décision autorisée la renouvelle. _<Comment un renouvellement est décidé, p. ex. une nouvelle proposition et un nouveau vote Stratégique.>_
 - _<Les résultats et enseignements sont consignés dans le Journal d'apprentissage.>_
 
 ---

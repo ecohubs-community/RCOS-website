@@ -186,7 +186,7 @@ templates:
       - Do we keep money aside for a bad year — how much, what may it be used for, and who may draw on it? If we have no target yet, say so.
       - May anyone take out loans, give guarantees or make investments on our behalf outside the treasury accounts?
     examples:
-      - We do not borrow, give guarantees or make investments unless full members approve it by a Strategic vote, and total debt may never exceed six months of our usual income. Any contract or recurring cost lasting longer than a year also needs a Strategic vote. We aim to keep three months of running costs in a separate reserve account; it may only be used for emergency repairs or lost income, and every withdrawal is reported at the next members' meeting.
+      - We do not borrow, give guarantees or make investments unless full members approve it by a Constitutional decision, and total debt may never exceed six months of our usual income. Any contract or recurring cost lasting longer than a year also needs a Constitutional decision. We aim to keep three months of running costs in a separate reserve account; it may only be used for emergency repairs or lost income, and every withdrawal is reported at the next members' meeting.
   - key: treasury-ruleset.conflict-of-interest-rules
     question: What does someone do when a decision about money would benefit them personally?
     prompts:

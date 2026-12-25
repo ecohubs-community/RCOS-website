@@ -1,5 +1,5 @@
 lang: de
-sourceHash: '70c564af'
+sourceHash: '652c6e4f'
 title: Schicht 0 – Identität & Geltungsbereich
 head: '**Welches Problem existiert diese Gemeinschaft, um es zu lösen?**'
 sections:
@@ -14,35 +14,45 @@ sections:
       Definiert, was die Gemeinschaft regelt und wofür sie verantwortlich ist.
       Zweck: schleichende Ausweitung des Geltungsbereichs und Machtkonfusion verhindern.
 
-      * **Physische Vermögenswerte (Land, Gebäude)**
-      * **Gemeinsame Infrastruktur**
-      * **Wirtschaftliche Aktivitäten**
-      * **Juristische Personen**
+      * **Vermögenswerte (Land, Gebäude, Gelder, gemeinsame Infrastruktur, juristische Personen)**
+      * **Entscheidungsbereiche**
+      * **Aktivitäten und Verantwortlichkeiten unter gemeinsamer Kontrolle**
       * **Geografische oder digitale Grenzen**
+      * **Was ausdrücklich außerhalb des Geltungsbereichs liegt**
   invariants:
     title: '**Invarianten**'
     md: |-
-      Explizit definierte Unverhandelbares.
-      Zweck: harte Grenzen schaffen, die selbst ein Konsens nicht beiläufig außer Kraft setzen kann.
+      Ausdrücklich festgelegte, nicht verhandelbare Grenzen.
+      Zweck: harte Grenzen schaffen, die keine Entscheidung, keine Rolle und keine Notfallmaßnahme außer Kraft setzen kann.
 
-      * **Was *nicht* ohne Auflösung oder Neustart geändert werden kann**
+      * **Was *nie* verletzt werden darf, solange es in Kraft ist**
+      * **Änderung nur über den konstitutionellen Prozess, nie durch eine gewöhnliche Entscheidung**
 
       #### Beispiele
 
       * „Land darf nicht verkauft werden"
       * „Diese Gemeinschaft ist nicht-spekulativ"
       * „Kinderschutzregeln haben Vorrang vor allen anderen Entscheidungen"
+  identity-constraints:
+    title: '**Identitätsbeschränkungen**'
+    md: |-
+      Offengelegte Grenzen, die beeinflussen, wer teilnehmen kann, wie sich Menschen verhalten oder wie die Gemeinschaft geführt wird.
+      Zweck: keine ungeschriebenen Regeln darüber, wer dazugehört.
+
+      * **Ethische oder verhaltensbezogene Grenzen**
+      * **Teilnahmevoraussetzungen**
+      * **Nicht verhandelbare kulturelle oder ökologische Beschränkungen**
   artifacts:
     title: '**Artefakte**'
     md: |-
-      * Zweck-Charta
-        * Primärer Zweck (1 Satz)
+      * Zweckcharta
+        * Genau ein primärer Zweck
         * Sekundäre Zwecke (begrenzte Liste)
         * Bedingungen für eine Zweckänderung
-      * Geltungsbereichs-Erklärung
-        * Was innerhalb der Governance liegt
+      * Geltungsbereichserklärung
+        * Was innerhalb der Governance liegt: Vermögenswerte, Entscheidungsbereiche, Aktivitäten und Verantwortlichkeiten
         * Was außerhalb der Governance liegt
-        * Schnittstellen zur Außenwelt
+        * Die Grundregel: Was nicht als im Geltungsbereich deklariert ist, liegt außerhalb
       * Invariantenregister
         * Jede Invariante, ausdrücklich aufgeführt
         * Dass Invarianten in allen Schichten gelten und Vorrang vor jeder anderen Regel haben
@@ -52,7 +62,7 @@ sections:
         * Wie jede Beschränkung überprüft und durchgesetzt wird
         * Bedingungen für die Änderung einer Beschränkung
   layer-invariants:
-    title: '**Ebenen-Invarianten**'
+    title: '**Schicht-Invarianten**'
     md: |-
       * **Invariante 0.1: Einzelner primärer Zweck**
         Eine Gemeinschaft muss zu jedem Zeitpunkt genau einen primären Zweck haben.
@@ -61,7 +71,9 @@ sections:
       * **Invariante 0.3: Deklarierter nicht-regulierter Raum**
         Alles, was nicht als „im Geltungsbereich" aufgeführt ist, liegt explizit *außerhalb des Geltungsbereichs* und unterliegt nicht der Autorität der Gemeinschaft.
       * **Invariante 0.4: Geschützte Invarianten**
-        Deklarierte Invarianten können nicht geändert werden, ohne die höchste konstitutionelle Schwelle oder die Auflösung zu durchlaufen.
+        Keine Entscheidung, keine Rolle und keine Notfallmaßnahme kann eine deklarierte Invariante außer Kraft setzen. Invarianten ändern sich nur über den konstitutionellen Änderungsprozess.
+      * **Invariante 0.5: Keine informellen Identitätsbeschränkungen**
+        Beschränkungen, die Teilnahme, Verhalten oder Governance betreffen, müssen deklariert und überprüfbar sein und werden nur über definierte Prozesse durchgesetzt.
 
       ## Explizitätsregeln
   must-be-explicit:
@@ -69,8 +81,10 @@ sections:
     md: |-
       * Primärer Zweck
       * Governance-Geltungsbereich (Vermögenswerte, Bereiche, Autorität)
+      * Was außerhalb des Geltungsbereichs liegt
       * Deklarierte Invarianten
-      * Bedingungen für eine Zweckänderung
+      * Identitätsbeschränkungen und wie sie geprüft und durchgesetzt werden
+      * Bedingungen für eine Änderung des Zwecks, des Geltungsbereichs, einer Invariante oder einer Identitätsbeschränkung
 
       **Warum:** Mehrdeutigkeit schafft hier schleichende Machtaneignung.
   may-be-explicit:

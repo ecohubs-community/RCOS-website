@@ -1,5 +1,5 @@
 lang: pt-br
-sourceHash: 'e38944af'
+sourceHash: 'e06db973'
 title: Camada 2 - Governança e Lógica de Decisão
 head: '**Como as decisões são tomadas, modificadas e aplicadas.**'
 sections:
@@ -7,11 +7,11 @@ sections:
     title: '**Tipos de decisão**'
     md: |-
       * **Operacional**
-        Decisões do dia a dia; reversíveis; baixo risco.
+        Decisões do dia a dia dentro das regras existentes; reversíveis; baixo risco.
       * **Estratégica**
-        Direção de médio prazo; alocação de recursos; parcialmente reversível.
+        Direção de longo prazo, recursos significativos, criação ou remoção de estruturas importantes; parcialmente reversível.
       * **Constitucional**
-        Mudanças nas regras centrais, propósito ou invariantes; alto limiar.
+        Mudanças no propósito, no escopo, nos invariantes ou no próprio sistema de governança; alto limiar.
   mechanisms:
     title: '**Mecanismos**'
     md: |-
@@ -20,7 +20,7 @@ sections:
 
       * Consentimento (sem objeção fundamentada)
       * Votação (maioria / supermaioria)
-      * Delegação (autoridade baseada em função)
+      * Delegação (autoridade baseada em papel)
       * Proposta + revisão + adoção
   authority-boundaries:
     title: '**Limites de autoridade**'
@@ -28,34 +28,27 @@ sections:
       Quem pode decidir.
       **Propósito:** evitar paralisia de decisão e vazamento de poder.
 
-      * **Individual** – autonomia dentro da função
-      * **Função** – responsabilidades definidas
+      * **Individual** – autonomia dentro do papel
+      * **Papel** – responsabilidades definidas
       * **Círculo / Domínio** – autoridade delimitada
       * **Comunidade inteira** – questões constitucionais
   artifacts:
     title: '**Artefatos**'
     md: |-
-      * Matriz de Decisão
-        * Previne discussões sobre *como* decidir
-        * Torna a autoridade explícita
-        * Reduz a escalada emocional
-      * Protocolo de Governança (documento curto de lei)
-        * Tipos e limiares de decisão
-        * Funções e domínios
-        * Ciclo de vida da proposta
-        * Caminhos de escalada e apelação
-        * Poderes de emergência (se houver)
+      * Matriz de Decisão: para cada domínio de decisão, o tipo de decisão, o papel ou órgão autorizado, o mecanismo, o limiar e o caminho de escalada
+      * Protocolo de Governança: o ciclo completo de uma decisão, da proposta à apelação, e como se resolvem os conflitos entre decisões
+      * Registro de Autoridades: cada papel, círculo ou órgão com autoridade, com seu escopo, limites e mandato
   layer-invariants:
     title: '**Invariantes da Camada**'
     md: |-
       * **Invariante 2.1: O tipo de decisão precede o conteúdo da decisão**
         Como uma decisão é tomada deve ser acordado *antes* do que é decidido.
       * **Invariante 2.2: A autoridade deve ser explícita**
-        Ninguém pode exercer poder de decisão sem uma função, mandato ou consentimento definido.
+        A autoridade vem apenas de um papel, círculo ou órgão definido, com escopo, limites e, quando aplicável, um mandato. Nunca vem de carisma, tempo de casa, propriedade ou influência informal.
       * **Invariante 2.3: As regras constitucionais prevalecem sobre todas as outras**
-        Decisões operacionais ou estratégicas não podem sobrepor-se a acordos constitucionais.
+        O propósito, o escopo, os invariantes e o sistema de governança só mudam por uma decisão constitucional. Decisões operacionais ou estratégicas não podem sobrepor-se a eles.
       * **Invariante 2.4: As decisões são revisáveis**
-        Todas as decisões devem ser rastreáveis até sua autoridade, método e registro.
+        Todas as decisões devem ser rastreáveis até sua autoridade, método e registro, e podem ser contestadas sem retaliação.
   explicitness-rules:
     title: '**Regras de Explicitude**'
     md: |-
@@ -63,8 +56,11 @@ sections:
 
       * Tipos de decisão (operacional / estratégica / constitucional)
       * Quem decide o quê (limites de autoridade)
-      * Mecanismos e limiares de decisão
+      * Mecanismos de decisão: participantes habilitados, limiares, condições de bloqueio e prazos
+      * O ciclo das decisões, as apelações e como se resolvem os conflitos entre decisões
       * Caminhos de escalada
+      * Salvaguardas contra concentração de poder, vetos informais e papéis cristalizados
+      * Autoridade temporária e de emergência, se existir
 
       **Por quê:** ambiguidade de governança equivale a hierarquia informal.
 
@@ -72,7 +68,6 @@ sections:
 
       * Estilo de facilitação de reuniões
       * Modelos de proposta
-      * Procedimentos de emergência
 
       #### **DEVE permanecer opcional**
 

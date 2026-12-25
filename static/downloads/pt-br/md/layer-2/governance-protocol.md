@@ -20,7 +20,7 @@
 - _<Decisões operacionais — tratadas pela pessoa responsável pelo papel correspondente, conforme o Registro de Papéis; não exigem proposta.>_
 - _<Decisões estratégicas e constitucionais — quem pode submeter e em qual plataforma.>_
 - _<Campos obrigatórios da proposta: resumo, camadas e artefatos afetados, tipo de decisão, justificativa, riscos e mitigações, plano de reversão, data efetiva proposta.>_
-- _<O tipo de decisão é declarado pela pessoa proponente; em caso de dúvida, assume-se o tipo de maior impacto.>_
+- Se o tipo de decisão não estiver claro, aplica-se o tipo de maior impacto. _<Quem declara o tipo, por exemplo, a pessoa proponente, e como ele pode ser contestado.>_
 - _<Regras de retirada — quando uma proposta pode ser retirada e como.>_
 
 ## Análise e Deliberação
@@ -44,9 +44,10 @@
 
 *Cláusulas RCOS: [4.5.2](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-2-governance-decision-logic#4.5.2), [4.5.4](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-2-governance-decision-logic#4.5.4)*
 
+- Todas as ações de governança são documentadas conforme as regras de documentação do Manual de Operações (Camada 5).
+- Toda mudança adotada em uma regra, um papel ou um artefato recebe uma entrada no Histórico de Versões (Camada 6).
 - _<Todas as propostas aprovadas e rejeitadas são arquivadas em até X dias após o encerramento da votação.>_
-- _<O artefato da votação (por exemplo, link do Snapshot) serve como registro de decisão.>_
-- _<O histórico de versões (Camada 6) é atualizado a cada proposta aprovada.>_
+- _<O que serve como registro de decisão, por exemplo, a página da votação encerrada ou a ata, com tudo o que o Manual de Operações exige de um registro de decisão.>_
 
 ## Recurso e Revisão
 
@@ -73,8 +74,8 @@
 - **Vetos informais:** _<regra de que apenas objeções escritas e fundamentadas, submetidas pelo processo definido, têm peso.>_
 - **Captura da decisão:** _<regra sobre quórum e abertura da votação.>_
 - **Perpetuação de fundadores/papéis:** _<regra de que nenhum papel concede autoridade permanente; pessoas fundadoras não detêm autoridade especial de governança além de seu estado de membresia.>_
-- **Contestação sem retaliação:** _<referência às disposições antirretaliação da Camada 4.>_
-- **Gatilho de falha persistente:** _<por exemplo, três ou mais falhas de governança em X meses acionam uma revisão constitucional.>_
+- **Contestação sem retaliação:** Qualquer decisão ou mecanismo de governança pode ser contestado e revisado sem retaliação. Aplicam-se as proteções antirretaliação do Protocolo de Responsabilização (Camada 4).
+- **Gatilho de falha persistente:** _<por exemplo, três ou mais falhas de governança em X meses>_ acionam uma revisão formal ou um processo constitucional. _<Quem inicia.>_
 
 ---
 

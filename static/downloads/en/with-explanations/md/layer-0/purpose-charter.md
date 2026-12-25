@@ -27,11 +27,13 @@ Every decision, role, and allocation of resources downstream has to stay consist
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-State exactly one primary purpose. It must describe the enduring reason your community exists — not a project, strategy, or short-term goal. One or two sentences.
+State exactly one primary purpose. It must describe the enduring reason your community exists — not a project, strategy, or short-term goal. One or two sentences. The sentence below it comes from the standard; keep it.
 
 </details>
 
 _<Your community's primary purpose, in one or two sentences.>_
+
+No action, decision, or allocation of resources may materially contradict this purpose.
 
 ## Secondary Purposes
 
@@ -47,13 +49,15 @@ A community rarely does only one thing. Secondary purposes make space for the ot
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-List concrete secondary outcomes the community pursues. They must not conflict with or override the primary purpose. Remove the section entirely if you have none.
+List concrete secondary outcomes the community pursues. If you have none, write “None” instead of the list. The sentence below the list comes from the standard; keep it.
 
 </details>
 
 1. _<Secondary purpose 1.>_
 2. _<Secondary purpose 2.>_
 3. _<Secondary purpose 3.>_
+
+Secondary purposes must not conflict with or override the primary purpose. Where they do, the primary purpose prevails.
 
 ## Non-Goals and Exclusions
 
@@ -91,11 +95,11 @@ Purpose is the one thing everything else depends on. If it were easy to change, 
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-Describe the change procedure. At minimum: the decision type required for the primary purpose (Constitutional, per Layer 2), the threshold, the ratification delay, and where the change is recorded (Layer 6 version history). Secondary purposes typically need a lower bar.
+Fill in the threshold and the ratification period. The rest comes from the standard: a change to the purpose, primary or secondary, is a Constitutional decision (Layer 2) carried out through the change process of Layer 6.
 
 </details>
 
-The primary purpose may only be changed through a Constitutional decision as defined in the Decision Matrix (Layer 2), requiring _<threshold, e.g. supermajority of Full Members ≥⅔ of votes cast>_, followed by a ratification period of no less than _<duration, e.g. 30 days>_. Secondary purposes may be changed through a Strategic decision. Any change must be recorded in the Version History (Layer 6).
+The purpose, primary or secondary, may only be changed through a Constitutional decision as defined in the Decision Matrix (Layer 2), requiring _<threshold, e.g. supermajority of Full Members ≥⅔ of votes cast>_, followed by a ratification period of no less than _<duration, e.g. 30 days>_. The change is carried out through the Change Protocol (Layer 6) and recorded in the Version History (Layer 6).
 
 ---
 

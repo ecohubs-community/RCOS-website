@@ -27,6 +27,8 @@
 - **Delegiertes Ausgabenlimit:** _<z. B. 0 €; oder definiere eine Schwelle, unterhalb derer delegierte Ausgaben zulässig sind.>_
 - _<Weitere Abstimmungsgrundsätze, die deine Gemeinschaft festlegen möchte.>_
 
+Kollektive Entscheidungen werden nur über die in dieser Matrix festgelegten Mechanismen getroffen, nie über informelle oder spontan gewählte.
+
 ---
 
 ## Matrix
@@ -38,8 +40,10 @@
 | _<z. B. Mitgliedsaufnahme>_ | _<Operativ / Strategisch / Konstitutionell>_ | _<Rolle oder Gremium>_ | _<wer teilnimmt>_ | _<Abstimmung / delegiert>_ | _<Schwelle>_ | _<Blockadebedingungen>_ | _<Eskalationspfad>_ |
 | _<z. B. Finanzausgaben — klein>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
 | _<z. B. Finanzausgaben — groß>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
-| _<z. B. Änderungen an Governance-Regeln>_ | _<Konstitutionell>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
-| _<z. B. Änderungen am Hauptzweck / an Invarianten>_ | _<Konstitutionell>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
+| Änderungen am Governance-System | Konstitutionell | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
+| Änderungen an Zweck, Geltungsbereich, Invarianten oder Identitätsbeschränkungen (Schicht 0) | Konstitutionell | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
+
+> **Gültigkeit:** Eine Entscheidung, die außerhalb dieser Matrix getroffen wird, ist ungültig. Jedes Mitglied kann die Matrix jederzeit einsehen.
 
 > **Operative Rolleninhaber:** Jede operative Entscheidung wird von der benannten Rolleninhaberin ausgeführt, die für den jeweiligen Bereich zuständig ist, und zwar innerhalb ihres definierten Zuständigkeitsbereichs gemäß dem Rollenregister (Schicht 5). Wenn eine Entscheidung mehrere Bereiche betrifft, handelt jede Rolleninhaberin innerhalb ihres eigenen Zuständigkeitsbereichs.
 
@@ -47,11 +51,12 @@
 
 *RCOS-Klauseln: [4.1.1](https://rcos.ecohubs.community/de/standard/core/0.1/layer-2-governance-decision-logic#4.1.1), [4.1.2](https://rcos.ecohubs.community/de/standard/core/0.1/layer-2-governance-decision-logic#4.1.2), [4.1.3](https://rcos.ecohubs.community/de/standard/core/0.1/layer-2-governance-decision-logic#4.1.3), [4.1.4](https://rcos.ecohubs.community/de/standard/core/0.1/layer-2-governance-decision-logic#4.1.4), [4.1.5](https://rcos.ecohubs.community/de/standard/core/0.1/layer-2-governance-decision-logic#4.1.5)*
 
-- **Operativ** — _<Tagesgeschäft innerhalb bestehender Regeln; wird von der zuständigen Rolleninhaberin ohne Abstimmung ausgeführt.>_
-- **Strategisch** — _<langfristige Ausrichtung, bedeutende Ressourcenzuweisung, Schaffung/Abschaffung wesentlicher Strukturen; erfordert eine Abstimmung der Vollmitglieder mit definiertem Beratungszeitraum.>_
-- **Konstitutionell** — _<Änderungen an Schicht 0 (Zweck, Geltungsbereich, Invarianten) oder am Governance-System selbst; erfordert eine Abstimmung der Vollmitglieder, Supermehrheit und einen Ratifizierungszeitraum.>_
+- **Operativ** — Tagesgeschäft und Ausführung innerhalb bestehender Regeln. _<Prozess, z. B. wird von der zuständigen Rolleninhaberin ohne Abstimmung ausgeführt.>_
+- **Strategisch** — langfristige Ausrichtung, Zuweisung bedeutender Ressourcen oder Schaffung/Abschaffung wesentlicher Strukturen. _<Was hier als bedeutend oder wesentlich gilt, z. B. Ausgaben über X €; Prozess, z. B. Abstimmung der Vollmitglieder mit definiertem Beratungszeitraum.>_
+- **Konstitutionell** — Änderungen an Schicht 0 (Zweck, Geltungsbereich, Invarianten, Identitätsbeschränkungen) oder am Governance-System selbst. _<Prozess, z. B. Abstimmung der Vollmitglieder, Supermehrheit und Ratifizierungszeitraum.>_
+- _<Wer einen Streit über den Typ einer Entscheidung klärt.>_
 
-> Wenn eine Entscheidung nicht eindeutig klassifiziert werden kann, wird standardmäßig der Typ mit höherer Auswirkung angewandt.
+> Jede kollektive Entscheidung hat genau einen dieser Typen. Wenn sie nicht eindeutig klassifiziert werden kann, wird standardmäßig der Typ mit höherer Auswirkung angewandt.
 
 ---
 

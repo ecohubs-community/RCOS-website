@@ -1,5 +1,5 @@
 lang: es
-sourceHash: 'e38944af'
+sourceHash: 'e06db973'
 title: Capa 2 - Gobernanza y Lógica de Decisión
 head: '**Cómo se toman, modifican y aplican las decisiones.**'
 sections:
@@ -7,11 +7,11 @@ sections:
     title: '**Tipos de decisión**'
     md: |-
       * **Operativa**
-        Decisiones del día a día; reversibles; bajo riesgo.
+        Decisiones del día a día dentro de las reglas existentes; reversibles; bajo riesgo.
       * **Estratégica**
-        Dirección a mediano plazo; asignación de recursos; parcialmente reversible.
+        Dirección a largo plazo, recursos significativos, creación o eliminación de estructuras importantes; parcialmente reversible.
       * **Constitucional**
-        Cambios en las reglas fundamentales, el propósito o los invariantes; umbral alto.
+        Cambios en el propósito, el alcance, los invariantes o el propio sistema de gobernanza; umbral alto.
   mechanisms:
     title: '**Mecanismos**'
     md: |-
@@ -35,27 +35,20 @@ sections:
   artifacts:
     title: '**Artefactos**'
     md: |-
-      * Matriz de Decisiones
-        * Previene discusiones sobre *cómo* decidir
-        * Hace explícita la autoridad
-        * Reduce la escalada emocional
-      * Protocolo de Gobernanza (documento normativo breve)
-        * Tipos de decisión y umbrales
-        * Roles y dominios
-        * Ciclo de vida de las propuestas
-        * Vías de escalamiento y apelación
-        * Poderes de emergencia (si los hay)
+      * Matriz de Decisiones: para cada dominio de decisión, el tipo de decisión, el rol u órgano autorizado, el mecanismo, el umbral y la vía de escalamiento
+      * Protocolo de Gobernanza: el ciclo completo de una decisión, desde la propuesta hasta la apelación, y cómo se resuelven los conflictos entre decisiones
+      * Registro de Autoridades: cada rol, círculo u órgano con autoridad, con su alcance, límites y mandato
   layer-invariants:
     title: '**Invariantes de la Capa**'
     md: |-
       * **Invariante 2.1: El tipo de decisión precede al contenido de la decisión**
-        Cómo se toma una decisión DEBE acordarse *antes* de lo que se decide.
-      * **Invariante 2.2: La autoridad DEBE ser explícita**
-        Nadie PUEDE ejercer poder de decisión sin un rol definido, un mandato o consentimiento.
+        Cómo se toma una decisión debe acordarse *antes* de lo que se decide.
+      * **Invariante 2.2: La autoridad debe ser explícita**
+        La autoridad proviene solo de un rol, círculo u órgano definido, con alcance, límites y, cuando corresponda, un mandato. Nunca proviene del carisma, la antigüedad, la propiedad o la influencia informal.
       * **Invariante 2.3: Las reglas constitucionales prevalecen sobre todas las demás**
-        Las decisiones operativas o estratégicas no PUEDEN anular los acuerdos constitucionales.
+        El propósito, el alcance, los invariantes y el sistema de gobernanza solo cambian mediante una decisión constitucional. Las decisiones operativas o estratégicas no pueden anularlos.
       * **Invariante 2.4: Las decisiones son revisables**
-        Todas las decisiones DEBEN ser trazables hasta su autoridad, método y registro.
+        Todas las decisiones deben ser trazables hasta su autoridad, método y registro, y pueden impugnarse sin represalias.
   explicitness-rules:
     title: '**Reglas de Explicitud**'
     md: |-
@@ -63,8 +56,11 @@ sections:
 
       * Tipos de decisión (operativa / estratégica / constitucional)
       * Quién decide qué (límites de autoridad)
-      * Mecanismos de decisión y umbrales
+      * Mecanismos de decisión: participantes habilitados, umbrales, condiciones de bloqueo y plazos
+      * El ciclo de las decisiones, las apelaciones y cómo se resuelven los conflictos entre decisiones
       * Vías de escalamiento
+      * Salvaguardas contra la concentración de poder, los vetos informales y los roles enquistados
+      * Autoridad temporal y de emergencia, si existe
 
       **Por qué:** la ambigüedad en la gobernanza equivale a una jerarquía informal.
 
@@ -72,7 +68,6 @@ sections:
 
       * Estilo de facilitación de reuniones
       * Plantillas de propuestas
-      * Procedimientos de emergencia
 
       #### **DEBE permanecer OPCIONAL**
 

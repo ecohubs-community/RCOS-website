@@ -1,5 +1,5 @@
 lang: de
-sourceHash: 'e38944af'
+sourceHash: 'e06db973'
 title: Schicht 2 – Governance & Entscheidungslogik
 head: '**Wie Entscheidungen getroffen, geändert und durchgesetzt werden.**'
 sections:
@@ -7,11 +7,11 @@ sections:
     title: '**Entscheidungstypen**'
     md: |-
       * **Operativ**
-        Alltagsentscheidungen; umkehrbar; geringes Risiko.
+        Alltagsentscheidungen innerhalb bestehender Regeln; umkehrbar; geringes Risiko.
       * **Strategisch**
-        Mittelfristige Ausrichtung; Ressourcenverteilung; teilweise umkehrbar.
+        Langfristige Ausrichtung, bedeutende Ressourcen, Schaffung oder Auflösung wichtiger Strukturen; teilweise umkehrbar.
       * **Konstitutionell**
-        Änderungen an Kernregeln, Zweck oder Invarianten; hohe Schwelle.
+        Änderungen an Zweck, Geltungsbereich, Invarianten oder am Governance-System selbst; hohe Schwelle.
   mechanisms:
     title: '**Mechanismen**'
     md: |-
@@ -35,27 +35,20 @@ sections:
   artifacts:
     title: '**Artefakte**'
     md: |-
-      * Entscheidungsmatrix
-        * Verhindert Streit darüber, *wie* entschieden wird
-        * Macht Befugnisse explizit
-        * Reduziert emotionale Eskalation
-      * Governance-Protokoll (kurzes Regelwerk)
-        * Entscheidungstypen & Schwellenwerte
-        * Rollen und Domänen
-        * Lebenszyklus eines Vorschlags
-        * Eskalations- und Einspruchswege
-        * Notfallbefugnisse (falls vorhanden)
+      * Entscheidungsmatrix: für jeden Entscheidungsbereich der Entscheidungstyp, die autorisierte Rolle oder das autorisierte Gremium, der Mechanismus, die Schwelle und der Eskalationsweg
+      * Governance-Protokoll: der vollständige Ablauf einer Entscheidung, vom Vorschlag bis zum Einspruch, und wie Konflikte zwischen Entscheidungen gelöst werden
+      * Autoritätenregister: jede Rolle, jeder Kreis und jedes Gremium mit Autorität, mit Umfang, Grenzen und Amtszeit
   layer-invariants:
     title: '**Schicht-Invarianten**'
     md: |-
       * **Invariante 2.1: Entscheidungstyp geht vor Entscheidungsinhalt**
         Wie eine Entscheidung getroffen wird, muss vereinbart sein, *bevor* festgelegt wird, was entschieden wird.
       * **Invariante 2.2: Befugnisse müssen explizit sein**
-        Niemand darf Entscheidungsmacht ausüben ohne eine definierte Rolle, ein Mandat oder Konsent.
+        Befugnisse entstehen nur aus einer definierten Rolle, einem Kreis oder einem Gremium mit Umfang, Grenzen und gegebenenfalls einer Amtszeit. Sie entstehen nie aus Charisma, Dienstalter, Eigentum oder informellem Einfluss.
       * **Invariante 2.3: Konstitutionelle Regeln stehen über allen anderen**
-        Operative oder strategische Entscheidungen können konstitutionelle Vereinbarungen nicht außer Kraft setzen.
+        Zweck, Geltungsbereich, Invarianten und das Governance-System ändern sich nur durch eine konstitutionelle Entscheidung. Operative oder strategische Entscheidungen können sie nicht außer Kraft setzen.
       * **Invariante 2.4: Entscheidungen sind überprüfbar**
-        Alle Entscheidungen müssen auf ihre Befugnis, Methode und Dokumentation zurückführbar sein.
+        Alle Entscheidungen müssen auf ihre Befugnis, Methode und Dokumentation zurückführbar sein und können ohne Vergeltung angefochten werden.
   explicitness-rules:
     title: '**Explizierungsregeln**'
     md: |-
@@ -63,8 +56,11 @@ sections:
 
       * Entscheidungstypen (operativ / strategisch / konstitutionell)
       * Wer was entscheidet (Befugnisgrenzen)
-      * Entscheidungsmechanismen und Schwellenwerte
+      * Entscheidungsmechanismen: Teilnahmeberechtigte, Schwellen, Blockademöglichkeiten und Fristen
+      * Der Ablauf von Entscheidungen, Einsprüche und wie Konflikte zwischen Entscheidungen gelöst werden
       * Eskalationswege
+      * Schutz vor Machtkonzentration, informellen Vetos und verfestigten Rollen
+      * Vorübergehende und Notfallbefugnisse, falls vorhanden
 
       **Warum:** Unklarheit in der Governance bedeutet informelle Hierarchie.
 
@@ -72,7 +68,6 @@ sections:
 
       * Moderationsstil bei Treffen
       * Vorlagen für Vorschläge
-      * Notfallverfahren
 
       #### **MUSS optional bleiben**
 

@@ -19,6 +19,8 @@
 
 _<El propósito principal de tu comunidad, en una o dos oraciones.>_
 
+Ninguna acción, decisión o asignación de recursos puede contradecir de forma sustancial este propósito.
+
 ## Propósitos Secundarios
 
 *Cláusulas RCOS: [2.1.4](https://rcos.ecohubs.community/es/standard/core/0.1/layer-0-identity-scope#2.1.4)*
@@ -26,6 +28,8 @@ _<El propósito principal de tu comunidad, en una o dos oraciones.>_
 1. _<Propósito secundario 1.>_
 2. _<Propósito secundario 2.>_
 3. _<Propósito secundario 3.>_
+
+Los propósitos secundarios no deben entrar en conflicto con el propósito principal ni anularlo. Si lo hacen, prevalece el propósito principal.
 
 ## No-Objetivos y Exclusiones
 
@@ -39,7 +43,7 @@ _<El propósito principal de tu comunidad, en una o dos oraciones.>_
 
 *Cláusulas RCOS: [2.1.3](https://rcos.ecohubs.community/es/standard/core/0.1/layer-0-identity-scope#2.1.3)*
 
-El propósito principal solo PUEDE cambiarse mediante una decisión Constitucional según lo definido en la Matriz de Decisiones (Capa 2), requiriendo _<umbral, p. ej. supermayoría de Miembros Plenos ≥⅔ de los votos emitidos>_, seguido de un periodo de ratificación de no menos de _<duración, p. ej. 30 días>_. Los propósitos secundarios PUEDEN cambiarse mediante una decisión Estratégica. Cualquier cambio DEBE registrarse en el Historial de Versiones (Capa 6).
+El propósito, principal o secundario, solo puede cambiarse mediante una decisión Constitucional según lo definido en la Matriz de Decisiones (Capa 2), requiriendo _<umbral, p. ej. supermayoría de Miembros Plenos ≥⅔ de los votos emitidos>_, seguida de un periodo de ratificación de no menos de _<duración, p. ej. 30 días>_. El cambio se lleva a cabo mediante el Protocolo de Cambios (Capa 6) y se registra en el Historial de Versiones (Capa 6).
 
 ---
 

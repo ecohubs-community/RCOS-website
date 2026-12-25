@@ -17,7 +17,7 @@
 
 *Cláusulas RCOS: [5.1.1](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-3-economic-resource-system#5.1.1), [5.1.2](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-3-economic-resource-system#5.1.2), [5.1.3](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-3-economic-resource-system#5.1.3), [5.1.4](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-3-economic-resource-system#5.1.4), [5.1.5](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-3-economic-resource-system#5.1.5), [5.5.3](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-3-economic-resource-system#5.5.3), [5.6.2](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-3-economic-resource-system#5.6.2)*
 
-| Recurso | Classificação | Guardião | Regras de acesso | Restrições de transferência |
+| Recurso | Classificação | Guardião ou proprietário | Regras de acesso | Restrições de transferência |
 |---|---|---|---|---|
 | _<ex.: especificação e artefatos RCOS>_ | _<Bens Comuns / Privado>_ | _<papel do guardião>_ | _<quem lê / escreve>_ | _<restrições de transferência>_ |
 | _<ex.: Tesouraria compartilhada>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
@@ -25,7 +25,14 @@
 | _<ex.: Marca e contas em redes sociais>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
 | _<ex.: Terra ou infraestrutura física>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
 
-> Qualquer recurso não classificado não deve ser alocado, onerado, monetizado ou transferido até que a classificação seja concluída.
+| Bem comum | Responsabilidades de guarda | Quem decide | Manutenção | Financiamento ou contribuições (se houver) |
+|---|---|---|---|---|
+| _<ex.: Site / domínios da comunidade>_ | _<do que o guardião cuida>_ | _<papel ou órgão>_ | _<o que é mantido e com que frequência>_ | _<fonte, ou "nenhum">_ |
+| _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
+
+> Um recurso não classificado não é alocado, onerado, monetizado nem transferido até ser classificado por uma decisão autorizada.
+> Bens comuns nunca são privatizados por ação informal, implícita ou unilateral.
+> A comunidade não tem autoridade sobre recursos privados além do que declaram o escopo, os acordos de associação ou outros artefatos governados.
 
 ## Categorias de Contribuição Reconhecidas
 
@@ -41,6 +48,8 @@
 | _<ex.: Gestão (Stewardship)>_ | _<exemplos>_ |
 | _<ex.: Participação Informal>_ | _<exemplos>_ |
 
+> A comunidade não depende de trabalho não remunerado, invisível ou informal para sobreviver sem que as obrigações, o reconhecimento ou a compensação desse trabalho estejam definidos.
+
 ## Mecanismo de Reconhecimento de Contribuições
 
 *Cláusulas RCOS: [5.2.2](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-3-economic-resource-system#5.2.2), [5.2.5](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-3-economic-resource-system#5.2.5), [5.5.3](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-3-economic-resource-system#5.5.3)*
@@ -48,8 +57,10 @@
 - **O que se qualifica:** _<quais atividades contam, e por declaração de quem.>_
 - **Como as contribuições são registradas:** _<canal estruturado; canal informal/autodeclarado.>_
 - **Quem valida:** _<automático / titular de papel / processo de nomeação.>_
-- **Efeito sobre acesso/privilégios:** _<o reconhecimento afeta apenas o saldo da unidade interna; não concede direitos adicionais de governança além do estado de membresia.>_
+- **Efeito sobre acesso, privilégios e obrigações:** _<ex.: o reconhecimento afeta apenas o saldo da unidade interna.>_
 - **Contestação:** _<janela e processo para contestar um registro.>_
+
+> O reconhecimento não concede autoridade de decisão, poder de veto nem influência na governança além do que a Camada 2 define.
 
 ## Unidades Internas
 
@@ -62,8 +73,8 @@
 | **Transferibilidade** | _<...>_ | _<...>_ |
 | **Expiração / decaimento** | _<...>_ | _<...>_ |
 | **Limite máximo (hard cap)** | _<...>_ | _<...>_ |
-| **Prevenção de fraude** | _<...>_ | _<...>_ |
-| **Privacidade** | _<...>_ | _<...>_ |
+| **Prevenção de fraude, disputas e correção** | _<...>_ | _<...>_ |
+| **Privacidade e transparência** | _<quem pode ver saldos e transações>_ | _<...>_ |
 
 > As unidades internas não concedem direitos de governança além do que o estado de membresia define.
 
@@ -71,9 +82,11 @@
 
 *Cláusulas RCOS: [5.4.1](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-3-economic-resource-system#5.4.1), [5.4.2](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-3-economic-resource-system#5.4.2), [5.4.3](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-3-economic-resource-system#5.4.3), [5.4.4](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-3-economic-resource-system#5.4.4), [5.5.3](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-3-economic-resource-system#5.5.3), [5.6.4](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-3-economic-resource-system#5.6.4)*
 
-- _<Limite máximo de unidades internas, se houver.>_
-- _<Regra de decaimento, se houver.>_
-- _<As unidades internas não podem ser convertidas em autoridade de governança nem usadas para contornar a Matriz de Decisão.>_
+- **Limites para as unidades internas:** _<pelo menos um se vocês usam unidades, ex.: um teto de X ou um decaimento de X% ao mês.>_
+- **Sinais de concentração que acompanhamos:** _<ex.: um membro detém mais de X% de todas as unidades ou responde por mais de X% da receita; com que frequência e por quem isso é verificado.>_
+- **Ajuste dos limites:** _<quem os revisa quando um sinal aparece, em que prazo e com qual tipo de decisão.>_
+
+> Recursos, créditos ou dívidas nunca compram autoridade de decisão. Eles não podem ser convertidos em autoridade de governança, usados para tornar membros dependentes nem usados para contornar a Matriz de Decisão.
 
 ## Interfaces de Receita Externa
 

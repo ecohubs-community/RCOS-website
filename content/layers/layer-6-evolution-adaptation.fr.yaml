@@ -1,5 +1,5 @@
 lang: fr
-sourceHash: '84b6ba41'
+sourceHash: '3e1fa704'
 title: Couche 6 - Évolution & Adaptation
 head: '**Comment le système change sans s''effondrer.**'
 sections:
@@ -22,27 +22,29 @@ sections:
   artifacts:
     title: '**Artefacts**'
     md: |-
-      * Protocole de changement
-      * Historique des versions
+      * Protocole de changement : comment les changements sont proposés, classés, examinés, adoptés et annulés, y compris les changements d'urgence et les expérimentations
+      * Historique des versions : chaque changement adopté, la version en vigueur et l'endroit où sont conservées les versions remplacées
+      * Journal d'apprentissage : défaillances majeures, adaptations, retours en arrière et enseignements systémiques, avec un·e responsable du suivi
   layer-invariants:
     title: '**Invariants de la Couche**'
     md: |-
       * **Invariant 6.1 : Le changement est possible mais encadré**
-        Aucun composant du système n'est figé pour toujours, mais aucun changement n'est instantané.
+        Aucun composant du système n'est figé pour toujours, mais aucun changement n'est instantané, implicite ou impossible à réexaminer.
       * **Invariant 6.2 : Les changements sont versionnés**
         Les modifications de règles DOIVENT être documentées, datées et traçables.
       * **Invariant 6.3 : Les expérimentations sont réversibles**
-        Toutes les expérimentations DOIVENT définir leur périmètre, leur durée et leurs conditions de retour en arrière.
+        Toutes les expérimentations doivent être limitées dans le temps, étiquetées comme expérimentales et définir leur périmètre, leur durée et leurs conditions de retour en arrière.
       * **Invariant 6.4 : Les apprentissages sont capturés**
-        Les échecs majeurs et les adaptations DOIVENT être enregistrés et accessibles.
+        Les échecs majeurs et les adaptations doivent être enregistrés et accessibles, et non effacés ou cachés.
   explicitness-rules:
     title: '**Règles d''explicitation**'
     md: |-
       #### **DOIT être explicite**
 
-      * Comment les règles changent
-      * Processus de versionnage et de revue
-      * Périmètre des expérimentations
+      * Comment les règles changent et qui décide
+      * Versionnage, autorité et processus de revue
+      * Périmètre, durée et conditions de retour en arrière des expérimentations
+      * Conditions et limites des changements d'urgence
       * Mécanismes de retour en arrière
 
       **Pourquoi :** les systèmes qui ne peuvent pas changer finissent par se dégrader ou exploser.

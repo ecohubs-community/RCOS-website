@@ -49,6 +49,9 @@
 3. _<Item fora do escopo 3, ex.: infraestrutura de servidor subjacente e contratos de serviços de terceiros.>_
 4. _<Item fora do escopo 4.>_
 
+- Tudo o que não for explicitamente declarado dentro do escopo está fora do escopo.
+- A comunidade não exerce autoridade sobre pessoas, ativos ou domínios que estejam fora do escopo.
+
 ---
 
 ## Registro de Ratificação

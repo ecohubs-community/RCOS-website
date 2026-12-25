@@ -27,19 +27,20 @@ Eine Änderung, die als vage Idee im Chat auftaucht, kann nicht bewertet, angefo
 <details data-kind="instructions">
 <summary>Wie ihr das ausfüllt</summary>
 
-Legt fest, wer vorschlagen darf, wo Vorschläge eingereicht werden und welche Pflichtfelder sie enthalten müssen. Verknüpft dies mit dem Governance-Protokoll (Schicht 2).
+Legt fest, wer vorschlagen darf und wo Vorschläge eingereicht werden. Verknüpft dies mit dem Governance-Protokoll (Schicht 2). Die Punkte ohne Platzhalter stammen aus dem Standard; behaltet sie bei. Die übrigen Punkte sind nützliche Ergänzungen.
 
 </details>
 
 _<Jedes Vollmitglied darf eine Änderung an jedem RCOS-Artefakt vorschlagen. Gebt den Einreichungskanal an.>_ Jeder Vorschlag muss enthalten:
 
-- _<Zusammenfassung der Änderung.>_
-- _<Betroffene Schichten und Artefakte (mit Links).>_
-- _<Entscheidungstyp (Operativ / Strategisch / Konstitutionell).>_
-- _<Begründung.>_
-- _<Risiken und Gegenmaßnahmen.>_
-- _<Rücknahmeplan.>_
-- _<Vorgeschlagenes Inkrafttreten.>_
+- _<Zusammenfassung der Änderung und warum sie nötig ist.>_
+- Betroffene Artefakte, Schichten und Abschnitte (mit Links).
+- Ob es sich um eine dauerhafte Änderung oder ein zeitlich begrenztes Experiment handelt.
+- Entscheidungstyp und autorisierter Entscheidungsweg (gemäß der Entscheidungsmatrix, Schicht 2).
+- Beabsichtigte Wirkung, Umfang und bekannte Risiken.
+- Datum des Inkrafttretens und etwaige Übergangsfrist.
+- Was an bestehenden Rollen, Vereinbarungen oder Aufzeichnungen angepasst werden muss.
+- _<Rücknahmeplan und was ihn auslösen würde.>_
 
 ## Wie Vorschläge klassifiziert werden
 
@@ -55,15 +56,16 @@ Nicht jede Änderung verdient denselben Aufwand. Tippfehlerkorrekturen sollten k
 <details data-kind="instructions">
 <summary>Wie ihr das ausfüllt</summary>
 
-Definiert, was unter jeden Entscheidungstyp fällt. Legt die Regel fest, dass unklare Fälle in die höhere Kategorie eingestuft werden.
+Definiert, was unter „Operativ“ und „Strategisch“ fällt, passend zur Entscheidungsmatrix. Was als konstitutionell gilt und die Regeln unter der Liste stammen aus dem Standard; behaltet sie bei.
 
 </details>
 
 - **Operativ:** _<Formulierungskorrekturen, Formatierung, kleinere inhaltliche Aktualisierungen; keine Abstimmung erforderlich; wird von der zuständigen Rolle im Rahmen delegierter Befugnisse umgesetzt.>_
-- **Strategisch:** _<Änderungen an Inhalten der Schichten 1–5, die Mitgliedsrechte, Prozesse oder Strukturen betreffen.>_
-- **Konstitutionell:** _<Änderungen an Schicht 0 (Zweck, Geltungsbereich, Invarianten) oder am Governance-System selbst (Schicht 2).>_
+- **Strategisch:** _<Änderungen an Inhalten der Schichten 1, 3, 4 oder 5, die Mitgliedsrechte, Prozesse oder Strukturen betreffen.>_
+- **Konstitutionell:** Änderungen an Schicht 0 (Zweck, Geltungsbereich, Invarianten, Identitätsbeschränkungen) oder am Governance-System selbst (Schicht 2).
 
 > Wenn die Klassifikation unklar ist, wird standardmäßig der höhere Auswirkungstyp angenommen.
+> Jeder Vorschlag ist entweder eine dauerhafte Änderung oder ein zeitlich begrenztes Experiment. Für Experimente gilt der Abschnitt „Experimente“ weiter unten.
 
 ## Prüfung und Beratung
 
@@ -79,13 +81,15 @@ Ohne eine Mindestberatungszeit kann jede Änderung an einem ruhigen Tag durchgep
 <details data-kind="instructions">
 <summary>Wie ihr das ausfüllt</summary>
 
-Legt Mindestberatungsfristen für jeden Entscheidungstyp fest sowie eine Ratifizierungsfrist für konstitutionelle Änderungen.
+Legt Mindestberatungsfristen für jeden Entscheidungstyp fest sowie eine Ratifizierungsfrist für konstitutionelle Änderungen. Operative Änderungen können ohne Beratung auskommen, aber Mitglieder müssen sie sehen und hinterfragen können. Der Satz unter der Liste stammt aus dem Standard; behaltet ihn bei.
 
 </details>
 
-- **Operativ:** _<Keine Beratung erforderlich.>_
+- **Operativ:** _<Keine Beratung erforderlich; X Tage vor Inkrafttreten veröffentlicht.>_
 - **Strategisch:** _<Mindestens X Tage Beratung; Beratungsort.>_
 - **Konstitutionell:** _<Mindestens Y Tage Beratung; Z Tage Ratifizierungsfrist nach erfolgreicher Abstimmung.>_
+
+> Keine Änderung tritt augenblicklich oder stillschweigend in Kraft, und jede Änderung kann überprüft werden.
 
 ## Annahme und Veröffentlichung
 
@@ -101,7 +105,7 @@ Eine Abstimmung, die bestanden wird, aber nie schriftlich festgehalten wird, ist
 <details data-kind="instructions">
 <summary>Wie ihr das ausfüllt</summary>
 
-Legt die geordneten Schritte fest, die nach Annahme eines Vorschlags durchlaufen werden müssen. Gebt Fristen und die Versionsverlaufspflicht an.
+Legt die geordneten Schritte mit Fristen fest, die nach Annahme eines Vorschlags durchlaufen werden müssen. Der Eintrag in der Versionshistorie und der Satz unter der Liste stammen aus dem Standard; behaltet sie bei.
 
 </details>
 
@@ -109,8 +113,11 @@ Wenn ein Vorschlag angenommen wird:
 
 1. _<Vorschlagsdatei wird innerhalb von X Tagen ins Archiv für angenommene Vorschläge verschoben.>_
 2. _<Betroffene Artefakte werden innerhalb von X Tagen aktualisiert.>_
-3. _<Eintrag im Versionsverlauf wird hinzugefügt.>_
+3. Ein Eintrag in der Versionshistorie wird hinzugefügt. _<Durch wen, innerhalb von X Tagen.>_
 4. _<Statusfelder der betroffenen Artefakte werden aktualisiert.>_
+5. _<Alle Mitglieder erfahren, was sich ändert und ab wann.>_
+
+> Informelle, undokumentierte oder „stillschweigend verstandene“ Regeländerungen sind nicht gültig.
 
 ## Ablehnung
 
@@ -150,7 +157,7 @@ Wenn neue Regeln bestehende Vereinbarungen stillschweigend umschreiben könnten,
 <details data-kind="instructions">
 <summary>Wie ihr das ausfüllt</summary>
 
-Legt die Regeln fest, die bestehende Rolleninhaber, Mitglieder und Aufzeichnungen schützen, wenn eine Regeländerung in Kraft tritt.
+Legt die Regeln fest, die bestehende Rolleninhaber, Mitglieder und Aufzeichnungen schützen, wenn eine Regeländerung in Kraft tritt, und wie alte Regeln auslaufen. Der erste Satz unter der Liste stammt aus dem Standard; behaltet ihn bei und legt fest, was für euch weitreichend bedeutet.
 
 </details>
 
@@ -160,6 +167,9 @@ Wenn eine Regeländerung bestehende Rollen, Vereinbarungen oder Aufzeichnungen b
 - _<Bestehende Mitgliedsrechte dürfen nicht ohne Zustimmung oder eine konstitutionelle Abstimmung eingeschränkt werden.>_
 - _<Aufzeichnungen, die vor der Änderung entstanden sind, werden nicht rückwirkend geändert, es sei denn, dies ist ausdrücklich Teil des Vorschlags.>_
 - _<Eine Übergangsfrist kann im Vorschlag selbst festgelegt werden.>_
+- _<Wie alte Regeln auslaufen: ab wann sie nicht mehr gelten und ob alte und neue Regeln eine Zeit lang nebeneinander gelten.>_
+
+**Unumkehrbare oder weitreichende Änderungen** erhalten eine längere Beratungs- oder Prüfungsfrist, wo angemessen eine höhere Entscheidungsschwelle und eine ausdrückliche Benennung der Risiken. _<Was als weitreichend gilt; wie viel länger; welche Schwelle.>_
 
 ## Rücknahme
 
@@ -175,11 +185,15 @@ Eine Änderung, die nicht auf demselben Weg rückgängig gemacht werden kann, au
 <details data-kind="instructions">
 <summary>Wie ihr das ausfüllt</summary>
 
-Legt fest, dass die Rücknahme denselben Entscheidungstyp und denselben Prozess wie die ursprüngliche Annahme verwendet.
+Legt fest, wie angenommene Änderungen überprüft und wie sie überarbeitet oder zurückgenommen werden. Derselbe Entscheidungstyp und Prozess wie bei der ursprünglichen Annahme ist ein guter Standardfall. Der letzte Satz stammt aus dem Standard; behaltet ihn bei.
 
 </details>
 
+**Überprüfung angenommener Änderungen:** _<wann und durch wen eine angenommene Änderung bewertet wird, z. B. nach X Monaten; was zu einer Überarbeitung oder Rücknahme führt, z. B. Schaden, Instabilität oder eine ungewollte Machtkonzentration.>_
+
 _<Jede angenommene Entscheidung kann über denselben Prozess wie die ursprüngliche rückgängig gemacht werden. Jedes Vollmitglied kann eine erneute Abstimmung auslösen, indem es einen schriftlichen begründeten Einwand einreicht, der in der ursprünglichen Beratung nicht berücksichtigt wurde. Die Rücknahme verwendet denselben Entscheidungstyp wie das Original.>_
+
+> Wo möglich, wird eine umkehrbare Änderung einer unumkehrbaren vorgezogen.
 
 ## Notfalländerungen
 
@@ -195,7 +209,7 @@ Manche Schäden entfalten sich schneller, als eine Abstimmung einberufen werden 
 <details data-kind="instructions">
 <summary>Wie ihr das ausfüllt</summary>
 
-Definiert die Bedingungen, unter denen eine Notfalländerung vorgenommen werden darf, wer sie durchführen darf, und den verpflichtenden Zyklus aus Bericht-Prüfung-Ratifizierung-oder-Rücknahme.
+Wenn ihr keine Notfalländerungen erlaubt, haltet das fest und löscht den Rest. Andernfalls definiert, wer sie unter welchen Bedingungen vornehmen darf. Die Punkte ohne Platzhalter stammen aus dem Standard; behaltet sie bei und ergänzt Fristen und Gremien.
 
 </details>
 
@@ -203,13 +217,14 @@ Eine operative Notfalländerung darf von _<Rolle>_ nur vorgenommen werden, wenn 
 
 1. _<Sofortiges Handeln ist erforderlich, um Sicherheitsschäden oder Plattformausfälle zu verhindern.>_
 2. _<Eine Abstimmung der Vollmitglieder kann nicht rechtzeitig einberufen werden.>_
-3. _<Die Änderung setzt keine Invariante der Schicht 0 außer Kraft.>_
+3. Die Änderung setzt keine Invariante der Schicht 0 außer Kraft.
 
 Notfalländerungen müssen:
 
 - _<Allen Vollmitgliedern innerhalb von X Stunden gemeldet werden.>_
-- _<Beim nächsten Gemeinschaftstreffen geprüft werden.>_
-- _<Über den entsprechenden Entscheidungstyp innerhalb von Y Tagen ratifiziert werden, oder sie werden automatisch zurückgenommen.>_
+- Von Anfang an zeitlich begrenzt sein. _<Höchstdauer, z. B. X Tage.>_
+- Im Nachhinein geprüft werden. _<Durch wen und wann, z. B. beim nächsten Gemeinschaftstreffen.>_
+- Ratifiziert oder zurückgenommen werden. _<Über welchen Entscheidungstyp und innerhalb von wie vielen Tagen; z. B. automatische Rücknahme nach Y Tagen.>_
 
 ## Experimente
 
@@ -225,15 +240,17 @@ Die Gemeinschaft braucht eine Möglichkeit, Neues auszuprobieren, ohne es dauerh
 <details data-kind="instructions">
 <summary>Wie ihr das ausfüllt</summary>
 
-Definiert die Regeln, die jedes Experiment erfüllen muss. Verweist auf die Experimentvorlage für die vollständige Einreichungsform.
+Legt fest, wer ein Experiment vorschlagen darf und wie lange es höchstens dauert, und verweist auf die Experiment-Vorlage für die vollständige Einreichungsform. Die Regeln ohne Platzhalter stammen aus dem Standard; behaltet sie bei. Wenn ihr keine Experimente erlaubt, haltet das fest.
 
 </details>
 
-_<Jedes Vollmitglied darf ein zeitlich begrenztes Experiment per strategischer Entscheidung vorschlagen. Siehe die Experimentvorlage für die erforderlichen Felder.>_
+_<Wer ein Experiment vorschlagen darf und wie darüber entschieden wird, z. B. jedes Vollmitglied per strategischer Entscheidung; Höchstdauer, z. B. X Monate. Siehe die Experiment-Vorlage für die erforderlichen Felder.>_
 
-- _<Experimente laufen automatisch am Ende ihrer festgelegten Dauer ab, sofern sie nicht ausdrücklich durch einen neuen Vorschlag verlängert werden.>_
-- _<Alle von einem Experiment betroffenen Artefakte müssen für die Dauer ausdrücklich als experimentell gekennzeichnet sein.>_
-- _<Sicherheitsaussetzung: Wenn ein Experiment ein glaubhaftes Sicherheitsrisiko, Zwang oder anhaltenden Schaden verursacht, kann eine Notfallaussetzung gemäß den obigen Notfalländerungen eingeleitet werden.>_
+- Jedes Experiment legt Folgendes fest: Umfang (was sich ändert und was nicht), Dauer und Überprüfungszeitpunkte, Erfolgs- und Abbruchkriterien, Bedingungen und Ablauf der Rücknahme sowie wer es starten, verlängern, ändern oder beenden darf.
+- Ein Experiment setzt nie eine Invariante der Schicht 0 außer Kraft und umgeht nie die Governance-Regeln der Schicht 2.
+- Alle betroffenen Artefakte sind ausdrücklich als experimentell gekennzeichnet.
+- Jedes Experiment hat ein festes Ablaufdatum und endet an diesem Tag, sofern es nicht durch eine autorisierte Entscheidung verlängert wird.
+- Verursacht ein Experiment ein Sicherheitsrisiko, Zwang oder anhaltenden Schaden, wird es sofort durch eine Schutzmaßnahme ausgesetzt oder beendet und danach überprüft. _<Wer die Schutzmaßnahme ergreifen darf.>_
 - _<Ergebnisse und Erkenntnisse werden im Lernprotokoll festgehalten.>_
 
 ---

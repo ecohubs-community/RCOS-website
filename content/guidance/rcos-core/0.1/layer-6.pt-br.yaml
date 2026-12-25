@@ -1,5 +1,5 @@
 lang: pt-br
-sourceHash: 6ed5c6a7
+sourceHash: 203ab925
 sections:
   '8.1':
     inShort: Mudar as regras segue um processo escrito próprio. Toda proposta diz o que muda, quem decide e como será revisada.
@@ -85,9 +85,9 @@ templates:
       - 'Para cada tipo de decisão: qual é o tempo mínimo em que uma proposta tem que ficar aberta para discussão antes de ser decidida?'
       - Onde a discussão acontece, para que pessoas ausentes, doentes ou ocupadas ainda possam ler e responder?
       - Para mudanças Constitucionais, quanto dura o período de ratificação depois que a votação é aprovada, e o que as pessoas podem fazer nesse período?
-      - Se algumas mudanças pequenas não exigem período de espera, como as pessoas ainda conseguem vê-las e pedir uma revisão formal depois? (Mudanças urgentes são uma pergunta própria.)
+      - Se algumas mudanças pequenas não exigem período de discussão, como as pessoas as veem antes de entrarem em vigor e como podem pedir uma revisão formal? (Mudanças urgentes são uma pergunta própria.)
     examples:
-      - Mudanças Operacionais não exigem período de espera, mas são publicadas no canal de mudanças por 7 dias, durante os quais qualquer membro pode pedir uma revisão completa. Propostas Estratégicas ficam abertas por no mínimo 14 dias, incluindo uma assembleia geral, antes da decisão. Propostas Constitucionais exigem no mínimo 30 dias de discussão e, depois de aprovada a votação, um período de ratificação de 14 dias em que qualquer Membro Pleno pode convocar uma segunda votação.
+      - Mudanças Operacionais não exigem período de discussão, mas são publicadas no canal de mudanças 7 dias antes de entrarem em vigor, durante os quais qualquer membro pode pedir uma revisão completa. Propostas Estratégicas ficam abertas por no mínimo 14 dias, incluindo uma assembleia geral, antes da decisão. Propostas Constitucionais exigem no mínimo 30 dias de discussão e, depois de aprovada a votação, um período de ratificação de 14 dias em que qualquer Membro Pleno pode convocar uma segunda votação.
   change-protocol.adoption-and-publication:
     question: Quando uma mudança é adotada, como todo mundo fica sabendo, e a partir de quando ela vale?
     prompts:

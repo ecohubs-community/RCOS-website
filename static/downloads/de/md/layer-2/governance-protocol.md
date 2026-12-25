@@ -20,7 +20,7 @@
 - _<Operative Entscheidungen — werden von der zuständigen Rolleninhaber:in gemäß dem Rollenregister bearbeitet; kein Antrag erforderlich.>_
 - _<Strategische und Verfassungsentscheidungen — wer einreichen darf und auf welcher Plattform.>_
 - _<Pflichtfelder im Antrag: Zusammenfassung, betroffene Schichten und Artefakte, Entscheidungstyp, Begründung, Risiken und Gegenmaßnahmen, Rücknahmeplan, vorgeschlagenes Wirksamkeitsdatum.>_
-- _<Der Entscheidungstyp wird von der antragstellenden Person angegeben; im Zweifelsfall gilt der höhere Wirkungstyp.>_
+- Ist der Entscheidungstyp unklar, gilt der Typ mit höherer Auswirkung. _<Wer den Typ angibt, z. B. die antragstellende Person, und wie er angefochten werden kann.>_
 - _<Rücknahmeregeln — wann ein Antrag zurückgezogen werden kann und wie.>_
 
 ## Prüfung und Beratung
@@ -44,9 +44,10 @@
 
 *RCOS-Klauseln: [4.5.2](https://rcos.ecohubs.community/de/standard/core/0.1/layer-2-governance-decision-logic#4.5.2), [4.5.4](https://rcos.ecohubs.community/de/standard/core/0.1/layer-2-governance-decision-logic#4.5.4)*
 
+- Alle Governance-Handlungen werden nach den Dokumentationsregeln im Betriebshandbuch (Schicht 5) dokumentiert.
+- Jede angenommene Änderung an einer Regel, einer Rolle oder einem Artefakt erhält einen Eintrag in der Versionshistorie (Schicht 6).
 - _<Alle angenommenen und abgelehnten Anträge werden innerhalb von X Tagen nach Abstimmungsende abgelegt.>_
-- _<Das Abstimmungsartefakt (z. B. Snapshot-Link) dient als Entscheidungsprotokoll.>_
-- _<Versionshistorie (Schicht 6) wird bei jedem angenommenen Antrag aktualisiert.>_
+- _<Was als Entscheidungsprotokoll dient, z. B. die geschlossene Abstimmungsseite oder das Sitzungsprotokoll, mit allem, was das Betriebshandbuch für ein Entscheidungsprotokoll verlangt.>_
 
 ## Einspruch und Überprüfung
 
@@ -73,8 +74,8 @@
 - **Informelle Vetos:** _<Regel, dass nur schriftliche, begründete Einwände, die über den definierten Prozess eingereicht werden, Gewicht haben.>_
 - **Entscheidungsvereinnahmung:** _<Regel zu Beschlussfähigkeit und Offenheit der Abstimmung.>_
 - **Gründer-/Rollenverfestigung:** _<Regel, dass keine Rolle dauerhafte Autorität verleiht; Gründer:innen haben keine besondere Governance-Autorität über ihren Mitgliedschaftsstatus hinaus.>_
-- **Anfechtung ohne Vergeltung:** _<Verweis auf die Anti-Vergeltungsbestimmungen in Schicht 4.>_
-- **Auslöser bei anhaltendem Versagen:** _<z. B. drei oder mehr Governance-Fehler innerhalb von X Monaten lösen eine Verfassungsüberprüfung aus.>_
+- **Anfechtung ohne Vergeltung:** Jede Entscheidung und jeder Governance-Mechanismus kann ohne Vergeltung angefochten und überprüft werden. Es gilt der Schutz vor Vergeltung aus dem Rechenschaftsprotokoll (Schicht 4).
+- **Auslöser bei anhaltendem Versagen:** _<z. B. drei oder mehr Governance-Fehler innerhalb von X Monaten>_ lösen eine formelle Überprüfung oder einen konstitutionellen Prozess aus. _<Wer den Schritt einleitet.>_
 
 ---
 

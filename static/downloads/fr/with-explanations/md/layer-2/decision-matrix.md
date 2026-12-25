@@ -27,7 +27,7 @@ Un vote sans mécanisme, seuil et délai de délibération prédéfinis est une 
 <details data-kind="instructions">
 <summary>Comment remplir cette section</summary>
 
-Indique la plateforme de vote, le seuil pour chaque type de décision, la période de délibération, la règle en cas d'égalité, la règle de revote et toute limite de dépense ou de périmètre en cas d'autorité déléguée.
+Indique la plateforme de vote, le seuil pour chaque type de décision, la période de délibération, la règle en cas d'égalité, la règle de revote et toute limite de dépense ou de périmètre en cas d'autorité déléguée. La phrase sous la liste vient du standard ; conserve-la.
 
 </details>
 
@@ -40,6 +40,8 @@ Indique la plateforme de vote, le seuil pour chaque type de décision, la pério
 - **Objection motivée :** _<définis ce qui constitue une objection motivée — citer un point précis non soulevé pendant la délibération ; un désaccord général ne suffit pas.>_
 - **Limite de dépense en autorité déléguée :** _<p. ex. 0 € ; ou définis un seuil en dessous duquel la dépense déléguée est autorisée.>_
 - _<Autres principes de vote que ta communauté souhaite déclarer.>_
+
+Les décisions collectives sont prises uniquement par les mécanismes définis dans cette matrice, jamais par des mécanismes informels ou improvisés.
 
 ---
 
@@ -57,7 +59,7 @@ Si les règles qui déterminent qui décide de quoi ne vivent que dans la tête 
 <details data-kind="instructions">
 <summary>Comment remplir cette section</summary>
 
-Pour chaque domaine de décision (adhésion, trésorerie, plateforme, partenariats, gouvernance, etc.), définis le type de décision, l'organe autorisé, les personnes éligibles à participer, le mécanisme, le seuil, les conditions de blocage et le chemin d'escalade.
+Pour chaque domaine de décision (adhésion, trésorerie, plateforme, partenariats, gouvernance, etc.), définis le type de décision, l'organe autorisé, les personnes éligibles à participer, le mécanisme, le seuil, les conditions de blocage et le chemin d'escalade. Les deux dernières lignes et la note sur la validité viennent du standard ; conserve-les. Pour ces deux lignes, tu définis seulement comment la décision constitutionnelle est prise.
 
 </details>
 
@@ -66,8 +68,10 @@ Pour chaque domaine de décision (adhésion, trésorerie, plateforme, partenaria
 | _<p. ex. Admission de membres>_ | _<Opérationnel / Stratégique / Constitutionnel>_ | _<rôle ou organe>_ | _<qui participe>_ | _<vote / délégué>_ | _<seuil>_ | _<conditions de blocage>_ | _<chemin d'escalade>_ |
 | _<p. ex. Dépenses de trésorerie — petites>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
 | _<p. ex. Dépenses de trésorerie — grandes>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
-| _<p. ex. Modifications des règles de gouvernance>_ | _<Constitutionnel>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
-| _<p. ex. Modifications de la mission principale / des invariants>_ | _<Constitutionnel>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
+| Modifications du système de gouvernance | Constitutionnel | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
+| Modifications de la raison d'être, du périmètre, des invariants ou des contraintes d'identité (Couche 0) | Constitutionnel | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
+
+> **Validité :** Une décision prise en dehors de cette matrice n'est pas valide. Chaque membre peut consulter la matrice à tout moment.
 
 > **Titulaires de rôles opérationnels :** Chaque décision opérationnelle est exécutée par le titulaire de rôle responsable du domaine concerné, agissant dans le périmètre défini selon le Registre des rôles (Couche 5). Lorsqu'une décision couvre plusieurs domaines, chaque titulaire de rôle agit dans son propre périmètre.
 
@@ -85,15 +89,16 @@ Sans type, chaque décision est traitée à la vitesse et avec le niveau de scru
 <details data-kind="instructions">
 <summary>Comment remplir cette section</summary>
 
-Définis chaque type de décision en précisant ce qu'il couvre, qui l'exécute, quel processus il requiert et comment les litiges de classification sont résolus.
+Ce que couvre chaque type vient du standard ; conserve-le. Ajoute qui exécute chaque type, quel processus il requiert et où commence le Stratégique dans ta communauté (p. ex. un montant). Précise qui tranche les litiges de classification.
 
 </details>
 
-- **Opérationnel** — _<fonctionnement quotidien dans le cadre des règles existantes ; exécuté par le titulaire du rôle concerné sans vote.>_
-- **Stratégique** — _<orientation à long terme, allocation significative de ressources, création/suppression de structures majeures ; requiert un vote des Membres titulaires avec une période de délibération définie.>_
-- **Constitutionnel** — _<modifications de la Couche 0 (mission, périmètre, invariants) ou du système de gouvernance lui-même ; requiert un vote des Membres titulaires, une supermajorité et une période de ratification.>_
+- **Opérationnel** — fonctionnement quotidien et exécution dans le cadre des règles existantes. _<Processus, p. ex. exécuté par le titulaire du rôle concerné sans vote.>_
+- **Stratégique** — orientation à long terme, allocation de ressources importantes, ou création/suppression de structures majeures. _<Ce qui compte ici comme important ou majeur, p. ex. les dépenses supérieures à X € ; processus, p. ex. un vote des Membres titulaires avec une période de délibération définie.>_
+- **Constitutionnel** — modifications de la Couche 0 (raison d'être, périmètre, invariants, contraintes d'identité) ou du système de gouvernance lui-même. _<Processus, p. ex. un vote des Membres titulaires, une supermajorité et une période de ratification.>_
+- _<Qui tranche un litige sur le type d'une décision.>_
 
-> Si une décision ne PEUT pas être clairement classifiée, elle est traitée par défaut selon le type à impact le plus élevé.
+> Chaque décision collective relève d'un seul de ces types. Si elle ne peut pas être clairement classifiée, elle est traitée par défaut selon le type à impact le plus élevé.
 
 ---
 

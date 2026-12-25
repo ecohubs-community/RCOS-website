@@ -1,5 +1,5 @@
 lang: fr
-sourceHash: c6d3e526
+sourceHash: 05f4e37d
 sections:
   '5.1':
     inShort: Chaque ressource que la communauté gouverne est répertoriée et marquée comme commun ou privée, avec la personne qui en prend soin et la manière dont elle peut être utilisée ou transférée.
@@ -167,7 +167,7 @@ templates:
       - Gardons-nous de l'argent de côté pour une mauvaise année — combien, à quoi peut-il servir, et qui peut y puiser ? Si nous n'avons pas encore d'objectif, disons-le.
       - Quelqu'un peut-il contracter des prêts, donner des garanties ou faire des placements en notre nom en dehors des comptes de trésorerie ?
     examples:
-      - Nous n'empruntons pas, ne donnons pas de garanties et ne faisons pas de placements sans approbation des membres de plein droit par un vote Stratégique, et la dette totale ne peut jamais dépasser six mois de nos revenus habituels. Tout contrat ou coût récurrent d'une durée supérieure à un an exige aussi un vote Stratégique. Nous visons à conserver trois mois de frais de fonctionnement sur un compte de réserve séparé ; il ne peut servir qu'à des réparations d'urgence ou à une perte de revenus, et chaque retrait est rapporté à la prochaine assemblée des membres.
+      - Nous n'empruntons pas, ne donnons pas de garanties et ne faisons pas de placements sans approbation des membres de plein droit par une décision Constitutionnelle, et la dette totale ne peut jamais dépasser six mois de nos revenus habituels. Tout contrat ou coût récurrent d'une durée supérieure à un an exige aussi une décision Constitutionnelle. Nous visons à conserver trois mois de frais de fonctionnement sur un compte de réserve séparé ; il ne peut servir qu'à des réparations d'urgence ou à une perte de revenus, et chaque retrait est rapporté à la prochaine assemblée des membres.
   treasury-ruleset.conflict-of-interest-rules:
     question: Que fait une personne quand une décision financière lui profiterait personnellement ?
     prompts:

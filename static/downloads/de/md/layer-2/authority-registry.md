@@ -24,8 +24,9 @@
 | _<z. B. Finanz-Steward>_ | _<Geltungsbereich>_ | _<Grenzen — Ausgabenobergrenze>_ | _<Dauer>_ | _<Grundlage>_ |
 | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
 
-> **Befangenheitsausschluss:** Eine Rolleninhaberin oder ein Rolleninhaber darf die delegierte Autorität nicht in Entscheidungen ausüben, bei denen ein direktes persönliches Interesse besteht. In solchen Fällen wird die Entscheidung über den Governance-Prozess eskaliert.
+> **Befangenheitsausschluss:** _<z. B. Eine Rolleninhaberin oder ein Rolleninhaber darf die delegierte Autorität nicht in Entscheidungen ausüben, bei denen ein direktes persönliches Interesse besteht. In solchen Fällen wird die Entscheidung über den Governance-Prozess eskaliert.>_
 
+> Alle Autorität ist einer Rolle, einem Kreis oder einem Gremium in diesem Register zugewiesen. Keine Person und kein Gremium darf Autorität außerhalb des zugewiesenen Geltungsbereichs ausüben.
 > Autorität darf nicht aus Charisma, Seniorität, Eigentum oder informellem Einfluss abgeleitet werden.
 > Temporäre oder Notfall-Autorität muss explizit definiert, zeitlich begrenzt und einer Überprüfung unterzogen werden.
 

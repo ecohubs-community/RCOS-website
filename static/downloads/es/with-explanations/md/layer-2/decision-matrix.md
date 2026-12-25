@@ -27,7 +27,7 @@ Una votación sin un mecanismo, umbral y período de deliberación predefinidos 
 <details data-kind="instructions">
 <summary>Cómo rellenar esto</summary>
 
-Indica la plataforma de votación, el umbral para cada tipo de decisión, el período de deliberación, la regla de empate, la regla de re-votación, y cualquier límite de gasto o alcance de autoridad delegada.
+Indica la plataforma de votación, el umbral para cada tipo de decisión, el período de deliberación, la regla de empate, la regla de re-votación, y cualquier límite de gasto o alcance de autoridad delegada. La frase debajo de la lista proviene del estándar; mantenla.
 
 </details>
 
@@ -40,6 +40,8 @@ Indica la plataforma de votación, el umbral para cada tipo de decisión, el per
 - **Objeción razonada:** _<definir qué constituye una objeción razonada — citar una consideración específica no planteada durante la deliberación; el desacuerdo general no califica.>_
 - **Límite de gasto con autoridad delegada:** _<p. ej. 0 €; o definir un umbral por debajo del cual se permite el gasto delegado.>_
 - _<Otros principios de votación que tu comunidad quiera declarar.>_
+
+Las decisiones colectivas se toman solo mediante los mecanismos definidos en esta matriz, nunca mediante mecanismos informales o improvisados.
 
 ---
 
@@ -57,7 +59,7 @@ Si las reglas sobre quién decide qué viven en la cabeza de las personas, la au
 <details data-kind="instructions">
 <summary>Cómo rellenar esto</summary>
 
-Para cada dominio de decisión (membresía, tesorería, plataforma, alianzas, gobernanza, etc.), establece el tipo de decisión, el cuerpo autorizado, quién puede participar, el mecanismo, el umbral, las condiciones de bloqueo y la vía de escalamiento.
+Para cada dominio de decisión (membresía, tesorería, plataforma, alianzas, gobernanza, etc.), establece el tipo de decisión, el cuerpo autorizado, quién puede participar, el mecanismo, el umbral, las condiciones de bloqueo y la vía de escalamiento. Las dos últimas filas y la nota sobre la validez provienen del estándar; mantenlas. En esas dos filas solo decides cómo se toma la decisión constitucional.
 
 </details>
 
@@ -66,8 +68,10 @@ Para cada dominio de decisión (membresía, tesorería, plataforma, alianzas, go
 | _<p. ej. Admisión de miembros>_ | _<Operativo / Estratégico / Constitucional>_ | _<rol o cuerpo>_ | _<quién participa>_ | _<votación / delegado>_ | _<umbral>_ | _<condiciones de bloqueo>_ | _<vía de escalamiento>_ |
 | _<p. ej. Gasto de tesorería — menor>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
 | _<p. ej. Gasto de tesorería — mayor>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
-| _<p. ej. Cambios en reglas de gobernanza>_ | _<Constitucional>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
-| _<p. ej. Cambios al propósito primario / invariantes>_ | _<Constitucional>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
+| Cambios al sistema de gobernanza | Constitucional | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
+| Cambios al propósito, el alcance, los invariantes o las restricciones de identidad (Capa 0) | Constitucional | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
+
+> **Validez:** Una decisión tomada fuera de esta matriz no es válida. Todos los miembros pueden consultar la matriz en cualquier momento.
 
 > **Titulares de roles operativos:** Cada decisión operativa es ejecutada por el titular del rol responsable de ese dominio, actuando dentro de su alcance definido según el Registro de Roles (Capa 5). Cuando una decisión abarca múltiples dominios, cada titular de rol actúa dentro de su propio alcance.
 
@@ -85,15 +89,16 @@ Sin un tipo, cada decisión se maneja a la velocidad y con el escrutinio que con
 <details data-kind="instructions">
 <summary>Cómo rellenar esto</summary>
 
-Define cada tipo de decisión según lo que abarca, quién la ejecuta, qué proceso requiere y cómo se resuelven las disputas sobre la clasificación.
+Lo que abarca cada tipo proviene del estándar; mantenlo. Añade quién ejecuta cada tipo, qué proceso requiere y dónde empieza lo Estratégico en tu comunidad (p. ej., un monto de dinero). Indica quién resuelve las disputas sobre la clasificación.
 
 </details>
 
-- **Operativo** — _<funcionamiento diario dentro de las reglas existentes; ejecutado por el titular del rol correspondiente sin votación.>_
-- **Estratégico** — _<dirección a largo plazo, asignación significativa de recursos, creación/eliminación de estructuras importantes; requiere votación de Miembros Plenos con un período de deliberación definido.>_
-- **Constitucional** — _<cambios a la Capa 0 (propósito, alcance, invariantes) o al propio sistema de gobernanza; requiere votación de Miembros Plenos, supermayoría y un período de ratificación.>_
+- **Operativo** — funcionamiento diario y ejecución dentro de las reglas existentes. _<Proceso, p. ej. ejecutado por el titular del rol correspondiente sin votación.>_
+- **Estratégico** — dirección a largo plazo, asignación de recursos significativos o creación/eliminación de estructuras importantes. _<Qué se considera significativo o importante aquí, p. ej. gastos superiores a X €; proceso, p. ej. votación de Miembros Plenos con un período de deliberación definido.>_
+- **Constitucional** — cambios a la Capa 0 (propósito, alcance, invariantes, restricciones de identidad) o al propio sistema de gobernanza. _<Proceso, p. ej. votación de Miembros Plenos, supermayoría y un período de ratificación.>_
+- _<Quién resuelve una disputa sobre el tipo de una decisión.>_
 
-> Si una decisión no puede clasificarse claramente, se aplica por defecto el tipo de mayor impacto.
+> Cada decisión colectiva tiene exactamente uno de estos tipos. Si no puede clasificarse claramente, se aplica por defecto el tipo de mayor impacto.
 
 ---
 

@@ -67,15 +67,17 @@ Quando a autoridade de gastos é vaga, surgem dois modos de falha: ou cada peque
 <details data-kind="instructions">
 <summary>Como preencher esta seção</summary>
 
-Defina os escalões de gasto por valor e o tipo de decisão, órgão autorizado e mecanismo para cada um. Contratos plurianuais e dívidas DEVERIAM ficar em seu próprio escalão (Constitucional).
+Defina os escalões de gasto por valor e o tipo de decisão, órgão autorizado, mecanismo e caminho de escalonamento para cada um. Use os mesmos limites e tipos de decisão da Matriz de Decisão (Camada 2). É recomendável que contratos plurianuais e dívidas fiquem em seu próprio escalão (Constitucional).
 
 </details>
 
-| Valor | Tipo de Decisão | Órgão Autorizado | Mecanismo |
-|---:|---|---|---|
-| _<Até o limite delegado (ex.: R$ X)>_ | _<Operacional>_ | _<Pessoa Responsável pelas Finanças>_ | _<Delegado>_ |
-| _<Qualquer valor acima do limite delegado>_ | _<Estratégica>_ | _<Membros Plenos>_ | _<Votação>_ |
-| _<Contratos plurianuais, dívidas ou obrigações financeiras estruturais>_ | _<Constitucional>_ | _<Membros Plenos>_ | _<Supermaioria + ratificação>_ |
+| Valor | Tipo de Decisão | Órgão Autorizado | Mecanismo | Escalonamento |
+|---:|---|---|---|---|
+| _<Até o limite delegado (ex.: R$ X)>_ | _<Operacional>_ | _<Pessoa Responsável pelas Finanças>_ | _<Delegado>_ | _<ex.: Membros Plenos em caso de contestação>_ |
+| _<Qualquer valor acima do limite delegado>_ | _<Estratégica>_ | _<Membros Plenos>_ | _<Votação>_ | _<...>_ |
+| _<Contratos plurianuais, dívidas ou obrigações financeiras estruturais>_ | _<Constitucional>_ | _<Membros Plenos>_ | _<Supermaioria + ratificação>_ | _<...>_ |
+
+- **Registro:** _<o que é registrado para cada pagamento (valor, finalidade, aprovação, comprovante), por quem e em que prazo.>_
 
 ## Transparência e Prestação de Contas
 
@@ -91,13 +93,15 @@ A opacidade em uma tesouraria se acumula: uma divulgação ausente convida outra
 <details data-kind="instructions">
 <summary>Como preencher esta seção</summary>
 
-Declare o padrão de visibilidade para cada conta da tesouraria. Onde a visibilidade direta não for possível (ex.: algumas contas bancárias), defina uma cadência periódica de prestação de contas com um responsável nomeado.
+O primeiro ponto e os limites das exceções vêm do padrão; mantenha-os. Depois indique como os membros podem ver cada conta da tesouraria. Onde a visibilidade direta não for possível (ex.: algumas contas bancárias), defina uma cadência periódica de prestação de contas com um responsável nomeado.
 
 </details>
 
-- _<Tesouraria principal (ex.: multi-sig Safe): todos os Membros Plenos têm, no mínimo, acesso de leitura; visibilidade em tempo real.>_
+- Saldos, receitas, gastos, obrigações e compromissos são visíveis por padrão para todos os membros.
+- _<Tesouraria principal (ex.: multi-sig Safe): todos os membros têm, no mínimo, acesso de leitura; visibilidade em tempo real.>_
 - _<Outras contas declaradas: acesso direto de leitura para múltiplos usuários, se houver suporte; caso contrário, resumo periódico de saldo e transações.>_
 - _<Todas as decisões de gasto fazem referência ao registro de governança vinculado (ID da votação ou registro de decisão delegada).>_
+- **Exceções:** _<o que não é visível, por quê e até quando; ou "nenhuma".>_ Toda exceção tem um motivo e uma data de término e nunca impede os membros de verificar se estas regras são cumpridas.
 
 ## Restrições de Reserva, Risco e Dívida
 
@@ -106,21 +110,21 @@ Declare o padrão de visibilidade para cada conta da tesouraria. Onde a visibili
 <details data-kind="rationale">
 <summary>Por que bloquear dívida e obrigações de longo prazo por padrão?</summary>
 
-Dívida e compromissos recorrentes vinculam a comunidade para além das pessoas que estão nela hoje — futuros membros herdam as obrigações. Proibi-los a menos que uma votação Estratégica autorize explicitamente impede que restrições de longo prazo sejam assumidas de forma leviana e preserva a opção de manter a estrutura enxuta.
+Dívida e compromissos recorrentes vinculam a comunidade para além das pessoas que estão nela hoje — futuros membros herdam as obrigações. Proibi-los a menos que uma votação dos membros autorize explicitamente impede que restrições de longo prazo sejam assumidas de forma leviana e preserva a opção de manter a estrutura enxuta.
 
 </details>
 
 <details data-kind="instructions">
 <summary>Como preencher esta seção</summary>
 
-Declare as regras sobre dívida, obrigações recorrentes, reservas de contingência e instrumentos financeiros fora da tesouraria. Padrão para "não permitido sem votação Estratégica" para qualquer coisa que vincule o futuro.
+Declare as regras sobre dívida, obrigações recorrentes, reservas de contingência e instrumentos financeiros fora da tesouraria. Use o tipo de decisão que você definiu para essas obrigações na tabela de Autoridade de Gastos. O padrão é "não permitido sem essa decisão" para qualquer coisa que vincule o futuro.
 
 </details>
 
-- **Dívida:** _<permitida apenas via votação Estratégica.>_
-- **Obrigações de longo prazo:** _<custos / contratos recorrentes permitidos apenas via votação Estratégica.>_
+- **Dívida:** _<permitida apenas via decisão Constitucional; limite máximo.>_
+- **Obrigações de longo prazo:** _<contratos plurianuais e custos recorrentes permitidos apenas via decisão Constitucional.>_
 - **Reserva de contingência:** _<meta de reserva, ou declare que ainda não está definida.>_
-- **Instrumentos fora da tesouraria:** _<empréstimos, investimentos, garantias apenas via votação Estratégica.>_
+- **Instrumentos fora da tesouraria:** _<empréstimos, investimentos, garantias apenas via decisão Constitucional.>_
 
 ## Regras de Conflito de Interesses
 
@@ -136,12 +140,12 @@ Até mesmo pessoas bem-intencionadas inclinam, inconscientemente, decisões a fa
 <details data-kind="instructions">
 <summary>Como preencher esta seção</summary>
 
-Declare a regra de não autoaprovação e a regra de divulgar-e-abster-se para qualquer membro com interesse financeiro direto em uma decisão de gasto.
+Declare a regra de não autoaprovação e a regra de divulgar-e-abster-se para qualquer membro com interesse financeiro direto em uma decisão de gasto ou de compra.
 
 </details>
 
 - _<Quem solicita NÃO DEVE aprovar suas próprias solicitações de gasto.>_
-- _<Membros com interesse financeiro direto em uma decisão de gasto DEVEM declará-lo e abster-se.>_
+- _<Membros com interesse financeiro direto em uma decisão de gasto ou de compra devem declará-lo e abster-se.>_
 - _<Quem ocupa cargo na tesouraria NÃO DEVE autorizar gastos unilaterais acima do limite delegado.>_
 
 ---

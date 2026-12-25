@@ -27,7 +27,7 @@ A autoridade que não é registrada explicitamente acaba sendo preenchida por pa
 <details data-kind="instructions">
 <summary>Como preencher</summary>
 
-Para cada papel, órgão ou círculo que detém autoridade, liste o escopo da autoridade, os limites rígidos, o mandato/duração e a base (estado de associação, ato de delegação, etc.). O conjunto coletivo de Membros Plenos é em si uma autoridade e pertence a esta tabela.
+Para cada papel, órgão ou círculo que detém autoridade, liste o escopo da autoridade, os limites rígidos, o mandato/duração e a base (estado de associação, ato de delegação, etc.). O conjunto coletivo de Membros Plenos é em si uma autoridade e pertence a esta tabela. Se vocês permitem autoridade temporária ou de emergência, acrescente uma linha com o limite de tempo e quem a revisa. As regras no final vêm do padrão; mantenha-as.
 
 </details>
 
@@ -38,8 +38,9 @@ Para cada papel, órgão ou círculo que detém autoridade, liste o escopo da au
 | _<ex.: Responsável de Finanças>_ | _<escopo>_ | _<limites — teto de gastos>_ | _<duração>_ | _<base>_ |
 | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
 
-> **Impedimento por conflito de interesse:** Um detentor de papel não pode exercer sua autoridade delegada em qualquer decisão em que tenha interesse pessoal direto. Nesses casos, a decisão é escalada pelo processo de governança.
+> **Impedimento por conflito de interesse:** _<ex.: Um detentor de papel não pode exercer sua autoridade delegada em qualquer decisão em que tenha interesse pessoal direto. Nesses casos, a decisão é escalada pelo processo de governança.>_
 
+> Toda autoridade é atribuída a um papel, círculo ou órgão neste registro. Nenhuma pessoa ou órgão pode exercer autoridade fora do escopo que lhe foi atribuído.
 > A autoridade não deve ser derivada de carisma, antiguidade, propriedade ou influência informal.
 > Autoridade temporária ou de emergência deve ser explicitamente definida, limitada no tempo e sujeita a revisão.
 

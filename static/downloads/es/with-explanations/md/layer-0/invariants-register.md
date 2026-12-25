@@ -9,7 +9,7 @@
 - **Estado:** Plantilla — adaptar para tu comunidad
 - **Referencia RCOS:** [§2.3](https://rcos.ecohubs.community/es/standard/core/0.1/layer-0-identity-scope#2.3), [§2.5](https://rcos.ecohubs.community/es/standard/core/0.1/layer-0-identity-scope#2.5)
 
-> Las invariantes son restricciones que NO DEBEN ser violadas mientras estén en vigor. Ninguna decisión, rol, proceso o medida de emergencia puede anular una invariante. Si surge un conflicto entre una invariante y cualquier otra regla, la invariante prevalece.
+> Enumera cada invariante de tu comunidad: las restricciones firmes que no deben violarse mientras estén en vigor. Lo que entre en conflicto con una invariante tiene que ceder.
 
 ---
 
@@ -27,7 +27,7 @@ Las invariantes son el piso firme del sistema — aquello que debe mantenerse ve
 <details data-kind="instructions">
 <summary>Cómo completar esto</summary>
 
-Cada invariante es una restricción firme. Mantenlas pocas, específicas y absolutas — formuladas de modo que cualquier violación sea inequívocamente identificable. Categorías comunes: protección del propósito, trazabilidad de la autoridad, derechos de salida, neutralidad ideológica, no-extracción, primacía de la seguridad.
+Cada invariante es una restricción firme. Mantenlas pocas, específicas y absolutas — formuladas de modo que cualquier violación sea inequívocamente identificable. Categorías comunes: protección del propósito, trazabilidad de la autoridad, derechos de salida, neutralidad ideológica, no-extracción, primacía de la seguridad. Las reglas debajo de la tabla provienen del estándar; mantenlas y completa el umbral y el periodo de ratificación.
 
 </details>
 
@@ -39,6 +39,10 @@ Cada invariante es una restricción firme. Mantenlas pocas, específicas y absol
 | INV-004 | _<Declaración de invariante.>_ | <AAAA-MM-DD> | [enlace] |
 | INV-005 | _<Declaración de invariante.>_ | <AAAA-MM-DD> | [enlace] |
 | INV-006 | _<Declaración de invariante, p. ej. La seguridad física, psicológica e infantil siempre prevalece sobre los derechos de participación, la continuidad de roles y las preocupaciones reputacionales.>_ | <AAAA-MM-DD> | [enlace] |
+
+- Las invariantes se aplican en todas las capas de RCOS.
+- Ninguna decisión, rol, proceso o medida de emergencia puede anular una invariante. Si una invariante entra en conflicto con cualquier otra regla, prevalece la invariante.
+- Las invariantes solo pueden añadirse, cambiarse o eliminarse mediante una decisión Constitucional según lo definido en la Matriz de Decisiones (Capa 2), requiriendo _<umbral>_ y un periodo de ratificación no inferior a _<duración>_. El cambio se lleva a cabo mediante el Protocolo de Cambios (Capa 6) y se registra en el Historial de Versiones (Capa 6).
 
 ---
 

@@ -1,5 +1,5 @@
 lang: pt-br
-sourceHash: '7ea93e37'
+sourceHash: 'f1459501'
 title: Camada 5 - Operações e Coordenação
 head: '**Como a vida diária e o trabalho realmente funcionam.**'
 sections:
@@ -7,10 +7,11 @@ sections:
     title: '**Sistema de reuniões**'
     md: |-
       * Tipos
-        * Operacional (coordenação)
+        * Operações
         * Governança (decisões)
-        * Reflexão / retrospectiva
-        * Conflito / mediação
+        * Coordenação e alinhamento
+        * Reflexão e aprendizado
+        * Tratamento de conflitos
       * Cadência
         * Com que frequência cada reunião acontece
         * Limites de duração
@@ -34,9 +35,9 @@ sections:
   artifacts:
     title: '**Artefatos**'
     md: |-
-      * Manual de Operações (como as coisas funcionam no dia a dia)
-      * Registro de Papéis (quem ocupa qual papel, por quanto tempo)
-      * Modelos de Reunião (pauta, atas, registros de decisão)
+      * Registro de Papéis: cada papel com seu propósito, escopo, autoridade, interfaces, mandato e como é atribuído, revisado e transferido
+      * Modelos de Reunião: propósito, escopo de decisão, participantes, pauta, notas e registros de decisão para cada tipo de reunião
+      * Manual de Operações: processos essenciais, tarefas temporárias, limites de carga, continuidade, e onde as informações são documentadas e quem pode acessá-las
   layer-invariants:
     title: '**Invariantes da Camada**'
     md: |-
@@ -45,24 +46,25 @@ sections:
       * **Invariante 5.2: O conhecimento operacional é documentado**
         Processos operacionais críticos não devem viver apenas na cabeça das pessoas.
       * **Invariante 5.3: Tempo e atenção são recursos finitos**
-        A carga de reuniões, o ônus de coordenação e o trabalho não remunerado devem ser limitados.
+        A carga de reuniões, o ônus de coordenação e o trabalho não remunerado devem ser limitados e revisáveis.
       * **Invariante 5.4: As regras de acesso à informação são explícitas**
-        O que é transparente e o que é privado deve ser claramente definido.
+        O que é transparente e o que é privado deve ser claramente definido e exigível.
   explicitness-rules:
     title: '**Regras de Explicitude**'
     md: |-
       #### **DEVE ser explícito**
 
       * Papéis e responsabilidades
+      * Limites e interfaces da autoridade operacional
+      * Tipos de reunião e seu escopo
       * Regras de documentação de decisões
-      * Regras de acesso à informação
-      * Autoridade operacional
+      * Acesso à informação e limites de privacidade
 
       **Por quê:** operações não documentadas concentram poder invisivelmente.
 
       #### **PODE ser explícito**
 
-      * Cadência de reuniões
+      * Cadência detalhada de reuniões além do mínimo
       * Ferramentas (Notion, Git, etc.)
       * Cronogramas de rotação de papéis
 

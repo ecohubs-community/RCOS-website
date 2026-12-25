@@ -96,7 +96,7 @@ An unstated boundary is no boundary at all. Explicit out-of-scope items protect 
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-List the most important boundaries: things people might assume are in scope but aren't. Personal finances, private relationships, third-party infrastructure, external projects, etc.
+List the most important boundaries: things people might assume are in scope but aren't. Personal finances, private relationships, third-party infrastructure, external projects, etc. If an item has an exception, write the exception into the item. The two rules below the list come from the standard; keep them. Changing the scope later is a Constitutional decision (Layer 2).
 
 </details>
 
@@ -104,6 +104,9 @@ List the most important boundaries: things people might assume are in scope but 
 2. _<Out-of-scope item 2, e.g. private relationships and personal living arrangements (except where Layer 4 safety-critical conditions apply).>_
 3. _<Out-of-scope item 3, e.g. underlying server infrastructure and third-party service contracts.>_
 4. _<Out-of-scope item 4.>_
+
+- Anything not explicitly declared as in scope is out of scope.
+- The community does not exercise authority over persons, assets, or domains that are out of scope.
 
 ---
 

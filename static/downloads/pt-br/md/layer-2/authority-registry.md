@@ -24,8 +24,9 @@
 | _<ex.: Responsável de Finanças>_ | _<escopo>_ | _<limites — teto de gastos>_ | _<duração>_ | _<base>_ |
 | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
 
-> **Impedimento por conflito de interesse:** Um detentor de papel não pode exercer sua autoridade delegada em qualquer decisão em que tenha interesse pessoal direto. Nesses casos, a decisão é escalada pelo processo de governança.
+> **Impedimento por conflito de interesse:** _<ex.: Um detentor de papel não pode exercer sua autoridade delegada em qualquer decisão em que tenha interesse pessoal direto. Nesses casos, a decisão é escalada pelo processo de governança.>_
 
+> Toda autoridade é atribuída a um papel, círculo ou órgão neste registro. Nenhuma pessoa ou órgão pode exercer autoridade fora do escopo que lhe foi atribuído.
 > A autoridade não deve ser derivada de carisma, antiguidade, propriedade ou influência informal.
 > Autoridade temporária ou de emergência deve ser explicitamente definida, limitada no tempo e sujeita a revisão.
 

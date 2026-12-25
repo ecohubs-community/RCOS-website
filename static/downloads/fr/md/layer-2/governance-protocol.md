@@ -20,7 +20,7 @@
 - _<Décisions opérationnelles — traitées par le titulaire du rôle concerné selon le Registre des rôles ; aucune proposition requise.>_
 - _<Décisions stratégiques et constitutionnelles — qui peut soumettre, et sur quelle plateforme.>_
 - _<Champs obligatoires de la proposition : résumé, couches et artefacts concernés, type de décision, justification, risques et mesures d'atténuation, plan de retour en arrière, date d'entrée en vigueur proposée.>_
-- _<Le type de décision est déclaré par le proposant ; par défaut, le type à impact le plus élevé s'applique en cas d'ambiguïté.>_
+- Si le type de décision est ambigu, le type à impact le plus élevé s'applique. _<Qui déclare le type, p. ex. le proposant, et comment il peut être contesté.>_
 - _<Règles de retrait — quand une proposition peut être retirée et comment.>_
 
 ## Examen et délibération
@@ -44,9 +44,10 @@
 
 *Clauses RCOS : [4.5.2](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-2-governance-decision-logic#4.5.2), [4.5.4](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-2-governance-decision-logic#4.5.4)*
 
+- Toutes les actions de gouvernance sont documentées selon les règles de documentation du Manuel opérationnel (Couche 5).
+- Chaque modification adoptée d'une règle, d'un rôle ou d'un artefact fait l'objet d'une entrée dans l'Historique des versions (Couche 6).
 - _<Toutes les propositions adoptées et rejetées sont classées dans les X jours suivant la clôture du vote.>_
-- _<L'artefact de vote (p. ex. lien Snapshot) sert de registre de décision.>_
-- _<L'historique des versions (Couche 6) est mis à jour avec chaque proposition adoptée.>_
+- _<Ce qui sert de registre de décision, p. ex. la page du vote clos ou le compte rendu, avec tout ce que le Manuel opérationnel exige d'un registre de décision.>_
 
 ## Appel et révision
 
@@ -73,8 +74,8 @@
 - **Vetos informels :** _<règle selon laquelle seules les objections écrites et motivées soumises via le processus défini ont du poids.>_
 - **Capture décisionnelle :** _<règle concernant le quorum et l'ouverture du vote.>_
 - **Enracinement des fondateurs/rôles :** _<règle selon laquelle aucun rôle ne confère d'autorité permanente ; les fondateurs ne détiennent aucune autorité de gouvernance spéciale au-delà de leur statut de membre.>_
-- **Contestation sans représailles :** _<référence aux dispositions anti-représailles de la Couche 4.>_
-- **Déclencheur de défaillance persistante :** _<p. ex. trois défaillances de gouvernance ou plus en X mois déclenchent une révision constitutionnelle.>_
+- **Contestation sans représailles :** Toute décision et tout mécanisme de gouvernance peuvent être contestés et réexaminés sans représailles. Les protections contre les représailles du Protocole de responsabilisation (Couche 4) s'appliquent.
+- **Déclencheur de défaillance persistante :** _<p. ex. trois défaillances de gouvernance ou plus en X mois>_ déclenchent une révision formelle ou un processus constitutionnel. _<Qui l'engage.>_
 
 ---
 

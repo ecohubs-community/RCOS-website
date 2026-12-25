@@ -27,11 +27,11 @@ Los recursos sin clasificar son donde ocurre la privatización silenciosa: algui
 <details data-kind="instructions">
 <summary>Cómo rellenar esto</summary>
 
-Para cada recurso que posea la comunidad, declara la clasificación (Bienes Comunes / Privado), nombra un custodio, define reglas de acceso y establece restricciones de transferencia. Los recursos sin clasificar no DEBEN ser asignados, gravados, monetizados ni transferidos hasta que estén clasificados.
+Para cada recurso que posea la comunidad, declara la clasificación (Bienes Comunes / Privado), nombra un custodio o propietario, define reglas de acceso y establece restricciones de transferencia. Después completa una fila de la segunda tabla para cada bien común. Las reglas del final provienen del estándar; mantenlas.
 
 </details>
 
-| Recurso | Clasificación | Custodio | Reglas de acceso | Restricciones de transferencia |
+| Recurso | Clasificación | Custodio o propietario | Reglas de acceso | Restricciones de transferencia |
 |---|---|---|---|---|
 | _<p. ej. Especificación y artefactos RCOS>_ | _<Bienes Comunes / Privado>_ | _<rol de custodio>_ | _<quién lee / escribe>_ | _<restricciones de transferencia>_ |
 | _<p. ej. Tesorería compartida>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
@@ -39,7 +39,14 @@ Para cada recurso que posea la comunidad, declara la clasificación (Bienes Comu
 | _<p. ej. Marca y cuentas en redes sociales>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
 | _<p. ej. Terreno o infraestructura física>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
 
-> Cualquier recurso sin clasificar no DEBE ser asignado, gravado, monetizado ni transferido hasta que se complete la clasificación.
+| Bien común | Responsabilidades de custodia | Quién decide | Mantenimiento | Financiación o contribuciones (si las hay) |
+|---|---|---|---|---|
+| _<p. ej. Sitio web / dominios de la comunidad>_ | _<de qué se ocupa el custodio>_ | _<rol u órgano>_ | _<qué se mantiene y con qué frecuencia>_ | _<fuente, o "ninguna">_ |
+| _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
+
+> Un recurso sin clasificar no se asigna, grava, monetiza ni transfiere hasta que se clasifique mediante una decisión autorizada.
+> Los bienes comunes nunca se privatizan mediante acciones informales, implícitas o unilaterales.
+> La comunidad no tiene autoridad sobre los recursos privados más allá de lo que declaren el alcance, los acuerdos de membresía u otros artefactos gobernados.
 
 ## Categorías de Contribución Reconocidas
 
@@ -55,7 +62,7 @@ Si la comunidad nunca dice en voz alta de qué tipos de trabajo depende, el trab
 <details data-kind="instructions">
 <summary>Cómo rellenar esto</summary>
 
-Enumera las categorías de contribución que tu comunidad reconoce. El cuidado, la facilitación, la custodia y la participación informal suelen estar insuficientemente reconocidos — nómbralos explícitamente si aplican.
+Enumera las categorías de contribución que tu comunidad reconoce. El cuidado, la facilitación, la custodia y la participación informal suelen estar insuficientemente reconocidos — nómbralos explícitamente si aplican. La frase debajo de la tabla proviene del estándar; mantenla.
 
 </details>
 
@@ -68,6 +75,8 @@ Enumera las categorías de contribución que tu comunidad reconoce. El cuidado, 
 | _<p. ej. Cuidado y Apoyo>_ | _<ejemplos>_ |
 | _<p. ej. Custodia>_ | _<ejemplos>_ |
 | _<p. ej. Participación Informal>_ | _<ejemplos>_ |
+
+> La comunidad no depende de trabajo no remunerado, invisible o informal para subsistir sin que estén definidas las obligaciones, el reconocimiento o la compensación de ese trabajo.
 
 ## Mecanismo de Reconocimiento de Contribuciones
 
@@ -83,15 +92,17 @@ Sin un mecanismo definido, "quién obtiene crédito" se convierte en una cuesti�
 <details data-kind="instructions">
 <summary>Cómo rellenar esto</summary>
 
-Indica qué califica, cómo se registran los reconocimientos, quién valida, qué desbloquean (o no desbloquean) y cómo los miembros impugnan un registro.
+Indica qué califica, cómo se registran los reconocimientos, quién valida, qué desbloquean (o no desbloquean) y cómo los miembros impugnan un registro. La frase debajo de la lista proviene del estándar; mantenla.
 
 </details>
 
 - **Qué califica:** _<qué actividades cuentan y a declaración de quién.>_
 - **Cómo se registran las contribuciones:** _<canal estructurado; canal informal/auto-reportado.>_
 - **Quién valida:** _<automático / titular de rol / proceso de nominación.>_
-- **Efecto en acceso/privilegios:** _<el reconocimiento solo afecta el saldo de unidades internas; no otorga derechos de gobernanza adicionales más allá del estado de membresía.>_
+- **Efecto en acceso, privilegios y obligaciones:** _<p. ej. el reconocimiento solo afecta el saldo de unidades internas.>_
 - **Impugnación:** _<plazo y proceso para impugnar un registro.>_
+
+> El reconocimiento no otorga autoridad de decisión, poder de veto ni influencia en la gobernanza más allá de lo que define la Capa 2.
 
 ## Unidades Internas
 
@@ -107,7 +118,7 @@ Las unidades internas tienden a adquirir poderes que nadie votó — decaimiento
 <details data-kind="instructions">
 <summary>Cómo rellenar esto</summary>
 
-Si tu comunidad usa unidades internas (XP, ECO, créditos, etc.), define para cada unidad su propósito, emisión, transferibilidad, decaimiento, tope, prevención de fraude y privacidad. Indica explícitamente que las unidades no otorgan derechos de gobernanza más allá del estado de membresía.
+Si tu comunidad usa unidades internas (XP, ECO, créditos, etc.), define todas las propiedades de la tabla para cada unidad. Si no usa ninguna, indícalo y elimina la tabla. La frase debajo de la tabla proviene del estándar; mantenla.
 
 </details>
 
@@ -118,8 +129,8 @@ Si tu comunidad usa unidades internas (XP, ECO, créditos, etc.), define para ca
 | **Transferibilidad** | _<...>_ | _<...>_ |
 | **Expiración / decaimiento** | _<...>_ | _<...>_ |
 | **Tope máximo** | _<...>_ | _<...>_ |
-| **Prevención de fraude** | _<...>_ | _<...>_ |
-| **Privacidad** | _<...>_ | _<...>_ |
+| **Prevención de fraude, disputas y corrección** | _<...>_ | _<...>_ |
+| **Privacidad y transparencia** | _<quién puede ver saldos y transacciones>_ | _<...>_ |
 
 > Las unidades internas no otorgan derechos de gobernanza más allá de lo que define el estado de membresía.
 
@@ -130,20 +141,22 @@ Si tu comunidad usa unidades internas (XP, ECO, créditos, etc.), define para ca
 <details data-kind="rationale">
 <summary>¿Por qué restringir la acumulación?</summary>
 
-Cualquier unidad interna que pueda acumularse sin límite eventualmente se convierte en apalancamiento — unos pocos miembros con saldos grandes obtienen influencia informal que el sistema de gobernanza nunca les otorgó. Establecer las reglas de acumulación explícitamente, incluso cuando la regla actual es "ninguna todavía", mantiene la cuestión abierta y obliga a tomar una decisión visible antes de que la concentración se convierta en un problema estructural.
+Cualquier unidad interna que pueda acumularse sin límite acaba convirtiéndose en palanca: unos pocos miembros con saldos altos ganan una influencia informal que el sistema de gobernanza nunca les otorgó. Fijar al menos un límite y vigilar algunas señales acordadas de concentración obliga a tomar una decisión visible antes de que la concentración se convierta en un problema estructural.
 
 </details>
 
 <details data-kind="instructions">
 <summary>Cómo rellenar esto</summary>
 
-Indica la regla de acumulación actual (tope, decaimiento, ninguna) y la regla de que ninguna unidad interna PUEDE convertirse en autoridad de gobernanza.
+Si usas unidades internas, establece al menos un límite: tope, decaimiento, no transferibilidad, redistribución o validez limitada en el tiempo. En todos los casos, nombra las señales de concentración económica que vigilas y cómo se ajustan los límites. La frase debajo de la lista proviene del estándar; mantenla.
 
 </details>
 
-- _<Tope máximo de unidades internas, si lo hay.>_
-- _<Regla de decaimiento, si la hay.>_
-- _<Las unidades internas no PUEDEN convertirse en autoridad de gobernanza ni usarse para eludir la Matriz de Decisiones.>_
+- **Límites para las unidades internas:** _<al menos uno si usas unidades, p. ej. un tope de X o un decaimiento del X % al mes.>_
+- **Señales de concentración que vigilamos:** _<p. ej. un miembro posee más del X % de todas las unidades o aporta más del X % de los ingresos; con qué frecuencia y quién lo comprueba.>_
+- **Ajuste de los límites:** _<quién los revisa cuando aparece una señal, en qué plazo y con qué tipo de decisión.>_
+
+> Los recursos, los créditos o las deudas nunca compran autoridad de decisión. No pueden convertirse en autoridad de gobernanza, usarse para crear dependencia entre los miembros ni usarse para eludir la Matriz de Decisiones.
 
 ## Interfaces de Ingresos Externos
 

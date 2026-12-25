@@ -9,7 +9,7 @@
 - **Status:** Modelo — adapte para sua comunidade
 - **Referência RCOS:** [§7.2](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-5-operations-coordination#7.2), [§7.6](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-5-operations-coordination#7.6)
 
-> Os modelos de reunião declaram o propósito, o escopo de decisão, o quórum e a estrutura de cada tipo de reunião. Uma reunião sem um modelo declarado, com tempo suficiente, acumulará autoridade que não deveria ter. Adapte estes modelos e adicione ou remova tipos de reunião conforme sua comunidade precisar.
+> Os modelos de reunião declaram o propósito, o escopo de decisão, o quórum e a estrutura de cada tipo de reunião. Uma reunião sem um modelo declarado, com tempo suficiente, acumulará autoridade que não deveria ter. Adapte estes modelos à sua comunidade. O padrão exige que operações, governança, coordenação, reflexão e tratamento de conflitos estejam todos cobertos; você pode combinar tipos ou acrescentar outros.
 
 ---
 
@@ -24,6 +24,8 @@
 - **Cadência:** _<semanal / quinzenal / mensal.>_
 - **Limite de duração:** _<ex.: 90 minutos no máximo.>_
 - **Facilitação:** _<papel do facilitador; regra de substituição.>_
+
+> **Para todos os tipos de reunião:** Nenhuma reunião decide além do seu escopo de decisão declarado nem contorna os limites de autoridade da Camada 2. O tempo de reunião conta para os limites de carga de trabalho do Manual de Operações.
 
 ### Estrutura da Pauta
 
@@ -41,12 +43,14 @@
 - **Facilitador(a):**
 - **Presentes:**
 - **Notas:**
+- **Publicado em / prazo:** _<localização; prazo; quem pode ler>_
 
 ### Registro de Decisão (se aplicável)
 
 - **Tipo de decisão:** Operacional
+- **Domínio de decisão:** _<conforme a Matriz de Decisão>_
 - **Autoridade:** _<titular do papel conforme a Matriz de Decisão>_
-- **Mecanismo / limiar:** Autoridade delegada
+- **Mecanismo / limiar:** _<conforme a Matriz de Decisão, ex.: autoridade delegada>_
 - **Resultado:** _<o que foi decidido>_
 - **Data de vigência:**
 - **Arquivado em:** _<localização>_
@@ -57,8 +61,8 @@
 
 *Cláusulas RCOS: [7.2.1](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-5-operations-coordination#7.2.1), [7.2.2](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-5-operations-coordination#7.2.2), [7.2.3](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-5-operations-coordination#7.2.3), [7.6.4](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-5-operations-coordination#7.6.4)*
 
-- **Propósito:** Deliberar sobre uma proposta ativa durante seu período de deliberação.
-- **Escopo de decisão:** Apenas deliberação — a decisão vinculante é tomada por meio do processo de governança conforme a Matriz de Decisão.
+- **Propósito:** _<deliberar sobre uma proposta ativa durante seu período de deliberação.>_
+- **Escopo de decisão:** _<ex.: apenas deliberação; a decisão vinculante é tomada em uma votação separada conforme a Matriz de Decisão.>_
 - **Participantes obrigatórios:** _<todos os Membros Plenos convidados; o(a) proponente DEVE estar presente.>_
 - **Participantes opcionais:** _<quem pode observar.>_
 - **Cadência:** _<conforme necessário durante períodos de deliberação.>_
@@ -79,12 +83,14 @@
 - **Facilitador(a):**
 - **Presentes:**
 - **Notas:**
+- **Publicado em / prazo:** _<localização; prazo; quem pode ler>_
 
 ### Registro de Decisão
 
 - **Referência da proposta:** _<link para a proposta>_
 - **Tipo de decisão:** _<Estratégica / Constitucional>_
-- **Autoridade:** Membros Plenos (coletivo)
+- **Domínio de decisão:** _<conforme a Matriz de Decisão>_
+- **Autoridade:** _<órgão autorizado conforme a Matriz de Decisão>_
 - **Mecanismo / limiar:** _<mecanismo de votação + limiar>_
 - **Resultado:** _<Aprovada / Rejeitada / Adiada>_
 - **Data de vigência:**
@@ -117,6 +123,8 @@
 - **Facilitador(a):**
 - **Presentes:**
 - **Notas:**
+- **Publicado em / prazo:** _<localização; prazo; quem pode ler>_
+- **Decisões operacionais tomadas (se houver):** _<use o formato de registro de decisão da reunião de operações>_
 
 ---
 
@@ -127,6 +135,7 @@
 - **Propósito:** Revisar a experiência, identificar padrões, capturar aprendizados, devolver insights ao framework.
 - **Escopo de decisão:** PODE gerar propostas de mudança; sem autoridade direta de decisão, salvo se especificado na Matriz de Decisão.
 - **Participantes obrigatórios:** _<todos os Membros Plenos convidados.>_
+- **Participantes opcionais:** _<quem pode comparecer, ex.: membros provisórios ou convidados.>_
 - **Cadência:** _<trimestral.>_
 - **Limite de duração:** _<ex.: 90 minutos.>_
 - **Facilitação:** _<papel do facilitador.>_
@@ -147,6 +156,7 @@
 - **Facilitador(a):**
 - **Presentes:**
 - **Notas:**
+- **Publicado em / prazo:** _<localização; prazo; quem pode ler>_
 - **Entradas geradas no Registro de Aprendizado:** _<lista ou "nenhuma">_
 - **Propostas futuras adicionadas:** _<lista ou "nenhuma">_
 
@@ -158,11 +168,11 @@
 
 - **Propósito:** Facilitar a resolução em um passo definido da escada (Passos 2–4 da Escada de Resolução de Conflitos).
 - **Escopo de decisão:** Produz planos de reparo, acordos ou decisões de escalonamento; resultados vinculantes exigem a autoridade definida na Escada de Resolução de Conflitos e na Matriz de Decisão.
-- **Participantes obrigatórios:** Partes do conflito; Facilitador(a) designado(a) (conforme regras de seleção da Escada de Resolução de Conflitos).
-- **Participantes opcionais:** Uma pessoa de apoio, mediante consentimento mútuo por escrito de todas as partes.
+- **Participantes obrigatórios:** Partes do conflito, separadamente quando a segurança exigir; Facilitador(a) designado(a) (conforme regras de seleção da Escada de Resolução de Conflitos).
+- **Participantes opcionais:** _<ex.: cada parte pode trazer uma pessoa de apoio.>_
 - **Cadência:** Conforme necessário; acionada por abertura de caso.
 - **Limite de duração:** _<tipicamente 60–90 minutos; o(a) Facilitador(a) PODE estender.>_
-- **Facilitação:** Selecionada conforme a Escada de Resolução de Conflitos (Camada 4) — não escolhida pelas próprias partes.
+- **Facilitação:** Selecionada conforme a Escada de Resolução de Conflitos (Camada 4).
 
 > **Nota sobre privacidade:** Os registros deste tipo de reunião estão sujeitos aos limites de privacidade e acesso à informação definidos na Escada de Resolução de Conflitos (Camada 4). Por padrão, não são publicados no registro geral de membros.
 
@@ -188,7 +198,7 @@
 - **Resultado:** _<Acordo alcançado / Escalado para o próximo passo / Suspenso>_
 - **Ações acordadas (se houver):**
 - **Destino do escalonamento (se aplicável):**
-- **Acesso:** Apenas partes e Facilitador(a); divulgado a Membros Plenos somente se escalado ao passo de governança.
+- **Acesso:** _<quem pode ler este registro, conforme definido na Escada de Resolução de Conflitos>_
 
 ---
 

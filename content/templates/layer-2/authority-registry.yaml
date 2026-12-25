@@ -31,7 +31,7 @@ sections:
       - id: instructions
         kind: instructions
         summary: How to fill this in
-        body: For each role, body, or circle that holds authority, list the scope of authority, hard limits, term/duration, and the basis (membership state, delegation act, etc.). The collective body of Full Members is itself an authority and belongs in this table.
+        body: For each role, body, or circle that holds authority, list the scope of authority, hard limits, term/duration, and the basis (membership state, delegation act, etc.). The collective body of Full Members is itself an authority and belongs in this table. If you allow temporary or emergency authority, add a row for it with its time limit and who reviews it. The rules at the end come from the standard; keep them.
       - id: m1
         kind: md
         md: |-
@@ -43,10 +43,11 @@ sections:
           | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
       - id: m2
         kind: md
-        md: '> **Conflict-of-interest recusal:** A role holder may not exercise their delegated authority in any decision where they have a direct personal interest. In such cases, the decision is escalated through the governance process.'
+        md: '> **Conflict-of-interest recusal:** _<e.g. A role holder may not exercise their delegated authority in any decision where they have a direct personal interest. In such cases, the decision is escalated through the governance process.>_'
       - id: m3
         kind: md
         md: |-
+          > All authority is assigned to a role, circle, or body in this registry. No individual or body may exercise authority outside its assigned scope.
           > Authority must not be derived from charisma, seniority, ownership, or informal influence.
           > Temporary or emergency authority must be explicitly defined, time-bounded, and subject to review.
       - id: m4

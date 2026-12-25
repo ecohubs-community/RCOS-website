@@ -76,13 +76,13 @@ Rechenschaft ohne faires Verfahren ist nur Bestrafung mit Papierkram. Ein Mitgli
 <details data-kind="instructions">
 <summary>Wie du das ausfüllst</summary>
 
-Lege das Recht auf schriftliche Benachrichtigung, eine Mindest-Reaktionsfrist und einen expliziten Widerspruchsweg an die Vollmitglieder fest.
+Lege das Recht auf schriftliche Benachrichtigung, eine Mindest-Reaktionsfrist und einen expliziten Widerspruchsweg fest. Dass jede Sanktion überprüft und angefochten werden kann, stammt aus dem Standard; behalte es bei.
 
 </details>
 
 - **Recht auf Benachrichtigung:** _<Das Mitglied wird schriftlich über das Anliegen informiert, bevor eine Überprüfung oder Sanktion beginnt.>_
-- **Recht auf Antwort:** _<Mindest-Reaktionsfrist — z. B. 30 Tage.>_
-- **Recht auf Widerspruch:** _<Jede Entscheidung kann über den Governance-Prozess angefochten werden (strategische Abstimmung).>_
+- **Recht auf Antwort:** _<wie, z. B. schriftlich oder persönlich, mit einer Vertrauensperson; Mindest-Reaktionsfrist, z. B. 30 Tage.>_
+- **Recht auf Widerspruch:** Jede Sanktion kann überprüft und angefochten werden. _<Bei wem, wie und bis wann, z. B. bei den Vollmitgliedern per strategischer Abstimmung innerhalb von X Tagen.>_
 
 ## Schutz vor Vergeltung
 
@@ -98,11 +98,11 @@ Wenn das Äußern eines Anliegens oder das Bereitstellen von Informationen ein M
 <details data-kind="instructions">
 <summary>Wie du das ausfüllst</summary>
 
-Halte fest, dass Vergeltung gegen jedes Mitglied, das ein Anliegen erhebt, an einem Rechenschaftsprozess teilnimmt oder Informationen dazu beisteuert, selbst ein Auslöser für eine Rechenschaftsprüfung ist.
+Der erste Satz stammt aus dem Standard; behalte ihn bei. Lege danach fest, was bei Vergeltung geschieht und wie lange der Schutz gilt.
 
 </details>
 
-_<Vergeltung gegen ein Mitglied für die Teilnahme an irgendeinem Teil dieses Prozesses ist selbst ein Auslöser für eine Rechenschaftsprüfung.>_
+Niemand erfährt Vergeltung dafür, ein Anliegen vorzubringen, Mediation zu verlangen, auszusagen oder Belege vorzulegen oder an einer Überprüfung oder einem Widerspruch teilzunehmen. _<Folge, z. B. Vergeltung ist selbst ein Auslöser für eine Rechenschaftsprüfung; wie lange der Schutz gilt, z. B. X Monate nach Abschluss des Falls.>_
 
 ## Sanktions- und Wiedergutmachungsoptionen
 
@@ -118,19 +118,21 @@ Ad-hoc-Sanktionen, die mitten im Prozess erfunden werden, spiegeln wider, wer am
 <details data-kind="instructions">
 <summary>Wie du das ausfüllst</summary>
 
-Definiere für jeden Sanktionstyp die Voraussetzungen, das befugte Gremium und den Widerspruchsweg. Auf Wiedergutmachung ausgerichtete Maßnahmen sollten der Standard sein; strafende Maßnahmen sind sicherheitskritischen oder ungelösten Verstößen vorbehalten.
+Die Regeln über der Tabelle stammen aus dem Standard; behalte sie bei. Definiere für jede Art von Wiedergutmachung oder Sanktion die Voraussetzungen und nötigen Belege, das befugte Gremium, die zeitliche Begrenzung sowie den Weg für Überprüfung und Widerspruch.
 
 </details>
 
-> Auf Wiedergutmachung ausgerichtete Maßnahmen werden gegenüber strafenden bevorzugt, außer in sicherheitskritischen Fällen.
-> Sanktionen müssen verhältnismäßig, wo anwendbar zeitlich begrenzt, dokumentiert und niemals durch informellen Ausschluss oder sozialen Druck verhängt werden.
+> Wiedergutmachung und Wiederherstellung kommen vor Strafe, außer wenn die unmittelbare Sicherheit gefährdet ist.
+> Jede Wiedergutmachung und jede Sanktion ist verhältnismäßig zum Verstoß, dokumentiert, wo anwendbar zeitlich begrenzt und kann überprüft und angefochten werden.
+> Sanktionen werden nie durch informellen Ausschluss, sozialen Druck, Schweigen oder stillschweigenden Entzug von Rechten verhängt.
 
-| Typ | Voraussetzungen | Befugtes Gremium | Anfechtbar? |
-|---|---|---|---|
-| _<Persönliches Nachfragen / Erinnerung>_ | _<Inaktivität oder geringfügiger Verstoß>_ | _<Rolle>_ | _<ja>_ |
-| _<Schriftliche Verwarnung>_ | _<Ungelöste Pflichtverletzung nach Nachfragen>_ | _<Rolle>_ | _<ja>_ |
-| _<Vorübergehende Zugangsbeschränkung>_ | _<Sicherheitskritische Situation; Überprüfungsfenster>_ | _<Rolle>_ | _<ja>_ |
-| _<Erzwungener Austritt>_ | _<Schwerer oder ungelöster Verstoß, oder Entscheidung der Vollmitglieder>_ | _<Vollmitglieder>_ | _<ja — erneute Abstimmung>_ |
+| Typ | Voraussetzungen und Belege | Befugtes Gremium | Zeitliche Begrenzung | Überprüfung und Widerspruch |
+|---|---|---|---|---|
+| _<Persönliches Nachfragen / Erinnerung>_ | _<Inaktivität oder geringfügiger Verstoß>_ | _<Rolle>_ | _<...>_ | _<...>_ |
+| _<Wiedergutmachungsvereinbarung>_ | _<Verstoß eingeräumt; Wiedergutmachung möglich>_ | _<Rolle, mit beiden Parteien>_ | _<Datum, bis zu dem die Wiedergutmachung erfolgt>_ | _<...>_ |
+| _<Schriftliche Verwarnung>_ | _<Ungelöste Pflichtverletzung nach Nachfragen>_ | _<Rolle>_ | _<erlischt nach X Monaten>_ | _<...>_ |
+| _<Vorübergehende Zugangsbeschränkung>_ | _<Sicherheitskritische Situation>_ | _<Rolle>_ | _<Überprüfung innerhalb von X Tagen>_ | _<...>_ |
+| _<Erzwungener Austritt>_ | _<Schwerer oder ungelöster Verstoß, nach ordnungsgemäßem Verfahren>_ | _<Vollmitglieder>_ | _<Sperrfrist für erneute Bewerbung>_ | _<erneute Abstimmung>_ |
 
 ## Bedingungen für die Wiederherstellung von Rechten
 
@@ -146,13 +148,14 @@ Wenn es keinen definierten Weg zurück gibt, wird jede Sanktion faktisch dauerha
 <details data-kind="instructions">
 <summary>Wie du das ausfüllst</summary>
 
-Lege für jede Sanktionsklasse den Weg zur Wiederherstellung der Rechte fest — erneute Bewerbung nach freiwilligem Austritt, Sperrfrist für erneute Bewerbung nach erzwungenem Austritt, Wiederherstellung nach vorübergehender Einschränkung.
+Lege für jede Sanktionsklasse den Weg zur Wiederherstellung von Rechten, Rollen oder Teilnahme fest — erneute Bewerbung nach freiwilligem Austritt, Sperrfrist für erneute Bewerbung nach erzwungenem Austritt, Wiederherstellung nach vorübergehender Einschränkung oder Aussetzung einer Rolle.
 
 </details>
 
 - **Nach freiwilligem Austritt:** _<Erneute Bewerbung über das Onboarding-Protokoll; keine automatische Wiederherstellung.>_
 - **Nach erzwungenem Austritt:** _<Mindest-Sperrfrist für erneute Bewerbung; das reguläre Aufnahmeverfahren gilt.>_
 - **Nach vorübergehender Zugangsbeschränkung:** _<Rechte werden nach Bestätigung der Lösung innerhalb des Überprüfungsfensters wiederhergestellt.>_
+- **Nach Aussetzung einer Rolle:** _<wann und durch wessen Entscheidung die Rolle zurückgegeben oder neu besetzt wird.>_
 
 ## Abstimmung mit Schicht 1
 
@@ -168,11 +171,11 @@ Austrittsregeln sind aus gutem Grund in Schicht 1 angesiedelt — sie regeln, we
 <details data-kind="instructions">
 <summary>Wie du das ausfüllst</summary>
 
-Halte fest, dass alle erzwungenen Austritte und vorübergehenden Zugangsbeschränkungen dem Austritts- und Trennungsprotokoll (Schicht 1) folgen, und stelle klar, dass eine vorübergehende Einschränkung keinen Austritt darstellt.
+Der erste Satz stammt aus dem Standard; behalte ihn bei. Stelle danach klar, wie sich eine vorübergehende Einschränkung von einem Austritt unterscheidet.
 
 </details>
 
-_<Alle erzwungenen Austritte und vorübergehenden Zugangsbeschränkungen folgen dem Austritts- und Trennungsprotokoll (Schicht 1). Eine vorübergehende Zugangsbeschränkung stellt keinen Austritt dar und löst keine Sperrfrist für eine erneute Bewerbung aus, es sei denn, ein erzwungener Austritt wird anschließend von den Vollmitgliedern beschlossen.>_
+Jede Trennung, Suspendierung oder Abberufung folgt einem ordnungsgemäßen Verfahren und dem Austritts- & Trennungsprotokoll (Schicht 1). _<Wie eine vorübergehende Zugangsbeschränkung behandelt wird, z. B. sie stellt keinen Austritt dar und löst keine Sperrfrist für eine erneute Bewerbung aus, es sei denn, die Vollmitglieder beschließen anschließend einen erzwungenen Austritt.>_
 
 ---
 

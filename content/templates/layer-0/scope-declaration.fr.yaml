@@ -1,5 +1,5 @@
 lang: fr
-sourceHash: '19b82e18'
+sourceHash: '2c6a6bf9'
 title: Déclaration de périmètre
 preamble: |-
   - **Couche :** 0 — Identité et périmètre
@@ -63,7 +63,7 @@ sections:
         body: Une limite non énoncée n'est pas une limite. Les éléments explicitement hors périmètre protègent les membres contre l'intrusion de la communauté dans leur vie privée et leurs finances, et protègent les parties externes contre toute présomption d'autorité de la communauté sur leurs affaires. Si un élément n'est pas nommé ici, la règle par défaut « ce qui n'est pas dans le périmètre est hors périmètre » s'applique toujours — mais nommer les éléments importants ne laisse aucune place à la contestation.
       instructions:
         summary: Comment remplir cette section
-        body: 'Liste les limites les plus importantes : les choses que les gens pourraient supposer être dans le périmètre mais qui ne le sont pas. Finances personnelles, relations privées, infrastructure de tiers, projets externes, etc.'
+        body: 'Liste les limites les plus importantes : les choses que les gens pourraient supposer être dans le périmètre mais qui ne le sont pas. Finances personnelles, relations privées, infrastructure de tiers, projets externes, etc. Si un élément comporte une exception, écris-la dans l''élément. Les deux règles sous la liste viennent du standard ; conserve-les. Modifier le périmètre par la suite est une décision Constitutionnelle (Couche 2).'
       m1:
         md: |-
           1. _<Élément hors périmètre 1, p. ex. revenus personnels et finances privées des membres.>_
@@ -71,6 +71,10 @@ sections:
           3. _<Élément hors périmètre 3, p. ex. infrastructure serveur sous-jacente et contrats de services tiers.>_
           4. _<Élément hors périmètre 4.>_
       m2:
+        md: |-
+          - Tout ce qui n'est pas explicitement déclaré dans le périmètre est hors périmètre.
+          - La communauté n'exerce pas d'autorité sur les personnes, les actifs ou les domaines hors périmètre.
+      m3:
         md: '---'
   ratification-record:
     title: Registre de ratification

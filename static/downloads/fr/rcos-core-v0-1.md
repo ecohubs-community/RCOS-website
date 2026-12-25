@@ -290,6 +290,7 @@ afin que le soin, l'autonomie et la régénération aient quelque chose de solid
 - [v0.1](https://rcos.ecohubs.community/fr/standard/core/0.1) — Version initiale
   - 2026-12-04 (éditorial, non normatif ; aucune clause modifiée) : l'annexe B ajoute des exemples pour les dix artefacts obligatoires restants, de sorte que chaque artefact obligatoire en a désormais un, et classe tous les exemples par couche (B.1 à B.22 renumérotés). La ligne de la Couche 0 de l'annexe C.3 mentionne désormais le registre des contraintes d'identité.
   - 2026-12-25 (éditorial, non normatif ; aucune clause modifiée) : l'annexe B présente les exemples de la Couche 1 dans l'ordre où ils servent (B.5 à B.8 renumérotés : registre des états de membre, protocole d'intégration, accord d'adhésion, protocole de sortie et de séparation) et les complète avec les limitations par état, les critères d'admission, les règles de l'essai, les limites et droits correspondants des obligations, les signatures et la suspension. Dans l'exemple de sortie, la sortie volontaire ne dépend plus d'un préavis de 30 jours.
+  - 2026-12-25 (éditorial, non normatif ; aucune clause modifiée) : l'annexe B complète les exemples des Couches 2 à 6 (B.9, B.10, B.12 à B.14, B.16 à B.22) avec des éléments que le standard exige mais qui manquaient dans les exemples, comme les ressources communes et privées, les réserves et les limites d'endettement, les classes de conflit, la passation des rôles, ainsi que le rejet et la transition des changements. Dans B.21, une modification de la matrice de décision est désormais une décision constitutionnelle, comme l'exige la clause 4.1.4 ; dans B.9, les rôles sont nommés par le cercle dont ils relèvent. L'exemple de Déclaration de périmètre (B.2) énumère désormais aussi les activités et responsabilités, ainsi que la règle pour tout ce qui n'est pas listé.
 
 
 ---
@@ -1554,10 +1555,16 @@ Les exemples sont donnés à titre informatif uniquement et ne doivent pas être
   - Règles d'adhésion et états (Couche 1)
   - Trésorerie et allocation des ressources partagées (Couche 3)
   - Coordination opérationnelle pour le travail partagé (Couche 5)
+- Activités et responsabilités incluses dans le périmètre :
+  - Entretien des bâtiments partagés, du système d'eau, de l'installation solaire et des véhicules
+  - Admission et accueil des membres
+  - Le programme éducatif et la coopérative alimentaire
+  - Comptabilité et rapports financiers des fonds partagés
 - Domaines hors périmètre :
   - Revenus personnels, dettes privées et comptes bancaires privés
   - Relations privées et espaces de vie privés (sauf conditions critiques pour la sécurité)
   - Entreprises hors site n'utilisant pas les actifs de la communauté
+- Tout ce qui n'est pas listé dans le périmètre est hors périmètre
 
 ## B.3 Exemple de registre des invariants (extrait)
 
@@ -1679,7 +1686,7 @@ Les exemples sont donnés à titre informatif uniquement et ne doivent pas être
 | Dépense d'urgence ≤ 500 | Opérationnel | Trésorier·ère | Autorité déléguée | N/A | Cercle Finance |
 | Dépense 501–5 000 | Stratégique | Cercle Finance | Vote | Majorité | Cercle Général |
 | Ajouter/supprimer un invariant fondamental | Constitutionnel | Cercle Général | Vote | Supermajorité (80 %) | Révision constitutionnelle |
-| Nomination à un rôle | Opérationnel | Responsable de Cercle | Consentement | Aucune objection | Cercle de Gouvernance |
+| Nomination à un rôle | Opérationnel | Le cercle dont relève le rôle | Consentement | Aucune objection | Cercle de Gouvernance |
 
 ## B.10 Exemple de protocole de gouvernance (extrait)
 
@@ -1687,7 +1694,7 @@ Les exemples sont donnés à titre informatif uniquement et ne doivent pas être
 2. Examen : publiée à l'ensemble des membres avant la décision, au moins 3 jours à l'avance pour les décisions opérationnelles, 7 jours pour les stratégiques et 30 jours pour les constitutionnelles ; questions et objections recueillies par écrit
 3. Décision : prise par l'organe, le mécanisme et le seuil prévus dans la matrice de décision
 4. Exécution : le rôle désigné met en œuvre la décision avant sa date d'entrée en vigueur et en rend compte
-5. Documentation : le registre de décision (type, autorité, mécanisme et seuil, résultat, date d'entrée en vigueur) est publié dans le journal des décisions sous 3 jours
+5. Documentation : le registre de décision (type, domaine, autorité, mécanisme et seuil, résultat, date d'entrée en vigueur) est publié dans le journal des décisions sous 3 jours
 6. Recours : tout membre peut demander une revue sous 14 jours ; la revue est menée par un organe autre que celui qui a décidé
 
 - Décisions contradictoires :
@@ -1714,8 +1721,15 @@ Les exemples sont donnés à titre informatif uniquement et ne doivent pas être
 - Mécanisme d'enregistrement :
   - Journal de contribution hebdomadaire soumis par les membres
   - Revue mensuelle par le Cercle des Opérations pour vérification et corrections
+- Communs et privé :
+  - Communs : atelier, système d'eau, véhicules partagés ; accessibles à tous les membres sur inscription ; transférés ou vendus uniquement par décision du Cercle Général
+  - Privé : effets et revenus personnels ; la communauté n'a aucun droit sur eux
+- Revenus externes :
+  - Les revenus des séjours d'hôtes et des ateliers publics vont à la trésorerie partagée ; les emplois propres des membres sont privés
 - Unités internes (optionnel) :
   - « Crédits-temps » comptabilisés en heures pour certaines allocations partagées
+  - Émis uniquement pour les heures inscrites au journal de contribution ; non transférables entre membres
+  - Chaque membre voit son propre solde ; les totaux sont publiés à l'ensemble des membres
 - Contraintes d'accumulation (si des unités internes existent) :
   - Plafonds de solde
   - Expiration après 12 mois sauf renouvellement par revue
@@ -1725,6 +1739,8 @@ Les exemples sont donnés à titre informatif uniquement et ne doivent pas être
 
 ## B.13 Exemple de règlement de trésorerie (extrait)
 
+- Sources de revenus :
+  - Cotisations mensuelles des membres, séjours d'hôtes, ateliers publics, subventions
 - Transparence :
   - Bilan mensuel et synthèse des flux de trésorerie publiés à l'ensemble des membres
 - Seuils de dépenses :
@@ -1736,8 +1752,14 @@ Les exemples sont donnés à titre informatif uniquement et ne doivent pas être
 | > 5 000 | Stratégique | Cercle Général | Vote à la majorité |
 | Dette / obligation à long terme | Constitutionnel | Cercle Général | Supermajorité |
 
+- Escalade :
+  - Une demande qu'un organe ne peut pas trancher passe à l'organe suivant du tableau
+- Réserves et dette :
+  - Réserve de 3 mois de frais courants ; utilisée uniquement par décision du Cercle Général
+  - Dette totale de 10 % au plus des revenus annuels
 - Conflit d'intérêts :
   - Un·e demandeur·euse ne peut pas approuver sa propre demande de dépense
+  - Les achats auprès d'un membre ou de ses proches sont décidés par des personnes sans intérêt personnel, sur la base d'au moins deux devis
 
 ## B.14 Exemple d'échelle de résolution des conflits (extrait)
 
@@ -1747,6 +1769,15 @@ Les exemples sont donnés à titre informatif uniquement et ne doivent pas être
 4. Examen de responsabilisation (conclusions, plan de réparation et réponses proportionnelles)  
 5. Décision de gouvernance (si l'autorité, l'accès ou les rôles doivent changer)  
 6. Processus de séparation (si nécessaire ; coordonné avec le protocole de sortie et de séparation de la Couche 1)
+
+- Classification :
+  - Lorsqu'un conflit est soulevé, il est classé comme interpersonnel, lié aux rôles, structurel ou comme violation éthique ou de limites
+- Escalade :
+  - Sans accord sous 14 jours, chaque partie peut porter le conflit à l'étape suivante
+- Cas critiques pour la sécurité :
+  - Les étapes 1 et 2 sont omises ; le Contact sécurité prend immédiatement des mesures de protection (voir B.11)
+- Documentation et accès :
+  - Les dossiers à partir de l'étape 2 ne sont lisibles que par les parties, la personne qui facilite et les référent·es de responsabilisation
 
 ## B.15 Exemple de protocole de responsabilisation (extrait)
 
@@ -1778,6 +1809,8 @@ Les exemples sont donnés à titre informatif uniquement et ne doivent pas être
   - Responsable : Intendant·e des infrastructures ; suppléance : rotation au sein du Cercle des Opérations
   - Procédure : liste de contrôle [placeholder] ; résultats consignés dans le journal des opérations
   - Passation : liste et journal conservés dans le dossier partagé, pour que tout membre formé puisse prendre le relais
+- Interfaces :
+  - La réunion des opérations transmet à la réunion de gouvernance les sujets qui exigent une décision stratégique
 - Limites de charge de travail :
   - Réunions : 4 heures au plus par membre et par semaine
   - Rôles : 2 rôles au plus par membre à la fois
@@ -1786,6 +1819,8 @@ Les exemples sont donnés à titre informatif uniquement et ne doivent pas être
   - Limitées à 3 mois ; ensuite enregistrées comme rôle dans le registre des rôles, ou arrêtées
 - Circulation de l'information :
   - Tous les dossiers opérationnels sont lisibles par chaque membre dans le dossier partagé, sauf les dossiers de responsabilisation à accès restreint
+- Documentation :
+  - Le journal des décisions, les notes de réunion et les procédures sont conservés dans le dossier partagé ; le Cercle des Opérations vérifie tous les 3 mois qu'ils sont à jour
 - Continuité :
   - Chaque processus clé a une suppléance nommée ; revue tous les 6 mois
 
@@ -1797,18 +1832,29 @@ Les exemples sont donnés à titre informatif uniquement et ne doivent pas être
   - Exécuter des paiements ≤ 500 dans les catégories approuvées
 - Limites :
   - Aucune autorité pour approuver des budgets ou modifier les règles de transparence
+- Interfaces :
+  - Reçoit les demandes approuvées de tous les cercles ; rend compte au Cercle Finance
+- Éligibilité :
+  - Membre à part entière ; non impliqué·e dans un litige de trésorerie en cours
 - Mandat :
   - 6 mois, renouvelable une fois sans revue
 - Redevabilité :
   - Rapport de trésorerie mensuel publié ; contrôle d'audit trimestriel
+- Sous-performance ou surcharge :
+  - D'abord une conversation avec le Cercle Finance ; si rien ne change sous 30 jours, une suppléance prend le relais
+- Passation :
+  - Deux semaines de chevauchement ; registres, accès aux comptes et paiements en cours transmis avec une liste de contrôle
 - Nomination/révocation :
   - Nommé·e par le Cercle Finance ; révocable par revue du Cercle de Gouvernance
 
 ## B.18 Exemple de modèle de réunion (extrait)
 
 - Type de réunion : Opérations
+- Objectif et périmètre de décision : faire avancer le travail quotidien ; décisions opérationnelles uniquement
+- Participant·es requis·es / optionnel·les : titulaires de rôles opérationnels / tout autre Membre à part entière
+- Cadence et durée : hebdomadaire, 60 minutes au plus
 - Date/heure :
-- Facilitateur·rice :
+- Facilitateur·rice (rotation mensuelle) :
 - Participant·es :
 - Ordre du jour :
   1. Tour de parole (temps limité)
@@ -1818,10 +1864,12 @@ Les exemples sont donnés à titre informatif uniquement et ne doivent pas être
   5. Prochaines actions et responsables
 - Registre de décision (si utilisé) :
   - Type de décision :
+  - Domaine de décision :
   - Autorité :
   - Mécanisme/seuil :
   - Résultat :
   - Date d'entrée en vigueur :
+- Publication : notes dans le dossier partagé sous 3 jours
 
 ## B.19 Exemple de protocole de changement (extrait)
 
@@ -1833,8 +1881,14 @@ Les exemples sont donnés à titre informatif uniquement et ne doivent pas être
   - Opérationnel : 3 jours ; stratégique : 7 jours ; constitutionnel : 30 jours avec deux lectures
 - Adoption et publication :
   - Décidé comme prévu dans la matrice de décision ; consigné dans l'historique des versions avant son entrée en vigueur
+- Rejet :
+  - Les propositions rejetées sont archivées avec les motifs ; elles peuvent être soumises à nouveau avec de nouvelles informations
+- Transition :
+  - Les rôles, accords et registres existants suivent l'ancienne règle jusqu'à la date du plan de transition ; l'ancienne règle est archivée avec ses dates
 - Expérimentations :
   - Signalées comme « Expérimentation » dans chaque artefact concerné ; durent 6 mois au plus ; expirent sauf renouvellement par décision
+- Examen des changements adoptés :
+  - Chaque changement est évalué à la date de revue indiquée dans sa proposition, puis conservé, révisé ou annulé
 - Retour en arrière :
   - L'organe qui a adopté un changement peut l'annuler ; une condition de retour en arrière déclenchée ouvre une revue sous 14 jours
 - Changements d'urgence :
@@ -1844,11 +1898,12 @@ Les exemples sont donnés à titre informatif uniquement et ne doivent pas être
 
 - Titre du changement :
 - Résumé (1 à 3 phrases) :
-- Couches et artefacts concernés (liens) :
+- Couches, artefacts et sections concernés (liens) :
 - Type de changement :
   - Changement permanent / Expérimentation
 - Type de décision et voie de décision autorisée (référence à la matrice de décision) :
 - Justification :
+- Effet attendu et périmètre :
 - Risques et mesures d'atténuation :
 - Plan de transition et de migration :
 - Plan de retour en arrière et déclencheurs de retour en arrière :
@@ -1859,9 +1914,9 @@ Les exemples sont donnés à titre informatif uniquement et ne doivent pas être
 - Version : 0.8 — « Consentement pour les décisions opérationnelles »
 - Adoptée : 2026-03-10 ; en vigueur : 2026-04-01
 - Registre de décision :
-  - Type de décision : Stratégique
+  - Type de décision : Constitutionnel
   - Autorité : Cercle Général
-  - Mécanisme/seuil : Vote, majorité
+  - Mécanisme/seuil : Vote, supermajorité (80 %)
   - Lien : [placeholder]
 - Résumé des changements :
   - Matrice de décision : les décisions opérationnelles passent du vote à la majorité au consentement
@@ -1874,10 +1929,10 @@ Les exemples sont donnés à titre informatif uniquement et ne doivent pas être
 
 - Date :
 - Événement déclencheur :
-- Ce qui s'est passé (récit court) :
+- Ce qui s'est passé et pourquoi c'était important (récit court) :
 - Couches/artefacts impliqués :
-- Signaux ayant déclenché l'action :
-- Ce qui a changé (ou ce qui a été tenté) :
+- Signaux, preuves ou seuils ayant déclenché l'action :
+- Ce qui a été changé, tenté ou arrêté :
 - Résultat après revue :
 - Responsable de l'action de suivi et date d'échéance :
 

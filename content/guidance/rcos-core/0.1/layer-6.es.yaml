@@ -1,5 +1,5 @@
 lang: es
-sourceHash: 6ed5c6a7
+sourceHash: 203ab925
 sections:
   '8.1':
     inShort: Cambiar las reglas sigue su propio proceso escrito. Cada propuesta dice qué cambia, quién lo decide y cómo se revisará.
@@ -85,9 +85,9 @@ templates:
       - 'Para cada tipo de decisión: ¿cuál es el tiempo mínimo que una propuesta debe estar abierta a discusión antes de poder decidirse?'
       - ¿Dónde ocurre la discusión, para que los miembros ausentes, enfermos u ocupados puedan leerla y responder igualmente?
       - Para los cambios Constitucionales, ¿cuánto dura el periodo de ratificación después de que la votación se apruebe, y qué pueden hacer los miembros durante ese periodo?
-      - Si algunos cambios pequeños no necesitan periodo de espera, ¿cómo pueden los miembros verlos de todos modos y pedir una revisión en regla después? (Los cambios urgentes son una pregunta aparte.)
+      - Si algunos cambios pequeños no necesitan periodo de discusión, ¿cómo los ven los miembros antes de que entren en vigor y cómo pueden pedir una revisión en regla? (Los cambios urgentes son una pregunta aparte.)
     examples:
-      - Los cambios Operativos no necesitan periodo de espera, pero se publican en el canal de cambios durante 7 días, y en ese plazo cualquier miembro puede pedir una revisión completa. Las propuestas Estratégicas permanecen abiertas al menos 14 días, incluyendo una asamblea general, antes de decidirse. Las propuestas Constitucionales necesitan al menos 30 días de discusión y, tras aprobarse la votación, un periodo de ratificación de 14 días en el que cualquier Miembro Pleno puede pedir una segunda votación.
+      - Los cambios Operativos no necesitan periodo de discusión, pero se publican en el canal de cambios 7 días antes de entrar en vigor, y en ese plazo cualquier miembro puede pedir una revisión completa. Las propuestas Estratégicas permanecen abiertas al menos 14 días, incluyendo una asamblea general, antes de decidirse. Las propuestas Constitucionales necesitan al menos 30 días de discusión y, tras aprobarse la votación, un periodo de ratificación de 14 días en el que cualquier Miembro Pleno puede pedir una segunda votación.
   change-protocol.adoption-and-publication:
     question: Cuando se adopta un cambio, ¿cómo se enteran todas las personas y desde cuándo se aplica?
     prompts:

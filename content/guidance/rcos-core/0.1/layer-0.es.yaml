@@ -1,5 +1,5 @@
 lang: es
-sourceHash: 1e9b7b71
+sourceHash: 2bb747f8
 sections:
   '2.1':
     inShort: Tu comunidad necesita una razón de existir con la que se pueda comprobar cualquier otra decisión.
@@ -91,9 +91,9 @@ templates:
       - ¿Cuántas personas tienen que estar de acuerdo, y quiénes cuentan — todas las personas miembro, solo las de pleno derecho, o quienes votan?
       - ¿Cuánto tiempo debemos esperar entre la decisión y la entrada en vigor del cambio?
       - ¿Dónde se registra el cambio, para que tanto la redacción antigua como la nueva sigan visibles?
-      - ¿Nuestros propósitos secundarios necesitan el mismo umbral para cambiar, o uno más bajo?
+      - ¿Decimos con claridad que cambiar un propósito secundario también requiere una decisión constitucional?
     examples:
-      - Cambiar el propósito primario es una decisión constitucional. La propuesta debe compartirse 30 días antes de la votación, y se aprueba solo con al menos dos tercios de los votos emitidos por las personas miembro de pleno derecho, votando al menos la mitad de todas ellas. El cambio entra en vigor 30 días después y se registra, junto con la redacción anterior, en nuestro historial de versiones. Los propósitos secundarios se pueden cambiar mediante una decisión comunitaria ordinaria.
+      - Cambiar el propósito primario es una decisión constitucional. La propuesta debe compartirse 30 días antes de la votación, y se aprueba solo con al menos dos tercios de los votos emitidos por las personas miembro de pleno derecho, votando al menos la mitad de todas ellas. El cambio entra en vigor 30 días después y se registra, junto con la redacción anterior, en nuestro historial de versiones. Lo mismo vale para nuestros propósitos secundarios.
   purpose-charter.ratification-record:
     question: ¿Quién adoptó esta carta, cuándo y cómo se decidió?
   scope-declaration.in-scope-assets:

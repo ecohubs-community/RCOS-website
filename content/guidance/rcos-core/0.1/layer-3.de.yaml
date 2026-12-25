@@ -1,5 +1,5 @@
 lang: de
-sourceHash: c6d3e526
+sourceHash: 05f4e37d
 sections:
   '5.1':
     inShort: Jede Ressource, die die Gemeinschaft verwaltet, ist aufgelistet und als Gemeingut oder Privateigentum markiert – mit der Angabe, wer sich darum kümmert und wie sie genutzt oder übertragen werden darf.
@@ -167,7 +167,7 @@ templates:
       - Legen wir Geld für ein schlechtes Jahr beiseite – wie viel, wofür darf es verwendet werden, und wer darf darauf zugreifen? Wenn wir noch kein Ziel haben, sagt das.
       - Darf jemand in unserem Namen Darlehen aufnehmen, Bürgschaften geben oder Investitionen außerhalb der Kassenkonten machen?
     examples:
-      - Wir leihen kein Geld, geben keine Bürgschaften und machen keine Investitionen, es sei denn, die Vollmitglieder stimmen in einer strategischen Abstimmung zu; die Gesamtschuld darf niemals sechs Monate unserer üblichen Einnahmen überschreiten. Jeder Vertrag und jede laufende Kostenverpflichtung mit mehr als einem Jahr Laufzeit braucht ebenfalls eine strategische Abstimmung. Wir wollen drei Monate Betriebskosten auf einem separaten Reservekonto halten; es darf nur für Notreparaturen oder ausgefallene Einnahmen genutzt werden, und jede Entnahme wird auf der nächsten Mitgliederversammlung berichtet.
+      - Wir leihen kein Geld, geben keine Bürgschaften und machen keine Investitionen, es sei denn, die Vollmitglieder stimmen in einer konstitutionellen Entscheidung zu; die Gesamtschuld darf niemals sechs Monate unserer üblichen Einnahmen überschreiten. Jeder Vertrag und jede laufende Kostenverpflichtung mit mehr als einem Jahr Laufzeit braucht ebenfalls eine konstitutionelle Entscheidung. Wir wollen drei Monate Betriebskosten auf einem separaten Reservekonto halten; es darf nur für Notreparaturen oder ausgefallene Einnahmen genutzt werden, und jede Entnahme wird auf der nächsten Mitgliederversammlung berichtet.
   treasury-ruleset.conflict-of-interest-rules:
     question: Was tut jemand, wenn eine Entscheidung über Geld ihm oder ihr persönlich nützen würde?
     prompts:

@@ -19,13 +19,16 @@
 
 Une entrée DOIT être ajoutée lorsque l'un des événements suivants se produit :
 
-- _<Une décision de gouvernance est annulée, révoquée, ou s'avère en contradiction avec une autre règle adoptée.>_
+- Une défaillance majeure. _<Ce qui compte, p. ex. une panne ayant causé un préjudice, de la confusion ou des dysfonctionnements récurrents.>_
+- Une adaptation majeure. _<Ce qui compte, p. ex. un changement qui modifie significativement le fonctionnement d'une couche.>_
+- Un retour en arrière. _<Ce qui compte, p. ex. une décision annulée, révoquée ou en contradiction avec une autre règle adoptée.>_
+- Un enseignement systémique. _<Ce qui compte, p. ex. le même problème apparaît une deuxième fois ailleurs.>_
 - _<Une expérimentation se conclut (succès, échec ou arrêt anticipé).>_
 - _<Un conflit escalade jusqu'à l'étape de gouvernance de l'Échelle de résolution des conflits.>_
-- _<Une défaillance structurelle ou systémique est identifiée, ayant causé un préjudice, de la confusion ou des dysfonctionnements récurrents.>_
-- _<Une adaptation majeure des opérations communautaires est adoptée et modifie significativement le fonctionnement d'une couche.>_
 - _<Un quasi-incident : une situation qui aurait pu causer un préjudice significatif mais a été détectée à temps.>_
 - _<Tout événement que la communauté identifie collectivement comme méritant d'en tirer des enseignements.>_
+
+> Les défaillances et adaptations majeures ne sont jamais effacées ni cachées. Les schémas de défaillance répétés conduisent à un examen structurel, pas à la mise en cause d'individus.
 
 _<Les ajustements opérationnels mineurs, les décisions de routine et les problèmes individuels entièrement résolus aux premières étapes de l'Échelle de résolution des conflits ne nécessitent pas d'entrée dans le Journal d'apprentissage.>_
 
@@ -48,9 +51,11 @@ _Aucune entrée pour le moment. La première entrée sera ajoutée lorsque le pr
 
 - **Déclencheur :** <Ce qui s'est passé et a motivé cette entrée>
 - **Couches/artefacts impliqués :** <p. ex. Couche 2 — Protocole de gouvernance>
-- **Ce qui s'est produit :** <Récit court>
-- **Signaux ayant déclenché l'action :** <Ce qui a rendu le problème visible>
-- **Ce qui a changé ou a été tenté :** <Décision, expérimentation ou modification de règle>
+- **Ce qui s'est produit et pourquoi c'était important :** <Récit court>
+- **Signaux, preuves ou seuils ayant déclenché l'action :** <Ce qui a rendu le problème visible>
+- **Ce qui a été changé, tenté ou arrêté :** <Décision, expérimentation ou modification de règle>
 - **Résultat :** <Résultat après examen, si connu>
 - **Responsable du suivi et échéance :** <Nom / rôle et date, ou « aucun »>
 ```
+
+> Les membres peuvent lire les entrées selon les règles d'accès à l'information du Manuel opérationnel (Couche 5).

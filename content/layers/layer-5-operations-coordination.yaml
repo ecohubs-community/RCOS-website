@@ -11,10 +11,11 @@ sections:
     title: '**Meeting system**'
     md: |-
       * Types
-        * Operational (coordination)
+        * Operations
         * Governance (decisions)
-        * Reflection / retro
-        * Conflict / mediation
+        * Coordination and alignment
+        * Reflection and learning
+        * Conflict handling
       * Cadence
         * How often each meeting happens
         * Duration limits
@@ -38,9 +39,9 @@ sections:
   - id: artifacts
     title: '**Artifacts**'
     md: |-
-      * Operations Manual (how things run day to day)
-      * Role Registry (who holds which role, for how long)
-      * Meeting Templates (agenda, notes, decision records)
+      * Role Registry: every role with its purpose, scope, authority, interfaces, term, and how it is assigned, reviewed, and handed over
+      * Meeting Templates: purpose, decision scope, participants, agenda, notes, and decision records for each meeting type
+      * Operations Manual: core processes, temporary tasks, workload limits, continuity, and where information is documented and who can access it
   - id: layer-invariants
     title: '**Layer Invariants**'
     md: |-
@@ -49,9 +50,9 @@ sections:
       * **Invariant 5.2: Operational knowledge is documented**
         Critical operational processes must not live only in people’s heads.
       * **Invariant 5.3: Time and attention are finite resources**
-        Meeting load, coordination burden, and unpaid labor must be bounded.
+        Meeting load, coordination burden, and unpaid labor must be bounded and reviewable.
       * **Invariant 5.4: Information access rules are explicit**
-        What is transparent and what is private must be clearly defined.
+        What is transparent and what is private must be clearly defined and enforceable.
   - id: explicitness-rules
     title: '**Explicitness Rules**'
-    md: "#### **MUST be explicit**\n\n* Roles and responsibilities\n* Decision documentation rules\n* Information access rules\n* Operational authority\n\n**Why:**\_undocumented operations concentrate power invisibly.\n\n#### **MAY be explicit**\n\n* Meeting cadence\n* Tooling (Notion, Git, etc.)\n* Role rotation schedules\n\n#### **MUST remain optional**\n\n* Work styles\n* Aesthetic preferences\n* Informal social coordination"
+    md: "#### **MUST be explicit**\n\n* Roles and responsibilities\n* Operational authority boundaries and interfaces\n* Meeting types and scopes\n* Decision documentation rules\n* Information access and privacy boundaries\n\n**Why:**\_undocumented operations concentrate power invisibly.\n\n#### **MAY be explicit**\n\n* Detailed meeting cadence beyond the minimum\n* Tooling (Notion, Git, etc.)\n* Role rotation schedules\n\n#### **MUST remain optional**\n\n* Work styles\n* Aesthetic preferences\n* Informal social coordination"

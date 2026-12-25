@@ -27,6 +27,8 @@
 - **Límite de gasto con autoridad delegada:** _<p. ej. 0 €; o definir un umbral por debajo del cual se permite el gasto delegado.>_
 - _<Otros principios de votación que tu comunidad quiera declarar.>_
 
+Las decisiones colectivas se toman solo mediante los mecanismos definidos en esta matriz, nunca mediante mecanismos informales o improvisados.
+
 ---
 
 ## Matriz
@@ -38,8 +40,10 @@
 | _<p. ej. Admisión de miembros>_ | _<Operativo / Estratégico / Constitucional>_ | _<rol o cuerpo>_ | _<quién participa>_ | _<votación / delegado>_ | _<umbral>_ | _<condiciones de bloqueo>_ | _<vía de escalamiento>_ |
 | _<p. ej. Gasto de tesorería — menor>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
 | _<p. ej. Gasto de tesorería — mayor>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
-| _<p. ej. Cambios en reglas de gobernanza>_ | _<Constitucional>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
-| _<p. ej. Cambios al propósito primario / invariantes>_ | _<Constitucional>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
+| Cambios al sistema de gobernanza | Constitucional | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
+| Cambios al propósito, el alcance, los invariantes o las restricciones de identidad (Capa 0) | Constitucional | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
+
+> **Validez:** Una decisión tomada fuera de esta matriz no es válida. Todos los miembros pueden consultar la matriz en cualquier momento.
 
 > **Titulares de roles operativos:** Cada decisión operativa es ejecutada por el titular del rol responsable de ese dominio, actuando dentro de su alcance definido según el Registro de Roles (Capa 5). Cuando una decisión abarca múltiples dominios, cada titular de rol actúa dentro de su propio alcance.
 
@@ -47,11 +51,12 @@
 
 *Cláusulas RCOS: [4.1.1](https://rcos.ecohubs.community/es/standard/core/0.1/layer-2-governance-decision-logic#4.1.1), [4.1.2](https://rcos.ecohubs.community/es/standard/core/0.1/layer-2-governance-decision-logic#4.1.2), [4.1.3](https://rcos.ecohubs.community/es/standard/core/0.1/layer-2-governance-decision-logic#4.1.3), [4.1.4](https://rcos.ecohubs.community/es/standard/core/0.1/layer-2-governance-decision-logic#4.1.4), [4.1.5](https://rcos.ecohubs.community/es/standard/core/0.1/layer-2-governance-decision-logic#4.1.5)*
 
-- **Operativo** — _<funcionamiento diario dentro de las reglas existentes; ejecutado por el titular del rol correspondiente sin votación.>_
-- **Estratégico** — _<dirección a largo plazo, asignación significativa de recursos, creación/eliminación de estructuras importantes; requiere votación de Miembros Plenos con un período de deliberación definido.>_
-- **Constitucional** — _<cambios a la Capa 0 (propósito, alcance, invariantes) o al propio sistema de gobernanza; requiere votación de Miembros Plenos, supermayoría y un período de ratificación.>_
+- **Operativo** — funcionamiento diario y ejecución dentro de las reglas existentes. _<Proceso, p. ej. ejecutado por el titular del rol correspondiente sin votación.>_
+- **Estratégico** — dirección a largo plazo, asignación de recursos significativos o creación/eliminación de estructuras importantes. _<Qué se considera significativo o importante aquí, p. ej. gastos superiores a X €; proceso, p. ej. votación de Miembros Plenos con un período de deliberación definido.>_
+- **Constitucional** — cambios a la Capa 0 (propósito, alcance, invariantes, restricciones de identidad) o al propio sistema de gobernanza. _<Proceso, p. ej. votación de Miembros Plenos, supermayoría y un período de ratificación.>_
+- _<Quién resuelve una disputa sobre el tipo de una decisión.>_
 
-> Si una decisión no puede clasificarse claramente, se aplica por defecto el tipo de mayor impacto.
+> Cada decisión colectiva tiene exactamente uno de estos tipos. Si no puede clasificarse claramente, se aplica por defecto el tipo de mayor impacto.
 
 ---
 

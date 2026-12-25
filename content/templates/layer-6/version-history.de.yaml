@@ -1,12 +1,12 @@
 lang: de
-sourceHash: '522c9899'
+sourceHash: 'b7fbcbf0'
 title: Versionshistorie
 preamble: |-
   - **Schicht:** 6 — Evolution & Anpassung
   - **Status:** Vorlage — an eure Gemeinschaft anpassen; wird bei jeder übernommenen Änderung aktualisiert
   - **RCOS-Referenz:** [§8.2](rcos:§8.2), [§8.6](rcos:§8.6)
 
-  > Das maßgebliche, menschenlesbare Protokoll aller übernommenen Änderungen an der RCOS-Implementierung eurer Gemeinschaft. Die aktuell gültige Version ist der neueste Eintrag am Anfang dieser Datei. Abgelöste Regeln bleiben über die Versionskontrolle zugänglich.
+  > Das maßgebliche, menschenlesbare Protokoll aller übernommenen Änderungen an der RCOS-Implementierung eurer Gemeinschaft. Es zeigt, welche Version in Kraft ist, und hält abgelöste Regeln zugänglich, mit den Zeiträumen, in denen sie galten.
 
   ---
 sections:
@@ -18,36 +18,48 @@ sections:
         body: Governance, die nicht auf „was hat sich wann und warum geändert" verweisen kann, ist nicht von Governance durch diejenigen zu unterscheiden, die am lautesten reden. Ein einziges, nur fortschreibbares Protokoll übernommener Änderungen — wobei die abgelösten Versionen in der Versionskontrolle erhalten bleiben — macht den aktuellen Stand der Regeln eindeutig und gibt Mitgliedern, Prüfenden und zukünftigen Verantwortlichen die Möglichkeit, den Weg nachzuvollziehen, der uns hierhergeführt hat.
       instructions:
         summary: Wie ihr das ausfüllt
-        body: Nutzt die Eintragsvorlage unten für jede übernommene Änderung. Neue Einträge werden über dem jeweils neuesten eingefügt. Ändert keine historischen Einträge — Korrekturen werden als neue Einträge erfasst.
+        body: Legt zuerst fest, wie Versionen nummeriert werden, woran Mitglieder die gültige Version erkennen und wo abgelöste Versionen aufbewahrt werden. Nutzt dann die Eintragsvorlage unten für jede übernommene Änderung; der Standard verlangt alle Felder außer Entscheidungstyp, Schichten und Artefakten, die aber nützlich sind. Neue Einträge werden über dem jeweils neuesten eingefügt. Ändert keine historischen Einträge — Korrekturen werden als neue Einträge erfasst.
       m1:
+        md: |-
+          - **Versionsnummern:** _<Nummerierung, z. B. v1.0, v1.1, v2.0, und wann welche Zahl steigt.>_
+          - **Gültige Version:** _<wie sie bestimmt wird, z. B. der neueste Eintrag, dessen Datum des Inkrafttretens erreicht ist.>_
+          - **Maßgebliche Artefakte:** _<welche Dokumente für die Konformität zählen und wo sie liegen.>_
+          - **Abgelöste Versionen:** Abgelöste Regeln bleiben zugänglich, zusammen mit den Zeiträumen, in denen sie in Kraft waren. _<Wo sie aufbewahrt werden.>_
+      m2:
         md: |-
           ```markdown
           ## <Version> — <Kurztitel>
 
+          - **Angenommen:** <JJJJ-MM-TT>
           - **Gültig ab:** <JJJJ-MM-TT>
           - **Entscheidungsprotokoll:** <Link zum Entscheidungsprotokoll>
           - **Entscheidungstyp:** <Operativ / Strategisch / Konstitutionell>
-          - **Mechanismus:** <Abstimmungsverfahren / delegierte Befugnis>
+          - **Autorität:** <Rolle oder Gremium, das entschieden hat>
+          - **Mechanismus und Schwelle:** <Abstimmungsverfahren und Schwelle / delegierte Befugnis>
           - **Zusammenfassung:** <Ein bis drei Sätze, die beschreiben, was sich geändert hat.>
           - **Betroffene Schichten:** <z. B. Schicht 2, Schicht 5>
           - **Geänderte Artefakte:** <Liste der Artefakte>
-          - **Migrationshinweise:** <etwaige Übergangsregeln; „keine", wenn nicht zutreffend>
+          - **Migration und Kompatibilität:** <etwaige Übergangsregeln oder Kompatibilitätseinschränkungen; „keine“, wenn nicht zutreffend>
+          - **Ersetzt:** <vorherige Version und der Zeitraum, in dem sie in Kraft war>
           ```
-      m2:
+      m3:
         md: '---'
   current-version-v0-0-repository-initialized:
     title: 'Aktuelle Version: v0.0 — Repository initialisiert'
     blocks:
       m1:
         md: |-
+          - **Angenommen:** Entfällt
           - **Gültig ab:** <JJJJ-MM-TT>
           - **Entscheidungsprotokoll:** Entfällt — initiales Grundgerüst
           - **Entscheidungstyp:** Entfällt
-          - **Mechanismus:** Entfällt
+          - **Autorität:** Entfällt
+          - **Mechanismus und Schwelle:** Entfällt
           - **Zusammenfassung:** Vorlagen initialisiert. Alle Artefakte sind Vorlagen — es wurden noch keine Regeln übernommen.
           - **Betroffene Schichten:** Alle (nur Grundgerüst)
           - **Geänderte Artefakte:** Alle Dateien als Vorlagen erstellt
-          - **Migrationshinweise:** Keine — Ausgangszustand
+          - **Migration und Kompatibilität:** Keine — Ausgangszustand
+          - **Ersetzt:** Keine
       m2:
         md: '---'
       m3:

@@ -50,7 +50,7 @@ Beim Geltungsbereich geht es nicht nur um Dinge — es geht darum, welche Arten 
 <details data-kind="instructions">
 <summary>Wie du das ausfüllst</summary>
 
-Liste die Kategorien von Entscheidungen auf, über die die Gemeinschaft Autorität hat. Diese entsprechen späteren Layern (Governance, Mitgliedschaft, Kasse usw.) — benenne sie auf einem Niveau, das klarmacht, welche Arten von Fragen die Gemeinschaft gemeinsam entscheidet.
+Liste die Kategorien von Entscheidungen auf, über die die Gemeinschaft Autorität hat. Diese entsprechen späteren Schichten (Governance, Mitgliedschaft, Kasse usw.) — benenne sie auf einem Niveau, das klarmacht, welche Arten von Fragen die Gemeinschaft gemeinsam entscheidet.
 
 </details>
 
@@ -96,7 +96,7 @@ Eine unausgesprochene Grenze ist überhaupt keine Grenze. Explizit nicht erfasst
 <details data-kind="instructions">
 <summary>Wie du das ausfüllst</summary>
 
-Liste die wichtigsten Grenzen auf: Dinge, von denen Leute annehmen könnten, dass sie erfasst sind, es aber nicht sind. Persönliche Finanzen, private Beziehungen, Infrastruktur Dritter, externe Projekte usw.
+Listet die wichtigsten Grenzen auf: Dinge, von denen Leute annehmen könnten, dass sie erfasst sind, es aber nicht sind. Persönliche Finanzen, private Beziehungen, Infrastruktur Dritter, externe Projekte usw. Wenn es zu einem Punkt eine Ausnahme gibt, schreibt sie in den Punkt hinein. Die beiden Regeln unter der Liste stammen aus dem Standard; behaltet sie bei. Den Geltungsbereich später zu ändern ist eine konstitutionelle Entscheidung (Schicht 2).
 
 </details>
 
@@ -104,6 +104,9 @@ Liste die wichtigsten Grenzen auf: Dinge, von denen Leute annehmen könnten, das
 2. _<Nicht erfasster Punkt 2, z. B. private Beziehungen und persönliche Wohnsituationen (außer wenn sicherheitskritische Bedingungen aus Schicht 4 gelten).>_
 3. _<Nicht erfasster Punkt 3, z. B. zugrundeliegende Serverinfrastruktur und Verträge mit Drittanbietern.>_
 4. _<Nicht erfasster Punkt 4.>_
+
+- Alles, was nicht ausdrücklich als erfasst deklariert ist, ist nicht erfasst.
+- Die Gemeinschaft übt keine Autorität über Personen, Vermögenswerte oder Bereiche aus, die nicht erfasst sind.
 
 ---
 

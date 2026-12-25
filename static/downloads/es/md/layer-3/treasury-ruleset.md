@@ -29,35 +29,39 @@ _<Enumera las fuentes de ingreso actuales, o indica que no hay ninguna. Referenc
 
 *Cláusulas RCOS: [5.3.3](https://rcos.ecohubs.community/es/standard/core/0.1/layer-3-economic-resource-system#5.3.3), [5.5.4](https://rcos.ecohubs.community/es/standard/core/0.1/layer-3-economic-resource-system#5.5.4), [5.7.1](https://rcos.ecohubs.community/es/standard/core/0.1/layer-3-economic-resource-system#5.7.1)*
 
-| Monto | Tipo de Decisión | Órgano Autorizado | Mecanismo |
-|---:|---|---|---|
-| _<Hasta el límite delegado (p. ej. €X)>_ | _<Operacional>_ | _<Administrador/a de Finanzas>_ | _<Delegado>_ |
-| _<Cualquier monto por encima del límite delegado>_ | _<Estratégico>_ | _<Miembros Plenos>_ | _<Votación>_ |
-| _<Contratos plurianuales, deuda u obligaciones financieras estructurales>_ | _<Constitucional>_ | _<Miembros Plenos>_ | _<Supermayoría + ratificación>_ |
+| Monto | Tipo de Decisión | Órgano Autorizado | Mecanismo | Escalamiento |
+|---:|---|---|---|---|
+| _<Hasta el límite delegado (p. ej. €X)>_ | _<Operativo>_ | _<Administrador/a de Finanzas>_ | _<Delegado>_ | _<p. ej. Miembros Plenos si se impugna>_ |
+| _<Cualquier monto por encima del límite delegado>_ | _<Estratégico>_ | _<Miembros Plenos>_ | _<Votación>_ | _<...>_ |
+| _<Contratos plurianuales, deuda u obligaciones financieras estructurales>_ | _<Constitucional>_ | _<Miembros Plenos>_ | _<Supermayoría + ratificación>_ | _<...>_ |
+
+- **Registro:** _<qué se registra de cada pago (monto, propósito, aprobación, comprobante), quién lo hace y en qué plazo.>_
 
 ## Transparencia y Reportes
 
 *Cláusulas RCOS: [5.3.4](https://rcos.ecohubs.community/es/standard/core/0.1/layer-3-economic-resource-system#5.3.4), [5.3.5](https://rcos.ecohubs.community/es/standard/core/0.1/layer-3-economic-resource-system#5.3.5), [5.5.4](https://rcos.ecohubs.community/es/standard/core/0.1/layer-3-economic-resource-system#5.5.4), [5.6.1](https://rcos.ecohubs.community/es/standard/core/0.1/layer-3-economic-resource-system#5.6.1)*
 
-- _<Tesorería principal (p. ej. multi-firma Safe): todos los Miembros Plenos tienen como mínimo acceso de lectura; visibilidad en tiempo real.>_
+- Los saldos, los ingresos, los gastos, las obligaciones y los compromisos son visibles por defecto para todos los miembros.
+- _<Tesorería principal (p. ej. multi-firma Safe): todos los miembros tienen como mínimo acceso de lectura; visibilidad en tiempo real.>_
 - _<Otras cuentas declaradas: acceso directo de lectura multiusuario si es compatible; de lo contrario, resumen periódico de saldo y transacciones.>_
 - _<Todas las decisiones de gasto referencian el registro de gobernanza vinculado (ID de votación o registro de decisiones delegadas).>_
+- **Excepciones:** _<qué no es visible, por qué y hasta cuándo; o "ninguna".>_ Toda excepción tiene un motivo y una fecha de fin, y nunca impide que los miembros comprueben que se cumplen estas reglas.
 
 ## Reservas, Riesgos y Restricciones de Deuda
 
 *Cláusulas RCOS: [5.3.6](https://rcos.ecohubs.community/es/standard/core/0.1/layer-3-economic-resource-system#5.3.6), [5.5.4](https://rcos.ecohubs.community/es/standard/core/0.1/layer-3-economic-resource-system#5.5.4)*
 
-- **Deuda:** _<permitida solo mediante votación Estratégica.>_
-- **Obligaciones a largo plazo:** _<costes recurrentes / contratos permitidos solo mediante votación Estratégica.>_
+- **Deuda:** _<permitida solo mediante una decisión Constitucional; límite máximo.>_
+- **Obligaciones a largo plazo:** _<contratos plurianuales y costes recurrentes permitidos solo mediante una decisión Constitucional.>_
 - **Reserva de contingencia:** _<objetivo de reserva, o indicar que aún no se ha definido.>_
-- **Instrumentos fuera de tesorería:** _<préstamos, inversiones, garantías solo mediante votación Estratégica.>_
+- **Instrumentos fuera de tesorería:** _<préstamos, inversiones, garantías solo mediante una decisión Constitucional.>_
 
 ## Reglas de Conflicto de Intereses
 
 *Cláusulas RCOS: [5.4.3](https://rcos.ecohubs.community/es/standard/core/0.1/layer-3-economic-resource-system#5.4.3), [5.5.4](https://rcos.ecohubs.community/es/standard/core/0.1/layer-3-economic-resource-system#5.5.4)*
 
 - _<Los solicitantes no PUEDEN aprobar sus propias solicitudes de gasto.>_
-- _<Los miembros con un interés financiero directo en una decisión de gasto DEBEN declararlo y abstenerse.>_
+- _<Los miembros con un interés financiero directo en una decisión de gasto o de compra deben declararlo y abstenerse.>_
 - _<Los titulares de roles de tesorería no PUEDEN autorizar gastos unilaterales por encima del límite delegado.>_
 
 ---

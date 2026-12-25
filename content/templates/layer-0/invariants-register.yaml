@@ -9,7 +9,7 @@ preamble: |-
   - **Status:** Template — adapt for your community
   - **RCOS reference:** [§2.3](rcos:§2.3), [§2.5](rcos:§2.5)
 
-  > Invariants are constraints that MUST NOT be violated while they are in force. No decision, role, process, or emergency measure may override an invariant. If a conflict arises between an invariant and any other rule, the invariant prevails.
+  > Lists every invariant of your community: the hard constraints that must not be violated while they are in force. Whatever conflicts with an invariant has to give way.
 
   ---
 sections:
@@ -32,7 +32,7 @@ sections:
       - id: instructions
         kind: instructions
         summary: How to fill this in
-        body: 'Each invariant is a hard constraint. Keep them few, specific, and absolute — phrased so that any violation is unambiguously identifiable. Common categories: purpose protection, authority traceability, exit rights, ideological neutrality, non-extraction, safety primacy.'
+        body: 'Each invariant is a hard constraint. Keep them few, specific, and absolute — phrased so that any violation is unambiguously identifiable. Common categories: purpose protection, authority traceability, exit rights, ideological neutrality, non-extraction, safety primacy. The rules below the table come from the standard; keep them and fill in the threshold and the ratification period.'
       - id: m1
         kind: md
         md: |-
@@ -45,6 +45,12 @@ sections:
           | INV-005 | _<Invariant statement.>_ | <YYYY-MM-DD> | [link] |
           | INV-006 | _<Invariant statement, e.g. Physical, psychological, and child safety always override participation rights, role continuity, and reputational concerns.>_ | <YYYY-MM-DD> | [link] |
       - id: m2
+        kind: md
+        md: |-
+          - Invariants apply across all layers of RCOS.
+          - No decision, role, process, or emergency measure may override an invariant. If an invariant conflicts with any other rule, the invariant prevails.
+          - Invariants may only be added, changed, or removed through a Constitutional decision as defined in the Decision Matrix (Layer 2), requiring _<threshold>_ and a ratification period of no less than _<duration>_. The change is carried out through the Change Protocol (Layer 6) and recorded in the Version History (Layer 6).
+      - id: m3
         kind: md
         md: '---'
   - id: ratification-record

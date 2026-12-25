@@ -27,11 +27,11 @@ Si un processus n'existe que dans la tête d'une seule personne, la communauté 
 <details data-kind="instructions">
 <summary>Comment remplir cette section</summary>
 
-Pour chaque processus critique récurrent (intégration, départ, publication de propositions, enregistrement des contributions, cadence des réunions, gestion de la trésorerie, revue des accès aux plateformes), nomme un·e responsable et fournis une brève description.
+Pour chaque processus critique récurrent (intégration, départ, publication de propositions, enregistrement des contributions, cadence des réunions, gestion de la trésorerie, revue des accès aux plateformes), nomme un·e responsable et renvoie à la procédure documentée. Si aucun autre artefact ne décrit les étapes, écris-les ici. La phrase sous le tableau vient du standard ; conserve-la.
 
 </details>
 
-| Processus | Qui | Détail |
+| Processus | Qui | Procédure documentée |
 |---|---|---|
 | _<Intégration des membres>_ | _<rôle>_ | _<voir Protocole d'intégration (Couche 1)>_ |
 | _<Départ des membres>_ | _<rôle>_ | _<voir Protocole de départ et séparation (Couche 1)>_ |
@@ -40,6 +40,8 @@ Pour chaque processus critique récurrent (intégration, départ, publication de
 | _<Réunion récurrente>_ | _<facilitateur·rice>_ | _<publication de l'ordre du jour ; notes ; suivi des actions>_ |
 | _<Gestion de la trésorerie>_ | _<intendant·e finances>_ | _<voir Règles de trésorerie (Couche 3)>_ |
 | _<Revue des accès aux plateformes>_ | _<intendant·e infrastructure>_ | _<cadence de revue ; révocation des accès pour les membres sortis>_ |
+
+> Chaque processus critique est documenté de manière à continuer de fonctionner sans dépendre de la mémoire, de la bonne volonté ou du savoir informel de personnes précises.
 
 ## Responsabilités temporaires et ponctuelles
 
@@ -55,17 +57,17 @@ Les tâches ponctuelles se transforment silencieusement en postes permanents non
 <details data-kind="instructions">
 <summary>Comment remplir cette section</summary>
 
-Indique que toute responsabilité temporaire DOIT être limitée dans le temps dès son attribution, documentée, revue avant expiration, puis soit formalisée soit clôturée.
+Le premier point et la dernière phrase viennent du standard ; conserve-les. Indique ensuite comment les responsabilités temporaires sont documentées et revues, et leur durée maximale.
 
 </details>
 
 Lorsqu'une tâche ou une responsabilité est attribuée temporairement, elle DOIT être :
 
-- _<Explicitement limitée dans le temps dès le départ (date de fin spécifique ou condition d'achèvement).>_
+- Explicitement limitée dans le temps dès le départ, avec une date de fin ou une condition d'achèvement précise.
 - _<Documentée comme temporaire au moment de l'attribution.>_
-- _<Revue avant la date de fin ; convertie en rôle formel ou clôturée.>_
+- _<Revue avant la date de fin, et par qui.>_
 
-_<Durée maximale de toute responsabilité temporaire avant qu'elle ne DOIVE être formellement attribuée ou clôturée — p. ex. 90 jours.>_ Si une responsabilité temporaire n'a plus de titulaire après sa date de fin, elle expire ; elle ne se transfère pas implicitement.
+_<Durée maximale de toute responsabilité temporaire — p. ex. 90 jours.>_ À sa date de fin, une responsabilité temporaire devient un rôle formel du Registre des rôles ou prend fin. Elle ne devient jamais permanente d'elle-même.
 
 ---
 
@@ -83,14 +85,14 @@ La plupart des défaillances opérationnelles ne surviennent pas à l'intérieur
 <details data-kind="instructions">
 <summary>Comment remplir cette section</summary>
 
-Pour chaque paire de rôles qui se transmettent du travail, nomme la passation et le type de travail transféré.
+Pour chaque paire de rôles, de domaines ou de types de réunion qui se transmettent du travail, nomme la passation et le type de travail transféré.
 
 </details>
 
 | De | Vers | Passation |
 |---|---|---|
 | _<rôle>_ | _<rôle>_ | _<ce qui est transmis>_ |
-| _<rôle>_ | _<rôle>_ | _<...>_ |
+| _<p. ex. réunion opérationnelle>_ | _<p. ex. réunion de gouvernance>_ | _<p. ex. sujets qui exigent une décision Stratégique>_ |
 
 ## Limites de charge de travail
 
@@ -106,15 +108,16 @@ Une charge de coordination illimitée est le mode de défaillance par défaut de
 <details data-kind="instructions">
 <summary>Comment remplir cette section</summary>
 
-Définis des limites pour la charge de réunions, la charge par rôle, les attentes en termes de temps de réponse, et le processus de renégociation des responsabilités.
+Définis des limites pour la charge de réunions et la charge par rôle, les attentes en termes de temps de réponse et le processus de renégociation des responsabilités. Le standard exige une limite pour la charge de réunions comme pour la charge par rôle, et que la surcharge persistante passe à la révision ou à la réparation de la Couche 4 ; conserve cette phrase.
 
 </details>
 
 - **Charge de réunions :** _<cadence des réunions récurrentes et durée maximale ; règles pour les réunions extraordinaires.>_
-- **Charge par rôle :** _<plafond le cas échéant ; règle pour signaler une surcharge ; délai de résolution.>_
+- **Charge par rôle :** _<limite du nombre de rôles, du périmètre ou des heures attendues par personne ; règle pour signaler une surcharge.>_
 - **Attentes en termes de temps de réponse :** _<asynchrone non urgent ; opérationnel urgent ; critique pour la sécurité.>_
-- **Renégociation et allègement :** _<processus de redistribution des responsabilités ; délai de résolution.>_
-- **Surcharge persistante :** _<comment la surcharge persistante, le risque d'épuisement, la non-participation chronique ou la dépendance envers des personnes en sur-fonctionnement sont détectés, et comment ils sont orientés vers le processus de révision ou de réparation de la Couche 4.>_
+- **Renégociation et allègement :** _<processus de redistribution des responsabilités ou d'organisation d'un remplacement ; délai de résolution.>_
+- **Surcharge persistante :** La surcharge persistante, le risque d'épuisement, la non-participation chronique ou la dépendance envers des personnes en sur-fonctionnement passent au processus de révision ou de réparation de la Couche 4. _<Comment ils sont détectés et qui les transmet.>_
+- **Révision de ces limites :** _<à quelle fréquence et par quelle décision elles sont modifiées.>_
 
 ## Continuité opérationnelle
 
@@ -130,12 +133,14 @@ Une communauté qui dépend d'une personne irremplaçable n'est qu'à une maladi
 <details data-kind="instructions">
 <summary>Comment remplir cette section</summary>
 
-Nomme honnêtement les points de défaillance uniques actuels. Indique les exigences de passation pour chaque rôle et la cadence de revue de continuité.
+Nomme honnêtement les points de défaillance uniques actuels. Indique les exigences de passation et le remplacement prévu pour chaque rôle et la cadence de revue de continuité. La première phrase vient du standard ; conserve-la.
 
 </details>
 
-- **État actuel :** _<liste honnête des points de défaillance uniques ; plan de recrutement pour réduire la concentration.>_
+- Aucune opération essentielle ne dépend d'une seule personne.
+- **État actuel :** _<liste honnête des points de défaillance uniques ; plan et date pour supprimer chacun.>_
 - **Mécanismes de passation :** _<référence aux exigences de passation par rôle dans le Registre des rôles ; la passation DOIT être achevée avant qu'un rôle ne soit libéré.>_
+- **Remplacements :** _<qui peut prendre le relais pour chaque rôle essentiel, ou pourquoi un remplacement n'est pas encore possible.>_
 - **Cadence de revue de continuité :** _<trimestrielle ; ponctuelle lors d'un changement de rôle.>_
 
 ## Flux d'information et anti-verrouillage
@@ -152,17 +157,17 @@ Quiconque contrôle l'accès à l'information contrôle la communauté, intentio
 <details data-kind="instructions">
 <summary>Comment remplir cette section</summary>
 
-Indique quels registres sont accessibles à tou·tes les Membres actifs, le délai de réponse aux demandes d'information, et la règle interdisant les points d'accès uniques pour l'information pertinente à la gouvernance.
+Indique quels registres sont accessibles à quels membres, le délai de réponse aux demandes d'information et ce qui se passe lorsque l'accès est refusé. Le premier point vient du standard ; conserve-le.
 
 </details>
 
+- Aucun rôle ni aucune personne n'est le seul point d'accès à une information dont d'autres ont besoin. L'information ne dépend pas d'intermédiaires informels.
 - _<Décisions de gouvernance accessibles à tou·tes les Membres actifs.>_
 - _<Notes de réunion publiées dans un délai de X heures.>_
 - _<État des adhésions et affectations de rôles accessibles.>_
 - _<Registres de contributions accessibles.>_
 - _<Délai de réponse aux demandes d'information.>_
 - _<Retenir l'accès à des informations auxquelles les membres ont droit déclenche le processus de responsabilité prévu par la Couche 4.>_
-- _<Aucun rôle ni individu NE PEUT être le seul point d'accès à une information requise par d'autres titulaires de rôle.>_
 
 ---
 
@@ -180,17 +185,21 @@ Si personne ne peut dire où se trouve la version canonique d'un document, il n'
 <details data-kind="instructions">
 <summary>Comment remplir cette section</summary>
 
-Pour chaque type de document, nomme l'emplacement canonique, le ou la responsable et la cadence de revue.
+Pour chaque type de document, nomme l'emplacement canonique, qui y a accès, le ou la responsable et la cadence de revue. Indique ensuite quels registres sont à accès restreint. Ce que contient un registre de décision vient du standard ; conserve-le.
 
 </details>
 
-| Type de document | Emplacement | Responsable | Cadence de revue |
-|---|---|---|---|
-| _<Artefacts RCOS>_ | _<emplacement>_ | _<responsable>_ | _<cadence>_ |
-| _<Registre des membres>_ | _<emplacement>_ | _<responsable>_ | _<cadence>_ |
-| _<Notes de réunion>_ | _<emplacement>_ | _<responsable>_ | _<cadence>_ |
-| _<Propositions de gouvernance>_ | _<emplacement>_ | _<responsable>_ | _<cadence>_ |
-| _<Registres de contributions>_ | _<emplacement>_ | _<responsable>_ | _<cadence>_ |
+| Type de document | Emplacement | Accès | Responsable | Cadence de revue |
+|---|---|---|---|---|
+| _<Artefacts RCOS>_ | _<emplacement>_ | _<qui peut le lire>_ | _<responsable>_ | _<cadence>_ |
+| _<Registre des membres>_ | _<emplacement>_ | _<qui peut le lire>_ | _<responsable>_ | _<cadence>_ |
+| _<Notes de réunion>_ | _<emplacement>_ | _<qui peut le lire>_ | _<responsable>_ | _<cadence>_ |
+| _<Propositions de gouvernance>_ | _<emplacement>_ | _<qui peut le lire>_ | _<responsable>_ | _<cadence>_ |
+| _<Registres de contributions>_ | _<emplacement>_ | _<qui peut le lire>_ | _<responsable>_ | _<cadence>_ |
+
+- **Registres de décision :** Chaque registre de décision indique le type et le domaine de la décision, le rôle ou l'organe autorisé, le mécanisme et le seuil, le résultat et la date d'effet.
+- **Publication :** _<quand les registres sont publiés et qui est informé.>_
+- **Registres restreints :** _<quels registres ne sont pas ouverts à tous les membres, pourquoi et à quelles conditions on y accède.>_
 
 ---
 

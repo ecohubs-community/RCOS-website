@@ -1,12 +1,12 @@
 lang: es
-sourceHash: '9df2b8cc'
+sourceHash: '0c5d057f'
 title: Registro de Invariantes
 preamble: |-
   - **Capa:** 0 — Identidad y Alcance
   - **Estado:** Plantilla — adaptar para tu comunidad
   - **Referencia RCOS:** [§2.3](rcos:§2.3), [§2.5](rcos:§2.5)
 
-  > Las invariantes son restricciones que NO DEBEN ser violadas mientras estén en vigor. Ninguna decisión, rol, proceso o medida de emergencia puede anular una invariante. Si surge un conflicto entre una invariante y cualquier otra regla, la invariante prevalece.
+  > Enumera cada invariante de tu comunidad: las restricciones firmes que no deben violarse mientras estén en vigor. Lo que entre en conflicto con una invariante tiene que ceder.
 
   ---
 sections:
@@ -18,7 +18,7 @@ sections:
         body: Las invariantes son el piso firme del sistema — aquello que debe mantenerse verdadero incluso bajo presión, emergencia o votación popular. Si cualquier decisión, rol o medida de crisis pudiera anularlas, dejarían de ser restricciones y se convertirían en preferencias. Enumerarlas explícitamente y vincularlas a todas las capas es lo que hace que el sistema de gobernanza sea confiable bajo estrés, no solo en días tranquilos.
       instructions:
         summary: Cómo completar esto
-        body: 'Cada invariante es una restricción firme. Mantenlas pocas, específicas y absolutas — formuladas de modo que cualquier violación sea inequívocamente identificable. Categorías comunes: protección del propósito, trazabilidad de la autoridad, derechos de salida, neutralidad ideológica, no-extracción, primacía de la seguridad.'
+        body: 'Cada invariante es una restricción firme. Mantenlas pocas, específicas y absolutas — formuladas de modo que cualquier violación sea inequívocamente identificable. Categorías comunes: protección del propósito, trazabilidad de la autoridad, derechos de salida, neutralidad ideológica, no-extracción, primacía de la seguridad. Las reglas debajo de la tabla provienen del estándar; mantenlas y completa el umbral y el periodo de ratificación.'
       m1:
         md: |-
           | ID | Invariante | Añadida | Registro de decisión |
@@ -30,6 +30,11 @@ sections:
           | INV-005 | _<Declaración de invariante.>_ | <AAAA-MM-DD> | [enlace] |
           | INV-006 | _<Declaración de invariante, p. ej. La seguridad física, psicológica e infantil siempre prevalece sobre los derechos de participación, la continuidad de roles y las preocupaciones reputacionales.>_ | <AAAA-MM-DD> | [enlace] |
       m2:
+        md: |-
+          - Las invariantes se aplican en todas las capas de RCOS.
+          - Ninguna decisión, rol, proceso o medida de emergencia puede anular una invariante. Si una invariante entra en conflicto con cualquier otra regla, prevalece la invariante.
+          - Las invariantes solo pueden añadirse, cambiarse o eliminarse mediante una decisión Constitucional según lo definido en la Matriz de Decisiones (Capa 2), requiriendo _<umbral>_ y un periodo de ratificación no inferior a _<duración>_. El cambio se lleva a cabo mediante el Protocolo de Cambios (Capa 6) y se registra en el Historial de Versiones (Capa 6).
+      m3:
         md: '---'
   ratification-record:
     title: Registro de Ratificación

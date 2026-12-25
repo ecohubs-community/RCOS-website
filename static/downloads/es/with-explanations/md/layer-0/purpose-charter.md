@@ -27,11 +27,13 @@ Cada decisión, rol y asignación de recursos en niveles posteriores tiene que m
 <details data-kind="instructions">
 <summary>Cómo completar esta sección</summary>
 
-Indica exactamente un propósito principal. DEBE describir la razón perdurable por la que tu comunidad existe — no un proyecto, estrategia u objetivo a corto plazo. Una o dos oraciones.
+Indica exactamente un propósito principal. Debe describir la razón perdurable por la que tu comunidad existe — no un proyecto, estrategia u objetivo a corto plazo. Una o dos oraciones. La frase de debajo proviene del estándar; mantenla.
 
 </details>
 
 _<El propósito principal de tu comunidad, en una o dos oraciones.>_
+
+Ninguna acción, decisión o asignación de recursos puede contradecir de forma sustancial este propósito.
 
 ## Propósitos Secundarios
 
@@ -47,13 +49,15 @@ Una comunidad rara vez hace solo una cosa. Los propósitos secundarios dan espac
 <details data-kind="instructions">
 <summary>Cómo completar esta sección</summary>
 
-Enumera los resultados secundarios concretos que la comunidad persigue. NO DEBEN entrar en conflicto con ni anular el propósito principal. Elimina esta sección por completo si no tienes ninguno.
+Enumera los resultados secundarios concretos que la comunidad persigue. Si no tienes ninguno, escribe «Ninguno» en lugar de la lista. La frase debajo de la lista proviene del estándar; mantenla.
 
 </details>
 
 1. _<Propósito secundario 1.>_
 2. _<Propósito secundario 2.>_
 3. _<Propósito secundario 3.>_
+
+Los propósitos secundarios no deben entrar en conflicto con el propósito principal ni anularlo. Si lo hacen, prevalece el propósito principal.
 
 ## No-Objetivos y Exclusiones
 
@@ -91,11 +95,11 @@ El propósito es lo único de lo que depende todo lo demás. Si fuera fácil de 
 <details data-kind="instructions">
 <summary>Cómo completar esta sección</summary>
 
-Describe el procedimiento de cambio. Como mínimo: el tipo de decisión requerido para el propósito principal (Constitucional, según la Capa 2), el umbral, el periodo de ratificación y dónde se registra el cambio (historial de versiones de la Capa 6). Los propósitos secundarios típicamente necesitan un umbral menor.
+Completa el umbral y el periodo de ratificación. El resto proviene del estándar: un cambio del propósito, principal o secundario, es una decisión Constitucional (Capa 2) que se lleva a cabo mediante el proceso de cambio de la Capa 6.
 
 </details>
 
-El propósito principal solo PUEDE cambiarse mediante una decisión Constitucional según lo definido en la Matriz de Decisiones (Capa 2), requiriendo _<umbral, p. ej. supermayoría de Miembros Plenos ≥⅔ de los votos emitidos>_, seguido de un periodo de ratificación de no menos de _<duración, p. ej. 30 días>_. Los propósitos secundarios PUEDEN cambiarse mediante una decisión Estratégica. Cualquier cambio DEBE registrarse en el Historial de Versiones (Capa 6).
+El propósito, principal o secundario, solo puede cambiarse mediante una decisión Constitucional según lo definido en la Matriz de Decisiones (Capa 2), requiriendo _<umbral, p. ej. supermayoría de Miembros Plenos ≥⅔ de los votos emitidos>_, seguida de un periodo de ratificación de no menos de _<duración, p. ej. 30 días>_. El cambio se lleva a cabo mediante el Protocolo de Cambios (Capa 6) y se registra en el Historial de Versiones (Capa 6).
 
 ---
 

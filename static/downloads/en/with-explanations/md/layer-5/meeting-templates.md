@@ -9,7 +9,7 @@
 - **Status:** Template — adapt for your community
 - **RCOS reference:** [§7.2](https://rcos.ecohubs.community/standard/core/0.1/layer-5-operations-coordination#7.2), [§7.6](https://rcos.ecohubs.community/standard/core/0.1/layer-5-operations-coordination#7.6)
 
-> Meeting templates declare the purpose, decision scope, quorum, and structure of each meeting type. A meeting without a declared template will, given enough time, accumulate authority it should not have. Adapt these templates and add or remove meeting types as your community needs.
+> Meeting templates declare the purpose, decision scope, quorum, and structure of each meeting type. A meeting without a declared template will, given enough time, accumulate authority it should not have. Adapt these templates to your community. The standard requires that operations, governance, coordination, reflection, and conflict handling are all covered; you can combine types or add more.
 
 ---
 
@@ -27,7 +27,7 @@ Day-to-day coordination needs a regular beat, not ad-hoc improvisation. The Oper
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-Set purpose, decision scope, required and optional participants, cadence, duration, and facilitation rules. Keep decision scope to Operational only.
+Set purpose, decision scope, required and optional participants, cadence, duration, and facilitation rules. Keep decision scope to Operational only. The note below the list applies to every meeting type and comes from the standard; keep it.
 
 </details>
 
@@ -38,6 +38,8 @@ Set purpose, decision scope, required and optional participants, cadence, durati
 - **Cadence:** _<weekly / bi-weekly / monthly.>_
 - **Duration limit:** _<e.g. 90 minutes maximum.>_
 - **Facilitation:** _<facilitator role; substitute rule.>_
+
+> **For every meeting type:** No meeting decides beyond its declared decision scope or bypasses the authority limits of Layer 2. Meeting time counts toward the workload boundaries in the Operations Manual.
 
 ### Agenda Structure
 
@@ -55,12 +57,14 @@ Set purpose, decision scope, required and optional participants, cadence, durati
 - **Facilitator:**
 - **Attendees:**
 - **Notes:**
+- **Published to / by when:** _<location; deadline; who can read it>_
 
 ### Decision Record (if applicable)
 
 - **Decision type:** Operational
+- **Decision domain:** _<per Decision Matrix>_
 - **Authority:** _<role holder per Decision Matrix>_
-- **Mechanism / threshold:** Delegated authority
+- **Mechanism / threshold:** _<per Decision Matrix, e.g. delegated authority>_
 - **Outcome:** _<what was decided>_
 - **Effective date:**
 - **Filed to:** _<location>_
@@ -81,12 +85,12 @@ If a meeting can both discuss and decide, whoever is in the room that day gets t
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-This meeting deliberates on active proposals during their deliberation period. The binding decision is made via the governance process per the Decision Matrix.
+Say whether this meeting only deliberates on active proposals or also makes the binding decision; both must match the Decision Matrix. Keeping the vote separate lets absent members take part.
 
 </details>
 
-- **Purpose:** Deliberate on an active proposal during its deliberation period.
-- **Decision scope:** Deliberation only — the binding decision is made via the governance process per the Decision Matrix.
+- **Purpose:** _<deliberate on an active proposal during its deliberation period.>_
+- **Decision scope:** _<e.g. deliberation only; the binding decision is made by a separate vote per the Decision Matrix.>_
 - **Required participants:** _<all Full Members invited; proposer must be present.>_
 - **Optional participants:** _<who may observe.>_
 - **Cadence:** _<as needed during deliberation periods.>_
@@ -107,12 +111,14 @@ This meeting deliberates on active proposals during their deliberation period. T
 - **Facilitator:**
 - **Attendees:**
 - **Notes:**
+- **Published to / by when:** _<location; deadline; who can read it>_
 
 ### Decision Record
 
 - **Proposal reference:** _<link to proposal>_
 - **Decision type:** _<Strategic / Constitutional>_
-- **Authority:** Full Members (collective)
+- **Decision domain:** _<per Decision Matrix>_
+- **Authority:** _<authorized body per Decision Matrix>_
 - **Mechanism / threshold:** _<vote mechanism + threshold>_
 - **Outcome:** _<Passed / Rejected / Tabled>_
 - **Effective date:**
@@ -159,6 +165,8 @@ Use this template when cross-role coordination is needed. Keep decision scope Op
 - **Facilitator:**
 - **Attendees:**
 - **Notes:**
+- **Published to / by when:** _<location; deadline; who can read it>_
+- **Operational decisions made (if any):** _<use the decision record format of the Operations meeting>_
 
 ---
 
@@ -183,6 +191,7 @@ This meeting reviews the most recent period and feeds insights to the Learning L
 - **Purpose:** Review experience, surface patterns, capture learnings, feed insights back into the framework.
 - **Decision scope:** May produce proposals for change; no direct decision authority unless specified in the Decision Matrix.
 - **Required participants:** _<all Full Members invited.>_
+- **Optional participants:** _<who may attend, e.g. provisional members or guests.>_
 - **Cadence:** _<quarterly.>_
 - **Duration limit:** _<e.g. 90 minutes.>_
 - **Facilitation:** _<facilitator role.>_
@@ -203,6 +212,7 @@ This meeting reviews the most recent period and feeds insights to the Learning L
 - **Facilitator:**
 - **Attendees:**
 - **Notes:**
+- **Published to / by when:** _<location; deadline; who can read it>_
 - **Learning Log entries triggered:** _<list or "none">_
 - **Future proposals added:** _<list or "none">_
 
@@ -215,7 +225,7 @@ This meeting reviews the most recent period and feeds insights to the Learning L
 <details data-kind="rationale">
 <summary>Why a distinct meeting type for conflict?</summary>
 
-Conflict work has rules that other meetings don't: confidentiality, Facilitator selection that bypasses party preference, anti-retaliation protections, and restricted records. Using the Operations template for a conflict session would quietly violate all of these. A dedicated template makes the different container visible from the first minute.
+Conflict work has rules that other meetings don't: confidentiality, Facilitator selection under Layer 4 rules, anti-retaliation protections, and restricted records. Using the Operations template for a conflict session would quietly violate all of these. A dedicated template makes the different container visible from the first minute.
 
 </details>
 
@@ -228,11 +238,11 @@ Use this template only for facilitated sessions under Conflict Resolution Ladder
 
 - **Purpose:** Facilitate resolution at a defined ladder step (Conflict Resolution Ladder Steps 2–4).
 - **Decision scope:** Produces repair plans, agreements, or escalation decisions; binding outcomes require the authority defined in the Conflict Resolution Ladder and Decision Matrix.
-- **Required participants:** Parties to the conflict; assigned Facilitator (per Conflict Resolution Ladder selection rules).
-- **Optional participants:** A support person, by mutual written consent of all parties.
+- **Required participants:** Parties to the conflict, separately where safety requires it; assigned Facilitator (per Conflict Resolution Ladder selection rules).
+- **Optional participants:** _<e.g. each party may bring one support person.>_
 - **Cadence:** As needed; triggered by intake.
 - **Duration limit:** _<typically 60–90 minutes; Facilitator may extend.>_
-- **Facilitation:** Selected per Conflict Resolution Ladder (Layer 4) — not chosen by the parties themselves.
+- **Facilitation:** Selected per the Conflict Resolution Ladder (Layer 4).
 
 > **Privacy note:** Records from this meeting type are subject to the privacy and information access boundaries defined in the Conflict Resolution Ladder (Layer 4). They are not published to the general member record by default.
 
@@ -258,7 +268,7 @@ Use this template only for facilitated sessions under Conflict Resolution Ladder
 - **Outcome:** _<Agreement reached / Escalated to next step / Adjourned>_
 - **Agreed actions (if any):**
 - **Escalation destination (if applicable):**
-- **Access:** Parties and Facilitator only; disclosed to Full Members only if escalated to the governance step.
+- **Access:** _<who may read this record, as defined in the Conflict Resolution Ladder>_
 
 ---
 

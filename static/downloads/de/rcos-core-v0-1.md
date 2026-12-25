@@ -290,6 +290,7 @@ damit Fürsorge, Autonomie und Regeneration etwas Solides haben, worauf sie steh
 - [v0.1](https://rcos.ecohubs.community/de/standard/core/0.1) — Erste Version
   - 2026-12-04 (redaktionell, nicht normativ; keine Klausel geändert): Anhang B ergänzt Beispiele für die zehn übrigen verpflichtenden Artefakte, sodass nun jedes verpflichtende Artefakt eines hat, und ordnet alle Beispiele nach Schicht (B.1–B.22 neu nummeriert). Die Zeile zu Schicht 0 in Anhang C.3 nennt nun das Register der Identitätsbeschränkungen.
   - 2026-12-25 (redaktionell, nicht normativ; keine Klausel geändert): Anhang B führt die Beispiele zu Schicht 1 in der Reihenfolge auf, in der sie gebraucht werden (B.5–B.8 neu nummeriert: Mitgliedschaftsstatus-Register, Onboarding-Protokoll, Mitgliedschaftsvereinbarung, Austritts- & Trennungsprotokoll), und ergänzt sie um Einschränkungen je Status, Aufnahmekriterien, Regeln für die Probezeit, Grenzen und zugehörige Rechte zu den Pflichten, Unterschriften und Suspendierung. Im Austrittsbeispiel hängt der freiwillige Austritt nicht mehr von einer 30-tägigen Frist ab.
+  - 2026-12-25 (redaktionell, nicht normativ; keine Klausel geändert): Anhang B ergänzt die Beispiele zu den Schichten 2–6 (B.9, B.10, B.12–B.14, B.16–B.22) um Angaben, die der Standard verlangt, die in den Beispielen aber fehlten, etwa Gemeingut und Privates, Rücklagen und Schuldengrenzen, Konfliktklassen, Rollenübergabe sowie Ablehnung und Übergang bei Änderungen. In B.21 ist eine Änderung der Entscheidungsmatrix nun eine konstitutionelle Entscheidung, wie Klausel 4.1.4 es verlangt; in B.9 werden Rollen durch den Kreis ernannt, zu dem sie gehören. Das Beispiel zur Geltungsbereichserklärung (B.2) führt nun auch Aktivitäten und Verantwortlichkeiten auf sowie die Regel für alles, was nicht aufgeführt ist.
 
 
 ---
@@ -1554,10 +1555,16 @@ Die Beispiele dienen nur zur Information und sollten nicht als vorgeschriebene F
   - Mitgliedschaftsregeln und -zustände (Schicht 1)
   - Kasse und gemeinsame Ressourcenverteilung (Schicht 3)
   - Operative Koordination für gemeinsame Arbeit (Schicht 5)
+- Im Geltungsbereich liegende Aktivitäten und Verantwortlichkeiten:
+  - Instandhaltung der gemeinsamen Gebäude, des Wassersystems, der Solaranlage und der Fahrzeuge
+  - Aufnahme und Einführung von Mitgliedern
+  - Das Bildungsprogramm und die Lebensmittelgenossenschaft
+  - Buchführung und Finanzberichte für die gemeinsamen Mittel
 - Außerhalb des Geltungsbereichs:
   - Persönliches Einkommen, private Schulden und private Bankkonten
   - Private Beziehungen und private Wohnräume (außer bei sicherheitskritischen Bedingungen)
   - Externe Unternehmen, die keine Gemeinschaftsressourcen nutzen
+- Was nicht als im Geltungsbereich liegend aufgeführt ist, liegt außerhalb
 
 ## B.3 Beispiel Invariantenregister (Auszug)
 
@@ -1679,7 +1686,7 @@ Die Beispiele dienen nur zur Information und sollten nicht als vorgeschriebene F
 | Notausgabe ≤ 500 | Operativ | Kassenwart:in | Delegierte Autorität | N/A | Finanzkreis |
 | Ausgabe 501–5.000 | Strategisch | Finanzkreis | Abstimmung | Mehrheit | Allgemeiner Kreis |
 | Kern-Invariante hinzufügen/entfernen | Konstitutionell | Allgemeiner Kreis | Abstimmung | Supermehrheit (80 %) | Konstitutionelle Prüfung |
-| Rollenernennung | Operativ | Kreisleitung | Konsent | Keine Einwände | Governance-Kreis |
+| Rollenernennung | Operativ | Der Kreis, zu dem die Rolle gehört | Konsent | Keine Einwände | Governance-Kreis |
 
 ## B.10 Beispiel Governance-Protokoll (Auszug)
 
@@ -1687,7 +1694,7 @@ Die Beispiele dienen nur zur Information und sollten nicht als vorgeschriebene F
 2. Prüfung: vor der Entscheidung für alle Mitglieder veröffentlicht, mindestens 3 Tage vorher bei operativen, 7 Tage bei strategischen und 30 Tage bei konstitutionellen Entscheidungen; Fragen und Einwände werden schriftlich gesammelt
 3. Entscheidung: durch das Gremium, den Mechanismus und die Schwelle laut Entscheidungsmatrix
 4. Umsetzung: Die benannte Rolle setzt die Entscheidung bis zum Datum des Inkrafttretens um und berichtet zurück
-5. Dokumentation: Das Entscheidungsprotokoll (Typ, Autorität, Mechanismus und Schwelle, Ergebnis, Datum des Inkrafttretens) wird innerhalb von 3 Tagen im Entscheidungslog veröffentlicht
+5. Dokumentation: Das Entscheidungsprotokoll (Typ, Bereich, Autorität, Mechanismus und Schwelle, Ergebnis, Datum des Inkrafttretens) wird innerhalb von 3 Tagen im Entscheidungslog veröffentlicht
 6. Einspruch: Jedes Mitglied kann innerhalb von 14 Tagen eine Überprüfung beantragen; diese erfolgt durch ein anderes Gremium als das, das entschieden hat
 
 - Widersprüchliche Entscheidungen:
@@ -1714,8 +1721,15 @@ Die Beispiele dienen nur zur Information und sollten nicht als vorgeschriebene F
 - Erfassungsmechanismus:
   - Wöchentliches Beitragsprotokoll, eingereicht von den Mitgliedern
   - Monatliche Prüfung durch den Betriebskreis auf Konsistenz und Korrekturen
+- Gemeingut und Privates:
+  - Gemeingut: Werkstatt, Wassersystem, gemeinsame Fahrzeuge; für alle Mitglieder nach Eintragung nutzbar; Übertragung oder Verkauf nur durch Entscheidung des Allgemeinen Kreises
+  - Privat: persönliche Gegenstände und persönliches Einkommen; die Gemeinschaft hat keinen Anspruch darauf
+- Externe Einkünfte:
+  - Einkünfte aus Gästeaufenthalten und öffentlichen Workshops gehen in die gemeinsame Kasse; eigene Erwerbsarbeit der Mitglieder ist privat
 - Interne Einheiten (optional):
   - „Zeitguthaben", erfasst in Stunden für bestimmte gemeinsame Zuteilungen
+  - Nur für Stunden im Beitragsprotokoll ausgegeben; nicht zwischen Mitgliedern übertragbar
+  - Jedes Mitglied sieht den eigenen Stand; Gesamtsummen werden für alle Mitglieder veröffentlicht
 - Akkumulationsbeschränkungen (falls interne Einheiten existieren):
   - Obergrenzen für Guthaben
   - Verfall nach 12 Monaten, sofern nicht durch Prüfung verlängert
@@ -1725,6 +1739,8 @@ Die Beispiele dienen nur zur Information und sollten nicht als vorgeschriebene F
 
 ## B.13 Beispiel Kassenregelwerk (Auszug)
 
+- Einnahmequellen:
+  - Monatliche Mitgliedsbeiträge, Gästeaufenthalte, öffentliche Workshops, Fördermittel
 - Transparenz:
   - Monatliche Bilanz und Cashflow-Zusammenfassung, veröffentlicht für alle Mitglieder
 - Ausgabenschwellen:
@@ -1736,8 +1752,14 @@ Die Beispiele dienen nur zur Information und sollten nicht als vorgeschriebene F
 | > 5.000 | Strategisch | Allgemeiner Kreis | Mehrheitsabstimmung |
 | Schulden / langfristige Verpflichtung | Konstitutionell | Allgemeiner Kreis | Supermehrheit |
 
+- Eskalation:
+  - Ein Antrag, über den ein Gremium nicht entscheiden kann, geht an das nächste Gremium in der Tabelle
+- Rücklagen und Schulden:
+  - Rücklage in Höhe von 3 Monaten laufender Kosten; Nutzung nur durch Entscheidung des Allgemeinen Kreises
+  - Gesamtschulden höchstens 10 % der Jahreseinnahmen
 - Interessenkonflikt:
   - Ein:e Antragsteller:in darf den eigenen Ausgabenantrag nicht genehmigen
+  - Über Käufe bei einem Mitglied oder dessen Angehörigen entscheiden Personen ohne persönliches Interesse, auf Grundlage von mindestens zwei Angeboten
 
 ## B.14 Beispiel Konfliktlösungsleiter (Auszug)
 
@@ -1747,6 +1769,15 @@ Die Beispiele dienen nur zur Information und sollten nicht als vorgeschriebene F
 4. Verantwortlichkeits-Prüfung (Ergebnisse, Reparaturplan und verhältnismäßige Maßnahmen)  
 5. Governance-Entscheidung (falls Autorität, Zugang oder Rollen geändert werden müssen)  
 6. Trennungsprozess (falls erforderlich; koordiniert mit Schicht 1 Austritts- und Trennungsprotokoll)
+
+- Klassifikation:
+  - Wird ein Konflikt gemeldet, wird er als zwischenmenschlich, rollenbasiert, strukturell oder als ethischer Verstoß bzw. Grenzverletzung eingestuft
+- Eskalation:
+  - Ohne Einigung innerhalb von 14 Tagen kann jede Partei den Konflikt auf die nächste Stufe bringen
+- Sicherheitskritische Fälle:
+  - Überspringen die Stufen 1 und 2; der Sicherheitskontakt ergreift sofort Schutzmaßnahmen (siehe B.11)
+- Dokumentation und Zugang:
+  - Unterlagen ab Stufe 2 sind nur für die Parteien, die Moderation und die Verantwortlichkeits-Beauftragten lesbar
 
 ## B.15 Beispiel Rechenschaftsprotokoll (Auszug)
 
@@ -1778,6 +1809,8 @@ Die Beispiele dienen nur zur Information und sollten nicht als vorgeschriebene F
   - Verantwortlich: Infrastruktur-Verantwortliche:r; Vertretung: Rotation im Betriebskreis
   - Ablauf: Checkliste [Platzhalter]; Ergebnisse im Betriebslog festgehalten
   - Übergabe: Checkliste und Log liegen im gemeinsamen Laufwerk, sodass jedes geschulte Mitglied übernehmen kann
+- Schnittstellen:
+  - Die operative Besprechung gibt Themen, die eine strategische Entscheidung brauchen, an die Governance-Besprechung weiter
 - Arbeitslastgrenzen:
   - Besprechungen: höchstens 4 Stunden pro Mitglied und Woche
   - Rollen: höchstens 2 Rollen pro Mitglied gleichzeitig
@@ -1786,6 +1819,8 @@ Die Beispiele dienen nur zur Information und sollten nicht als vorgeschriebene F
   - Auf 3 Monate befristet; danach entweder als Rolle im Rollenregister erfasst oder beendet
 - Informationsfluss:
   - Alle Betriebsunterlagen sind für jedes Mitglied im gemeinsamen Laufwerk lesbar, außer zugangsbeschränkten Rechenschaftsunterlagen
+- Dokumentation:
+  - Entscheidungslog, Besprechungsnotizen und Abläufe liegen im gemeinsamen Laufwerk; der Betriebskreis prüft alle 3 Monate, ob sie aktuell sind
 - Kontinuität:
   - Jeder Kernprozess hat eine benannte Vertretung; Überprüfung alle 6 Monate
 
@@ -1797,18 +1832,29 @@ Die Beispiele dienen nur zur Information und sollten nicht als vorgeschriebene F
   - Zahlungen ≤ 500 innerhalb genehmigter Kategorien ausführen
 - Beschränkungen:
   - Keine Befugnis, Budgets zu genehmigen oder Transparenzregeln zu ändern
+- Schnittstellen:
+  - Erhält genehmigte Anträge aus allen Kreisen; berichtet an den Finanzkreis
+- Voraussetzungen:
+  - Vollmitglied; nicht an einem offenen Streitfall zur Kasse beteiligt
 - Amtszeit:
   - 6 Monate, einmal ohne Prüfung verlängerbar
 - Rechenschaftspflicht:
   - Monatlich veröffentlichter Kassenbericht; vierteljährliche Prüfung
+- Minderleistung oder Überlastung:
+  - Zuerst ein Gespräch mit dem Finanzkreis; ändert sich innerhalb von 30 Tagen nichts, übernimmt eine Vertretung
+- Übergabe:
+  - Zwei Wochen Überschneidung; Unterlagen, Kontozugänge und offene Zahlungen werden mit einer Checkliste übergeben
 - Ernennung/Abberufung:
   - Ernannt durch den Finanzkreis; abberufbar durch Prüfung des Governance-Kreises
 
 ## B.18 Beispiel Besprechungsvorlage (Auszug)
 
 - Besprechungstyp: Operativ
+- Zweck und Entscheidungsbereich: die tägliche Arbeit am Laufen halten; nur operative Entscheidungen
+- Erforderliche / optionale Teilnehmende: Inhaber:innen operativer Rollen / alle anderen Vollmitglieder
+- Rhythmus und Dauer: wöchentlich, höchstens 60 Minuten
 - Datum/Uhrzeit:
-- Moderation:
+- Moderation (wechselt monatlich):
 - Teilnehmende:
 - Tagesordnung:
   1. Check-in (zeitlich begrenzt)
@@ -1818,10 +1864,12 @@ Die Beispiele dienen nur zur Information und sollten nicht als vorgeschriebene F
   5. Nächste Aktionen und Verantwortliche
 - Entscheidungsprotokoll (falls verwendet):
   - Entscheidungstyp:
+  - Entscheidungsbereich:
   - Autorität:
   - Mechanismus/Schwelle:
   - Ergebnis:
   - Datum des Inkrafttretens:
+- Veröffentlichung: Notizen innerhalb von 3 Tagen im gemeinsamen Laufwerk
 
 ## B.19 Beispiel Änderungsprotokoll (Auszug)
 
@@ -1833,8 +1881,14 @@ Die Beispiele dienen nur zur Information und sollten nicht als vorgeschriebene F
   - Operativ: 3 Tage; strategisch: 7 Tage; konstitutionell: 30 Tage mit zwei Lesungen
 - Annahme und Veröffentlichung:
   - Entschieden wie in der Entscheidungsmatrix festgelegt; vor dem Inkrafttreten in der Versionshistorie dokumentiert
+- Ablehnung:
+  - Abgelehnte Vorschläge werden mit Begründung archiviert; mit neuen Informationen können sie erneut eingereicht werden
+- Übergang:
+  - Für bestehende Rollen, Vereinbarungen und Aufzeichnungen gilt die alte Regel bis zum Datum im Übergangsplan; die alte Regel wird mit ihrem Gültigkeitszeitraum archiviert
 - Experimente:
   - In jedem betroffenen Artefakt als „Experiment" gekennzeichnet; Laufzeit höchstens 6 Monate; enden, sofern sie nicht per Entscheidung verlängert werden
+- Überprüfung angenommener Änderungen:
+  - Jede Änderung wird am Überprüfungsdatum aus ihrem Vorschlag bewertet und dann beibehalten, überarbeitet oder zurückgenommen
 - Rollback:
   - Das Gremium, das eine Änderung angenommen hat, kann sie zurücknehmen; eine ausgelöste Rollback-Bedingung startet innerhalb von 14 Tagen eine Überprüfung
 - Notfalländerungen:
@@ -1844,11 +1898,12 @@ Die Beispiele dienen nur zur Information und sollten nicht als vorgeschriebene F
 
 - Änderungstitel:
 - Zusammenfassung (1–3 Sätze):
-- Betroffene Schichten und Artefakte (Links):
+- Betroffene Schichten, Artefakte und Abschnitte (Links):
 - Änderungstyp:
   - Dauerhafte Änderung / Experiment
 - Entscheidungstyp und autorisierter Entscheidungsweg (Verweis auf Entscheidungsmatrix):
 - Begründung:
+- Beabsichtigte Wirkung und Umfang:
 - Risiken und Gegenmaßnahmen:
 - Übergangs- und Migrationsplan:
 - Rollback-Plan und Rollback-Auslöser:
@@ -1859,9 +1914,9 @@ Die Beispiele dienen nur zur Information und sollten nicht als vorgeschriebene F
 - Version: 0.8 — „Konsent für operative Entscheidungen"
 - Angenommen: 2026-03-10; in Kraft: 2026-04-01
 - Entscheidungsprotokoll:
-  - Entscheidungstyp: Strategisch
+  - Entscheidungstyp: Konstitutionell
   - Autorität: Allgemeiner Kreis
-  - Mechanismus/Schwelle: Abstimmung, Mehrheit
+  - Mechanismus/Schwelle: Abstimmung, Supermehrheit (80 %)
   - Link: [Platzhalter]
 - Zusammenfassung der Änderungen:
   - Entscheidungsmatrix: Operative Entscheidungen wechseln von Mehrheitsabstimmung zu Konsent
@@ -1874,10 +1929,10 @@ Die Beispiele dienen nur zur Information und sollten nicht als vorgeschriebene F
 
 - Datum:
 - Auslösendes Ereignis:
-- Was ist passiert (kurze Beschreibung):
+- Was ist passiert und warum war es wichtig (kurze Beschreibung):
 - Betroffene Schichten/Artefakte:
-- Signale, die zur Handlung geführt haben:
-- Was wurde geändert (oder versucht):
+- Signale, Belege oder Schwellen, die zur Handlung geführt haben:
+- Was wurde geändert, versucht oder beendet:
 - Ergebnis nach Überprüfung:
 - Verantwortliche:r für Folgeaktion und Fälligkeitsdatum:
 

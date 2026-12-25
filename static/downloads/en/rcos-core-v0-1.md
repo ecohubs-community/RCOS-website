@@ -291,6 +291,7 @@ so that care, autonomy, and regeneration have something solid to stand on.
 - [v0.1](https://rcos.ecohubs.community/standard/core/0.1) — Initial version
   - 2026-12-04 (editorial, non-normative; no clause changed): Appendix B adds examples for the ten remaining mandatory artifacts, so every mandatory artifact now has one, and orders all examples by layer (B.1–B.22 renumbered). The Appendix C.3 Layer 0 row now lists the Identity Constraints Register.
   - 2026-12-25 (editorial, non-normative; no clause changed): Appendix B lists the Layer 1 examples in the order they are used (B.5–B.8 renumbered: Membership State Registry, Onboarding Protocol, Membership Agreement, Exit & Separation Protocol) and completes them with limitations per state, admission criteria, trial rules, limits and matching rights for obligations, signatures, and suspension. In the exit example, voluntary exit no longer depends on a 30-day notice.
+  - 2026-12-25 (editorial, non-normative; no clause changed): Appendix B completes the Layer 2–6 examples (B.9, B.10, B.12–B.14, B.16–B.22) with items the standard requires but the examples left out, such as commons and private resources, reserves and debt limits, conflict classes, role handover, and the rejection and transition of changes. In B.21, a change to the Decision Matrix is now a constitutional decision, as clause 4.1.4 requires; in B.9, roles are appointed by the circle they belong to. The Scope Declaration example (B.2) now also lists activities and responsibilities, and the rule for anything not listed.
 
 
 ---
@@ -1555,10 +1556,16 @@ Examples are informative only and should not be treated as required formats or i
   - Membership rules and states (Layer 1)
   - Treasury and shared resource allocation (Layer 3)
   - Operational coordination for shared work (Layer 5)
+- In-scope activities and responsibilities:
+  - Upkeep of the shared buildings, water system, solar array, and vehicles
+  - Admission and onboarding of members
+  - The educational program and the food cooperative
+  - Bookkeeping and financial reporting for the shared funds
 - Out-of-scope domains:
   - Personal income, private debt, and private bank accounts
   - Private relationships and private living spaces (except safety-critical conditions)
   - Off-site businesses not using community assets
+- Anything not listed as in scope is out of scope
 
 ## B.3 Example Invariants Register (Excerpt)
 
@@ -1680,7 +1687,7 @@ Examples are informative only and should not be treated as required formats or i
 | Emergency spend ≤ 500 | Operational | Treasurer | Delegated authority | N/A | Finance Circle |
 | Spend 501–5,000 | Strategic | Finance Circle | Vote | Majority | General Circle |
 | Add/remove a core invariant | Constitutional | General Circle | Vote | Supermajority (80%) | Constitutional review |
-| Role appointment | Operational | Circle Lead | Consent | No objections | Governance Circle |
+| Role appointment | Operational | The circle the role belongs to | Consent | No objections | Governance Circle |
 
 ## B.10 Example Governance Protocol (Excerpt)
 
@@ -1688,7 +1695,7 @@ Examples are informative only and should not be treated as required formats or i
 2. Review: published to all members before the decision, at least 3 days ahead for operational, 7 days for strategic, and 30 days for constitutional decisions; questions and objections collected in writing
 3. Decision: made by the body, mechanism, and threshold in the Decision Matrix
 4. Execution: the named role carries out the decision by its effective date and reports back
-5. Documentation: the decision record (type, authority, mechanism and threshold, outcome, effective date) is published in the decision log within 3 days
+5. Documentation: the decision record (type, domain, authority, mechanism and threshold, outcome, effective date) is published in the decision log within 3 days
 6. Appeal: any member may request review within 14 days; the review is done by a body other than the one that decided
 
 - Conflicting decisions:
@@ -1715,8 +1722,15 @@ Examples are informative only and should not be treated as required formats or i
 - Recording mechanism:
   - Weekly contribution log submitted by members
   - Monthly review by the Operations Circle for consistency and corrections
+- Commons and private:
+  - Commons: workshop, water system, shared vehicles; open to all members by sign-up; transferred or sold only by General Circle decision
+  - Private: personal belongings and personal income; the community has no claim to them
+- External income:
+  - Income from guest stays and public workshops goes to the shared treasury; members' own jobs are private
 - Internal units (optional):
   - “Time credits” tracked in hours for certain shared allocations
+  - Issued only for hours in the contribution log; not transferable between members
+  - Each member sees their own balance; totals are published to all members
 - Accumulation constraints (if internal units exist):
   - Caps on balance
   - Expiration after 12 months unless renewed by review
@@ -1726,6 +1740,8 @@ Examples are informative only and should not be treated as required formats or i
 
 ## B.13 Example Treasury Ruleset (Excerpt)
 
+- Income sources:
+  - Monthly member contributions, guest stays, public workshops, grants
 - Transparency:
   - Monthly balance sheet and cash-flow summary published to all members
 - Spending thresholds:
@@ -1737,8 +1753,14 @@ Examples are informative only and should not be treated as required formats or i
 | > 5,000 | Strategic | General Circle | Majority vote |
 | Debt / long-term obligation | Constitutional | General Circle | Supermajority |
 
+- Escalation:
+  - A request that a body cannot decide goes to the next body in the table
+- Reserves and debt:
+  - Reserve of 3 months of running costs; used only by General Circle decision
+  - Total debt at most 10% of yearly income
 - Conflict-of-interest:
   - A requester may not approve their own spending request
+  - Purchases from a member or their relatives are decided by people without a personal interest, based on at least two quotes
 
 ## B.14 Example Conflict Resolution Ladder (Excerpt)
 
@@ -1748,6 +1770,15 @@ Examples are informative only and should not be treated as required formats or i
 4. Accountability review (findings, repair plan, and proportional responses)  
 5. Governance decision (if authority, access, or roles must change)  
 6. Separation process (if required; coordinated with Layer 1 exit and separation protocol)
+
+- Classification:
+  - When a conflict is raised, it is classified as interpersonal, role-based, structural, or an ethical or boundary violation
+- Escalation:
+  - Without agreement within 14 days, either party can move the conflict to the next step
+- Safety-critical cases:
+  - Skip steps 1 and 2; the Safety Contact takes protective measures at once (see B.11)
+- Documentation and access:
+  - Records from step 2 on are readable only by the parties, the facilitator, and the Accountability Stewards
 
 ## B.15 Example Accountability Protocol (Excerpt)
 
@@ -1779,6 +1810,8 @@ Examples are informative only and should not be treated as required formats or i
   - Owner: Infrastructure Steward; backup: Operations Circle rotation
   - Procedure: checklist [placeholder]; results logged in the operations log
   - Handover: checklist and log kept in the shared drive, so any trained member can take over
+- Interfaces:
+  - The operations meeting passes topics that need a strategic decision to the governance meeting
 - Workload boundaries:
   - Meetings: at most 4 hours per member per week
   - Roles: at most 2 roles per member at a time
@@ -1787,6 +1820,8 @@ Examples are informative only and should not be treated as required formats or i
   - Time-bounded to 3 months; then either registered as a role in the Role Registry or ended
 - Information flow:
   - All operational records are readable by every member in the shared drive, except restricted accountability records
+- Documentation:
+  - Decision log, meeting notes, and procedures are kept in the shared drive; the Operations Circle checks every 3 months that they are up to date
 - Continuity:
   - Every core process has a named backup; reviewed every 6 months
 
@@ -1798,18 +1833,29 @@ Examples are informative only and should not be treated as required formats or i
   - Execute payments ≤ 500 within approved categories
 - Limits:
   - No authority to approve budgets or alter transparency rules
+- Interfaces:
+  - Receives approved requests from all circles; reports to the Finance Circle
+- Eligibility:
+  - Full Member; not involved in an open treasury dispute
 - Term:
   - 6 months, renewable once without review
 - Accountability:
   - Monthly published treasury report; quarterly audit check
+- Underperformance or overload:
+  - Conversation with the Finance Circle first; if nothing changes within 30 days, a substitute takes over
+- Handover:
+  - Two weeks of overlap; records, account access, and open payments handed over with a checklist
 - Appointment/removal:
   - Appointed by Finance Circle; removable by Governance Circle review
 
 ## B.18 Example Meeting Template (Excerpt)
 
 - Meeting type: Operations
+- Purpose and decision scope: keep daily work moving; operational decisions only
+- Required / optional participants: operational role holders / any other Full Member
+- Cadence and duration: weekly, at most 60 minutes
 - Date/time:
-- Facilitator:
+- Facilitator (rotates monthly):
 - Attendees:
 - Agenda:
   1. Check-ins (time-boxed)
@@ -1819,10 +1865,12 @@ Examples are informative only and should not be treated as required formats or i
   5. Next actions and owners
 - Decision record (if used):
   - Decision type:
+  - Decision domain:
   - Authority:
   - Mechanism/threshold:
   - Outcome:
   - Effective date:
+- Publication: notes in the shared drive within 3 days
 
 ## B.19 Example Change Protocol (Excerpt)
 
@@ -1834,8 +1882,14 @@ Examples are informative only and should not be treated as required formats or i
   - Operational: 3 days; strategic: 7 days; constitutional: 30 days with two readings
 - Adoption and publication:
   - Decided as set out in the Decision Matrix; recorded in the Version History before it takes effect
+- Rejection:
+  - Rejected proposals are archived with the reasons; they can be submitted again with new information
+- Transition:
+  - Existing roles, agreements, and records follow the old rule until the date in the transition plan; the old rule is archived with its dates
 - Experiments:
   - Labeled “Experiment” in every affected artifact; run for at most 6 months; expire unless renewed by decision
+- Review of adopted changes:
+  - Every change is evaluated on the review date in its proposal, then kept, revised, or rolled back
 - Rollback:
   - The body that adopted a change may roll it back; a triggered rollback condition starts a review within 14 days
 - Emergency changes:
@@ -1845,11 +1899,12 @@ Examples are informative only and should not be treated as required formats or i
 
 - Change title:
 - Summary (1–3 sentences):
-- Affected layers and artifacts (links):
+- Affected layers, artifacts, and sections (links):
 - Change type:
   - Permanent change / Experiment
 - Decision type and authorized decision path (Decision Matrix reference):
 - Rationale:
+- Intended effect and scope:
 - Risks and mitigations:
 - Transition and migration plan:
 - Rollback plan and rollback triggers:
@@ -1860,9 +1915,9 @@ Examples are informative only and should not be treated as required formats or i
 - Version: 0.8 — “Consent for operational decisions”
 - Adopted: 2026-03-10; effective: 2026-04-01
 - Decision record:
-  - Decision type: Strategic
+  - Decision type: Constitutional
   - Authority: General Circle
-  - Mechanism/threshold: Vote, majority
+  - Mechanism/threshold: Vote, supermajority (80%)
   - Link: [placeholder]
 - Summary of changes:
   - Decision Matrix: operational decisions move from majority vote to consent
@@ -1875,10 +1930,10 @@ Examples are informative only and should not be treated as required formats or i
 
 - Date:
 - Trigger event:
-- What happened (short narrative):
+- What happened and why it mattered (short narrative):
 - Layers/artifacts implicated:
-- Signals that triggered action:
-- What changed (or what was tried):
+- Signals, evidence, or thresholds that triggered action:
+- What was changed, attempted, or stopped:
 - Outcome after review:
 - Follow-up action owner and due date:
 

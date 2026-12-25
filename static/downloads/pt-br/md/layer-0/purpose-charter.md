@@ -19,6 +19,8 @@
 
 _<O propósito primário da sua comunidade, em uma ou duas frases.>_
 
+Nenhuma ação, decisão ou alocação de recursos pode contradizer de forma substancial este propósito.
+
 ## Propósitos Secundários
 
 *Cláusulas RCOS: [2.1.4](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-0-identity-scope#2.1.4)*
@@ -26,6 +28,8 @@ _<O propósito primário da sua comunidade, em uma ou duas frases.>_
 1. _<Propósito secundário 1.>_
 2. _<Propósito secundário 2.>_
 3. _<Propósito secundário 3.>_
+
+Os propósitos secundários não devem conflitar com o propósito primário nem se sobrepor a ele. Se isso acontecer, o propósito primário prevalece.
 
 ## Não-Objetivos e Exclusões
 
@@ -39,7 +43,7 @@ _<O propósito primário da sua comunidade, em uma ou duas frases.>_
 
 *Cláusulas RCOS: [2.1.3](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-0-identity-scope#2.1.3)*
 
-O propósito primário só pode ser alterado por meio de uma decisão Constitucional conforme definida na Matriz de Decisão (Camada 2), exigindo _<limiar, ex.: supermaioria de Membros Plenos ≥⅔ dos votos emitidos>_, seguida de um período de ratificação não inferior a _<duração, ex.: 30 dias>_. Propósitos secundários podem ser alterados por meio de uma decisão Estratégica. Qualquer mudança deve ser registrada no Histórico de Versões (Camada 6).
+O propósito, primário ou secundário, só pode ser alterado por meio de uma decisão Constitucional conforme definida na Matriz de Decisão (Camada 2), exigindo _<limiar, ex.: supermaioria de Membros Plenos ≥⅔ dos votos emitidos>_, seguida de um período de ratificação não inferior a _<duração, ex.: 30 dias>_. A mudança é executada pelo Protocolo de Mudanças (Camada 6) e registrada no Histórico de Versões (Camada 6).
 
 ---
 

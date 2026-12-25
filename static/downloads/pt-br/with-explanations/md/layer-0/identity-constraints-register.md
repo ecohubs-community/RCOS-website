@@ -27,18 +27,17 @@ Toda comunidade tem regras implícitas — "isso aqui a gente não faz". Regras 
 <details data-kind="instructions">
 <summary>Como preencher isto</summary>
 
-Cada restrição deve ser testável e aplicável através de um processo definido — não aspirações vagas. Categorias comuns do RCOS §2.4.2: limites éticos/comportamentais, pré-requisitos de participação, restrições culturais ou ecológicas inegociáveis. Consulte a Camada 4 para aplicação, a Camada 1 para consequências de participação.
+Liste cada restrição que afete a participação, o comportamento ou a governança; acrescente ou remova linhas conforme necessário. Cada uma deve ser testável: outra pessoa poderia olhar uma situação e dizer se ela foi cumprida. Escreva como. Evite aspirações vagas. Categorias comuns do RCOS §2.4.2: limites éticos ou comportamentais, pré-requisitos de participação, restrições culturais ou ecológicas inegociáveis.
 
 </details>
 
-1. _<Restrição 1, ex.: Membros não devem agir de formas que concentrem poder, extraiam valor ou causem dano a pessoas, à terra ou à integridade da governança.>_
-2. _<Restrição 2, ex.: A comunidade não pode ser usada como veículo para ganho financeiro especulativo — os mecanismos econômicos internos existem para reconhecer contribuição, não para gerar lucro.>_
-3. _<Restrição 3, ex.: Nenhum membro ou papel pode reivindicar autoridade que não tenha sido explicitamente concedida pelo sistema de governança.>_
-4. _<Restrição 4, ex.: A comunidade não deve causar dano líquido sustentado aos ecossistemas locais, à terra ou à biodiversidade.>_
-5. _<Restrição 5, ex.: O impacto ecológico deve ser considerado em todas as decisões significativas sobre recursos, terra e infraestrutura.>_
-6. _<Restrição 6, ex.: A camada estrutural da comunidade deve permanecer não-ideológica e não-normativa — ela fornece o andaime, não uma forma prescrita de viver.>_
-7. _<Restrição 7, ex.: Nenhum sistema específico de crença, espiritualidade, cultura ou ideologia política pode ser exigido como condição para a filiação ou participação.>_
-8. _<Restrição 8, ex.: A diversidade de abordagens à vida regenerativa é uma qualidade, não um problema.>_
+| ID | Categoria | Restrição | Como é verificada |
+|---|---|---|---|
+| IC-001 | _<ex.: Limite de conduta>_ | _<ex.: Nenhum membro usa violência, ameaças ou intimidação contra qualquer pessoa da comunidade.>_ | _<ex.: Um incidente relatado é analisado conforme o Protocolo de Responsabilização (Camada 4).>_ |
+| IC-002 | _<ex.: Limite ético>_ | _<ex.: A associação e os ativos compartilhados não são usados para ganho financeiro especulativo.>_ | _<ex.: A revisão anual da tesouraria confere transferências e vendas.>_ |
+| IC-003 | _<ex.: Pré-requisito de participação>_ | _<ex.: Todo membro conclui a integração sobre segurança e conflitos antes do fim do período de experiência.>_ | _<ex.: A conclusão é registrada no Registro de Estados de Associação (Camada 1).>_ |
+| IC-004 | _<ex.: Restrição ecológica>_ | _<ex.: O impacto ecológico é avaliado antes de cada decisão significativa sobre terra, recursos ou infraestrutura.>_ | _<ex.: O registro da decisão contém a avaliação.>_ |
+| IC-005 | _<ex.: Restrição cultural>_ | _<ex.: Nenhum sistema de crenças, espiritualidade, cultura ou ideologia política é exigido para a associação ou a participação.>_ | _<ex.: Os critérios de admissão não contêm nenhum critério desse tipo.>_ |
 
 ## Aplicação e Testabilidade
 
@@ -54,9 +53,11 @@ Uma restrição que não pode ser testada é uma restrição aplicada por quem t
 <details data-kind="instructions">
 <summary>Como preencher isto</summary>
 
-Para cada restrição acima (ou como política geral), descreva como uma violação é identificada e tratada. Consulte a Escada de Resolução de Conflitos (Camada 4) e qualquer papel responsável por monitoramento (Camada 5).
+Descreva como uma violação é identificada e tratada, para cada restrição ou como política geral. Consulte a Escada de Resolução de Conflitos e o Protocolo de Responsabilização (Camada 4) e qualquer papel responsável por monitoramento (Camada 5). A primeira frase vem do padrão; mantenha-a.
 
 </details>
+
+As restrições de identidade são aplicadas somente pelos processos definidos aqui, nunca de forma implícita ou informal.
 
 - _<Como as violações são detectadas e reportadas.>_
 - _<Qual processo da Camada 4 trata violações de qual classe de restrição.>_
@@ -69,11 +70,11 @@ Para cada restrição acima (ou como política geral), descreva como uma violaç
 <details data-kind="instructions">
 <summary>Como preencher isto</summary>
 
-Restrições de identidade são constitucionais — descreva o tipo de decisão, o quórum e o processo de ratificação exigidos para adicionar, remover ou alterar uma restrição.
+Preencha o limiar e o período de ratificação. O restante vem do padrão: uma mudança em uma restrição de identidade é uma decisão Constitucional.
 
 </details>
 
-Restrições de identidade só podem ser adicionadas, removidas ou alteradas através de uma decisão Constitucional, conforme definido na Matriz de Decisão (Camada 2), exigindo _<quórum>_ e um período de ratificação não inferior a _<duração>_. Qualquer mudança deve ser registrada no Histórico de Versões (Camada 6).
+As restrições de identidade só podem ser adicionadas, removidas ou alteradas por meio de uma decisão Constitucional conforme definida na Matriz de Decisão (Camada 2), exigindo _<limiar>_ e um período de ratificação não inferior a _<duração>_. A mudança é executada pelo Protocolo de Mudanças (Camada 6) e registrada no Histórico de Versões (Camada 6).
 
 ---
 

@@ -1,5 +1,5 @@
 lang: pt-br
-sourceHash: c6d3e526
+sourceHash: 05f4e37d
 sections:
   '5.1':
     inShort: Todo recurso que a comunidade governa está listado e marcado como comum ou privado, com quem cuida dele e como ele pode ser usado ou transferido.
@@ -167,7 +167,7 @@ templates:
       - Guardamos dinheiro de lado para um ano ruim — quanto, para que pode ser usado, e quem pode recorrer a ele? Se ainda não temos uma meta, digam isso.
       - Alguém pode contrair empréstimos, dar garantias ou fazer investimentos em nosso nome fora das contas do tesouro?
     examples:
-      - Não tomamos emprestado, não damos garantias e não fazemos investimentos, a menos que os membros plenos aprovem por votação Estratégica, e a dívida total nunca pode exceder seis meses de nossa renda habitual. Qualquer contrato ou custo recorrente que dure mais de um ano também precisa de uma votação Estratégica. Buscamos manter três meses de custos de operação em uma conta de reserva separada; ela só pode ser usada para reparos de emergência ou perda de renda, e cada retirada é informada na próxima assembleia de membros.
+      - Não tomamos emprestado, não damos garantias e não fazemos investimentos, a menos que os membros plenos aprovem por uma decisão Constitucional, e a dívida total nunca pode exceder seis meses de nossa renda habitual. Qualquer contrato ou custo recorrente que dure mais de um ano também precisa de uma decisão Constitucional. Buscamos manter três meses de custos de operação em uma conta de reserva separada; ela só pode ser usada para reparos de emergência ou perda de renda, e cada retirada é informada na próxima assembleia de membros.
   treasury-ruleset.conflict-of-interest-rules:
     question: O que alguém faz quando uma decisão sobre dinheiro o beneficiaria pessoalmente?
     prompts:

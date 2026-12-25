@@ -17,18 +17,19 @@
 
 *RCOS clauses: [2.4.1](https://rcos.ecohubs.community/standard/core/0.1/layer-0-identity-scope#2.4.1), [2.4.2](https://rcos.ecohubs.community/standard/core/0.1/layer-0-identity-scope#2.4.2), [2.4.3](https://rcos.ecohubs.community/standard/core/0.1/layer-0-identity-scope#2.4.3), [2.4.4](https://rcos.ecohubs.community/standard/core/0.1/layer-0-identity-scope#2.4.4)*
 
-1. _<Constraint 1, e.g. Members must not act in ways that concentrate power, extract value, or cause harm to people, land, or governance integrity.>_
-2. _<Constraint 2, e.g. The community may not be used as a vehicle for speculative financial gain — internal economic mechanisms exist to recognize contribution, not generate profit.>_
-3. _<Constraint 3, e.g. No member or role may claim authority that is not explicitly granted through the governance system.>_
-4. _<Constraint 4, e.g. The community must not cause sustained net harm to local ecosystems, land, or biodiversity.>_
-5. _<Constraint 5, e.g. Ecological impact must be considered in all significant resource, land, and infrastructure decisions.>_
-6. _<Constraint 6, e.g. The structural layer of the community must remain non-ideological and non-normative — it provides scaffolding, not a prescribed way of living.>_
-7. _<Constraint 7, e.g. No specific belief system, spirituality, culture, or political ideology may be required as a condition of membership or participation.>_
-8. _<Constraint 8, e.g. Diversity of approaches to regenerative living is a feature, not a problem.>_
+| ID | Category | Constraint | How it is tested |
+|---|---|---|---|
+| IC-001 | _<e.g. Behavioral boundary>_ | _<e.g. No member uses violence, threats, or intimidation against anyone in the community.>_ | _<e.g. A reported incident is reviewed under the Accountability Protocol (Layer 4).>_ |
+| IC-002 | _<e.g. Ethical boundary>_ | _<e.g. Membership and shared assets are not used for speculative financial gain.>_ | _<e.g. The yearly treasury review checks transfers and sales.>_ |
+| IC-003 | _<e.g. Participation prerequisite>_ | _<e.g. Every member completes the onboarding on safety and conflict before the trial period ends.>_ | _<e.g. Completion is recorded in the Membership State Registry (Layer 1).>_ |
+| IC-004 | _<e.g. Ecological constraint>_ | _<e.g. The ecological impact is assessed before every significant decision on land, resources, or infrastructure.>_ | _<e.g. The decision record contains the assessment.>_ |
+| IC-005 | _<e.g. Cultural constraint>_ | _<e.g. No belief system, spirituality, culture, or political ideology is required for membership or participation.>_ | _<e.g. The admission criteria contain no such criterion.>_ |
 
 ## Enforcement and Testability
 
 *RCOS clauses: [2.4.3](https://rcos.ecohubs.community/standard/core/0.1/layer-0-identity-scope#2.4.3), [2.4.4](https://rcos.ecohubs.community/standard/core/0.1/layer-0-identity-scope#2.4.4)*
+
+Identity constraints are enforced only through the processes defined here, never implicitly or informally.
 
 - _<How violations are detected and reported.>_
 - _<Which Layer 4 process handles violations of which class of constraint.>_
@@ -38,7 +39,7 @@
 
 *RCOS clauses: [2.4.1](https://rcos.ecohubs.community/standard/core/0.1/layer-0-identity-scope#2.4.1), [2.5.2](https://rcos.ecohubs.community/standard/core/0.1/layer-0-identity-scope#2.5.2)*
 
-Identity constraints may only be added, removed, or amended through a Constitutional decision as defined in the Decision Matrix (Layer 2), requiring _<threshold>_ and a ratification period of no less than _<duration>_. Any change must be recorded in the Version History (Layer 6).
+Identity constraints may only be added, removed, or amended through a Constitutional decision as defined in the Decision Matrix (Layer 2), requiring _<threshold>_ and a ratification period of no less than _<duration>_. The change is carried out through the Change Protocol (Layer 6) and recorded in the Version History (Layer 6).
 
 ---
 

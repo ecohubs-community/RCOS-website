@@ -27,19 +27,22 @@ Si "deberíamos aprender de esto" queda a criterio individual, las lecciones má
 <details data-kind="instructions">
 <summary>Cómo completar esto</summary>
 
-Enumera los eventos específicos que obligan a crear una entrada en el Registro de Aprendizajes. Indica quién es responsable del registro y la cadencia de síntesis.
+Los cuatro primeros eventos y la frase debajo de la lista provienen del estándar; mantenlos e indica qué significa para ti "importante". Añade otros eventos, indica quién es responsable del registro y fija la cadencia de síntesis.
 
 </details>
 
 Se DEBE añadir una entrada cuando ocurra cualquiera de los siguientes eventos:
 
-- _<Una decisión de gobernanza se revierte, se deshace, o se descubre que contradice otra regla adoptada.>_
+- Un fallo importante. _<Qué cuenta, p. ej. una falla que causó daño, confusión o quiebres repetidos del proceso.>_
+- Una adaptación importante. _<Qué cuenta, p. ej. un cambio que altera significativamente el funcionamiento de una capa.>_
+- Una reversión. _<Qué cuenta, p. ej. una decisión que se revierte, se deshace o contradice otra regla adoptada.>_
+- Un aprendizaje sistémico. _<Qué cuenta, p. ej. el mismo problema aparece por segunda vez en otro lugar.>_
 - _<Un experimento concluye (éxito, fracaso o terminación anticipada).>_
 - _<Un conflicto escala al paso de gobernanza de la Escalera de Resolución de Conflictos.>_
-- _<Se identifica un fallo estructural o sistémico que causó daño, confusión o quiebres repetidos del proceso.>_
-- _<Se adopta una adaptación importante de las operaciones comunitarias que cambia significativamente el funcionamiento de una capa.>_
 - _<Un cuasi-incidente: una situación que podría haber causado daño significativo pero fue detectada antes de que ocurriera.>_
 - _<Cualquier evento que la comunidad identifique colectivamente como digno de aprendizaje.>_
+
+> Los fallos y las adaptaciones importantes nunca se borran ni se ocultan. Los patrones de fallo repetidos llevan a una revisión estructural, no a culpar a individuos.
 
 _<Los ajustes operativos menores, las decisiones rutinarias y los asuntos individuales resueltos completamente en los primeros pasos de la Escalera de Resolución de Conflictos no requieren una entrada en el Registro de Aprendizajes.>_
 
@@ -67,7 +70,7 @@ La reflexión libre es valiosa, pero no se agrega. Un esquema consistente — de
 <details data-kind="instructions">
 <summary>Cómo completar esto</summary>
 
-Usa la plantilla de abajo para cada entrada. Cada campo impone una perspectiva distinta sobre el evento; no omitas el responsable de seguimiento.
+Usa la plantilla de abajo para cada entrada. Cada campo impone una perspectiva distinta sobre el evento; no omitas el responsable de seguimiento. La frase debajo de la plantilla proviene del estándar; mantenla.
 
 </details>
 
@@ -76,9 +79,11 @@ Usa la plantilla de abajo para cada entrada. Cada campo impone una perspectiva d
 
 - **Detonante:** <Qué ocurrió que motivó esta entrada>
 - **Capas/artefactos implicados:** <p. ej. Capa 2 — Protocolo de Gobernanza>
-- **Qué ocurrió:** <Narrativa breve>
-- **Señales que activaron la acción:** <Qué hizo visible el problema>
-- **Qué se cambió o intentó:** <Decisión, experimento o cambio de regla>
+- **Qué ocurrió y por qué fue importante:** <Narrativa breve>
+- **Señales, pruebas o umbrales que activaron la acción:** <Qué hizo visible el problema>
+- **Qué se cambió, se intentó o se detuvo:** <Decisión, experimento o cambio de regla>
 - **Resultado:** <Resultado tras la revisión, si se conoce>
 - **Responsable de seguimiento y fecha límite:** <Nombre / rol y fecha, o "ninguno">
 ```
+
+> Los miembros pueden leer las entradas según las reglas de acceso a la información del Manual de Operaciones (Capa 5).

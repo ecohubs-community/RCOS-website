@@ -1,5 +1,5 @@
 lang: fr
-sourceHash: '70c564af'
+sourceHash: '652c6e4f'
 title: Couche 0 – Identité & Périmètre
 head: '**Quel problème cette communauté existe-t-elle pour résoudre ?**'
 sections:
@@ -14,35 +14,45 @@ sections:
       Définit ce que la communauté gouverne et dont elle est responsable.
       Objectif : prévenir l'élargissement silencieux du périmètre et la confusion des pouvoirs.
 
-      * **Actifs physiques (terrain, bâtiments)**
-      * **Infrastructure partagée**
-      * **Activités économiques**
-      * **Entités juridiques**
+      * **Actifs (terrain, bâtiments, fonds, infrastructure partagée, entités juridiques)**
+      * **Domaines de décision**
+      * **Activités et responsabilités sous contrôle collectif**
       * **Limites géographiques ou numériques**
+      * **Ce qui est explicitement hors périmètre**
   invariants:
     title: '**Invariants**'
     md: |-
       Non-négociables explicitement définis.
-      Objectif : créer des limites strictes que même le consensus ne peut outrepasser à la légère.
+      Objectif : créer des limites strictes qu'aucune décision, aucun rôle ni aucune mesure d'urgence ne peut outrepasser.
 
-      * **Ce qui *ne peut pas* être modifié sans dissolution ou refondation**
+      * **Ce qui ne doit *jamais* être violé tant que c'est en vigueur**
+      * **Modifiable uniquement par le processus constitutionnel, jamais par une décision ordinaire**
 
       #### Exemples
 
       * « Le terrain ne peut pas être vendu »
       * « Cette communauté est non spéculative »
       * « Les règles de sécurité des enfants prévalent sur toutes les autres décisions »
+  identity-constraints:
+    title: '**Contraintes d''identité**'
+    md: |-
+      Limites déclarées qui influent sur qui peut participer, sur le comportement de chacun ou sur la gouvernance de la communauté.
+      Objectif : pas de règles non écrites sur qui fait partie de la communauté.
+
+      * **Limites éthiques ou comportementales**
+      * **Prérequis de participation**
+      * **Contraintes culturelles ou écologiques non négociables**
   artifacts:
     title: '**Artefacts**'
     md: |-
       * Charte de raison d'être
-        * Raison d'être principale (1 phrase)
+        * Exactement une raison d'être principale
         * Raisons d'être secondaires (liste délimitée)
         * Conditions de modification de la raison d'être
       * Déclaration de périmètre
-        * Ce qui relève de la gouvernance
+        * Ce qui relève de la gouvernance : actifs, domaines de décision, activités et responsabilités
         * Ce qui ne relève pas de la gouvernance
-        * Interfaces avec le monde extérieur
+        * La règle par défaut : ce qui n'est pas déclaré dans le périmètre est hors périmètre
       * Registre des invariants
         * Chaque invariant, listé explicitement
         * Le fait que les invariants s'appliquent à toutes les couches et priment sur toute autre règle
@@ -55,13 +65,15 @@ sections:
     title: '**Invariants de couche**'
     md: |-
       * **Invariant 0.1 : Raison d'être principale unique**
-        Une communauté DOIT avoir exactement une raison d'être principale à tout moment.
+        Une communauté doit avoir exactement une raison d'être principale à tout moment.
       * **Invariant 0.2 : Périmètre gouverné explicite**
-        Tous les actifs, domaines et responsabilités relevant de la gouvernance communautaire DOIVENT être explicitement déclarés.
+        Tous les actifs, domaines et responsabilités relevant de la gouvernance communautaire doivent être explicitement déclarés.
       * **Invariant 0.3 : Espace non gouverné déclaré**
         Tout ce qui n'est pas listé comme « dans le périmètre » est explicitement *hors périmètre* et n'est pas soumis à l'autorité de la communauté.
       * **Invariant 0.4 : Invariants protégés**
-        Les invariants déclarés ne peuvent pas être modifiés sans suivre le seuil constitutionnel le plus élevé ou sans dissolution.
+        Aucune décision, aucun rôle ni aucune mesure d'urgence ne peut outrepasser un invariant déclaré. Les invariants ne changent que par le processus de changement constitutionnel.
+      * **Invariant 0.5 : Pas de contraintes d'identité informelles**
+        Les contraintes qui touchent la participation, le comportement ou la gouvernance doivent être déclarées, vérifiables et appliquées uniquement par des processus définis.
 
       ## Règles d'explicitation
   must-be-explicit:
@@ -69,8 +81,10 @@ sections:
     md: |-
       * Raison d'être principale
       * Périmètre gouverné (actifs, domaines, autorité)
+      * Ce qui est hors périmètre
       * Invariants déclarés
-      * Conditions de modification de la raison d'être
+      * Contraintes d'identité, et comment elles sont vérifiées et appliquées
+      * Conditions de modification de la raison d'être, du périmètre, d'un invariant ou d'une contrainte d'identité
 
       **Pourquoi :** l'ambiguïté ici crée des prises de pouvoir silencieuses.
   may-be-explicit:

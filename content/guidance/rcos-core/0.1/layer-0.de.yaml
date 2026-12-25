@@ -1,5 +1,5 @@
 lang: de
-sourceHash: 1e9b7b71
+sourceHash: 2bb747f8
 sections:
   '2.1':
     inShort: Eure Gemeinschaft braucht einen Grund zu existieren, an dem sich jede andere Entscheidung messen lässt.
@@ -91,9 +91,9 @@ templates:
       - Wie viele Menschen müssen zustimmen, und wer zählt – alle Mitglieder, nur Vollmitglieder oder die, die abstimmen?
       - Wie lange müssen wir zwischen der Entscheidung und dem Inkrafttreten der Änderung warten?
       - Wo wird die Änderung festgehalten, damit die alte und die neue Formulierung beide sichtbar bleiben?
-      - Brauchen unsere sekundären Zwecke für eine Änderung die gleiche Hürde oder eine niedrigere?
+      - Sagen wir klar, dass auch die Änderung eines sekundären Zwecks eine konstitutionelle Entscheidung braucht?
     examples:
-      - Die Änderung des primären Zwecks ist eine konstitutionelle Entscheidung. Der Vorschlag muss 30 Tage vor der Abstimmung geteilt werden, und er wird nur mit mindestens zwei Dritteln der von Vollmitgliedern abgegebenen Stimmen angenommen, wobei mindestens die Hälfte aller Vollmitglieder abstimmen muss. Die Änderung tritt nach weiteren 30 Tagen in Kraft und wird zusammen mit der vorherigen Formulierung in unserer Versionshistorie festgehalten. Sekundäre Zwecke können durch eine gewöhnliche Gemeinschaftsentscheidung geändert werden.
+      - Die Änderung des primären Zwecks ist eine konstitutionelle Entscheidung. Der Vorschlag muss 30 Tage vor der Abstimmung geteilt werden, und er wird nur mit mindestens zwei Dritteln der von Vollmitgliedern abgegebenen Stimmen angenommen, wobei mindestens die Hälfte aller Vollmitglieder abstimmen muss. Die Änderung tritt nach weiteren 30 Tagen in Kraft und wird zusammen mit der vorherigen Formulierung in unserer Versionshistorie festgehalten. Dasselbe gilt für unsere sekundären Zwecke.
   purpose-charter.ratification-record:
     question: Wer hat diese Charta beschlossen, wann, und wie wurde entschieden?
   scope-declaration.in-scope-assets:
