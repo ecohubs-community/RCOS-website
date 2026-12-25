@@ -1,5 +1,5 @@
 lang: de
-sourceHash: '9706d5ba'
+sourceHash: 'fbbc24c4'
 title: Konfliktlösungsleiter
 preamble: |-
   - **Schicht:** 4 — Konflikt, Wiedergutmachung & Rechenschaftspflicht
@@ -18,18 +18,21 @@ sections:
         body: Ohne benannte Klassen wird jeder Streit gleich behandelt — oder schlimmer noch, je nach beteiligter Person unterschiedlich. Explizite Klassen legen den Einstiegspunkt, das Reaktionsfenster und den Dokumentationsaufwand von vornherein fest, sodass sicherheitskritische Angelegenheiten nicht stillschweigend über ein freundliches Gespräch abgehandelt und geringfügige Reibungen nicht zu einer formellen Überprüfung aufgebauscht werden können.
       instructions:
         summary: Wie du das ausfüllst
-        body: Lege für jede Klasse die Eintrittskriterien, die Einstiegsstufe in der Leiter, das anfängliche Reaktionsfenster und den Dokumentationsaufwand fest.
+        body: Die fünf Klassen und die Regeln unter der Tabelle stammen aus dem Standard; behalte sie bei. Lege für jede Klasse die Eintrittskriterien (woran ihr sie erkennt), die Priorität und das Reaktionsfenster, die Einstiegsstufe in der Leiter sowie fest, was dokumentiert wird und wer es sehen darf. Ihr könnt weitere Klassen ergänzen.
       m1:
         md: |-
-          | Klasse | Eintrittskriterien | Einstiegspunkt | Anfängliches Reaktionsfenster | Dokumentation |
+          | Klasse | Eintrittskriterien | Priorität und Reaktionsfenster | Lösungsweg (Einstiegsstufe) | Dokumentation und Vertraulichkeit |
           |---|---|---|---|---|
-          | _<Zwischenmenschlich>_ | _<Reibung zwischen Mitgliedern>_ | _<Stufe 1>_ | _<Fenster>_ | _<ab welcher Stufe>_ |
-          | _<Rollenbasiert>_ | _<Streit über Rollenausübung>_ | _<...>_ | _<...>_ | _<...>_ |
-          | _<Strukturell>_ | _<Streit über Governance-Prozesse>_ | _<...>_ | _<...>_ | _<...>_ |
-          | _<Ethischer / Pflichtverstoss>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
-          | _<Sicherheitskritisch>_ | _<glaubhaftes Sicherheitsrisiko, Nötigung, Missbrauch oder Drohungen>_ | _<überspringt frühere Stufen>_ | _<kurzes Fenster>_ | _<ab Eingang; sofortiges Handeln erlaubt>_ |
+          | **Zwischenmenschlich** — zwischen einzelnen Personen | _<z. B. Reibung zwischen Mitgliedern>_ | _<Fenster>_ | _<Stufe 1>_ | _<ab welcher Stufe; wer es sehen darf>_ |
+          | **Rollenbasiert** — Streit über Autorität, Verantwortung oder Mandat | _<z. B. Streit über Rollenausübung>_ | _<...>_ | _<...>_ | _<...>_ |
+          | **Strukturell** — systemische Anreize, Regeln oder Ressourcenverteilung | _<z. B. Streit über Governance-Prozesse>_ | _<...>_ | _<...>_ | _<...>_ |
+          | **Ethischer Verstoß oder Grenzverletzung** — Verletzung erklärter Normen, des Geltungsbereichs oder von Sicherheitsgrenzen | _<z. B. Verstoß gegen eine Pflicht aus der Mitgliedschaftsvereinbarung>_ | _<...>_ | _<...>_ | _<...>_ |
+          | **Sicherheitskritisch** — glaubhafte Sicherheitsrisiken, Nötigung, Missbrauch oder Drohungen | _<wann ein Risiko als glaubhaft gilt>_ | _<kurzes Fenster>_ | _<überspringt frühere Stufen>_ | _<ab Eingang; wer es sehen darf>_ |
       m2:
-        md: '> Sicherheitskritische Konflikte setzen Teilnahmerechte, Rollenkontinuität und betriebliche Zweckmässigkeit ausser Kraft.'
+        md: |-
+          > Ein Konflikt mit glaubhaften Sicherheitsrisiken, Nötigung, Missbrauch oder Drohungen wird immer als sicherheitskritisch eingestuft und löst die erhöhten Schutzmaßnahmen weiter unten aus.
+          > Körperliche und psychische Sicherheit sowie der Schutz von Kindern gehen Teilnahmerechten, Rollenkontinuität und Rufschutz vor.
+          > Einen Konflikt falsch einzustufen oder die Einstufung zu vermeiden, ist ein Prozessfehler und wird überprüft.
   resolution-ladder-steps:
     title: Stufen der Lösungsleiter
     blocks:
@@ -38,15 +41,22 @@ sections:
         body: Die meisten Konflikte sind niedrigschwellig und lassen sich am besten zwischen den Beteiligten lösen; alles in eine formelle Überprüfung zu zwingen würde Vertrauen zerstören und das Governance-System überfluten. Eine Leiter passt den Prozessaufwand an das Streitgewicht an — zuerst ein privates Gespräch, dann ein moderierter Dialog, eine schriftliche Dokumentation nur bei Bedarf, eine Governance-Abstimmung nur wenn alles andere scheitert. Ausserdem wird die Eskalation zu einem strukturellen Recht, statt einem Gefallen, der von der Person mit der meisten sozialen Macht gewährt wird.
       instructions:
         summary: Wie du das ausfüllst
-        body: 'Definiere jede Leiterstufe: wer beteiligt ist, was passiert, das Zeitfenster und die Eskalationsregel. Halte die frühen Stufen leicht und vertraulich; reserviere die formelle Überprüfung für spätere Stufen.'
+        body: 'Beschreibe zuerst, wie ein Konflikt eingebracht wird. Definiere dann jede Leiterstufe: wer beteiligt ist, was passiert, das Zeitfenster und die Eskalationsregel. Halte die frühen Stufen leicht und vertraulich; reserviere die formelle Überprüfung für spätere Stufen. Wie viele Stufen es gibt, entscheidet ihr. Die Regeln unter der Liste und dass eine Trennung dem Austritts- & Trennungsprotokoll folgt, stammen aus dem Standard; behalte sie bei.'
       m1:
+        md: '**Einen Konflikt einbringen:** _<wie und bei wem ein Mitglied einen Konflikt einbringt; wo er erfasst wird; wer den Eingang bis wann bestätigt; wie die Parteien benachrichtigt und zur Teilnahme eingeladen werden.>_'
+      m2:
         md: |-
           1. **Direktes Gespräch** — _<Parteien versuchen, die Sache privat zu klären; Zeitfenster; Ergebnisregeln.>_
           2. **Moderierter Dialog** — _<Moderator*in leitet das Gespräch; Vertraulichkeit; Zeitfenster; Ergebnisregeln.>_
           3. **Rechenschafts-Eingang** — _<formelle schriftliche Dokumentation wird eröffnet; Eingaben; Zeitfenster; Ergebnisregeln.>_
           4. **Rechenschafts-Überprüfung** — _<strukturierte Überprüfung; beide Parteien anwesend; schriftliche Empfehlung; Zeitfenster; Ergebnisregeln.>_
           5. **Governance-Entscheidung** — _<minimalnotwendige Offenlegung gegenüber Vollmitgliedern; Beratungsfrist; Abstimmungsverfahren und Schwellenwert.>_
-          6. **Trennungsprozess** — _<koordiniert mit dem Austritts- & Trennungsprotokoll; Mindest-Sperrfrist für erneute Bewerbung.>_
+          6. **Trennungsprozess** — folgt dem Austritts- & Trennungsprotokoll (Schicht 1). _<Mindest-Sperrfrist für erneute Bewerbung.>_
+      m3:
+        md: |-
+          > Jedes Mitglied kann diesen Prozess nutzen, unabhängig von sozialem Status, Dienstalter, Charisma oder Nähe zu Entscheidungstragenden.
+          > Ein ungelöster Konflikt durchläuft diese Stufen weiter und umgeht nie die Entscheidungsmatrix (Schicht 2).
+          > Einen ungelösten Konflikt zu ignorieren, zu unterdrücken oder zu normalisieren, ist ein Verstoß gegen dieses System.
   non-response-withdrawal-and-deadlock:
     title: Nichtreaktion, Rückzug und Pattsituation
     blocks:
@@ -112,17 +122,19 @@ sections:
         body: Ein Prozess allein schützt nicht die Partei mit weniger Macht. Vergeltung, böswillige Beschwerden, befangene Moderation und ungeprüfte Sicherheitsrisiken können ein ansonsten gutes Verfahren aushebeln. Schutzmassnahmen sind die Sicherheitsnetze, die die Leiter funktionsfähig halten, wenn Anreize gegen ehrliche Meldungen wirken.
       instructions:
         summary: Wie du das ausfüllst
-        body: Lege für jede Schutzmassnahme die Regel und die Konsequenz bei Verstoss fest. Fälle mit Machtgefälle benötigen einen eigenen Eingangskanal.
+        body: Lege für jede Schutzmaßnahme die Regel und die Konsequenz bei Verstoß fest. Die Sätze ohne Platzhalter stammen aus dem Standard; behalte sie bei. Ihr entscheidet, welche erhöhten Schutzmaßnahmen bei einem Machtgefälle gelten, zum Beispiel ein eigener Eingangskanal.
       m1:
         md: |-
-          - **Vergeltungsschutz:** _<Vergeltung gegen ein Mitglied, das in gutem Glauben einen Konflikt meldet, ist selbst Grund für ein Rechenschaftsverfahren.>_
+          - **Vergeltungsschutz:** Niemand erfährt Vergeltung dafür, ein Anliegen vorzubringen, Mediation zu verlangen, auszusagen oder Belege vorzulegen oder an einer Überprüfung oder einem Widerspruch teilzunehmen. _<Folge von Vergeltung, z. B. Grund für ein Rechenschaftsverfahren.>_
           - **Böswillige Beschwerden:** _<Vorsätzlich falsche Beschwerden können ein Rechenschaftsverfahren gegen die beschwerdeführende Person auslösen.>_
           - **Interessenkonflikt der Moderation:** _<siehe Auswahl und Ersetzung der Moderation.>_
-          - **Prozesspause:** _<Jede Partei darf den Prozess einmal für bis zu X Tage per schriftlicher Mitteilung pausieren.>_
-          - **Sicherheitskritische Sofortmassnahme:** _<Die Moderation darf eine vorübergehende Zugangsbeschränkung bis zur Überprüfung empfehlen; Überprüfungsfenster.>_
-          - **Machtgefälle — separater Eingangskanal:** _<Wenn ein Machtgefälle besteht, darf das betroffene Mitglied die Eingabe direkt an ein anderes Gremium als die standardmässige Moderation richten.>_
+          - **Prozesspause:** _<Jede Partei darf den Prozess einmal für bis zu X Tage per schriftlicher Mitteilung pausieren; nicht in sicherheitskritischen Fällen.>_
+          - **Sicherheitskritische Sofortmaßnahme:** _<welche Schutzmaßnahmen vor Abschluss des Prozesses ergriffen werden dürfen, z. B. vorübergehende Trennung, eingeschränkter Zugang oder Aussetzung einer Rolle; wer entscheidet; wann sie überprüft werden.>_
+          - **Machtgefälle:** Hat eine Partei mehr Macht als die andere, gelten immer erhöhte Schutzmaßnahmen. _<Welche, z. B. externe Moderation, ein separater Eingangskanal, Einschränkung der Rollenautorität oder höhere Beweisanforderungen vor Sanktionen.>_
           - **Rollensuspendierung während der Überprüfung:** _<Vollmitglieder dürfen die delegierte Autorität einer Rolleninhaberin oder eines Rolleninhabers während der Überprüfung vorübergehend aussetzen, ohne dass dies einen erzwungenen Austritt darstellt.>_
       m2:
+        md: '> Schutzmaßnahmen für die Sicherheit gehen Teilnahmerechten, Rollenkontinuität und betrieblicher Zweckmäßigkeit vor.'
+      m3:
         md: '---'
   ratification-record:
     title: Ratifizierungsprotokoll

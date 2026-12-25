@@ -1,5 +1,5 @@
 lang: de
-sourceHash: 'ae128422'
+sourceHash: '3ac0f7d4'
 title: Lernprotokoll
 preamble: |-
   - **Schicht:** 6 — Evolution & Anpassung
@@ -18,29 +18,32 @@ sections:
         body: Wenn „daraus sollten wir lernen" dem individuellen Ermessen überlassen wird, sind die härtesten Lektionen — jene, die mit Konflikten, Scheitern oder Peinlichkeit verbunden sind — am ehesten diejenigen, die undokumentiert bleiben. Die konkreten Ereignisse zu benennen, die einen Eintrag erzeugen MÜSSEN, nimmt die Frage aus dem Moment heraus und stellt sicher, dass unbequeme Erkenntnisse festgehalten werden, anstatt stillschweigend unter den Tisch zu fallen.
       instructions:
         summary: Wie du das ausfüllst
-        body: Liste die konkreten Ereignisse auf, die einen Eintrag im Lernprotokoll verpflichtend machen. Benenne, wer das Protokoll pflegt, und den Rhythmus der Zusammenfassung.
+        body: Die ersten vier Ereignisse und der Satz unter der Liste stammen aus dem Standard; behalte sie bei und lege fest, was „größer“ für euch bedeutet. Ergänze weitere Ereignisse, benenne, wer das Protokoll pflegt, und lege den Rhythmus der Zusammenfassung fest.
       m1:
         md: 'Ein Eintrag MUSS erstellt werden, wenn eines der folgenden Ereignisse eintritt:'
       m2:
         md: |-
-          - _<Eine Governance-Entscheidung wird rückgängig gemacht, zurückgenommen oder steht im Widerspruch zu einer anderen verabschiedeten Regel.>_
+          - Ein größeres Versagen. _<Was zählt, z. B. ein Ausfall, der Schaden, Verwirrung oder wiederholten Prozesszusammenbruch verursacht hat.>_
+          - Eine größere Anpassung. _<Was zählt, z. B. eine Änderung, die die Funktionsweise einer Schicht erheblich verändert.>_
+          - Eine Rücknahme. _<Was zählt, z. B. eine Entscheidung, die rückgängig gemacht oder zurückgenommen wird oder einer anderen verabschiedeten Regel widerspricht.>_
+          - Eine systemische Erkenntnis. _<Was zählt, z. B. dasselbe Problem taucht an anderer Stelle ein zweites Mal auf.>_
           - _<Ein Experiment wird abgeschlossen (Erfolg, Misserfolg oder vorzeitiger Abbruch).>_
           - _<Ein Konflikt eskaliert bis zur Governance-Stufe der Konfliktlösungsleiter.>_
-          - _<Ein strukturelles oder systemisches Versagen wird identifiziert, das Schaden, Verwirrung oder wiederholten Prozesszusammenbruch verursacht hat.>_
-          - _<Eine wesentliche Anpassung der Gemeinschaftsabläufe wird verabschiedet, die die Funktionsweise einer Schicht erheblich verändert.>_
           - _<Ein Beinahe-Vorfall: eine Situation, die erheblichen Schaden hätte verursachen können, aber rechtzeitig erkannt wurde.>_
           - _<Jedes Ereignis, das die Gemeinschaft gemeinsam als lernwürdig einstuft.>_
       m3:
-        md: _<Kleinere betriebliche Anpassungen, Routineentscheidungen und individuelle Probleme, die in den frühen Stufen der Konfliktlösungsleiter vollständig gelöst werden, erfordern keinen Eintrag im Lernprotokoll.>_
+        md: '> Größeres Versagen und größere Anpassungen werden nie gelöscht oder verborgen. Wiederholte Fehlermuster führen zu einer strukturellen Überprüfung, nicht zu individueller Schuldzuweisung.'
       m4:
-        md: '**Verantwortlichkeit:** _<Rolle, die dafür verantwortlich ist, dass Einträge erstellt und gepflegt werden.>_'
+        md: _<Kleinere betriebliche Anpassungen, Routineentscheidungen und individuelle Probleme, die in den frühen Stufen der Konfliktlösungsleiter vollständig gelöst werden, erfordern keinen Eintrag im Lernprotokoll.>_
       m5:
-        md: '**Zusammenfassungsrhythmus:** _<Das Lernprotokoll wird beim Reflexions- & Lerntreffen überprüft; die benannte Rolle bereitet eine kurze Zusammenfassung der Einträge seit der letzten Überprüfung vor und weist auf wiederkehrende Muster hin.>_'
+        md: '**Verantwortlichkeit:** _<Rolle, die dafür verantwortlich ist, dass Einträge erstellt und gepflegt werden.>_'
       m6:
-        md: '---'
+        md: '**Zusammenfassungsrhythmus:** _<Das Lernprotokoll wird beim Reflexions- & Lerntreffen überprüft; die benannte Rolle bereitet eine kurze Zusammenfassung der Einträge seit der letzten Überprüfung vor und weist auf wiederkehrende Muster hin.>_'
       m7:
-        md: _Noch keine Einträge. Der erste Eintrag wird hinzugefügt, wenn das erste lernrelevante Ereignis eintritt._
+        md: '---'
       m8:
+        md: _Noch keine Einträge. Der erste Eintrag wird hinzugefügt, wenn das erste lernrelevante Ereignis eintritt._
+      m9:
         md: '---'
   entry-format:
     title: Eintragsformat
@@ -50,7 +53,7 @@ sections:
         body: Freie Reflexion ist wertvoll, lässt sich aber nicht aggregieren. Ein einheitliches Schema — Auslöser, Signale, was sich geändert hat, Ergebnis, Verantwortliche*r für die Nachverfolgung — ermöglicht es, Einträge über Jahre hinweg nach wiederkehrenden Mustern zu durchsuchen und einzelne Vorfälle in strukturelle Erkenntnisse umzuwandeln. Es zwingt außerdem jeden Eintrag, eine verantwortliche Person zu benennen, damit Lernen nicht bei „wir haben es bemerkt" endet.
       instructions:
         summary: Wie du das ausfüllst
-        body: Verwende die unten stehende Vorlage für jeden Eintrag. Jedes Feld erzwingt einen anderen Blickwinkel auf das Ereignis; überspringe nicht die verantwortliche Person für die Nachverfolgung.
+        body: Verwende die unten stehende Vorlage für jeden Eintrag. Jedes Feld erzwingt einen anderen Blickwinkel auf das Ereignis; überspringe nicht die verantwortliche Person für die Nachverfolgung. Der Satz unter der Vorlage stammt aus dem Standard; behalte ihn bei.
       m1:
         md: |-
           ```markdown
@@ -58,9 +61,11 @@ sections:
 
           - **Auslöser:** <Was ist passiert, das diesen Eintrag veranlasst hat>
           - **Betroffene Schichten/Artefakte:** <z. B. Schicht 2 — Governance-Protokoll>
-          - **Was geschehen ist:** <Kurze Beschreibung>
-          - **Signale, die zum Handeln geführt haben:** <Woran das Problem sichtbar wurde>
-          - **Was geändert oder versucht wurde:** <Entscheidung, Experiment oder Regeländerung>
+          - **Was geschehen ist und warum es wichtig war:** <Kurze Beschreibung>
+          - **Signale, Belege oder Schwellen, die zum Handeln geführt haben:** <Woran das Problem sichtbar wurde>
+          - **Was geändert, versucht oder beendet wurde:** <Entscheidung, Experiment oder Regeländerung>
           - **Ergebnis:** <Resultat nach Überprüfung, falls bekannt>
           - **Verantwortliche*r für Nachverfolgung und Frist:** <Name / Rolle und Datum, oder „keine">
           ```
+      m2:
+        md: '> Mitglieder können Einträge gemäß den Regeln zum Informationszugang im Betriebshandbuch (Schicht 5) lesen.'

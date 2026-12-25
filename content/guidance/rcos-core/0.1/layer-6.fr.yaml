@@ -1,5 +1,5 @@
 lang: fr
-sourceHash: 6ed5c6a7
+sourceHash: 203ab925
 sections:
   '8.1':
     inShort: Changer les règles suit son propre processus écrit. Chaque proposition dit ce qu'elle change, qui en décide, et comment elle sera réexaminée.
@@ -85,9 +85,9 @@ templates:
       - 'Pour chaque type de décision : quelle est la durée minimale pendant laquelle une proposition doit rester ouverte à la discussion avant de pouvoir être décidée ?'
       - Où la discussion a-t-elle lieu, afin que les membres absents, malades ou occupés puissent quand même lire et répondre ?
       - Pour les changements Constitutionnels, combien de temps dure la période de ratification après l'adoption du vote, et que peuvent faire les membres pendant ce temps ?
-      - Si certains petits changements ne nécessitent aucun délai d'attente, comment les membres peuvent-ils quand même les voir et demander un réexamen complet ensuite ? (Les changements urgents font l'objet de leur propre question.)
+      - Si certains petits changements ne nécessitent aucune période de discussion, comment les membres les voient-ils avant leur entrée en vigueur, et comment peuvent-ils demander un réexamen complet ? (Les changements urgents font l'objet de leur propre question.)
     examples:
-      - Les changements Opérationnels ne nécessitent aucun délai d'attente mais sont publiés dans le canal des changements pendant 7 jours, durant lesquels tout membre peut demander un réexamen complet. Les propositions Stratégiques restent ouvertes au moins 14 jours, dont une assemblée générale, avant une décision. Les propositions Constitutionnelles nécessitent au moins 30 jours de discussion et, après l'adoption du vote, une période de ratification de 14 jours pendant laquelle tout Membre à part entière peut demander un second vote.
+      - Les changements Opérationnels ne nécessitent aucune période de discussion mais sont publiés dans le canal des changements 7 jours avant leur entrée en vigueur, durant lesquels tout membre peut demander un réexamen complet. Les propositions Stratégiques restent ouvertes au moins 14 jours, dont une assemblée générale, avant une décision. Les propositions Constitutionnelles nécessitent au moins 30 jours de discussion et, après l'adoption du vote, une période de ratification de 14 jours pendant laquelle tout Membre à part entière peut demander un second vote.
   change-protocol.adoption-and-publication:
     question: Lorsqu'un changement est adopté, comment tout le monde l'apprend-il, et à partir de quand s'applique-t-il ?
     prompts:

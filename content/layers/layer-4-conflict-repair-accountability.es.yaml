@@ -1,5 +1,5 @@
 lang: es
-sourceHash: 'c46a457d'
+sourceHash: '48d2d88b'
 title: Capa 4 - Conflicto, Reparación y Responsabilidad
 head: '**Qué sucede cuando las cosas se rompen.**'
 sections:
@@ -9,7 +9,8 @@ sections:
       * Interpersonal  
       * Basado en roles  
       * Estructural  
-      * Violaciones de límites éticos
+      * Violaciones éticas o de límites
+      * Crítico para la seguridad: cualquier conflicto con un riesgo de seguridad creíble, coerción, abuso o amenazas, con salvaguardas reforzadas
   repair-mechanisms:
     title: Mecanismos de reparación
     md: |-
@@ -26,8 +27,8 @@ sections:
   artifacts:
     title: Artefactos
     md: |-
-      * Escalera de Resolución de Conflictos  
-      * Protocolo de Responsabilidad
+      * Escalera de Resolución de Conflictos: cómo se clasifican y escalan los conflictos, las etapas de resolución, cómo se elige a quien facilita, quién accede a los registros y las salvaguardas inmediatas en casos críticos para la seguridad
+      * Protocolo de Rendición de Cuentas: investigación y decisión, debido proceso y protección contra represalias, reparación y sanciones proporcionales, apelaciones y la conexión con la salida y la separación (Capa 1)
   layer-invariants:
     title: Invariantes de la Capa
     md: |-
@@ -41,26 +42,26 @@ sections:
         Los procesos restaurativos deben intentarse antes de las sanciones, excepto en casos críticos para la seguridad.
 
       * **Invariante 4.4: La seguridad prevalece sobre la participación**  
-        La seguridad física, psicológica y la protección infantil prevalecen sobre todos los derechos de participación.
+        La seguridad física, psicológica y la protección infantil prevalecen sobre los derechos de participación, la continuidad de los roles y la preocupación por la reputación.
   explicitness-rules:
     title: Reglas de Explicitud
     md: |-
       #### **DEBE ser explícito**
 
       * Clasificación de conflictos  
-      * Proceso mínimo de reparación  
-      * Mecanismos de protección  
-      * Umbrales de separación
+      * Proceso mínimo de resolución y escalamiento  
+      * Salvaguardas y protección contra represalias  
+      * Umbrales de sanción, reparación y separación
 
       **Por qué:** evitar el conflicto no es neutralidad; es un fallo estructural.
 
       #### **PUEDE ser explícito**
 
       * Estilos de mediación  
-      * Selección de facilitadores  
+      * Preferencias de selección de facilitadores más allá de las salvaguardas mínimas  
       * Prácticas restaurativas
 
       #### **DEBE permanecer opcional**
 
       * Normas de expresión emocional  
-      * Encuadre terapéutico o espiritual
+      * Encuadre terapéutico, espiritual o ideológico

@@ -1,5 +1,5 @@
 lang: es
-sourceHash: '84b6ba41'
+sourceHash: '3e1fa704'
 title: Capa 6 - Evolución & Adaptación
 head: '**Cómo cambia el sistema sin colapsar.**'
 sections:
@@ -22,27 +22,29 @@ sections:
   artifacts:
     title: '**Artefactos**'
     md: |-
-      * Protocolo de cambios
-      * Historial de versiones
+      * Protocolo de Cambios: cómo se proponen, clasifican, revisan, adoptan y revierten los cambios, incluidos los cambios de emergencia y los experimentos
+      * Historial de Versiones: cada cambio adoptado, qué versión está en vigor y dónde se guardan las versiones sustituidas
+      * Registro de Aprendizajes: fallos importantes, adaptaciones, reversiones y aprendizajes sistémicos, con un responsable de seguimiento
   layer-invariants:
     title: '**Invariantes de la Capa**'
     md: |-
       * **Invariante 6.1: El cambio es posible pero restringido**
-        Ningún componente del sistema está congelado para siempre, pero ningún cambio es instantáneo.
+        Ningún componente del sistema está congelado para siempre, pero ningún cambio es instantáneo, implícito o imposible de revisar.
       * **Invariante 6.2: Los cambios están versionados**
         Los cambios de reglas DEBEN estar documentados, fechados y ser trazables.
       * **Invariante 6.3: Los experimentos son reversibles**
-        Todos los experimentos DEBEN definir alcance, duración y condiciones de reversión.
+        Todos los experimentos deben estar acotados en el tiempo, etiquetados como experimentales y definir alcance, duración y condiciones de reversión.
       * **Invariante 6.4: El aprendizaje se captura**
-        Los fallos importantes y las adaptaciones DEBEN ser registrados y accesibles.
+        Los fallos importantes y las adaptaciones deben ser registrados y accesibles, no borrados ni ocultados.
   explicitness-rules:
     title: '**Reglas de explicitud**'
     md: |-
       #### **DEBE ser explícito**
 
-      * Cómo cambian las reglas
-      * Proceso de versionado y revisión
-      * Límites de los experimentos
+      * Cómo cambian las reglas y quién decide
+      * Versionado, autoridad y proceso de revisión
+      * Alcance, duración y condiciones de reversión de los experimentos
+      * Condiciones y límites de los cambios de emergencia
       * Mecanismos de reversión
 
       **Por qué:** los sistemas que no pueden cambiar se pudren o explotan.

@@ -1,5 +1,5 @@
 lang: es
-sourceHash: c6d3e526
+sourceHash: 05f4e37d
 sections:
   '5.1':
     inShort: Todos los recursos que gobierna la comunidad están listados y marcados como comunes o privados, con quién los administra y cómo se pueden usar o transferir.
@@ -167,7 +167,7 @@ templates:
       - '¿Guardamos dinero para un año malo: cuánto, para qué se puede usar y quién puede recurrir a él? Si todavía no tenemos un objetivo, dilo.'
       - ¿Puede alguien pedir préstamos, dar garantías o hacer inversiones en nuestro nombre fuera de las cuentas de tesorería?
     examples:
-      - No pedimos préstamos, no damos garantías ni hacemos inversiones salvo que los miembros plenos lo aprueben por voto Estratégico, y la deuda total nunca puede superar seis meses de nuestros ingresos habituales. Cualquier contrato o costo recurrente que dure más de un año también necesita un voto Estratégico. Queremos mantener tres meses de gastos de funcionamiento en una cuenta de reserva aparte; solo se puede usar para reparaciones de emergencia o pérdida de ingresos, y cada retirada se informa en la siguiente asamblea general.
+      - No pedimos préstamos, no damos garantías ni hacemos inversiones salvo que los miembros plenos lo aprueben por una decisión Constitucional, y la deuda total nunca puede superar seis meses de nuestros ingresos habituales. Cualquier contrato o costo recurrente que dure más de un año también necesita una decisión Constitucional. Queremos mantener tres meses de gastos de funcionamiento en una cuenta de reserva aparte; solo se puede usar para reparaciones de emergencia o pérdida de ingresos, y cada retirada se informa en la siguiente asamblea general.
   treasury-ruleset.conflict-of-interest-rules:
     question: ¿Qué hace alguien cuando una decisión sobre dinero le beneficiaría personalmente?
     prompts:

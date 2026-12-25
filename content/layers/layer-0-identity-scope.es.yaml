@@ -1,5 +1,5 @@
 lang: es
-sourceHash: '70c564af'
+sourceHash: '652c6e4f'
 title: Capa 0 - Identidad y Alcance
 head: '**¿Qué problema existe para resolver esta comunidad?**'
 sections:
@@ -14,35 +14,45 @@ sections:
       Define lo que la comunidad gobierna y de lo que es responsable.
       Propósito: prevenir la expansión silenciosa de alcance y la confusión de poder.
 
-      * **Activos físicos (terrenos, edificios)**
-      * **Infraestructura compartida**
-      * **Actividades económicas**
-      * **Entidades legales**
+      * **Activos (terrenos, edificios, fondos, infraestructura compartida, entidades legales)**
+      * **Dominios de decisión**
+      * **Actividades y responsabilidades bajo control colectivo**
       * **Límites geográficos o digitales**
+      * **Lo que queda explícitamente fuera del alcance**
   invariants:
     title: '**Invariantes**'
     md: |-
       No negociables definidos explícitamente.
-      Propósito: crear límites duros que ni siquiera el consenso puede anular de forma casual.
+      Propósito: crear límites duros que ninguna decisión, rol o medida de emergencia puede anular.
 
-      * **Lo que *no se puede* cambiar sin disolución o reinicio**
+      * **Lo que *nunca* debe violarse mientras esté en vigor**
+      * **Solo cambia mediante el proceso constitucional, nunca por una decisión ordinaria**
 
       #### Ejemplos
 
       * "El terreno no puede venderse"
       * "Esta comunidad es no especulativa"
       * "Las reglas de seguridad infantil prevalecen sobre todas las demás decisiones"
+  identity-constraints:
+    title: '**Restricciones de identidad**'
+    md: |-
+      Límites declarados que afectan a quién puede participar, cómo se comportan las personas o cómo se gobierna la comunidad.
+      Propósito: que no haya reglas no escritas sobre quién pertenece.
+
+      * **Límites éticos o de conducta**
+      * **Requisitos de participación**
+      * **Restricciones culturales o ecológicas no negociables**
   artifacts:
     title: '**Artefactos**'
     md: |-
       * Carta de Propósito
-        * Propósito principal (1 oración)
+        * Exactamente un propósito principal
         * Propósitos secundarios (lista acotada)
         * Condiciones para cambiar el propósito
       * Declaración de Alcance
-        * Lo que está dentro de la gobernanza
+        * Lo que está dentro de la gobernanza: activos, dominios de decisión, actividades y responsabilidades
         * Lo que está fuera de la gobernanza
-        * Interfaces con el mundo externo
+        * La regla por defecto: lo que no se declara dentro del alcance queda fuera
       * Registro de Invariantes
         * Cada invariante, enumerada explícitamente
         * Que las invariantes se aplican en todas las capas y prevalecen sobre cualquier otra regla
@@ -55,13 +65,15 @@ sections:
     title: '**Invariantes de Capa**'
     md: |-
       * **Invariante 0.1: Propósito principal único**
-        Una comunidad DEBE tener exactamente un propósito principal en cualquier momento dado.
+        Una comunidad debe tener exactamente un propósito principal en cualquier momento dado.
       * **Invariante 0.2: Alcance gobernado explícito**
-        Todos los activos, dominios y responsabilidades bajo gobernanza comunitaria DEBEN ser declarados explícitamente.
+        Todos los activos, dominios y responsabilidades bajo gobernanza comunitaria deben ser declarados explícitamente.
       * **Invariante 0.3: Espacio no gobernado declarado**
         Todo lo que no esté listado como "dentro del alcance" está explícitamente *fuera del alcance* y no está sujeto a la autoridad comunitaria.
       * **Invariante 0.4: Invariantes protegidas**
-        Las invariantes declaradas no pueden modificarse sin seguir el umbral constitucional más alto o la disolución.
+        Ninguna decisión, rol o medida de emergencia puede anular una invariante declarada. Las invariantes solo cambian mediante el proceso de cambio constitucional.
+      * **Invariante 0.5: Sin restricciones de identidad informales**
+        Las restricciones que afectan a la participación, el comportamiento o la gobernanza deben estar declaradas, ser verificables y aplicarse solo mediante procesos definidos.
 
       ## Reglas de Explicitud
   must-be-explicit:
@@ -69,8 +81,10 @@ sections:
     md: |-
       * Propósito principal
       * Alcance gobernado (activos, dominios, autoridad)
+      * Lo que queda fuera del alcance
       * Invariantes declaradas
-      * Condiciones para el cambio de propósito
+      * Restricciones de identidad, y cómo se verifican y se aplican
+      * Condiciones para cambiar el propósito, el alcance, una invariante o una restricción de identidad
 
       **Por qué:** la ambigüedad aquí genera apropiaciones silenciosas de poder.
   may-be-explicit:

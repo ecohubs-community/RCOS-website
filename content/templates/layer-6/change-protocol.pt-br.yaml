@@ -1,5 +1,5 @@
 lang: pt-br
-sourceHash: '244155aa'
+sourceHash: '6ade64d2'
 title: Protocolo de Mudanças
 preamble: |-
   - **Camada:** 6 — Evolução e Adaptação
@@ -18,18 +18,19 @@ sections:
         body: Uma mudança que chega como uma ideia vaga no chat não pode ser avaliada, questionada ou revertida mais tarde. Forçar toda proposta a passar pelo mesmo formato mínimo — artefatos afetados, justificativa, riscos, reversão — transforma uma opinião em um artefato revisável e torna impossível passar uma mudança de regra pela comunidade por acidente.
       instructions:
         summary: Como preencher
-        body: Declare quem pode propor, onde as propostas são submetidas e os campos de conteúdo obrigatórios. Conecte isso ao Protocolo de Governança (Camada 2).
+        body: Declare quem pode propor e onde as propostas são submetidas. Conecte isso ao Protocolo de Governança (Camada 2). Os itens sem espaço para preencher vêm do padrão; mantenha-os. Os demais são acréscimos úteis.
       m1:
         md: '_<Qualquer Membro Pleno pode propor uma mudança em qualquer artefato RCOS. Declare o canal de submissão.>_ Toda proposta deve incluir:'
       m2:
         md: |-
-          - _<Resumo da mudança.>_
-          - _<Camadas e artefatos afetados (com links).>_
-          - _<Tipo de decisão (Operacional / Estratégica / Constitucional).>_
-          - _<Justificativa.>_
-          - _<Riscos e mitigações.>_
-          - _<Plano de reversão.>_
-          - _<Data de vigência proposta.>_
+          - _<Resumo da mudança e por que ela é necessária.>_
+          - Artefatos, camadas e seções afetados (com links).
+          - Se é uma mudança permanente ou um experimento com prazo definido.
+          - Tipo de decisão e caminho de decisão autorizado (conforme a Matriz de Decisão, Camada 2).
+          - Efeito pretendido, escopo e riscos conhecidos.
+          - Data de vigência e período de transição, se houver.
+          - O que precisa ser migrado em papéis, acordos ou registros existentes.
+          - _<Plano de reversão e o que o acionaria.>_
   how-proposals-are-classified:
     title: Como as Propostas São Classificadas
     blocks:
@@ -38,14 +39,16 @@ sections:
         body: Nem toda mudança merece a mesma fricção. Correções de erros de digitação não deveriam exigir uma supermaioria; mudanças constitucionais não deveriam passar silenciosamente. Mapear propostas para tipos de decisão — e elevar casos ambíguos por padrão — torna o custo de uma mudança proporcional ao seu raio de impacto e protege a Camada 0 de ser erodida por pequenos movimentos.
       instructions:
         summary: Como preencher
-        body: Defina o que se enquadra em cada tipo de decisão. Declare a regra de elevação padrão para casos ambíguos.
+        body: Defina o que se enquadra em Operacional e Estratégica, de forma coerente com a Matriz de Decisão. O que conta como Constitucional e as regras abaixo da lista vêm do padrão; mantenha-os.
       m1:
         md: |-
           - **Operacional:** _<correções de redação, formatação, atualizações menores de conteúdo; não exige votação; executada pelo papel responsável dentro dos limites delegados.>_
-          - **Estratégica:** _<mudanças no conteúdo das Camadas 1–5 que afetam direitos, processos ou estruturas dos membros.>_
-          - **Constitucional:** _<mudanças na Camada 0 (propósito, escopo, invariantes) ou no próprio sistema de governança (Camada 2).>_
+          - **Estratégica:** _<mudanças no conteúdo das Camadas 1, 3, 4 ou 5 que afetam direitos, processos ou estruturas dos membros.>_
+          - **Constitucional:** mudanças na Camada 0 (propósito, escopo, invariantes, restrições de identidade) ou no próprio sistema de governança (Camada 2).
       m2:
-        md: '> Se a classificação não for clara, ela é elevada por padrão ao tipo de maior impacto.'
+        md: |-
+          > Se a classificação não for clara, ela é elevada por padrão ao tipo de maior impacto.
+          > Toda proposta é uma mudança permanente ou um experimento com prazo definido. Os experimentos seguem a seção Experimentos, abaixo.
   review-and-deliberation:
     title: Revisão e Deliberação
     blocks:
@@ -54,12 +57,14 @@ sections:
         body: Sem um piso para o tempo de deliberação, qualquer mudança pode ser apressada em um dia tranquilo em que poucos membros estão prestando atenção. Mínimos obrigatórios — mais longos para mudanças de maior impacto — garantem que membros que estejam viajando, doentes ou simplesmente ocupados ainda tenham uma chance real de ler, objetar ou aparecer.
       instructions:
         summary: Como preencher
-        body: Defina períodos mínimos de deliberação para cada tipo de decisão e um período de ratificação para mudanças Constitucionais.
+        body: Defina períodos mínimos de deliberação para cada tipo de decisão e um período de ratificação para mudanças Constitucionais. Mudanças Operacionais podem dispensar deliberação, mas os membros precisam poder vê-las e questioná-las. A frase abaixo da lista vem do padrão; mantenha-a.
       m1:
         md: |-
-          - **Operacional:** _<não exige deliberação.>_
+          - **Operacional:** _<não exige deliberação; publicada X dias antes de entrar em vigor.>_
           - **Estratégica:** _<deliberação mínima de X dias; espaço de deliberação.>_
           - **Constitucional:** _<deliberação mínima de Y dias; período de ratificação de Z dias após a aprovação da votação.>_
+      m2:
+        md: '> Nenhuma mudança entra em vigor de forma instantânea ou implícita, e toda mudança pode ser revisada.'
   adoption-and-publication:
     title: Adoção e Publicação
     blocks:
@@ -68,15 +73,18 @@ sections:
         body: Uma votação que passa mas nunca é registrada é o mesmo que nenhuma votação — e pior, cria uma lacuna em que quem se lembra do resultado é quem o define. Etapas de publicação rígidas e ordenadas fecham essa lacuna e tornam "o que foi adotado" uma questão de registro, não de memória.
       instructions:
         summary: Como preencher
-        body: Declare as etapas ordenadas que devem ocorrer após a aprovação de uma proposta. Inclua limites de tempo e a obrigação de histórico de versões.
+        body: Declare as etapas ordenadas, com prazos, que devem ocorrer após a aprovação de uma proposta. A entrada no Histórico de Versões e a frase abaixo da lista vêm do padrão; mantenha-as.
       m1:
         md: 'Quando uma proposta é aprovada:'
       m2:
         md: |-
           1. _<Arquivo da proposta movido para o arquivo de propostas aprovadas em até X dias.>_
           2. _<Artefatos afetados atualizados em até X dias.>_
-          3. _<Entrada de histórico de versão adicionada.>_
+          3. Uma entrada é adicionada ao Histórico de Versões. _<Por quem, em até X dias.>_
           4. _<Campos de status atualizados nos artefatos afetados.>_
+          5. _<Todos os membros são informados do que muda e a partir de quando.>_
+      m3:
+        md: '> Mudanças de regras informais, não documentadas ou "subentendidas" não são válidas.'
   rejection:
     title: Rejeição
     blocks:
@@ -101,7 +109,7 @@ sections:
         body: Se novas regras pudessem silenciosamente reescrever acordos existentes, a participação como membro perderia o sentido — aquilo com o que você se comprometeu poderia ser mudado por baixo dos panos. Regras explícitas de transição garantem que direitos não sejam reduzidos retroativamente e que pessoas operando sob as regras antigas tenham tempo e aviso antes que o terreno mude.
       instructions:
         summary: Como preencher
-        body: Declare as regras que protegem os atuais ocupantes de papéis, membros e registros quando uma mudança de regra entra em vigor.
+        body: Declare as regras que protegem os atuais ocupantes de papéis, membros e registros quando uma mudança de regra entra em vigor, e como as regras antigas são retiradas. A primeira frase abaixo da lista vem do padrão; mantenha-a e defina o que alto impacto significa para vocês.
       m1:
         md: 'Quando uma mudança de regra afeta papéis, acordos ou registros existentes:'
       m2:
@@ -110,6 +118,9 @@ sections:
           - _<Os direitos dos membros existentes não podem ser reduzidos sem consentimento ou uma votação Constitucional.>_
           - _<Registros anteriores à mudança não são alterados retroativamente, a menos que isso faça parte explícita da proposta.>_
           - _<Um período de transição pode ser definido na própria proposta.>_
+          - _<Como as regras antigas são retiradas: a partir de quando deixam de valer e se regras antigas e novas convivem por um tempo.>_
+      m3:
+        md: '**Mudanças irreversíveis ou de alto impacto** têm um período de deliberação ou revisão mais longo, um limiar de decisão mais alto quando apropriado e uma declaração explícita dos riscos. _<O que conta como alto impacto; quanto tempo a mais; qual limiar.>_'
   rollback:
     title: Reversão
     blocks:
@@ -118,9 +129,13 @@ sections:
         body: Uma mudança que não pode ser desfeita pelo mesmo caminho que a criou é uma armadilha. Exigir que a reversão use o tipo de decisão original mantém a porta aberta para correção sem permitir que um único membro silenciosamente reverta uma decisão de nível comunitário chamando-a de "correção".
       instructions:
         summary: Como preencher
-        body: Declare que a reversão usa o mesmo tipo de decisão e processo da adoção original.
+        body: Declare como as mudanças adotadas são revisadas e como são ajustadas ou revertidas. Usar o mesmo tipo de decisão e processo da adoção original é um bom padrão. A última frase vem do padrão; mantenha-a.
       m1:
+        md: '**Revisão das mudanças adotadas:** _<quando e por quem uma mudança adotada é avaliada, ex.: após X meses; o que leva a um ajuste ou a uma reversão, ex.: dano, instabilidade ou uma concentração de poder não intencional.>_'
+      m2:
         md: _<Qualquer decisão aprovada pode ser revertida pelo mesmo processo que a original. Qualquer Membro Pleno pode acionar uma nova votação ao submeter uma objeção fundamentada por escrito que não foi considerada durante a deliberação original. A reversão usa o mesmo tipo de decisão da original.>_
+      m3:
+        md: '> Quando possível, uma mudança reversível é preferida a uma irreversível.'
   emergency-changes:
     title: Mudanças de Emergência
     blocks:
@@ -129,21 +144,22 @@ sections:
         body: Alguns danos se desenrolam mais rápido do que uma votação pode ser convocada. Um caminho de emergência estreito e bem protegido permite que a comunidade responda a falhas genuínas de segurança ou de plataforma sem entregar a ninguém um mecanismo geral de override. O ciclo obrigatório de relato, revisão e ratificação-ou-reversão é o que impede que poderes emergenciais se tornem poderes ordinários.
       instructions:
         summary: Como preencher
-        body: Defina as condições sob as quais uma mudança de emergência pode ser feita, quem pode fazê-la e o ciclo obrigatório de relatar-revisar-ratificar-ou-reverter.
+        body: Se vocês não permitem mudanças de emergência, declare isso e apague o restante. Caso contrário, defina quem pode fazê-las e em quais condições. O texto fora dos espaços para preencher vem do padrão; mantenha-o e complete os prazos e os órgãos.
       m1:
         md: 'Uma mudança operacional de emergência pode ser feita por _<papel>_ apenas se todas as seguintes condições forem atendidas:'
       m2:
         md: |-
           1. _<Ação imediata necessária para prevenir dano à segurança ou falha de plataforma.>_
           2. _<Uma votação dos Membros Plenos não pode ser convocada a tempo.>_
-          3. _<A mudança não anula um invariante da Camada 0.>_
+          3. A mudança não anula um invariante da Camada 0.
       m3:
         md: 'Mudanças de emergência devem ser:'
       m4:
         md: |-
           - _<Relatadas a todos os Membros Plenos em até X horas.>_
-          - _<Revisadas na próxima reunião comunitária.>_
-          - _<Ratificadas por meio do tipo de decisão apropriado em até Y dias, ou revertidas automaticamente.>_
+          - Limitadas no tempo desde o início. _<Duração máxima, ex.: X dias.>_
+          - Revisadas posteriormente. _<Por quem e quando, ex.: na próxima reunião comunitária.>_
+          - Ratificadas ou revertidas. _<Por qual tipo de decisão e em quantos dias; ex.: reversão automática após Y dias.>_
   experiments:
     title: Experimentos
     blocks:
@@ -152,14 +168,16 @@ sections:
         body: A comunidade precisa de uma forma de testar coisas novas sem ter que adotá-las permanentemente para testá-las. Experimentos criam esse espaço — mas só se forem limitados no tempo, rotulados e com expiração automática. Sem essas salvaguardas, um "experimento" se torna a forma mais rápida de instalar uma regra permanente sem deliberação real.
       instructions:
         summary: Como preencher
-        body: Defina as regras que todo experimento deve satisfazer. Faça referência ao Modelo de Experimento para o formato completo de submissão.
+        body: Declare quem pode propor um experimento e sua duração máxima, e faça referência ao Modelo de Experimento para o formato completo de submissão. As regras sem espaço para preencher vêm do padrão; mantenha-as. Se vocês não permitem experimentos, declare isso.
       m1:
-        md: _<Qualquer Membro Pleno pode propor um experimento com prazo definido por meio de decisão Estratégica. Veja o Modelo de Experimento para os campos obrigatórios.>_
+        md: '_<Quem pode propor um experimento e como ele é decidido, ex.: qualquer Membro Pleno por meio de decisão Estratégica; duração máxima, ex.: X meses. Veja o Modelo de Experimento para os campos obrigatórios.>_'
       m2:
         md: |-
-          - _<Experimentos expiram automaticamente ao final de sua duração definida, a menos que sejam explicitamente renovados por uma nova proposta.>_
-          - _<Todos os artefatos afetados por um experimento devem ser explicitamente rotulados como experimentais durante o período.>_
-          - _<Suspensão por segurança: se um experimento introduzir um risco credível de segurança, coerção ou dano contínuo, uma suspensão de emergência pode ser invocada conforme Mudanças de Emergência acima.>_
+          - Todo experimento define seu escopo (o que muda e o que não muda), sua duração e pontos de revisão, os critérios de sucesso e de falha, as condições e o processo de reversão, e quem pode iniciá-lo, estendê-lo, modificá-lo ou encerrá-lo.
+          - Um experimento nunca anula um invariante da Camada 0 nem contorna as regras de governança da Camada 2.
+          - Todos os artefatos afetados são explicitamente rotulados como experimentais.
+          - Todo experimento tem uma data de expiração fixa e termina nela, a menos que uma decisão autorizada o renove.
+          - Se um experimento trouxer risco de segurança, coerção ou dano contínuo, ele é suspenso ou encerrado imediatamente por uma ação de proteção e revisado depois. _<Quem pode tomar a ação de proteção.>_
           - _<Resultados e aprendizados são registrados no Registro de Aprendizado.>_
       m3:
         md: '---'

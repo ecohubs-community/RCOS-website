@@ -1,12 +1,12 @@
 lang: de
-sourceHash: '2fd212fc'
+sourceHash: '233fc654'
 title: Sitzungsvorlagen
 preamble: |-
   - **Schicht:** 5 — Betrieb & Koordination
   - **Status:** Vorlage — an eure Gemeinschaft anpassen
   - **RCOS-Referenz:** [§7.2](rcos:§7.2), [§7.6](rcos:§7.6)
 
-  > Sitzungsvorlagen legen Zweck, Entscheidungsbereich, Beschlussfähigkeit und Struktur jedes Sitzungstyps fest. Eine Sitzung ohne festgelegte Vorlage wird mit der Zeit Befugnisse ansammeln, die sie nicht haben sollte. Passt diese Vorlagen an und fügt Sitzungstypen hinzu oder entfernt sie, wie es eure Gemeinschaft braucht.
+  > Sitzungsvorlagen legen Zweck, Entscheidungsbereich, Beschlussfähigkeit und Struktur jedes Sitzungstyps fest. Eine Sitzung ohne festgelegte Vorlage wird mit der Zeit Befugnisse ansammeln, die sie nicht haben sollte. Passt diese Vorlagen an eure Gemeinschaft an. Der Standard verlangt, dass Betrieb, Governance, Koordination, Reflexion und Konfliktbearbeitung alle abgedeckt sind; ihr könnt Typen zusammenlegen oder weitere hinzufügen.
 
   ---
 sections:
@@ -18,7 +18,7 @@ sections:
         body: 'Die tägliche Koordination braucht einen regelmäßigen Rhythmus, keine Ad-hoc-Improvisation. Die operative Sitzung ist der Herzschlag der Gemeinschaft — ein vorhersehbarer Raum, um laufende Arbeit zu prüfen, Hindernisse sichtbar zu machen und kleine operative Entscheidungen zu treffen. Entscheidend ist: Hier fallen nur operative Entscheidungen; strategische und konstitutionelle laufen über den Governance-Prozess, sodass die Sitzung nicht stillschweigend Befugnisse ansammeln kann, die sie nicht hat.'
       instructions:
         summary: Wie ihr das ausfüllt
-        body: Legt Zweck, Entscheidungsbereich, erforderliche und optionale Teilnehmende, Rhythmus, Dauer und Moderationsregeln fest. Beschränkt den Entscheidungsbereich auf ausschließlich operative Entscheidungen.
+        body: Legt Zweck, Entscheidungsbereich, erforderliche und optionale Teilnehmende, Rhythmus, Dauer und Moderationsregeln fest. Beschränkt den Entscheidungsbereich auf ausschließlich operative Entscheidungen. Der Hinweis unter der Liste gilt für alle Sitzungstypen und stammt aus dem Standard; behaltet ihn bei.
       m1:
         md: |-
           - **Zweck:** _<laufende Arbeit prüfen, Aufgaben koordinieren, Hindernisse sichtbar machen, operative Entscheidungen treffen.>_
@@ -29,8 +29,10 @@ sections:
           - **Zeitlimit:** _<z. B. maximal 90 Minuten.>_
           - **Moderation:** _<Moderationsrolle; Vertretungsregel.>_
       m2:
-        md: '### Agenda-Struktur'
+        md: '> **Für alle Sitzungstypen:** Keine Sitzung entscheidet über ihren festgelegten Entscheidungsbereich hinaus oder umgeht die Autoritätsgrenzen aus Schicht 2. Sitzungszeit zählt zu den Belastungsgrenzen im Betriebshandbuch.'
       m3:
+        md: '### Agenda-Struktur'
+      m4:
         md: |-
           1. **Check-in** _<Dauer>_
           2. **Offene Aufgaben prüfen** _<Dauer>_
@@ -39,25 +41,27 @@ sections:
           5. **Operative Entscheidungen** _<Dauer>_
           6. **Nächste Schritte und Verantwortliche** _<Dauer>_
           7. **Check-out** _<Dauer; optional>_
-      m4:
-        md: '### Notizen und Protokoll'
       m5:
+        md: '### Notizen und Protokoll'
+      m6:
         md: |-
           - **Datum:**
           - **Moderation:**
           - **Anwesende:**
           - **Notizen:**
-      m6:
-        md: '### Entscheidungsprotokoll (falls zutreffend)'
+          - **Veröffentlicht unter / bis wann:** _<Ablageort; Frist; wer es lesen darf>_
       m7:
+        md: '### Entscheidungsprotokoll (falls zutreffend)'
+      m8:
         md: |-
           - **Entscheidungstyp:** Operativ
+          - **Entscheidungsbereich:** _<laut Entscheidungsmatrix>_
           - **Befugnis:** _<Rolleninhaber:in laut Entscheidungsmatrix>_
-          - **Mechanismus / Schwelle:** Delegierte Befugnis
+          - **Mechanismus / Schwelle:** _<laut Entscheidungsmatrix, z. B. delegierte Befugnis>_
           - **Ergebnis:** _<was entschieden wurde>_
           - **Gültig ab:**
           - **Abgelegt unter:** _<Ablageort>_
-      m8:
+      m9:
         md: '---'
   meeting-type-governance:
     title: 'Sitzungstyp: Governance'
@@ -67,11 +71,11 @@ sections:
         body: Wenn eine Sitzung gleichzeitig diskutieren und entscheiden kann, bestimmen diejenigen, die gerade im Raum sind — ungeachtet der Quorum- oder Befugnisregeln. Die Trennung von Beratung und verbindlicher Abstimmung wahrt die Integrität der Entscheidungsmatrix und stellt sicher, dass abwesende Mitglieder trotzdem mitabstimmen können.
       instructions:
         summary: Wie ihr das ausfüllt
-        body: Diese Sitzung berät über aktive Vorschläge während ihrer Beratungsphase. Die verbindliche Entscheidung erfolgt über den Governance-Prozess gemäß der Entscheidungsmatrix.
+        body: Legt fest, ob diese Sitzung nur über aktive Vorschläge berät oder auch die verbindliche Entscheidung trifft; beides muss zur Entscheidungsmatrix passen. Eine getrennte Abstimmung lässt auch Abwesende teilnehmen.
       m1:
         md: |-
-          - **Zweck:** Beratung über einen aktiven Vorschlag während seiner Beratungsphase.
-          - **Entscheidungsbereich:** Nur Beratung — die verbindliche Entscheidung erfolgt über den Governance-Prozess gemäß der Entscheidungsmatrix.
+          - **Zweck:** _<Beratung über einen aktiven Vorschlag während seiner Beratungsphase.>_
+          - **Entscheidungsbereich:** _<z. B. nur Beratung; die verbindliche Entscheidung fällt in einer getrennten Abstimmung gemäß der Entscheidungsmatrix.>_
           - **Erforderliche Teilnehmende:** _<alle Vollmitglieder eingeladen; Antragsteller:in muss anwesend sein.>_
           - **Optionale Teilnehmende:** _<wer beobachten darf.>_
           - **Rhythmus:** _<nach Bedarf während der Beratungsphasen.>_
@@ -94,13 +98,15 @@ sections:
           - **Moderation:**
           - **Anwesende:**
           - **Notizen:**
+          - **Veröffentlicht unter / bis wann:** _<Ablageort; Frist; wer es lesen darf>_
       m6:
         md: '### Entscheidungsprotokoll'
       m7:
         md: |-
           - **Vorschlags-Referenz:** _<Link zum Vorschlag>_
           - **Entscheidungstyp:** _<Strategisch / Konstitutionell>_
-          - **Befugnis:** Vollmitglieder (kollektiv)
+          - **Entscheidungsbereich:** _<laut Entscheidungsmatrix>_
+          - **Befugnis:** _<autorisiertes Gremium laut Entscheidungsmatrix>_
           - **Mechanismus / Schwelle:** _<Abstimmungsmechanismus + Schwelle>_
           - **Ergebnis:** _<Angenommen / Abgelehnt / Vertagt>_
           - **Gültig ab:**
@@ -141,6 +147,8 @@ sections:
           - **Moderation:**
           - **Anwesende:**
           - **Notizen:**
+          - **Veröffentlicht unter / bis wann:** _<Ablageort; Frist; wer es lesen darf>_
+          - **Getroffene operative Entscheidungen (falls vorhanden):** _<Format des Entscheidungsprotokolls der operativen Sitzung verwenden>_
       m6:
         md: '---'
   meeting-type-reflection-learning:
@@ -157,6 +165,7 @@ sections:
           - **Zweck:** Erfahrungen auswerten, Muster erkennen, Erkenntnisse festhalten, Einsichten ins Framework zurückspielen.
           - **Entscheidungsbereich:** Kann Änderungsvorschläge hervorbringen; keine direkte Entscheidungsbefugnis, sofern nicht in der Entscheidungsmatrix festgelegt.
           - **Erforderliche Teilnehmende:** _<alle Vollmitglieder eingeladen.>_
+          - **Optionale Teilnehmende:** _<wer teilnehmen darf, z. B. Mitglieder auf Probe oder Gäste.>_
           - **Rhythmus:** _<vierteljährlich.>_
           - **Zeitlimit:** _<z. B. maximal 90 Minuten.>_
           - **Moderation:** _<Moderationsrolle.>_
@@ -179,6 +188,7 @@ sections:
           - **Moderation:**
           - **Anwesende:**
           - **Notizen:**
+          - **Veröffentlicht unter / bis wann:** _<Ablageort; Frist; wer es lesen darf>_
           - **Ausgelöste Lernprotokoll-Einträge:** _<Liste oder „keine">_
           - **Hinzugefügte zukünftige Vorschläge:** _<Liste oder „keine">_
       m6:
@@ -190,7 +200,7 @@ sections:
         note: ; siehe auch Schicht 4 — [Konfliktlösungsleiter](rcos:§6.2)
       rationale:
         summary: Warum ein eigener Sitzungstyp für Konflikte?
-        body: 'Konfliktarbeit hat Regeln, die andere Sitzungen nicht haben: Vertraulichkeit, Moderator:innen-Auswahl, die die Parteipräferenzen umgeht, Schutz vor Vergeltung und eingeschränkte Protokollierung. Die operative Vorlage für eine Konfliktsitzung zu verwenden, würde stillschweigend all diese Regeln verletzen. Eine eigene Vorlage macht den unterschiedlichen Rahmen ab der ersten Minute sichtbar.'
+        body: 'Konfliktarbeit hat Regeln, die andere Sitzungen nicht haben: Vertraulichkeit, Moderator:innen-Auswahl nach den Regeln von Schicht 4, Schutz vor Vergeltung und eingeschränkte Protokollierung. Die operative Vorlage für eine Konfliktsitzung zu verwenden, würde stillschweigend all diese Regeln verletzen. Eine eigene Vorlage macht den unterschiedlichen Rahmen ab der ersten Minute sichtbar.'
       instructions:
         summary: Wie ihr das ausfüllt
         body: Verwendet diese Vorlage nur für moderierte Sitzungen gemäß den Stufen 2–4 der Konfliktlösungsleiter. Datenschutz- und Moderator:innen-Auswahlregeln werden durch Schicht 4 geregelt, nicht durch die Sitzung selbst.
@@ -198,11 +208,11 @@ sections:
         md: |-
           - **Zweck:** Lösung auf einer definierten Stufe der Konfliktlösungsleiter moderieren (Stufen 2–4).
           - **Entscheidungsbereich:** Erarbeitet Reparaturpläne, Vereinbarungen oder Eskalationsentscheidungen; verbindliche Ergebnisse erfordern die in der Konfliktlösungsleiter und der Entscheidungsmatrix festgelegte Befugnis.
-          - **Erforderliche Teilnehmende:** Konfliktparteien; zugewiesene:r Moderator:in (gemäß den Auswahlregeln der Konfliktlösungsleiter).
-          - **Optionale Teilnehmende:** Eine Vertrauensperson, mit schriftlicher gegenseitiger Zustimmung aller Parteien.
+          - **Erforderliche Teilnehmende:** Konfliktparteien, getrennt, wo die Sicherheit es verlangt; zugewiesene:r Moderator:in (gemäß den Auswahlregeln der Konfliktlösungsleiter).
+          - **Optionale Teilnehmende:** _<z. B. jede Partei darf eine Vertrauensperson mitbringen.>_
           - **Rhythmus:** Nach Bedarf; ausgelöst durch Eingangsverfahren.
           - **Zeitlimit:** _<typischerweise 60–90 Minuten; Moderator:in kann verlängern.>_
-          - **Moderation:** Auswahl gemäß Konfliktlösungsleiter (Schicht 4) — nicht von den Parteien selbst gewählt.
+          - **Moderation:** Auswahl gemäß Konfliktlösungsleiter (Schicht 4).
       m2:
         md: '> **Datenschutzhinweis:** Aufzeichnungen aus diesem Sitzungstyp unterliegen den Datenschutz- und Informationszugangsregelungen der Konfliktlösungsleiter (Schicht 4). Sie werden standardmäßig nicht im allgemeinen Mitgliederprotokoll veröffentlicht.'
       m3:
@@ -230,7 +240,7 @@ sections:
           - **Ergebnis:** _<Einigung erzielt / Eskalation auf nächste Stufe / Vertagt>_
           - **Vereinbarte Maßnahmen (falls vorhanden):**
           - **Eskalationsziel (falls zutreffend):**
-          - **Zugang:** Nur Parteien und Moderator:in; Offenlegung gegenüber Vollmitgliedern nur bei Eskalation auf die Governance-Stufe.
+          - **Zugang:** _<wer dieses Protokoll lesen darf, wie in der Konfliktlösungsleiter festgelegt>_
       m8:
         md: '---'
   ratification-record:

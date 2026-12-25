@@ -18,25 +18,45 @@ sections:
       Defines what the community governs and is responsible for.
       Purpose: prevent silent scope creep and power confusion.
 
-      * **Physical assets (land, buildings)**
-      * **Shared infrastructure**
-      * **Economic activities**
-      * **Legal entities**
+      * **Assets (land, buildings, funds, shared infrastructure, legal entities)**
+      * **Domains of decision-making**
+      * **Activities and responsibilities under collective control**
       * **Geographic or digital boundaries**
+      * **What is explicitly out of scope**
   - id: invariants
     title: '**Invariants**'
-    md: "Explicitly defined non-negotiables.\nPurpose: create hard limits that even consensus cannot override casually.\n\n* **What\_*cannot*\_be changed without dissolution or reboot**\n\n#### Examples\n\n* “Land cannot be sold”\n* “This community is non-speculative”\n* “Children’s safety rules override all other decisions”"
+    md: |-
+      Explicitly defined non-negotiables.
+      Purpose: create hard limits that no decision, role, or emergency measure can override.
+
+      * **What must *never* be violated while it is in force**
+      * **Changed only through the constitutional process, never by an ordinary decision**
+
+      #### Examples
+
+      * “Land cannot be sold”
+      * “This community is non-speculative”
+      * “Children’s safety rules override all other decisions”
+  - id: identity-constraints
+    title: '**Identity Constraints**'
+    md: |-
+      Declared boundaries that affect who can take part, how people behave, or how the community is governed.
+      Purpose: no unwritten rules about who belongs.
+
+      * **Ethical or behavioral boundaries**
+      * **Participation prerequisites**
+      * **Non-negotiable cultural or ecological constraints**
   - id: artifacts
     title: '**Artifacts**'
     md: |-
       * Purpose Charter
-        * Primary purpose (1 sentence)
+        * Exactly one primary purpose
         * Secondary purposes (bounded list)
         * Conditions for changing purpose
       * Scope Declaration
-        * What is inside governance
+        * What is inside governance: assets, decision domains, activities, and responsibilities
         * What is outside governance
-        * Interfaces with the external world
+        * The default rule: anything not declared in scope is out of scope
       * Invariants Register
         * Every invariant, listed explicitly
         * That invariants apply across all layers and override any other rule
@@ -47,10 +67,30 @@ sections:
         * Conditions for changing a constraint
   - id: layer-invariants
     title: '**Layer Invariants**'
-    md: "* **Invariant 0.1: Single primary purpose**\n  A community must have exactly one primary purpose at any given time.\n* **Invariant 0.2: Explicit governed scope**\n  All assets, domains, and responsibilities under community governance must be explicitly declared.\n* **Invariant 0.3: Declared non-governed space**\n  Anything not listed as “in scope” is explicitly\_*out of scope*\_and not subject to community authority.\n* **Invariant 0.4: Protected invariants**\n  Declared invariants cannot be changed without following the highest constitutional threshold or dissolution.\n\n## Explicitness Rules"
+    md: |-
+      * **Invariant 0.1: Single primary purpose**
+        A community must have exactly one primary purpose at any given time.
+      * **Invariant 0.2: Explicit governed scope**
+        All assets, domains, and responsibilities under community governance must be explicitly declared.
+      * **Invariant 0.3: Declared non-governed space**
+        Anything not listed as “in scope” is explicitly *out of scope* and not subject to community authority.
+      * **Invariant 0.4: Protected invariants**
+        No decision, role, or emergency measure can override a declared invariant. Invariants change only through the constitutional change process.
+      * **Invariant 0.5: No informal identity constraints**
+        Constraints that affect participation, behavior, or governance must be declared, testable, and enforced only through defined processes.
+
+      ## Explicitness Rules
   - id: must-be-explicit
     title: MUST be explicit
-    md: "* Primary purpose\n* Governed scope (assets, domains, authority)\n* Declared invariants\n* Conditions for purpose change\n\n**Why:**\_ambiguity here creates silent power grabs."
+    md: |-
+      * Primary purpose
+      * Governed scope (assets, domains, authority)
+      * What is out of scope
+      * Declared invariants
+      * Identity constraints, and how they are tested and enforced
+      * Conditions for changing the purpose, the scope, an invariant, or an identity constraint
+
+      **Why:** ambiguity here creates silent power grabs.
   - id: may-be-explicit
     title: MAY be explicit
     md: |-

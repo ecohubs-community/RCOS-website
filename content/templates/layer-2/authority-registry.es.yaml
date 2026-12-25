@@ -1,5 +1,5 @@
 lang: es
-sourceHash: '9d4ebab4'
+sourceHash: '2dde435c'
 title: Registro de Autoridades
 preamble: |-
   - **Capa:** 2 — Gobernanza y Lógica de Decisión
@@ -18,7 +18,7 @@ sections:
         body: La autoridad que no se registra explícitamente se llena por defecto — por quien lleva más tiempo, habla más fuerte o controla las llaves. Un registro único que nombre cada rol, delimite su alcance, establezca sus límites y vincule su base a un acto de delegación hace que la acción no autorizada sea detectable e impide que la autoridad se derive del carisma, la antigüedad o la propiedad.
       instructions:
         summary: Cómo rellenar esto
-        body: Para cada rol, órgano o círculo que posea autoridad, enumera el alcance de autoridad, los límites estrictos, la duración del mandato y la base (estado de membresía, acto de delegación, etc.). El cuerpo colectivo de Miembros Plenos es en sí mismo una autoridad y pertenece a esta tabla.
+        body: Para cada rol, órgano o círculo que posea autoridad, enumera el alcance de autoridad, los límites estrictos, la duración del mandato y la base (estado de membresía, acto de delegación, etc.). El cuerpo colectivo de Miembros Plenos es en sí mismo una autoridad y pertenece a esta tabla. Si permites autoridad temporal o de emergencia, añade una fila con su límite de tiempo y quién la revisa. Las reglas del final provienen del estándar; mantenlas.
       m1:
         md: |-
           | Rol / Órgano | Alcance de autoridad | Límites | Duración del mandato | Base |
@@ -28,9 +28,10 @@ sections:
           | _<p. ej. Responsable de Finanzas>_ | _<alcance>_ | _<límites — tope de gasto>_ | _<duración>_ | _<base>_ |
           | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
       m2:
-        md: '> **Recusación por conflicto de intereses:** Un titular de rol no PUEDE ejercer su autoridad delegada en ninguna decisión en la que tenga un interés personal directo. En tales casos, la decisión se escala a través del proceso de gobernanza.'
+        md: '> **Recusación por conflicto de intereses:** _<p. ej. Un titular de rol no puede ejercer su autoridad delegada en ninguna decisión en la que tenga un interés personal directo. En tales casos, la decisión se escala a través del proceso de gobernanza.>_'
       m3:
         md: |-
+          > Toda autoridad está asignada a un rol, círculo u órgano en este registro. Ninguna persona ni órgano puede ejercer autoridad fuera de su alcance asignado.
           > La autoridad NO DEBE derivarse del carisma, la antigüedad, la propiedad o la influencia informal.
           > La autoridad temporal o de emergencia DEBE definirse explícitamente, estar acotada en el tiempo y estar sujeta a revisión.
       m4:

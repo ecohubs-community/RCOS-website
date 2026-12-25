@@ -1,5 +1,5 @@
 lang: pt-br
-sourceHash: '84b6ba41'
+sourceHash: '3e1fa704'
 title: Camada 6 - Evolução e Adaptação
 head: '**Como o sistema muda sem entrar em colapso.**'
 sections:
@@ -22,27 +22,29 @@ sections:
   artifacts:
     title: '**Artefatos**'
     md: |-
-      * Protocolo de Mudança
-      * Histórico de Versões
+      * Protocolo de Mudanças: como as mudanças são propostas, classificadas, revisadas, adotadas e revertidas, incluindo mudanças de emergência e experimentos
+      * Histórico de Versões: cada mudança adotada, qual versão está em vigor e onde ficam as versões substituídas
+      * Registro de Aprendizado: falhas importantes, adaptações, reversões e aprendizados sistêmicos, com uma pessoa responsável pelo acompanhamento
   layer-invariants:
     title: '**Invariantes da Camada**'
     md: |-
       * **Invariante 6.1: A mudança é possível, mas restrita**
-        Nenhum componente do sistema fica congelado para sempre, mas nenhuma mudança é instantânea.
+        Nenhum componente do sistema fica congelado para sempre, mas nenhuma mudança é instantânea, implícita ou impossível de revisar.
       * **Invariante 6.2: As mudanças são versionadas**
         Alterações de regras devem ser documentadas, datadas e rastreáveis.
       * **Invariante 6.3: Os experimentos são reversíveis**
-        Todos os experimentos devem definir escopo, duração e condições de reversão.
+        Todos os experimentos devem ter prazo definido, estar rotulados como experimentais e definir escopo, duração e condições de reversão.
       * **Invariante 6.4: O aprendizado é capturado**
-        Falhas e adaptações significativas devem ser registradas e acessíveis.
+        Falhas e adaptações significativas devem ser registradas e acessíveis, não apagadas nem escondidas.
   explicitness-rules:
     title: '**Regras de Explicitude**'
     md: |-
       #### **DEVE ser explícito**
 
-      * Como as regras mudam
-      * Processo de versionamento e revisão
-      * Limites dos experimentos
+      * Como as regras mudam e quem decide
+      * Versionamento, autoridade e processo de revisão
+      * Escopo, duração e condições de reversão dos experimentos
+      * Condições e limites das mudanças de emergência
       * Mecanismos de reversão
 
       **Por quê:** sistemas que não conseguem mudar ou apodrecem ou explodem.

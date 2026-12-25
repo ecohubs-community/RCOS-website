@@ -11,11 +11,11 @@ sections:
     title: '**Decision types**'
     md: |-
       * **Operational**
-        Day-to-day decisions; reversible; low risk.
+        Day-to-day decisions within existing rules; reversible; low risk.
       * **Strategic**
-        Medium-term direction; resource allocation; partially reversible.
+        Long-term direction, significant resources, creating or removing major structures; partially reversible.
       * **Constitutional**
-        Changes to core rules, purpose, or invariants; high threshold.
+        Changes to purpose, scope, invariants, or the governance system itself; high threshold.
   - id: mechanisms
     title: '**Mechanisms**'
     md: "How a decision is made.\n**Purpose:**\_match decision risk to decision method.\n\n* Consent (no reasoned objection)\n* Vote (majority / supermajority)\n* Delegation (role-based authority)\n* Proposal + review + adoption"
@@ -24,10 +24,42 @@ sections:
     md: "Who can decide.\n**Purpose:**\_avoid decision paralysis and power leakage.\n\n* **Individual**\_– autonomy within role\n* **Role**\_– defined responsibilities\n* **Circle / Domain**\_– scoped authority\n* **Whole community**\_– constitutional matters"
   - id: artifacts
     title: '**Artifacts**'
-    md: "* Decision Matrix\n  * Prevents arguments about\_*how*\_to decide\n  * Makes authority explicit\n  * Reduces emotional escalation\n* Governance Protocol (short law document)\n  * Decision types & thresholds\n  * Roles and domains\n  * Proposal lifecycle\n  * Escalation and appeal paths\n  * Emergency powers (if any)"
+    md: |-
+      * Decision Matrix: for every decision domain, the decision type, the authorized role or body, the mechanism, the threshold, and the escalation path
+      * Governance Protocol: the full decision lifecycle, from proposal to appeal, and how conflicts between decisions are resolved
+      * Authority Registry: every role, circle, or body with authority, with its scope, limits, and term
   - id: layer-invariants
     title: '**Layer Invariants**'
-    md: "* **Invariant 2.1: Decision type precedes decision content**\n  How a decision is made must be agreed\_*before*\_what is decided.\n* **Invariant 2.2: Authority must be explicit**\n  No one may exercise decision power without a defined role, mandate, or consent.\n* **Invariant 2.3: Constitutional rules outrank all others**\n  Operational or strategic decisions cannot override constitutional agreements.\n* **Invariant 2.4: Decisions are reviewable**\n  All decisions must be traceable to their authority, method, and record."
+    md: |-
+      * **Invariant 2.1: Decision type precedes decision content**
+        How a decision is made must be agreed *before* what is decided.
+      * **Invariant 2.2: Authority must be explicit**
+        Authority comes only from a defined role, circle, or body with a scope, limits, and a term where one applies. It never comes from charisma, seniority, ownership, or informal influence.
+      * **Invariant 2.3: Constitutional rules outrank all others**
+        Purpose, scope, invariants, and the governance system change only through a constitutional decision. Operational or strategic decisions cannot override them.
+      * **Invariant 2.4: Decisions are reviewable**
+        All decisions must be traceable to their authority, method, and record, and can be challenged without retaliation.
   - id: explicitness-rules
     title: '**Explicitness Rules**'
-    md: "#### **MUST be explicit**\n\n* Decision types (operational / strategic / constitutional)\n* Who decides what (authority boundaries)\n* Decision mechanisms and thresholds\n* Escalation paths\n\n**Why:**\_governance ambiguity equals informal hierarchy.\n\n#### **MAY be explicit**\n\n* Meeting facilitation style\n* Proposal templates\n* Emergency procedures\n\n#### **MUST remain optional**\n\n* Governance philosophy (consensus vs sociocracy, etc.)\n* Emotional tone of meetings"
+    md: |-
+      #### **MUST be explicit**
+
+      * Decision types (operational / strategic / constitutional)
+      * Who decides what (authority boundaries)
+      * Decision mechanisms: eligible participants, thresholds, blocking conditions, and time limits
+      * The decision lifecycle, appeals, and how conflicts between decisions are resolved
+      * Escalation paths
+      * Safeguards against concentrated power, informal vetoes, and entrenched roles
+      * Temporary and emergency authority, if it exists
+
+      **Why:** governance ambiguity equals informal hierarchy.
+
+      #### **MAY be explicit**
+
+      * Meeting facilitation style
+      * Proposal templates
+
+      #### **MUST remain optional**
+
+      * Governance philosophy (consensus vs sociocracy, etc.)
+      * Emotional tone of meetings

@@ -104,9 +104,9 @@ templates:
       - 'For each decision type: what is the shortest time a proposal must be open for discussion before it can be decided?'
       - Where does the discussion happen, so that members who are away, ill or busy can still read and respond?
       - For Constitutional changes, how long is the ratification period after the vote passes, and what can members do during it?
-      - If some small changes need no waiting period, how can members still see them and ask for a proper review afterwards? (Urgent changes are their own question.)
+      - If some small changes need no discussion period, how do members see them before they take effect, and how can they ask for a proper review? (Urgent changes are their own question.)
     examples:
-      - Operational changes need no waiting period but are posted in the changes channel for 7 days, during which any member can ask for a full review. Strategic proposals stay open for at least 14 days, including one general meeting, before a decision. Constitutional proposals need at least 30 days of discussion and, after the vote passes, a 14-day ratification period in which any Full Member may call for a second vote.
+      - Operational changes need no discussion period but are posted in the changes channel 7 days before they take effect, and any member can ask for a full review in that time. Strategic proposals stay open for at least 14 days, including one general meeting, before a decision. Constitutional proposals need at least 30 days of discussion and, after the vote passes, a 14-day ratification period in which any Full Member may call for a second vote.
   - key: change-protocol.adoption-and-publication
     question: When a change is adopted, how does everyone find out, and from when does it apply?
     prompts:

@@ -1,5 +1,5 @@
 lang: es
-sourceHash: '7ea93e37'
+sourceHash: 'f1459501'
 title: Capa 5 - Operaciones & Coordinación
 head: '**Cómo funciona realmente la vida diaria y el trabajo.**'
 sections:
@@ -7,10 +7,11 @@ sections:
     title: '**Sistema de reuniones**'
     md: |-
       * Tipos
-        * Operativas (coordinación)
+        * Operaciones
         * Gobernanza (decisiones)
-        * Reflexión / retrospectiva
-        * Conflicto / mediación
+        * Coordinación y alineación
+        * Reflexión y aprendizaje
+        * Gestión de conflictos
       * Cadencia
         * Con qué frecuencia se realiza cada reunión
         * Límites de duración
@@ -34,9 +35,9 @@ sections:
   artifacts:
     title: '**Artefactos**'
     md: |-
-      * Manual de Operaciones (cómo funcionan las cosas en el día a día)
-      * Registro de Roles (quién ocupa qué rol, por cuánto tiempo)
-      * Plantillas de Reuniones (agenda, notas, registros de decisiones)
+      * Registro de Roles: cada rol con su propósito, alcance, autoridad, interfaces, mandato y cómo se asigna, revisa y traspasa
+      * Plantillas de Reuniones: propósito, alcance de decisión, participantes, agenda, notas y registros de decisión para cada tipo de reunión
+      * Manual de Operaciones: procesos fundamentales, tareas temporales, límites de carga, continuidad, y dónde se documenta la información y quién puede acceder a ella
   layer-invariants:
     title: '**Invariantes de la Capa**'
     md: |-
@@ -45,24 +46,25 @@ sections:
       * **Invariante 5.2: El conocimiento operativo está documentado**
         Los procesos operativos críticos no deben existir solo en la cabeza de las personas.
       * **Invariante 5.3: El tiempo y la atención son recursos finitos**
-        La carga de reuniones, el peso de la coordinación y el trabajo no remunerado deben estar acotados.
+        La carga de reuniones, el peso de la coordinación y el trabajo no remunerado deben estar acotados y ser revisables.
       * **Invariante 5.4: Las reglas de acceso a la información son explícitas**
-        Lo que es transparente y lo que es privado debe estar claramente definido.
+        Lo que es transparente y lo que es privado debe estar claramente definido y ser exigible.
   explicitness-rules:
     title: '**Reglas de Explicitud**'
     md: |-
       #### **DEBE ser explícito**
 
       * Roles y responsabilidades
+      * Límites e interfaces de la autoridad operativa
+      * Tipos de reunión y su alcance
       * Reglas de documentación de decisiones
-      * Reglas de acceso a la información
-      * Autoridad operativa
+      * Acceso a la información y límites de privacidad
 
       **Por qué:** las operaciones no documentadas concentran poder de forma invisible.
 
       #### **PUEDE ser explícito**
 
-      * Cadencia de reuniones
+      * Cadencia detallada de reuniones más allá del mínimo
       * Herramientas (Notion, Git, etc.)
       * Calendarios de rotación de roles
 

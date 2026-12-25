@@ -30,10 +30,13 @@ sections:
       - id: instructions
         kind: instructions
         summary: How to fill this in
-        body: State exactly one primary purpose. It must describe the enduring reason your community exists — not a project, strategy, or short-term goal. One or two sentences.
+        body: State exactly one primary purpose. It must describe the enduring reason your community exists — not a project, strategy, or short-term goal. One or two sentences. The sentence below it comes from the standard; keep it.
       - id: m1
         kind: md
         md: _<Your community's primary purpose, in one or two sentences.>_
+      - id: m2
+        kind: md
+        md: No action, decision, or allocation of resources may materially contradict this purpose.
   - id: secondary-purposes
     title: Secondary Purposes
     blocks:
@@ -48,13 +51,16 @@ sections:
       - id: instructions
         kind: instructions
         summary: How to fill this in
-        body: List concrete secondary outcomes the community pursues. They must not conflict with or override the primary purpose. Remove the section entirely if you have none.
+        body: List concrete secondary outcomes the community pursues. If you have none, write “None” instead of the list. The sentence below the list comes from the standard; keep it.
       - id: m1
         kind: md
         md: |-
           1. _<Secondary purpose 1.>_
           2. _<Secondary purpose 2.>_
           3. _<Secondary purpose 3.>_
+      - id: m2
+        kind: md
+        md: Secondary purposes must not conflict with or override the primary purpose. Where they do, the primary purpose prevails.
   - id: non-goals-and-exclusions
     title: Non-Goals and Exclusions
     blocks:
@@ -70,7 +76,7 @@ sections:
       - id: instructions
         kind: instructions
         summary: How to fill this in
-        body: 'Name the things your community is explicitly NOT, especially identities or roles others might assume by default (political party, investment vehicle, religious group, etc.). Recommended, not required by RCOS-Core. Remove the section entirely if you have none.'
+        body: Name the things your community is explicitly NOT, especially identities or roles others might assume by default (political party, investment vehicle, religious group, etc.). Recommended, not required by RCOS-Core. Remove the section entirely if you have none.
       - id: m1
         kind: md
         md: |-
@@ -91,10 +97,10 @@ sections:
       - id: instructions
         kind: instructions
         summary: How to fill this in
-        body: 'Describe the change procedure. At minimum: the decision type required for the primary purpose (Constitutional, per Layer 2), the threshold, the ratification delay, and where the change is recorded (Layer 6 version history). Secondary purposes typically need a lower bar.'
+        body: 'Fill in the threshold and the ratification period. The rest comes from the standard: a change to the purpose, primary or secondary, is a Constitutional decision (Layer 2) carried out through the change process of Layer 6.'
       - id: m1
         kind: md
-        md: The primary purpose may only be changed through a Constitutional decision as defined in the Decision Matrix (Layer 2), requiring _<threshold, e.g. supermajority of Full Members ≥⅔ of votes cast>_, followed by a ratification period of no less than _<duration, e.g. 30 days>_. Secondary purposes may be changed through a Strategic decision. Any change must be recorded in the Version History (Layer 6).
+        md: The purpose, primary or secondary, may only be changed through a Constitutional decision as defined in the Decision Matrix (Layer 2), requiring _<threshold, e.g. supermajority of Full Members ≥⅔ of votes cast>_, followed by a ratification period of no less than _<duration, e.g. 30 days>_. The change is carried out through the Change Protocol (Layer 6) and recorded in the Version History (Layer 6).
       - id: m2
         kind: md
         md: '---'

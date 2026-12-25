@@ -1,5 +1,5 @@
 lang: de
-sourceHash: 'c46a457d'
+sourceHash: '48d2d88b'
 title: Schicht 4 – Konflikt, Wiederherstellung & Verantwortlichkeit
 head: '**Was passiert, wenn etwas kaputtgeht.**'
 sections:
@@ -9,7 +9,8 @@ sections:
       * Zwischenmenschlich  
       * Rollenbasiert  
       * Strukturell  
-      * Ethische Grenzverletzungen
+      * Ethische Verstöße oder Grenzverletzungen
+      * Sicherheitskritisch: jeder Konflikt mit glaubhaftem Sicherheitsrisiko, Zwang, Missbrauch oder Drohungen, mit erhöhten Schutzmaßnahmen
   repair-mechanisms:
     title: Reparaturmechanismen
     md: |-
@@ -26,8 +27,8 @@ sections:
   artifacts:
     title: Artefakte
     md: |-
-      * Conflict Resolution Ladder  
-      * Accountability Protocol
+      * Konfliktlösungsleiter: wie Konflikte klassifiziert werden und eskalieren, die Lösungsstufen, die Auswahl der Moderation, wer Zugang zu Aufzeichnungen hat, und sofortiger Schutz in sicherheitskritischen Fällen
+      * Rechenschaftsprotokoll: Untersuchung und Entscheidung, faires Verfahren und Schutz vor Vergeltung, verhältnismäßige Reparatur und Sanktionen, Einsprüche sowie die Verbindung zu Austritt und Trennung (Schicht 1)
   layer-invariants:
     title: Schicht-Invarianten
     md: |-
@@ -41,26 +42,26 @@ sections:
         Restaurative Prozesse müssen vor Sanktionen versucht werden, außer in sicherheitskritischen Fällen.
 
       * **Invariante 4.4: Sicherheit hat Vorrang vor Teilnahme**  
-        Physische, psychische und Kindersicherheit haben Vorrang vor allen Teilnahmerechten.
+        Physische, psychische und Kindersicherheit haben Vorrang vor Teilnahmerechten, der Fortführung von Rollen und Sorgen um den Ruf.
   explicitness-rules:
     title: Explizitätsregeln
     md: |-
       #### **MUSS explizit sein**
 
       * Konfliktklassifikation  
-      * Minimaler Reparaturprozess  
-      * Schutzmechanismen  
-      * Trennungsschwellen
+      * Mindestprozess für Lösung und Eskalation  
+      * Schutzmaßnahmen und Schutz vor Vergeltung  
+      * Schwellen für Sanktionen, Reparatur und Trennung
 
       **Warum:** Konfliktvermeidung ist keine Neutralität – sie ist strukturelles Versagen.
 
       #### **KANN explizit sein**
 
       * Mediationsstile  
-      * Auswahl der Moderation  
+      * Vorlieben bei der Auswahl der Moderation über die Mindestschutzmaßnahmen hinaus  
       * Restaurative Praktiken
 
       #### **MUSS optional bleiben**
 
       * Normen für emotionalen Ausdruck  
-      * Therapeutische oder spirituelle Rahmung
+      * Therapeutische, spirituelle oder ideologische Rahmung

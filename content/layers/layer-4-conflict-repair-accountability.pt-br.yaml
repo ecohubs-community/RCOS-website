@@ -1,5 +1,5 @@
 lang: pt-br
-sourceHash: 'c46a457d'
+sourceHash: '48d2d88b'
 title: Camada 4 - Conflito, Reparação e Responsabilização
 head: '**O que acontece quando as coisas quebram.**'
 sections:
@@ -9,7 +9,8 @@ sections:
       * Interpessoal
       * Baseado em papéis
       * Estrutural
-      * Violações de limites éticos
+      * Violações éticas ou de limites
+      * Crítico para a segurança: qualquer conflito com risco de segurança crível, coerção, abuso ou ameaças, com salvaguardas elevadas
   repair-mechanisms:
     title: Mecanismos de reparação
     md: |-
@@ -26,8 +27,8 @@ sections:
   artifacts:
     title: Artefatos
     md: |-
-      * Escada de Resolução de Conflitos
-      * Protocolo de Responsabilização
+      * Escada de Resolução de Conflitos: como os conflitos são classificados e escalam, as etapas de resolução, como quem facilita é escolhido, quem acessa os registros e as salvaguardas imediatas em casos críticos de segurança
+      * Protocolo de Responsabilização: investigação e decisão, devido processo e proteção contra retaliação, reparação e sanções proporcionais, apelações e a ligação com a saída e a separação (Camada 1)
   layer-invariants:
     title: Invariantes da Camada
     md: |-
@@ -41,26 +42,26 @@ sections:
         Processos restaurativos devem ser tentados antes de sanções, exceto em casos críticos de segurança.
 
       * **Invariante 4.4: Segurança sobrepõe-se à participação**
-        Segurança física, psicológica e infantil sobrepõe-se a todos os direitos de participação.
+        Segurança física, psicológica e infantil sobrepõe-se aos direitos de participação, à continuidade dos papéis e às preocupações com a reputação.
   explicitness-rules:
     title: Regras de Explicitude
     md: |-
       #### **DEVE ser explícito**
 
       * Classificação de conflitos
-      * Processo mínimo de reparação
-      * Mecanismos de proteção
-      * Limiares de separação
+      * Processo mínimo de resolução e escalada
+      * Salvaguardas e proteção contra retaliação
+      * Limiares de sanção, reparação e separação
 
       **Por quê:** evitar conflitos não é neutralidade; é falha estrutural.
 
       #### **PODE ser explícito**
 
       * Estilos de mediação
-      * Seleção de facilitadores
+      * Preferências de seleção de facilitadores além das salvaguardas mínimas
       * Práticas restaurativas
 
       #### **DEVE permanecer opcional**
 
       * Normas de expressão emocional
-      * Enquadramento terapêutico ou espiritual
+      * Enquadramento terapêutico, espiritual ou ideológico

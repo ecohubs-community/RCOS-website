@@ -1,5 +1,5 @@
 lang: fr
-sourceHash: 'e38944af'
+sourceHash: 'e06db973'
 title: Couche 2 – Gouvernance & Logique de décision
 head: '**Comment les décisions sont prises, modifiées et appliquées.**'
 sections:
@@ -7,11 +7,11 @@ sections:
     title: '**Types de décisions**'
     md: |-
       * **Opérationnelle**
-        Décisions du quotidien ; réversibles ; faible risque.
+        Décisions du quotidien dans le cadre des règles existantes ; réversibles ; faible risque.
       * **Stratégique**
-        Direction à moyen terme ; allocation des ressources ; partiellement réversible.
+        Direction à long terme, ressources importantes, création ou suppression de structures majeures ; partiellement réversible.
       * **Constitutionnelle**
-        Modifications des règles fondamentales, de la raison d'être ou des invariants ; seuil élevé.
+        Modifications de la raison d'être, du périmètre, des invariants ou du système de gouvernance lui-même ; seuil élevé.
   mechanisms:
     title: '**Mécanismes**'
     md: |-
@@ -35,27 +35,20 @@ sections:
   artifacts:
     title: '**Artefacts**'
     md: |-
-      * Matrice de décision
-        * Prévient les débats sur *comment* décider
-        * Rend l'autorité explicite
-        * Réduit l'escalade émotionnelle
-      * Protocole de gouvernance (document juridique court)
-        * Types de décisions & seuils
-        * Rôles et domaines
-        * Cycle de vie des propositions
-        * Voies d'escalade et d'appel
-        * Pouvoirs d'urgence (le cas échéant)
+      * Matrice de décision : pour chaque domaine de décision, le type de décision, le rôle ou l'organe autorisé, le mécanisme, le seuil et la voie d'escalade
+      * Protocole de gouvernance : le cycle complet d'une décision, de la proposition à l'appel, et la manière de résoudre les conflits entre décisions
+      * Registre des autorités : chaque rôle, cercle ou organe doté d'une autorité, avec son périmètre, ses limites et sa durée
   layer-invariants:
     title: '**Invariants de la Couche**'
     md: |-
       * **Invariant 2.1 : Le type de décision précède le contenu de la décision**
-        La manière dont une décision est prise DOIT être convenue *avant* ce qui est décidé.
-      * **Invariant 2.2 : L'autorité DOIT être explicite**
-        Nul ne PEUT exercer un pouvoir de décision sans un rôle défini, un mandat ou un consentement.
+        La manière dont une décision est prise doit être convenue *avant* ce qui est décidé.
+      * **Invariant 2.2 : L'autorité doit être explicite**
+        L'autorité provient uniquement d'un rôle, d'un cercle ou d'un organe défini, avec un périmètre, des limites et, le cas échéant, une durée. Elle ne provient jamais du charisme, de l'ancienneté, de la propriété ou d'une influence informelle.
       * **Invariant 2.3 : Les règles constitutionnelles prévalent sur toutes les autres**
-        Les décisions opérationnelles ou stratégiques ne peuvent pas supplanter les accords constitutionnels.
+        La raison d'être, le périmètre, les invariants et le système de gouvernance ne changent que par une décision constitutionnelle. Les décisions opérationnelles ou stratégiques ne peuvent pas les supplanter.
       * **Invariant 2.4 : Les décisions sont réexaminables**
-        Toutes les décisions DOIVENT être traçables jusqu'à leur autorité, leur méthode et leur enregistrement.
+        Toutes les décisions doivent être traçables jusqu'à leur autorité, leur méthode et leur enregistrement, et peuvent être contestées sans représailles.
   explicitness-rules:
     title: '**Règles d''explicitation**'
     md: |-
@@ -63,8 +56,11 @@ sections:
 
       * Types de décisions (opérationnelle / stratégique / constitutionnelle)
       * Qui décide quoi (limites d'autorité)
-      * Mécanismes de décision et seuils
+      * Mécanismes de décision : participants habilités, seuils, conditions de blocage et délais
+      * Le cycle des décisions, les appels et la manière de résoudre les conflits entre décisions
       * Voies d'escalade
+      * Garde-fous contre la concentration du pouvoir, les vetos informels et les rôles figés
+      * Autorité temporaire et d'urgence, si elle existe
 
       **Pourquoi :** l'ambiguïté en matière de gouvernance équivaut à une hiérarchie informelle.
 
@@ -72,7 +68,6 @@ sections:
 
       * Style de facilitation des réunions
       * Modèles de propositions
-      * Procédures d'urgence
 
       #### **DOIT rester OPTIONNEL**
 

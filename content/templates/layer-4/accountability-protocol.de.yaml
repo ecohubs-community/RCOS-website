@@ -1,5 +1,5 @@
 lang: de
-sourceHash: 'df071f4d'
+sourceHash: '729932c0'
 title: Rechenschaftsprotokoll
 preamble: |-
   - **Ebene:** 4 — Konflikt, Wiedergutmachung & Rechenschaft
@@ -51,12 +51,12 @@ sections:
         body: Rechenschaft ohne faires Verfahren ist nur Bestrafung mit Papierkram. Ein Mitglied, das mit einer Sanktion konfrontiert ist, muss das Anliegen kennen, echte Zeit zum Antworten haben und eine Stelle zum Einlegen eines Widerspruchs haben — andernfalls ist das Wort des Entscheidungsgremiums standardmäßig endgültig, was Macht genau dort konzentriert, wo sie sich nicht konzentrieren sollte.
       instructions:
         summary: Wie du das ausfüllst
-        body: Lege das Recht auf schriftliche Benachrichtigung, eine Mindest-Reaktionsfrist und einen expliziten Widerspruchsweg an die Vollmitglieder fest.
+        body: Lege das Recht auf schriftliche Benachrichtigung, eine Mindest-Reaktionsfrist und einen expliziten Widerspruchsweg fest. Dass jede Sanktion überprüft und angefochten werden kann, stammt aus dem Standard; behalte es bei.
       m1:
         md: |-
           - **Recht auf Benachrichtigung:** _<Das Mitglied wird schriftlich über das Anliegen informiert, bevor eine Überprüfung oder Sanktion beginnt.>_
-          - **Recht auf Antwort:** _<Mindest-Reaktionsfrist — z. B. 30 Tage.>_
-          - **Recht auf Widerspruch:** _<Jede Entscheidung kann über den Governance-Prozess angefochten werden (strategische Abstimmung).>_
+          - **Recht auf Antwort:** _<wie, z. B. schriftlich oder persönlich, mit einer Vertrauensperson; Mindest-Reaktionsfrist, z. B. 30 Tage.>_
+          - **Recht auf Widerspruch:** Jede Sanktion kann überprüft und angefochten werden. _<Bei wem, wie und bis wann, z. B. bei den Vollmitgliedern per strategischer Abstimmung innerhalb von X Tagen.>_
   anti-retaliation-protections:
     title: Schutz vor Vergeltung
     blocks:
@@ -65,9 +65,9 @@ sections:
         body: Wenn das Äußern eines Anliegens oder das Bereitstellen von Informationen ein Mitglied Ansehen, Beziehungen oder Zugang kosten kann, werden die Menschen schweigen und das Rechenschaftssystem bricht in der Praxis zusammen. Vergeltung selbst als Auslöser zu benennen, macht die Kosten der Unterdrückung höher als die Kosten der Meldung.
       instructions:
         summary: Wie du das ausfüllst
-        body: Halte fest, dass Vergeltung gegen jedes Mitglied, das ein Anliegen erhebt, an einem Rechenschaftsprozess teilnimmt oder Informationen dazu beisteuert, selbst ein Auslöser für eine Rechenschaftsprüfung ist.
+        body: Der erste Satz stammt aus dem Standard; behalte ihn bei. Lege danach fest, was bei Vergeltung geschieht und wie lange der Schutz gilt.
       m1:
-        md: _<Vergeltung gegen ein Mitglied für die Teilnahme an irgendeinem Teil dieses Prozesses ist selbst ein Auslöser für eine Rechenschaftsprüfung.>_
+        md: Niemand erfährt Vergeltung dafür, ein Anliegen vorzubringen, Mediation zu verlangen, auszusagen oder Belege vorzulegen oder an einer Überprüfung oder einem Widerspruch teilzunehmen. _<Folge, z. B. Vergeltung ist selbst ein Auslöser für eine Rechenschaftsprüfung; wie lange der Schutz gilt, z. B. X Monate nach Abschluss des Falls.>_
   sanction-and-repair-options:
     title: Sanktions- und Wiedergutmachungsoptionen
     blocks:
@@ -76,19 +76,21 @@ sections:
         body: Ad-hoc-Sanktionen, die mitten im Prozess erfunden werden, spiegeln wider, wer am lautesten im Raum ist, nicht was der Verstoß rechtfertigt. Ein fester Katalog — mit Voraussetzungen, befugtem Gremium und Widerspruchsweg für jede Sanktion — hält die Reaktionen verhältnismäßig, verhindert, dass informeller Ausschluss zur Standardstrafe wird, und macht deutlich, wenn eine Sanktion außerhalb des Zuständigkeitsbereichs des anwendenden Gremiums liegt.
       instructions:
         summary: Wie du das ausfüllst
-        body: Definiere für jeden Sanktionstyp die Voraussetzungen, das befugte Gremium und den Widerspruchsweg. Auf Wiedergutmachung ausgerichtete Maßnahmen sollten der Standard sein; strafende Maßnahmen sind sicherheitskritischen oder ungelösten Verstößen vorbehalten.
+        body: Die Regeln über der Tabelle stammen aus dem Standard; behalte sie bei. Definiere für jede Art von Wiedergutmachung oder Sanktion die Voraussetzungen und nötigen Belege, das befugte Gremium, die zeitliche Begrenzung sowie den Weg für Überprüfung und Widerspruch.
       m1:
         md: |-
-          > Auf Wiedergutmachung ausgerichtete Maßnahmen werden gegenüber strafenden bevorzugt, außer in sicherheitskritischen Fällen.
-          > Sanktionen müssen verhältnismäßig, wo anwendbar zeitlich begrenzt, dokumentiert und niemals durch informellen Ausschluss oder sozialen Druck verhängt werden.
+          > Wiedergutmachung und Wiederherstellung kommen vor Strafe, außer wenn die unmittelbare Sicherheit gefährdet ist.
+          > Jede Wiedergutmachung und jede Sanktion ist verhältnismäßig zum Verstoß, dokumentiert, wo anwendbar zeitlich begrenzt und kann überprüft und angefochten werden.
+          > Sanktionen werden nie durch informellen Ausschluss, sozialen Druck, Schweigen oder stillschweigenden Entzug von Rechten verhängt.
       m2:
         md: |-
-          | Typ | Voraussetzungen | Befugtes Gremium | Anfechtbar? |
-          |---|---|---|---|
-          | _<Persönliches Nachfragen / Erinnerung>_ | _<Inaktivität oder geringfügiger Verstoß>_ | _<Rolle>_ | _<ja>_ |
-          | _<Schriftliche Verwarnung>_ | _<Ungelöste Pflichtverletzung nach Nachfragen>_ | _<Rolle>_ | _<ja>_ |
-          | _<Vorübergehende Zugangsbeschränkung>_ | _<Sicherheitskritische Situation; Überprüfungsfenster>_ | _<Rolle>_ | _<ja>_ |
-          | _<Erzwungener Austritt>_ | _<Schwerer oder ungelöster Verstoß, oder Entscheidung der Vollmitglieder>_ | _<Vollmitglieder>_ | _<ja — erneute Abstimmung>_ |
+          | Typ | Voraussetzungen und Belege | Befugtes Gremium | Zeitliche Begrenzung | Überprüfung und Widerspruch |
+          |---|---|---|---|---|
+          | _<Persönliches Nachfragen / Erinnerung>_ | _<Inaktivität oder geringfügiger Verstoß>_ | _<Rolle>_ | _<...>_ | _<...>_ |
+          | _<Wiedergutmachungsvereinbarung>_ | _<Verstoß eingeräumt; Wiedergutmachung möglich>_ | _<Rolle, mit beiden Parteien>_ | _<Datum, bis zu dem die Wiedergutmachung erfolgt>_ | _<...>_ |
+          | _<Schriftliche Verwarnung>_ | _<Ungelöste Pflichtverletzung nach Nachfragen>_ | _<Rolle>_ | _<erlischt nach X Monaten>_ | _<...>_ |
+          | _<Vorübergehende Zugangsbeschränkung>_ | _<Sicherheitskritische Situation>_ | _<Rolle>_ | _<Überprüfung innerhalb von X Tagen>_ | _<...>_ |
+          | _<Erzwungener Austritt>_ | _<Schwerer oder ungelöster Verstoß, nach ordnungsgemäßem Verfahren>_ | _<Vollmitglieder>_ | _<Sperrfrist für erneute Bewerbung>_ | _<erneute Abstimmung>_ |
   conditions-for-restoring-rights:
     title: Bedingungen für die Wiederherstellung von Rechten
     blocks:
@@ -97,12 +99,13 @@ sections:
         body: Wenn es keinen definierten Weg zurück gibt, wird jede Sanktion faktisch dauerhaft und jeder Austritt zu einer lebenslangen Strafe. Explizite Bedingungen für die Wiederherstellung signalisieren, dass Rechenschaft auf Wiedergutmachung abzielt, wo Wiedergutmachung möglich ist, und sie verhindern nachträgliches Gatekeeping darüber, ob jemand „wirklich" willkommen zurück ist.
       instructions:
         summary: Wie du das ausfüllst
-        body: Lege für jede Sanktionsklasse den Weg zur Wiederherstellung der Rechte fest — erneute Bewerbung nach freiwilligem Austritt, Sperrfrist für erneute Bewerbung nach erzwungenem Austritt, Wiederherstellung nach vorübergehender Einschränkung.
+        body: Lege für jede Sanktionsklasse den Weg zur Wiederherstellung von Rechten, Rollen oder Teilnahme fest — erneute Bewerbung nach freiwilligem Austritt, Sperrfrist für erneute Bewerbung nach erzwungenem Austritt, Wiederherstellung nach vorübergehender Einschränkung oder Aussetzung einer Rolle.
       m1:
         md: |-
           - **Nach freiwilligem Austritt:** _<Erneute Bewerbung über das Onboarding-Protokoll; keine automatische Wiederherstellung.>_
           - **Nach erzwungenem Austritt:** _<Mindest-Sperrfrist für erneute Bewerbung; das reguläre Aufnahmeverfahren gilt.>_
           - **Nach vorübergehender Zugangsbeschränkung:** _<Rechte werden nach Bestätigung der Lösung innerhalb des Überprüfungsfensters wiederhergestellt.>_
+          - **Nach Aussetzung einer Rolle:** _<wann und durch wessen Entscheidung die Rolle zurückgegeben oder neu besetzt wird.>_
   coordination-with-layer-1:
     title: Abstimmung mit Schicht 1
     blocks:
@@ -111,9 +114,9 @@ sections:
         body: Austrittsregeln sind aus gutem Grund in Schicht 1 angesiedelt — sie regeln, wer Mitglied ist und wer nicht. Wenn Rechenschaftsmaßnahmen ihren eigenen parallelen Austrittsweg schaffen würden, gäbe es zwei Regelwerke, zwei Sätze von Aufzeichnungen und ein Schlupfloch, um das faire Verfahren zu umgehen. Ein einziges kanonisches Austrittsprotokoll schließt diese Lücke.
       instructions:
         summary: Wie du das ausfüllst
-        body: Halte fest, dass alle erzwungenen Austritte und vorübergehenden Zugangsbeschränkungen dem Austritts- und Trennungsprotokoll (Schicht 1) folgen, und stelle klar, dass eine vorübergehende Einschränkung keinen Austritt darstellt.
+        body: Der erste Satz stammt aus dem Standard; behalte ihn bei. Stelle danach klar, wie sich eine vorübergehende Einschränkung von einem Austritt unterscheidet.
       m1:
-        md: _<Alle erzwungenen Austritte und vorübergehenden Zugangsbeschränkungen folgen dem Austritts- und Trennungsprotokoll (Schicht 1). Eine vorübergehende Zugangsbeschränkung stellt keinen Austritt dar und löst keine Sperrfrist für eine erneute Bewerbung aus, es sei denn, ein erzwungener Austritt wird anschließend von den Vollmitgliedern beschlossen.>_
+        md: Jede Trennung, Suspendierung oder Abberufung folgt einem ordnungsgemäßen Verfahren und dem Austritts- & Trennungsprotokoll (Schicht 1). _<Wie eine vorübergehende Zugangsbeschränkung behandelt wird, z. B. sie stellt keinen Austritt dar und löst keine Sperrfrist für eine erneute Bewerbung aus, es sei denn, die Vollmitglieder beschließen anschließend einen erzwungenen Austritt.>_
       m2:
         md: '---'
   ratification-record:

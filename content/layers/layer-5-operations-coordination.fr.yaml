@@ -1,5 +1,5 @@
 lang: fr
-sourceHash: '7ea93e37'
+sourceHash: 'f1459501'
 title: Couche 5 - Opérations & Coordination
 head: '**Comment la vie quotidienne et le travail fonctionnent concrètement.**'
 sections:
@@ -7,10 +7,11 @@ sections:
     title: '**Système de réunions**'
     md: |-
       * Types
-        * Opérationnelle (coordination)
+        * Opérations
         * Gouvernance (décisions)
-        * Réflexion / rétrospective
-        * Conflit / médiation
+        * Coordination et alignement
+        * Réflexion et apprentissage
+        * Traitement des conflits
       * Cadence
         * Fréquence de chaque réunion
         * Limites de durée
@@ -34,9 +35,9 @@ sections:
   artifacts:
     title: '**Artefacts**'
     md: |-
-      * Manuel des opérations (comment les choses fonctionnent au quotidien)
-      * Registre des rôles (qui occupe quel rôle, pour combien de temps)
-      * Modèles de réunion (ordre du jour, notes, registres de décisions)
+      * Registre des rôles : chaque rôle avec son objectif, son périmètre, son autorité, ses interfaces, sa durée et la manière dont il est attribué, examiné et transmis
+      * Modèles de réunion : objectif, périmètre de décision, participants, ordre du jour, notes et registres de décision pour chaque type de réunion
+      * Manuel opérationnel : processus essentiels, tâches temporaires, limites de charge, continuité, ainsi que l'emplacement des informations et les personnes qui y ont accès
   layer-invariants:
     title: '**Invariants de couche**'
     md: |-
@@ -45,24 +46,25 @@ sections:
       * **Invariant 5.2 : Les connaissances opérationnelles sont documentées**
         Les processus opérationnels critiques NE DOIVENT PAS exister uniquement dans la tête des gens.
       * **Invariant 5.3 : Le temps et l'attention sont des ressources finies**
-        La charge de réunions, le fardeau de coordination et le travail non rémunéré DOIVENT être encadrés.
+        La charge de réunions, le fardeau de coordination et le travail non rémunéré doivent être encadrés et réexaminables.
       * **Invariant 5.4 : Les règles d'accès à l'information sont explicites**
-        Ce qui est transparent et ce qui est privé DOIT être clairement défini.
+        Ce qui est transparent et ce qui est privé doit être clairement défini et applicable.
   explicitness-rules:
     title: '**Règles d''explicitation**'
     md: |-
       #### **DOIT être explicite**
 
       * Rôles et responsabilités
+      * Limites et interfaces de l'autorité opérationnelle
+      * Types de réunion et leur périmètre
       * Règles de documentation des décisions
-      * Règles d'accès à l'information
-      * Autorité opérationnelle
+      * Accès à l'information et limites de confidentialité
 
       **Pourquoi :** des opérations non documentées concentrent le pouvoir de manière invisible.
 
       #### **PEUT être explicite**
 
-      * Cadence des réunions
+      * Cadence détaillée des réunions au-delà du minimum
       * Outils (Notion, Git, etc.)
       * Calendriers de rotation des rôles
 

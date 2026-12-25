@@ -1,5 +1,5 @@
 lang: pt-br
-sourceHash: 1e9b7b71
+sourceHash: 2bb747f8
 sections:
   '2.1':
     inShort: Sua comunidade precisa de uma única razão para existir, contra a qual todas as outras decisões possam ser verificadas.
@@ -91,9 +91,9 @@ templates:
       - Quantas pessoas têm de concordar, e quem conta — todos os membros, apenas membros plenos, ou quem votar?
       - Quanto tempo precisamos esperar entre a decisão e a entrada em vigor da mudança?
       - Onde a mudança é registrada, para que tanto a redação antiga quanto a nova permaneçam visíveis?
-      - Nossos propósitos secundários precisam do mesmo critério para mudar, ou de um critério menos exigente?
+      - Dizemos com clareza que mudar um propósito secundário também exige uma decisão constitucional?
     examples:
-      - Mudar o propósito primário é uma decisão constitucional. A proposta precisa ser compartilhada 30 dias antes da votação, e só é aprovada com pelo menos dois terços dos votos dados por membros plenos, com pelo menos metade de todos os membros plenos votando. A mudança entra em vigor depois de outros 30 dias e é registrada, junto com a redação anterior, no nosso histórico de versões. Os propósitos secundários podem ser mudados por uma decisão comum da comunidade.
+      - Mudar o propósito primário é uma decisão constitucional. A proposta precisa ser compartilhada 30 dias antes da votação, e só é aprovada com pelo menos dois terços dos votos dados por membros plenos, com pelo menos metade de todos os membros plenos votando. A mudança entra em vigor depois de outros 30 dias e é registrada, junto com a redação anterior, no nosso histórico de versões. O mesmo vale para os nossos propósitos secundários.
   purpose-charter.ratification-record:
     question: Quem adotou esta carta, quando, e como isso foi decidido?
   scope-declaration.in-scope-assets:

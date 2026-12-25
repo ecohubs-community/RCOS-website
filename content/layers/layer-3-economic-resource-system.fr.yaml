@@ -1,5 +1,5 @@
 lang: fr
-sourceHash: '1c85d47b'
+sourceHash: '764b9711'
 title: Couche 3 – Système économique et de ressources
 head: '**Comment la valeur circule au sein de la communauté.**'
 sections:
@@ -28,15 +28,18 @@ sections:
       * Protocole d'économie interne (Définit comment les contributions sont reconnues et échangées ; non monétaire ou basé sur des jetons, mais DOIT être explicite)
         * Ce qui compte comme contribution
         * Comment les contributions sont enregistrées ou reconnues
-        * Unités internes (crédits-temps, EcoTokens, points)
+        * Unités internes, le cas échéant (crédits-temps, EcoTokens, points)
         * Limites entre communs et privé
         * Limites d'accumulation
-      * Règlement de trésorerie (Définit comment les ressources partagées sont détenues et dépensées ; « droit financier communautaire »)
+        * Interfaces de revenus externes, le cas échéant
+        * Comment les litiges sont résolus et les registres corrigés
+      * Règles de trésorerie (Définit comment les ressources partagées sont détenues et dépensées ; « droit financier communautaire »)
         * Sources de revenus
         * Autorité de dépense par montant
         * Exigences de transparence
         * Politiques de réserve
         * Limites de risque et d'endettement
+        * Règles sur les conflits d'intérêts pour les dépenses et les achats
   layer-invariants:
     title: '**Invariants de la Couche**'
     md: |-

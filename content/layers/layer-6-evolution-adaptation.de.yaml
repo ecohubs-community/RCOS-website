@@ -1,5 +1,5 @@
 lang: de
-sourceHash: '84b6ba41'
+sourceHash: '3e1fa704'
 title: Schicht 6 – Evolution & Anpassung
 head: '**Wie sich das System verändert, ohne zusammenzubrechen.**'
 sections:
@@ -22,27 +22,29 @@ sections:
   artifacts:
     title: '**Artefakte**'
     md: |-
-      * Change Protocol
-      * Version History
+      * Änderungsprotokoll: wie Änderungen vorgeschlagen, eingestuft, geprüft, angenommen und zurückgenommen werden, einschließlich Notfalländerungen und Experimenten
+      * Versionshistorie: jede angenommene Änderung, welche Version in Kraft ist und wo abgelöste Versionen aufbewahrt werden
+      * Lernprotokoll: größeres Versagen, Anpassungen, Rücknahmen und systemische Erkenntnisse, mit einer verantwortlichen Person für die Nachverfolgung
   layer-invariants:
     title: '**Schicht-Invarianten**'
     md: |-
       * **Invariante 6.1: Veränderung ist möglich, aber eingehegt**
-        Keine Systemkomponente ist für immer eingefroren, aber keine Änderung geschieht sofort.
+        Keine Systemkomponente ist für immer eingefroren, aber keine Änderung geschieht sofort, stillschweigend oder ohne Möglichkeit zur Überprüfung.
       * **Invariante 6.2: Änderungen sind versioniert**
         Regeländerungen müssen dokumentiert, datiert und nachvollziehbar sein.
       * **Invariante 6.3: Experimente sind umkehrbar**
-        Alle Experimente müssen Umfang, Dauer und Rollback-Bedingungen definieren.
+        Alle Experimente müssen zeitlich begrenzt und als experimentell gekennzeichnet sein sowie Umfang, Dauer und Rollback-Bedingungen definieren.
       * **Invariante 6.4: Lernen wird festgehalten**
-        Größere Fehlschläge und Anpassungen müssen aufgezeichnet und zugänglich sein.
+        Größere Fehlschläge und Anpassungen müssen aufgezeichnet und zugänglich sein, nicht gelöscht oder verborgen.
   explicitness-rules:
     title: '**Explizitheit-Regeln**'
     md: |-
       #### **MUSS – muss explizit sein**
 
-      * Wie sich Regeln ändern
-      * Versionierung und Überprüfungsprozess
-      * Experimentgrenzen
+      * Wie sich Regeln ändern und wer entscheidet
+      * Versionierung, Befugnis und Überprüfungsprozess
+      * Umfang, Dauer und Rollback-Bedingungen von Experimenten
+      * Bedingungen und Grenzen für Notfalländerungen
       * Rollback-Mechanismen
 
       **Warum:** Systeme, die sich nicht verändern können, verrotten oder explodieren.

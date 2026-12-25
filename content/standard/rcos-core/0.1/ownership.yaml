@@ -333,8 +333,7 @@ sections:
   # Counting it toward completeness would make a community write "none" to
   # satisfy a tool, not the standard.
   #
-  # Secondary Purposes is NOT optional, although its template also says "remove
-  # the section if you have none": it owns 2.1.4, whose "MUST NOT conflict with
+  # Secondary Purposes is NOT optional: it owns 2.1.4, whose "MUST NOT conflict with
   # the primary purpose" makes it a MUST clause. A community with no secondary
   # purposes answers it by saying so.
   purpose-charter.non-goals-and-exclusions:

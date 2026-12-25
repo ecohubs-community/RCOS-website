@@ -1,5 +1,5 @@
 lang: de
-sourceHash: 'e496a4e4'
+sourceHash: '405b448b'
 title: RCOS-Kern
 intro: ''
 sections:
@@ -298,3 +298,4 @@ sections:
           - [v0.1](/standard/core/0.1) — Erste Version
             - 2026-12-04 (redaktionell, nicht normativ; keine Klausel geändert): Anhang B ergänzt Beispiele für die zehn übrigen verpflichtenden Artefakte, sodass nun jedes verpflichtende Artefakt eines hat, und ordnet alle Beispiele nach Schicht (B.1–B.22 neu nummeriert). Die Zeile zu Schicht 0 in Anhang C.3 nennt nun das Register der Identitätsbeschränkungen.
             - 2026-12-25 (redaktionell, nicht normativ; keine Klausel geändert): Anhang B führt die Beispiele zu Schicht 1 in der Reihenfolge auf, in der sie gebraucht werden (B.5–B.8 neu nummeriert: Mitgliedschaftsstatus-Register, Onboarding-Protokoll, Mitgliedschaftsvereinbarung, Austritts- & Trennungsprotokoll), und ergänzt sie um Einschränkungen je Status, Aufnahmekriterien, Regeln für die Probezeit, Grenzen und zugehörige Rechte zu den Pflichten, Unterschriften und Suspendierung. Im Austrittsbeispiel hängt der freiwillige Austritt nicht mehr von einer 30-tägigen Frist ab.
+            - 2026-12-25 (redaktionell, nicht normativ; keine Klausel geändert): Anhang B ergänzt die Beispiele zu den Schichten 2–6 (B.9, B.10, B.12–B.14, B.16–B.22) um Angaben, die der Standard verlangt, die in den Beispielen aber fehlten, etwa Gemeingut und Privates, Rücklagen und Schuldengrenzen, Konfliktklassen, Rollenübergabe sowie Ablehnung und Übergang bei Änderungen. In B.21 ist eine Änderung der Entscheidungsmatrix nun eine konstitutionelle Entscheidung, wie Klausel 4.1.4 es verlangt; in B.9 werden Rollen durch den Kreis ernannt, zu dem sie gehören. Das Beispiel zur Geltungsbereichserklärung (B.2) führt nun auch Aktivitäten und Verantwortlichkeiten auf sowie die Regel für alles, was nicht aufgeführt ist.

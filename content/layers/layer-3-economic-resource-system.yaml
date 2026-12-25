@@ -32,15 +32,18 @@ sections:
       * Internal Economy Protocol (Defines how contributions are recognized and exchanged; non-monetary or token-based, but must be explicit)
         * What counts as contribution
         * How contributions are logged or acknowledged
-        * Internal units (time credits, EcoTokens, points)
+        * Internal units, if any (time credits, EcoTokens, points)
         * Commons vs private boundaries
         * Limits on accumulation
+        * External income interfaces, if any
+        * How disputes are resolved and records corrected
       * Treasury Ruleset (Defines how shared resources are held and spent; “community financial law”)
         * Income sources
         * Spending authority by amount
         * Transparency requirements
         * Reserve policies
         * Risk and debt limits
+        * Conflict-of-interest rules for spending and procurement
   - id: layer-invariants
     title: '**Layer Invariants**'
     md: |-

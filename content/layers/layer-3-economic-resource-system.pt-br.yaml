@@ -1,5 +1,5 @@
 lang: pt-br
-sourceHash: '1c85d47b'
+sourceHash: '764b9711'
 title: Camada 3 - Sistema Econômico e de Recursos
 head: '**Como o valor circula dentro da comunidade.**'
 sections:
@@ -28,15 +28,18 @@ sections:
       * Protocolo de Economia Interna (Define como as contribuições são reconhecidas e trocadas; não monetário ou baseado em tokens, mas deve ser explícito)
         * O que conta como contribuição
         * Como as contribuições são registradas ou reconhecidas
-        * Unidades internas (créditos de tempo, EcoTokens, pontos)
+        * Unidades internas, se houver (créditos de tempo, EcoTokens, pontos)
         * Limites entre comuns e privado
         * Limites de acumulação
-      * Conjunto de Regras da Tesouraria (Define como os recursos compartilhados são mantidos e gastos; "lei financeira da comunidade")
+        * Interfaces de receita externa, se houver
+        * Como as disputas são resolvidas e os registros corrigidos
+      * Regulamento da Tesouraria (Define como os recursos compartilhados são mantidos e gastos; "lei financeira da comunidade")
         * Fontes de receita
         * Autoridade de gasto por valor
         * Requisitos de transparência
         * Políticas de reserva
         * Limites de risco e dívida
+        * Regras sobre conflitos de interesse em gastos e compras
   layer-invariants:
     title: '**Invariantes da Camada**'
     md: |-

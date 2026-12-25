@@ -1,12 +1,12 @@
 lang: pt-br
-sourceHash: '9df2b8cc'
+sourceHash: '0c5d057f'
 title: Registro de Invariantes
 preamble: |-
   - **Camada:** 0 — Identidade e Escopo
   - **Status:** Modelo — adapte para a sua comunidade
   - **Referência RCOS:** [§2.3](rcos:§2.3), [§2.5](rcos:§2.5)
 
-  > Invariantes são restrições que NÃO DEVEM ser violadas enquanto estiverem em vigor. Nenhuma decisão, papel, processo ou medida emergencial pode sobrepor um invariante. Se surgir um conflito entre um invariante e qualquer outra regra, o invariante prevalece.
+  > Lista cada invariante da sua comunidade: as restrições rígidas que não devem ser violadas enquanto estiverem em vigor. O que entrar em conflito com um invariante tem de ceder.
 
   ---
 sections:
@@ -18,7 +18,7 @@ sections:
         body: Os invariantes são o piso rígido do sistema — as coisas que precisam continuar verdadeiras mesmo sob pressão, emergência ou votação popular. Se qualquer decisão, papel ou medida de crise pudesse sobrepô-los, eles deixariam de ser restrições e se tornariam preferências. Listá-los explicitamente e vinculá-los a todas as camadas é o que torna o sistema de governança confiável sob estresse, não apenas em dias tranquilos.
       instructions:
         summary: Como preencher
-        body: 'Cada invariante é uma restrição rígida. Mantenha-os poucos, específicos e absolutos — formulados de modo que qualquer violação seja inequivocamente identificável. Categorias comuns: proteção do propósito, rastreabilidade da autoridade, direitos de saída, neutralidade ideológica, não extração, primazia da segurança.'
+        body: 'Cada invariante é uma restrição rígida. Mantenha-os poucos, específicos e absolutos — formulados de modo que qualquer violação seja inequivocamente identificável. Categorias comuns: proteção do propósito, rastreabilidade da autoridade, direitos de saída, neutralidade ideológica, não extração, primazia da segurança. As regras abaixo da tabela vêm do padrão; mantenha-as e preencha o limiar e o período de ratificação.'
       m1:
         md: |-
           | ID | Invariante | Adicionado em | Registro de decisão |
@@ -30,6 +30,11 @@ sections:
           | INV-005 | _<Declaração do invariante.>_ | <AAAA-MM-DD> | [link] |
           | INV-006 | _<Declaração do invariante, ex.: A segurança física, psicológica e infantil sempre tem precedência sobre direitos de participação, continuidade de papéis e preocupações reputacionais.>_ | <AAAA-MM-DD> | [link] |
       m2:
+        md: |-
+          - Os invariantes se aplicam a todas as camadas do RCOS.
+          - Nenhuma decisão, papel, processo ou medida emergencial pode se sobrepor a um invariante. Se um invariante entrar em conflito com qualquer outra regra, o invariante prevalece.
+          - Os invariantes só podem ser adicionados, alterados ou removidos por meio de uma decisão Constitucional conforme definida na Matriz de Decisão (Camada 2), exigindo _<limiar>_ e um período de ratificação não inferior a _<duração>_. A mudança é executada pelo Protocolo de Mudanças (Camada 6) e registrada no Histórico de Versões (Camada 6).
+      m3:
         md: '---'
   ratification-record:
     title: Registro de Ratificação

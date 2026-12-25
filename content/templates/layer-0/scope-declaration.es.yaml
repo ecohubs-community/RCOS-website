@@ -1,5 +1,5 @@
 lang: es
-sourceHash: '19b82e18'
+sourceHash: '2c6a6bf9'
 title: Declaración de Alcance
 preamble: |-
   - **Capa:** 0 — Identidad y Alcance
@@ -63,7 +63,7 @@ sections:
         body: Un límite no declarado no es ningún límite. Los elementos explícitamente fuera del alcance protegen a los miembros de que la comunidad se entrometa en sus vidas privadas y finanzas, y protegen a partes externas de que la comunidad presuma autoridad sobre sus asuntos. Si no está nombrado aquí, la regla por defecto de "no está dentro del alcance significa fuera del alcance" sigue aplicando — pero nombrar los más importantes elimina cualquier margen de discusión.
       instructions:
         summary: Cómo rellenar esto
-        body: 'Lista los límites más importantes: cosas que la gente podría asumir que están dentro del alcance pero no lo están. Finanzas personales, relaciones privadas, infraestructura de terceros, proyectos externos, etc.'
+        body: 'Lista los límites más importantes: cosas que la gente podría asumir que están dentro del alcance pero no lo están. Finanzas personales, relaciones privadas, infraestructura de terceros, proyectos externos, etc. Si un elemento tiene una excepción, escríbela en el propio elemento. Las dos reglas debajo de la lista provienen del estándar; mantenlas. Cambiar el alcance más adelante es una decisión Constitucional (Capa 2).'
       m1:
         md: |-
           1. _<Elemento fuera del alcance 1, p. ej. ingresos personales y finanzas privadas de los miembros.>_
@@ -71,6 +71,10 @@ sections:
           3. _<Elemento fuera del alcance 3, p. ej. infraestructura de servidores subyacente y contratos con servicios de terceros.>_
           4. _<Elemento fuera del alcance 4.>_
       m2:
+        md: |-
+          - Todo lo que no esté declarado explícitamente dentro del alcance queda fuera del alcance.
+          - La comunidad no ejerce autoridad sobre personas, activos o dominios que están fuera del alcance.
+      m3:
         md: '---'
   ratification-record:
     title: Registro de Ratificación

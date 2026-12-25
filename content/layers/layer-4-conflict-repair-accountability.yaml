@@ -13,7 +13,8 @@ sections:
       * Interpersonal  
       * Role-based  
       * Structural  
-      * Ethical boundary violations
+      * Ethical or boundary violations
+      * Safety-critical: any conflict with a credible safety risk, coercion, abuse, or threats, with elevated safeguards
   - id: repair-mechanisms
     title: Repair mechanisms
     md: |-
@@ -30,8 +31,8 @@ sections:
   - id: artifacts
     title: Artifacts
     md: |-
-      * Conflict Resolution Ladder  
-      * Accountability Protocol
+      * Conflict Resolution Ladder: how conflicts are classified and escalate, the resolution stages, how facilitators are selected, who can access records, and immediate safeguards in safety-critical cases
+      * Accountability Protocol: investigation and decision, due process and protection against retaliation, proportionate repair and sanctions, appeals, and the link to exit and separation (Layer 1)
   - id: layer-invariants
     title: Layer Invariants
     md: |-
@@ -45,26 +46,26 @@ sections:
         Restorative processes must be attempted before sanctions, except in safety-critical cases.
 
       * **Invariant 4.4: Safety overrides participation**  
-        Physical, psychological, and child safety override all participation rights.
+        Physical, psychological, and child safety override participation rights, role continuity, and reputational concerns.
   - id: explicitness-rules
     title: Explicitness Rules
     md: |-
       #### **MUST be explicit**
 
       * Conflict classification  
-      * Minimum repair process  
-      * Protection mechanisms  
-      * Separation thresholds
+      * Minimum resolution and escalation process  
+      * Safeguards and protection against retaliation  
+      * Sanction, repair, and separation thresholds
 
       **Why:** conflict avoidance is not neutrality; it’s structural failure.
 
       #### **MAY be explicit**
 
       * Mediation styles  
-      * Facilitator selection  
+      * Facilitator selection preferences beyond the minimum safeguards  
       * Restorative practices
 
       #### **MUST remain optional**
 
       * Emotional expression norms  
-      * Therapeutic or spiritual framing
+      * Therapeutic, spiritual, or ideological framing

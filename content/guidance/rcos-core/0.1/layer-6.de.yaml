@@ -1,5 +1,5 @@
 lang: de
-sourceHash: 6ed5c6a7
+sourceHash: 203ab925
 sections:
   '8.1':
     inShort: Regeln zu ändern folgt einem eigenen schriftlichen Verfahren. Jeder Vorschlag sagt, was er ändert, wer darüber entscheidet und wie er überprüft wird.
@@ -85,9 +85,9 @@ templates:
       - 'Für jeden Entscheidungstyp: Wie lange muss ein Vorschlag mindestens zur Diskussion offen sein, bevor darüber entschieden werden kann?'
       - Wo findet die Diskussion statt, damit auch Mitglieder, die abwesend, krank oder beschäftigt sind, mitlesen und antworten können?
       - Wie lang ist bei Verfassungsänderungen die Ratifizierungsfrist nach einer erfolgreichen Abstimmung, und was können Mitglieder in dieser Zeit tun?
-      - 'Wenn manche kleinen Änderungen keine Wartezeit brauchen: Wie können Mitglieder sie trotzdem sehen und nachträglich eine richtige Überprüfung verlangen? (Dringende Änderungen sind eine eigene Frage.)'
+      - 'Wenn manche kleinen Änderungen keine Diskussionsfrist brauchen: Wie sehen Mitglieder sie, bevor sie in Kraft treten, und wie können sie eine richtige Überprüfung verlangen? (Dringende Änderungen sind eine eigene Frage.)'
     examples:
-      - Operative Änderungen brauchen keine Wartezeit, werden aber 7 Tage im Änderungskanal veröffentlicht; in dieser Zeit kann jedes Mitglied eine vollständige Überprüfung verlangen. Strategische Vorschläge bleiben mindestens 14 Tage offen, einschließlich einer Vollversammlung, bevor entschieden wird. Verfassungsändernde Vorschläge brauchen mindestens 30 Tage Diskussion und nach einer erfolgreichen Abstimmung eine Ratifizierungsfrist von 14 Tagen, in der jedes Vollmitglied eine zweite Abstimmung verlangen kann.
+      - Operative Änderungen brauchen keine Diskussionsfrist, werden aber 7 Tage vor ihrem Inkrafttreten im Änderungskanal veröffentlicht; in dieser Zeit kann jedes Mitglied eine vollständige Überprüfung verlangen. Strategische Vorschläge bleiben mindestens 14 Tage offen, einschließlich einer Vollversammlung, bevor entschieden wird. Verfassungsändernde Vorschläge brauchen mindestens 30 Tage Diskussion und nach einer erfolgreichen Abstimmung eine Ratifizierungsfrist von 14 Tagen, in der jedes Vollmitglied eine zweite Abstimmung verlangen kann.
   change-protocol.adoption-and-publication:
     question: 'Wenn eine Änderung angenommen ist: Wie erfahren alle davon, und ab wann gilt sie?'
     prompts:
