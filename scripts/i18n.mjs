@@ -13,13 +13,19 @@
  * locale a copy-paste-and-translate job.
  */
 
+/** The version of RCOS-Core the downloads are built from. */
+export const CORE_VERSION = '0.1';
+
 export const DOWNLOADS_I18N = {
 	en: {
 		siteName: 'RCOS — Regenerative Community Operating System',
 		// Preamble field labels
 		generated: 'Generated',
 		source: 'Source (latest version)',
-		allTemplates: 'All RCOS templates',
+		// Header line of a template, and of the bundle's INDEX
+		templateLabel: 'Template',
+		templateBasis: 'based on {core} (template dated {date}, {license})',
+		bundleBasis: 'based on {core} (as of {date}, {license})',
 		translatedFromEnglish:
 			'This article is not yet translated to English — showing the English source.',
 		// Section labels in the combined core spec
@@ -36,14 +42,17 @@ export const DOWNLOADS_I18N = {
 		bundleNote:
 			'Each template includes a rationale block (why the section exists) and instructions (how to fill it in).',
 		bundleNotePlain:
-			'These templates contain only what you fill in. The version with explanations adds a rationale (why each section exists) and instructions (how to fill it in); download it from the templates page.',
+			'These templates contain only what you fill in. The version with explanations adds a rationale (why each section exists) and instructions (how to fill it in); download it from the [templates page]({templatesUrl}).',
 		bundleSectionHeading: 'Templates'
 	},
 	de: {
 		siteName: 'RCOS – Regenerative Community Operating System',
 		generated: 'Generiert',
 		source: 'Quelle (aktuelle Version)',
-		allTemplates: 'Alle RCOS-Vorlagen',
+		// Header line of a template, and of the bundle's INDEX
+		templateLabel: 'Vorlage',
+		templateBasis: 'basiert auf {core} (Vorlage vom {date}, {license})',
+		bundleBasis: 'basieren auf {core} (Stand {date}, {license})',
 		translatedFromEnglish:
 			'Dieser Inhalt ist noch nicht ins Deutsche übersetzt – die englische Quelle wird angezeigt.',
 		toc: 'Inhaltsverzeichnis',
@@ -57,14 +66,17 @@ export const DOWNLOADS_I18N = {
 		bundleNote:
 			'Jede Vorlage enthält einen Begründungsblock (warum der Abschnitt existiert) und eine Anleitung (wie er ausgefüllt wird).',
 		bundleNotePlain:
-			'Diese Vorlagen enthalten nur das, was ihr ausfüllt. Die Version mit Erläuterungen ergänzt eine Begründung (warum der Abschnitt existiert) und eine Anleitung (wie er ausgefüllt wird); ihr findet sie auf der Vorlagenseite.',
+			'Diese Vorlagen enthalten nur das, was ihr ausfüllt. Die Version mit Erläuterungen ergänzt eine Begründung (warum der Abschnitt existiert) und eine Anleitung (wie er ausgefüllt wird); ihr findet sie auf der [Vorlagenseite]({templatesUrl}).',
 		bundleSectionHeading: 'Vorlagen'
 	},
 	es: {
 		siteName: 'RCOS — Sistema Operativo de Comunidad Regenerativa',
 		generated: 'Generado',
 		source: 'Fuente (versión más reciente)',
-		allTemplates: 'Todas las plantillas RCOS',
+		// Header line of a template, and of the bundle's INDEX
+		templateLabel: 'Plantilla',
+		templateBasis: 'basada en {core} (plantilla del {date}, {license})',
+		bundleBasis: 'basadas en {core} (a fecha de {date}, {license})',
 		translatedFromEnglish:
 			'Este contenido aún no está traducido al español; se muestra la fuente en inglés.',
 		toc: 'Índice',
@@ -78,14 +90,17 @@ export const DOWNLOADS_I18N = {
 		bundleNote:
 			'Cada plantilla incluye un bloque de justificación (por qué existe la sección) e instrucciones (cómo rellenarla).',
 		bundleNotePlain:
-			'Estas plantillas contienen solo lo que hay que rellenar. La versión con explicaciones añade una justificación (por qué existe cada sección) e instrucciones (cómo rellenarla); se descarga desde la página de plantillas.',
+			'Estas plantillas contienen solo lo que hay que rellenar. La versión con explicaciones añade una justificación (por qué existe cada sección) e instrucciones (cómo rellenarla); se descarga desde la [página de plantillas]({templatesUrl}).',
 		bundleSectionHeading: 'Plantillas'
 	},
 	fr: {
 		siteName: "RCOS — Système d'Exploitation de Communauté Régénérative",
 		generated: 'Généré',
 		source: 'Source (version la plus récente)',
-		allTemplates: 'Tous les modèles RCOS',
+		// Header line of a template, and of the bundle's INDEX
+		templateLabel: 'Modèle',
+		templateBasis: 'basé sur {core} (modèle du {date}, {license})',
+		bundleBasis: 'basés sur {core} (état au {date}, {license})',
 		translatedFromEnglish:
 			"Ce contenu n'est pas encore traduit en français ; la source en anglais est affichée.",
 		toc: 'Table des matières',
@@ -99,14 +114,17 @@ export const DOWNLOADS_I18N = {
 		bundleNote:
 			'Chaque modèle inclut un bloc de justification (pourquoi la section existe) et des instructions (comment la remplir).',
 		bundleNotePlain:
-			'Ces modèles ne contiennent que ce que vous remplissez. La version avec explications ajoute une justification (pourquoi chaque section existe) et des instructions (comment la remplir) ; elle se télécharge depuis la page des modèles.',
+			'Ces modèles ne contiennent que ce que vous remplissez. La version avec explications ajoute une justification (pourquoi chaque section existe) et des instructions (comment la remplir) ; elle se télécharge depuis la [page des modèles]({templatesUrl}).',
 		bundleSectionHeading: 'Modèles'
 	},
 	'pt-br': {
 		siteName: 'RCOS — Sistema Operacional de Comunidade Regenerativa',
 		generated: 'Gerado em',
 		source: 'Fonte (versão mais recente)',
-		allTemplates: 'Todos os modelos RCOS',
+		// Header line of a template, and of the bundle's INDEX
+		templateLabel: 'Modelo',
+		templateBasis: 'baseado no {core} (modelo de {date}, {license})',
+		bundleBasis: 'baseados no {core} (versão de {date}, {license})',
 		translatedFromEnglish:
 			'Este conteúdo ainda não foi traduzido para o português; a fonte em inglês está sendo exibida.',
 		toc: 'Sumário',
@@ -120,7 +138,7 @@ export const DOWNLOADS_I18N = {
 		bundleNote:
 			'Cada modelo inclui um bloco de justificativa (por que a seção existe) e instruções (como preenchê-la).',
 		bundleNotePlain:
-			'Estes modelos contêm apenas o que você vai preencher. A versão com explicações acrescenta uma justificativa (por que cada seção existe) e instruções (como preenchê-la); baixe-a na página de modelos.',
+			'Estes modelos contêm apenas o que você vai preencher. A versão com explicações acrescenta uma justificativa (por que cada seção existe) e instruções (como preenchê-la); baixe-a na [página de modelos]({templatesUrl}).',
 		bundleSectionHeading: 'Modelos'
 	}
 };

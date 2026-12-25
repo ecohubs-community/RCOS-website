@@ -2,9 +2,7 @@
 
 # Escada de Resolução de Conflitos
 
-- **Gerado em:** 2026-11-06
-- **Fonte (versão mais recente):** [https://rcos.ecohubs.community/pt-br/articles/rcos-templates/layer-4/conflict-resolution-ladder](https://rcos.ecohubs.community/pt-br/articles/rcos-templates/layer-4/conflict-resolution-ladder)
-- **Todos os modelos RCOS:** [https://rcos.ecohubs.community/pt-br/articles/rcos-templates](https://rcos.ecohubs.community/pt-br/articles/rcos-templates)
+- **Modelo:** baseado no [RCOS-Core v0.1](https://rcos.ecohubs.community/pt-br/standard/core/0.1) (modelo de 2026-12-25, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
 
 ---
 - **Camada:** 4 — Conflito, Reparação e Responsabilização

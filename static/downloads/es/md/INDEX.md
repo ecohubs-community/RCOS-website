@@ -1,11 +1,10 @@
 # Plantillas RCOS
 
-- **Generado:** 2026-12-25
-- **Fuente (versión más reciente):** [https://rcos.ecohubs.community/es/articles/rcos-templates](https://rcos.ecohubs.community/es/articles/rcos-templates)
+- **Plantillas:** basadas en [RCOS-Core v0.1](https://rcos.ecohubs.community/es/standard/core/0.1) (a fecha de 2026-12-25, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
 
 Este paquete contiene todas las plantillas RCOS, listas para copiar y adaptar a tu comunidad.
 
-Estas plantillas contienen solo lo que hay que rellenar. La versión con explicaciones añade una justificación (por qué existe cada sección) e instrucciones (cómo rellenarla); se descarga desde la página de plantillas.
+Estas plantillas contienen solo lo que hay que rellenar. La versión con explicaciones añade una justificación (por qué existe cada sección) e instrucciones (cómo rellenarla); se descarga desde la [página de plantillas](https://rcos.ecohubs.community/es/templates).
 
 ## Plantillas
 

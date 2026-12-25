@@ -2,9 +2,7 @@
 
 # Accountability Protocol
 
-- **Generated:** 2026-11-06
-- **Source (latest version):** [https://rcos.ecohubs.community/articles/rcos-templates/layer-4/accountability-protocol](https://rcos.ecohubs.community/articles/rcos-templates/layer-4/accountability-protocol)
-- **All RCOS templates:** [https://rcos.ecohubs.community/articles/rcos-templates](https://rcos.ecohubs.community/articles/rcos-templates)
+- **Template:** based on [RCOS-Core v0.1](https://rcos.ecohubs.community/standard/core/0.1) (template dated 2026-12-25, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
 
 ---
 - **Layer:** 4 — Conflict, Repair & Accountability

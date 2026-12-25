@@ -38,7 +38,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import matter from 'gray-matter';
 import yaml from 'js-yaml';
-import { SUPPORTED_LOCALES } from './i18n.mjs';
+import { CORE_VERSION, SUPPORTED_LOCALES } from './i18n.mjs';
 import { buildArticles } from './content/build-articles.mjs';
 import { PUBLISHED, publishedJsonSchema } from '../src/lib/content/published-schema.js';
 import { loadDocuments, loadGuidance } from '../src/lib/content/load.js';
@@ -49,7 +49,7 @@ const ROOT = path.resolve(__dirname, '..');
 const DEFAULT_LOCALE = 'en';
 
 const STANDARD_ID = 'rcos-core';
-const VERSION = '0.1';
+const VERSION = CORE_VERSION;
 const CORE_DIR = path.join(ROOT, '.content-build/articles/rcos-core/v0-1');
 const TEMPLATES_DIR = path.join(ROOT, '.content-build/articles/rcos-templates');
 const AUTHORED = path.join(ROOT, `content/standard/${STANDARD_ID}/${VERSION}/ownership.yaml`);

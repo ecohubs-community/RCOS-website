@@ -1,7 +1,6 @@
 # RCOS Templates
 
-- **Generated:** 2026-12-25
-- **Source (latest version):** [https://rcos.ecohubs.community/articles/rcos-templates](https://rcos.ecohubs.community/articles/rcos-templates)
+- **Templates:** based on [RCOS-Core v0.1](https://rcos.ecohubs.community/standard/core/0.1) (as of 2026-12-25, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
 
 This bundle contains every RCOS template, ready to copy and adapt for your community.
 

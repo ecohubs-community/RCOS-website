@@ -2,9 +2,7 @@
 
 # Protokoll für die interne Wirtschaft
 
-- **Generiert:** 2026-11-06
-- **Quelle (aktuelle Version):** [https://rcos.ecohubs.community/de/articles/rcos-templates/layer-3/internal-economy-protocol](https://rcos.ecohubs.community/de/articles/rcos-templates/layer-3/internal-economy-protocol)
-- **Alle RCOS-Vorlagen:** [https://rcos.ecohubs.community/de/articles/rcos-templates](https://rcos.ecohubs.community/de/articles/rcos-templates)
+- **Vorlage:** basiert auf [RCOS-Core v0.1](https://rcos.ecohubs.community/de/standard/core/0.1) (Vorlage vom 2026-12-25, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
 
 ---
 - **Ebene:** 3 — Wirtschafts- & Ressourcensystem

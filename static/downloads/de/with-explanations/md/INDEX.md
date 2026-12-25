@@ -1,7 +1,6 @@
 # RCOS-Vorlagen
 
-- **Generiert:** 2026-12-25
-- **Quelle (aktuelle Version):** [https://rcos.ecohubs.community/de/articles/rcos-templates](https://rcos.ecohubs.community/de/articles/rcos-templates)
+- **Vorlagen:** basieren auf [RCOS-Core v0.1](https://rcos.ecohubs.community/de/standard/core/0.1) (Stand 2026-12-25, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
 
 Dieses Bündel enthält alle RCOS-Vorlagen, bereit zum Kopieren und Anpassen für eure Gemeinschaft.
 

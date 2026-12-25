@@ -113,7 +113,8 @@ pnpm content:og        # share images of the important pages (after pnpm build; 
 | `scripts/content/build-og.mjs`       | `static/og/<locale>/<path>.jpg` (1200×630 share cards for hubs, layer chapters and guides) and `src/lib/og-images.json` |
 
 `scripts/i18n.mjs` holds the strings that appear inside downloaded files
-(preamble labels, "Rationale", …) and `SUPPORTED_LOCALES`.
+(preamble labels, "Rationale", …), `SUPPORTED_LOCALES` and `CORE_VERSION`. Every
+template header names that version, the build date and the license in one line.
 
 ### 4.2 Template variants
 
