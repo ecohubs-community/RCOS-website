@@ -1,5 +1,5 @@
 lang: pt-br
-sourceHash: fa4add70
+sourceHash: 'ebc903d5'
 sections:
   '3.1':
     inShort: Toda pessoa ligada à comunidade está em exatamente um estado claramente nomeado, de candidato a ex-membro, e cada estado diz o que essa pessoa pode e tem de fazer.
@@ -177,9 +177,10 @@ templates:
       - Quem toma a decisão no fim do período de experiência, e como?
       - Durante a experiência, quais obrigações se aplicam, e como o novo membro as conhece? (Quais direitos são limitados está definido no Registro de Estados de Filiação.)
       - Se o período de experiência não terminar em filiação plena, o que acontece — ele pode ser prorrogado, por quanto tempo e quantas vezes, e quando começa a saída?
+      - O que acontece se o período de experiência terminar e ninguém tiver decidido?
       - Depois de uma saída ao fim de um período de experiência, quanto tempo se passa até a pessoa poder se candidatar de novo?
     examples:
-      - O período de experiência dura 6 meses a partir do dia em que a pessoa assina, e todas as obrigações de membro valem integralmente. A avaliação considera ter concluído todas as etapas para Membros em Período de Experiência e ter cumprido o mínimo de participação em pelo menos 5 dos 6 meses. No fim, os membros plenos decidem por consentimento em assembleia geral. Se os critérios não forem cumpridos, o período de experiência pode ser prorrogado uma vez por até 3 meses; depois disso, começa o processo de saída, e a pessoa pode se candidatar de novo após 12 meses.
+      - O período de experiência dura 6 meses a partir do dia em que a pessoa assina, e todas as obrigações de membro valem integralmente. A avaliação considera ter concluído todas as etapas para Membros em Período de Experiência e ter cumprido o mínimo de participação em pelo menos 5 dos 6 meses. No fim, os membros plenos decidem por consentimento em assembleia geral. Se os critérios não forem cumpridos, o período de experiência pode ser prorrogado uma vez por até 3 meses; depois disso, a pessoa sai, com os motivos por escrito, e pode se candidatar de novo após 12 meses. Se a assembleia não tiver decidido ao fim dos 6 meses, a prorrogação começa por si só, por 30 dias, e depois a pessoa responsável pela filiação decide em até 7 dias.
   onboarding-protocol.completion-record:
     question: Como registramos que alguém terminou de entrar, e o que esse registro guarda?
     prompts:
@@ -225,11 +226,12 @@ templates:
       - Uma única lista de verificação vale para toda saída, seja por escolha, seja por remoção — e quem a conduz?
       - 'Para cada papel que alguém ocupa: quem o marca como vago no Registro de Papéis, e quem o cobre até que seja preenchido?'
       - Como as suas tarefas em andamento são liberadas ou transferidas, e para quem?
+      - Quais chaves, contas e coisas compartilhadas a pessoa recebeu ao entrar, e quem recolhe cada uma?
       - Quem remove o seu acesso ao dinheiro — contas bancárias, carteiras, direitos de assinatura — e até quando?
       - Quem revoga o seu acesso de administração às nossas plataformas e contas compartilhadas, e como confirmamos que isso foi feito?
       - Como as obrigações em qualquer das direções são quitadas ou transferidas antes de a saída ser finalizada?
     examples:
-      - A mesma lista de verificação vale para toda saída, voluntária ou não, conduzida pela pessoa responsável pela filiação. Em 24 horas, quem administra as plataformas revoga todo acesso de administração e às contas compartilhadas, e a tesouraria remove a pessoa como signatária da conta bancária. Em 7 dias, os seus papéis são marcados como vagos no Registro de Papéis e as suas tarefas abertas são transferidas no quadro de tarefas. O dinheiro devido em qualquer das direções é quitado, ou registrado em um acordo de pagamento, antes de a saída ser marcada como concluída.
+      - A mesma lista de verificação vale para toda saída, voluntária ou não, conduzida pela pessoa responsável pela filiação. Em 24 horas, quem administra as plataformas revoga todo acesso de administração e às contas compartilhadas, e a tesouraria remove a pessoa como signatária da conta bancária. Na data de saída, a pessoa devolve as chaves e as ferramentas emprestadas. Em 7 dias, os seus papéis são marcados como vagos no Registro de Papéis e as suas tarefas abertas são transferidas no quadro de tarefas. O dinheiro devido em qualquer das direções é quitado, ou registrado em um acordo de pagamento, antes de a saída ser marcada como concluída.
   exit-protocol.ratification-record:
     question: Quem adotou este protocolo de saída, quando, e como isso foi decidido?
   membership-state-registry.defined-membership-states:

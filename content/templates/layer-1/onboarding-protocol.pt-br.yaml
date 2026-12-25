@@ -1,5 +1,5 @@
 lang: pt-br
-sourceHash: '80f25f56'
+sourceHash: 'be44d20a'
 title: Protocolo de Integração
 preamble: |-
   - **Camada:** 1 — Sistema de Filiação
@@ -7,6 +7,8 @@ preamble: |-
   - **Referência RCOS:** [§3.2](rcos:§3.2), [§3.3](rcos:§3.3), [§3.8](rcos:§3.8)
 
   > Define como uma pessoa se torna membro: os critérios de admissão, as etapas de integração, o estado de filiação em que ela começa e como o período de experiência é avaliado e registrado.
+
+  **Como os quatro documentos da Camada 1 se encaixam:** o [Registro de Estados de Filiação](rcos:template/membership-state-registry) diz o que cada estado significa; o [Protocolo de Integração](rcos:template/onboarding-protocol), como se avança; o [Acordo de Filiação](rcos:template/membership-agreement), o que se assina; e o [Protocolo de Saída e Separação](rcos:template/exit-protocol), como se sai.
 
   ---
 sections:
@@ -18,7 +20,7 @@ sections:
         body: A admissão é o momento em que uma pessoa estranha passa a estar vinculada — e protegida — pelas regras da comunidade. Se os critérios forem informais, a decisão se reduz a quem por acaso simpatiza com a pessoa candidata. Critérios escritos tornam a admissão um ato de governança, não um favor social, e permitem que uma recusa seja defensável com base em fundamentos que a comunidade pode apontar.
       instructions:
         summary: Como preencher
-        body: Declare as condições explícitas sob as quais uma pessoa candidata pode ser admitida. Cada critério deveria poder ser verificado a partir da própria candidatura ou de uma checagem externa. As frases abaixo da lista vêm do padrão; mantenha-as.
+        body: 'Declare as condições explícitas sob as quais uma pessoa candidata pode ser admitida. Cada critério deveria poder ser verificado a partir da própria candidatura ou de uma checagem externa. Depois diga quem decide, exatamente como na Matriz de Decisão; não escreva aqui uma segunda regra. As duas últimas frases vêm do padrão; mantenha-as.'
       m1:
         md: |-
           1. _<Critério 1, ex. alinhamento com o propósito principal e com as restrições de identidade da Camada 0.>_
@@ -26,7 +28,9 @@ sections:
           3. _<Critério 3, ex. nenhuma saída forçada ou rejeição prévia nos últimos X meses.>_
           4. _<Critério 4, ex. preenchimento do formulário de candidatura em boa-fé — sem informações falsas.>_
       m2:
-        md: A filiação começa somente por meio deste processo de integração. Filiação informal, implícita ou retroativa não é permitida.
+        md: '**Quem decide a admissão:** a instância que a Matriz de Decisão (Camada 2) indica para a admissão de membros: _<instância que decide a admissão, ex. o Círculo Geral; uma recusa é dada por escrito, com os motivos.>_'
+      m3:
+        md: 'A filiação começa somente por meio deste processo de integração. Filiação informal, implícita ou retroativa não é permitida.'
   onboarding-steps:
     title: Etapas de Integração
     blocks:
@@ -35,7 +39,7 @@ sections:
         body: O consentimento à governança só significa algo se a pessoa membro de fato conheceu a governança. Uma sequência fixa — revisão, consentimento, estado registrado, acesso — garante que todas as pessoas cruzem o mesmo limiar na mesma ordem. Uma lista por estado de filiação mantém os acessos alinhados com os direitos, de modo que ninguém tenha as chaves de um estado em que ainda não entrou e ninguém deixe de receber algo a que tem direito.
       instructions:
         summary: Como preencher
-        body: Escreva uma lista para cada estado de filiação em que uma pessoa entra e inclua apenas o que é novo nesse estado. As três primeiras etapas para se tornar Membro em Período de Experiência são exigidas pelo padrão (§3.2.2); mantenha-as. Dê os acessos somente depois que o novo estado for registrado. O Registro de Estados de Filiação define os direitos de cada estado; as etapas aqui os colocam em prática. Os acessos que pertencem a um papel ficam no Registro de Papéis, não aqui. Se as pessoas puderem entrar em outros estados, acrescente uma lista para cada um.
+        body: Escreva uma lista para cada estado de filiação em que uma pessoa entra e inclua apenas o que é novo nesse estado. As três primeiras etapas para se tornar Membro em Período de Experiência são exigidas pelo padrão (§3.2.2); mantenha-as. Dê os acessos somente depois que o novo estado for registrado. O Registro de Estados de Filiação define os direitos de cada estado; as etapas aqui os colocam em prática. Os acessos que pertencem a um papel ficam no Registro de Papéis, não aqui. Se as pessoas puderem entrar em outros estados, acrescente uma lista para cada um. Tudo o que você entrega aqui precisa voltar quando alguém sai, então dê a isso uma linha na lista de verificação de separação do Protocolo de Saída e Separação.
       m1:
         md: '### Tornar-se Membro em Período de Experiência'
       m2:
@@ -76,20 +80,29 @@ sections:
         body: 'Um período de experiência sem prazo é uma filiação de segunda classe que nunca termina — todas as obrigações, menos direitos. Fixar a duração, os critérios e o caminho de falha força um ponto de decisão: ou a pessoa nova membro transita para o status pleno ou uma saída definida é acionada. Isso impede que o estado de experiência se torne uma sala de espera permanente.'
       instructions:
         summary: Como preencher
-        body: Defina a duração, os critérios de avaliação, a decisão de transição, o período de carência, o caminho de falha e quaisquer regras de prorrogação. Os direitos durante o período de experiência são definidos no Registro de Estados de Filiação.
+        body: 'Defina a duração, os critérios de avaliação e quem decide até quando. Depois descreva os três resultados, e o que acontece se ninguém decidir a tempo, para que todo período de experiência tenha um fim. Uma saída no fim do período de experiência é a saída definida do §3.3.4: ela se baseia nos critérios de avaliação, não em má conduta. Os direitos durante o período de experiência são definidos no Registro de Estados de Filiação. O último parágrafo decorre do padrão; mantenha-o.'
       m1:
         md: |-
-          - **Duração:** _<ex. 30 dias a partir da assinatura do Acordo de Filiação.>_
+          - **Duração:** _<ex. 3 meses a partir da assinatura do Acordo de Filiação.>_
           - **Critérios de avaliação:** _<ex. todas as etapas para Membros em Período de Experiência concluídas e registradas; mínimo de participação cumprido.>_
-          - **Decisão de transição:** _<ex. automática ao concluir; ou baseada em votação.>_
-          - **Período de carência:** _<ex. mais X dias se a integração não for concluída no prazo.>_
-          - **Falha em concluir:** _<ex. processo de saída acionado automaticamente após o término do período total.>_
-          - **Prorrogação:** _<ex. prorrogação única de X dias mediante solicitação.>_
           - **Direitos durante o período de experiência:** _<faça referência ao Registro de Estados de Filiação.>_
           - **Obrigações durante o período de experiência:** _<faça referência ao Acordo de Filiação para membros em período de experiência; cada obrigação é explícita, mesmo quando os direitos são limitados.>_
-          - **Bloqueio de nova candidatura:** _<ex. pessoas que saíram por integração incompleta não podem se recandidatar por X meses.>_
+          - **Quem decide, e até quando:** _<quem decide no fim do período de experiência, ex. o Círculo Geral, conforme a Matriz de Decisão, em sua última reunião antes do fim do período.>_
       m2:
-        md: Um período de experiência nunca continua sem uma decisão. Se ele não levar à filiação plena, começa o processo de saída ou de prorrogação definido acima.
+        md: '### Fim do Período de Experiência'
+      m3:
+        md: 'O período de experiência termina com uma decisão registrada. Há três resultados possíveis:'
+      m4:
+        md: |-
+          1. **Membro Pleno:** _<resultado 1, filiação plena, ex. os critérios foram cumpridos; seguem-se as etapas de Tornar-se Membro Pleno.>_
+          2. **Uma prorrogação:** _<resultado 2, prorrogação, ex. uma única vez, por até 3 meses; a pessoa é informada por escrito de quais critérios ainda estão em aberto.>_
+          3. **Saída:** _<resultado 3, saída, ex. os critérios não foram cumpridos; a pessoa é ouvida antes da decisão e recebe os motivos por escrito. Acessos e pertences são tratados com a lista de verificação de separação do Protocolo de Saída e Separação.>_
+      m5:
+        md: |-
+          - **Se ninguém decidir a tempo:** _<o que acontece se ninguém decidir a tempo, ex. a única prorrogação começa automaticamente, por 30 dias; se depois disso ainda não houver decisão, a pessoa responsável pela filiação decide em até 7 dias, com base nos critérios acima.>_
+          - **Nova candidatura:** _<tempo de espera após uma saída no fim do período de experiência, ex. X meses.>_
+      m6:
+        md: 'Um período de experiência nunca simplesmente continua. Se ele não levar à filiação plena, começa a prorrogação ou a saída definida acima. Má conduta durante o período de experiência é tratada pela Camada 4, como com qualquer membro.'
   completion-record:
     title: Registro de Conclusão
     blocks:

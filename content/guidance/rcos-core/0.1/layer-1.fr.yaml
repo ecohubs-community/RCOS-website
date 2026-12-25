@@ -1,5 +1,5 @@
 lang: fr
-sourceHash: fa4add70
+sourceHash: 'ebc903d5'
 sections:
   '3.1':
     inShort: Chaque personne liée à la communauté se trouve dans exactement un état clairement nommé, du candidat au membre sorti, et chaque état précise ce que cette personne peut faire et doit faire.
@@ -177,9 +177,10 @@ templates:
       - Qui prend la décision à la fin de l'essai, et comment ?
       - Pendant l'essai, quelles obligations s'appliquent, et comment le nouveau membre les connaît-il ? (Les droits qui sont limités sont fixés dans le Registre des états d'adhésion.)
       - Si l'essai ne se termine pas par une adhésion à part entière, que se passe-t-il — peut-il être prolongé, pour combien de temps et combien de fois, et quand la sortie commence-t-elle ?
+      - Que se passe-t-il si l'essai se termine et que personne n'a décidé ?
       - Après une sortie à la fin d'un essai, au bout de combien de temps quelqu'un peut-il à nouveau candidater ?
     examples:
-      - L'essai dure 6 mois à compter du jour de la signature, et toutes les obligations des membres s'appliquent intégralement. La personne est évaluée sur l'accomplissement de chaque étape prévue pour les Membres en période d'essai et sur le respect du minimum de participation pendant au moins 5 des 6 mois. À la fin, les membres à part entière décident par consentement en assemblée générale. Si les critères ne sont pas remplis, l'essai peut être prolongé une fois de 3 mois au maximum ; après cela, le processus de sortie commence, et la personne peut candidater à nouveau après 12 mois.
+      - L'essai dure 6 mois à compter du jour de la signature, et toutes les obligations des membres s'appliquent intégralement. La personne est évaluée sur l'accomplissement de chaque étape prévue pour les Membres en période d'essai et sur le respect du minimum de participation pendant au moins 5 des 6 mois. À la fin, les membres à part entière décident par consentement en assemblée générale. Si les critères ne sont pas remplis, l'essai peut être prolongé une fois de 3 mois au maximum ; après cela, la personne part, avec les motifs par écrit, et peut candidater à nouveau après 12 mois. Si l'assemblée n'a pas décidé au bout des 6 mois, la prolongation commence d'elle-même, pour 30 jours, puis la personne référente des adhésions décide dans les 7 jours.
   onboarding-protocol.completion-record:
     question: Comment enregistrons-nous que quelqu'un a terminé son adhésion, et que conserve cette trace ?
     prompts:
@@ -225,11 +226,12 @@ templates:
       - Une seule liste de contrôle s'applique-t-elle à chaque sortie, que la personne parte par choix ou soit exclue — et qui la déroule ?
       - 'Pour chaque rôle que quelqu''un occupe : qui le marque vacant dans le Registre des rôles, et qui l''assure jusqu''à ce qu''il soit pourvu ?'
       - Comment ses tâches en cours sont-elles libérées ou transmises, et à qui ?
+      - Quelles clés, quels comptes et quelles choses partagées la personne a-t-elle reçus en entrant, et qui reprend chacun d'eux ?
       - Qui lui retire l'accès à l'argent — comptes bancaires, portefeuilles, droits de signature — et pour quand ?
       - Qui révoque son accès administrateur à nos plateformes et comptes partagés, et comment confirmons-nous que c'est fait ?
       - Comment les obligations dans un sens comme dans l'autre sont-elles réglées ou transférées avant que la sortie ne soit finalisée ?
     examples:
-      - La même liste de contrôle est déroulée pour chaque sortie, volontaire ou non, sous la conduite de la personne référente des adhésions. Dans les 24 heures, l'administrateur de la plateforme révoque tous les accès administrateur et aux comptes partagés, et le trésorier retire la personne des signataires du compte bancaire. Dans les 7 jours, ses rôles sont marqués vacants dans le Registre des rôles et ses tâches ouvertes sont transmises sur le tableau des tâches. L'argent dû dans un sens comme dans l'autre est réglé, ou inscrit dans un accord de remboursement, avant que la sortie ne soit marquée comme terminée.
+      - La même liste de contrôle est déroulée pour chaque sortie, volontaire ou non, sous la conduite de la personne référente des adhésions. Dans les 24 heures, l'administrateur de la plateforme révoque tous les accès administrateur et aux comptes partagés, et le trésorier retire la personne des signataires du compte bancaire. À la date de sortie, elle rend ses clés et les outils empruntés. Dans les 7 jours, ses rôles sont marqués vacants dans le Registre des rôles et ses tâches ouvertes sont transmises sur le tableau des tâches. L'argent dû dans un sens comme dans l'autre est réglé, ou inscrit dans un accord de remboursement, avant que la sortie ne soit marquée comme terminée.
   exit-protocol.ratification-record:
     question: Qui a adopté ce protocole de sortie, quand, et comment la décision a-t-elle été prise ?
   membership-state-registry.defined-membership-states:

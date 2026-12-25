@@ -200,9 +200,10 @@ templates:
       - Who makes the decision at the end of the trial, and how?
       - During the trial, which obligations apply, and how does the new member know them? (Which rights are limited is set in the Membership State Registry.)
       - If the trial does not end in full membership, what happens — can it be extended, for how long and how often, and when does exit begin?
+      - What happens if the trial ends and nobody has decided?
       - After an exit at the end of a trial, how long before someone may apply again?
     examples:
-      - The trial lasts 6 months from the day the person signs, and every member obligation applies in full. They are judged on having completed every Trial Member step and met the participation minimum in at least 5 of the 6 months. At the end, the full members decide by consent at a general meeting. If the criteria are not met, the trial can be extended once by up to 3 months; after that, the exit process begins, and the person may reapply after 12 months.
+      - The trial lasts 6 months from the day the person signs, and every member obligation applies in full. They are judged on having completed every Trial Member step and met the participation minimum in at least 5 of the 6 months. At the end, the full members decide by consent at a general meeting. If the criteria are not met, the trial can be extended once by up to 3 months; after that, the person leaves, with the reasons in writing, and may reapply after 12 months. If the meeting has not decided when the 6 months are over, the extension starts by itself, for 30 days, and after that the membership steward decides within 7 days.
   - key: onboarding-protocol.completion-record
     question: How do we record that someone has finished joining, and what does the record keep?
     prompts:
@@ -248,11 +249,12 @@ templates:
       - Does one checklist apply to every exit, whether someone leaves by choice or is removed — and who runs it?
       - 'For each role someone holds: who marks it vacant in the Role Registry, and who covers it until it is filled?'
       - How are their ongoing tasks released or handed over, and to whom?
+      - Which keys, accounts and shared things did they get when they joined, and who takes each one back?
       - Who removes their access to money — bank accounts, wallets, signing rights — and by when?
       - Who revokes their admin access to our platforms and shared accounts, and how do we confirm it is done?
       - How are obligations in either direction settled or transferred before the exit is finalised?
     examples:
-      - The same checklist runs for every exit, voluntary or not, led by the membership steward. Within 24 hours the platform admin revokes all admin and shared-account access, and the treasurer removes the person as a signatory on the bank account. Within 7 days their roles are marked vacant in the Role Registry and their open tasks are handed over on the task board. Money owed in either direction is settled, or written into a repayment agreement, before the exit is marked complete.
+      - The same checklist runs for every exit, voluntary or not, led by the membership steward. Within 24 hours the platform admin revokes all admin and shared-account access, and the treasurer removes the person as a signatory on the bank account. On the exit date they return their keys and borrowed tools. Within 7 days their roles are marked vacant in the Role Registry and their open tasks are handed over on the task board. Money owed in either direction is settled, or written into a repayment agreement, before the exit is marked complete.
   - key: exit-protocol.ratification-record
     question: Who adopted this exit protocol, when, and how was it decided?
   - key: membership-state-registry.defined-membership-states
