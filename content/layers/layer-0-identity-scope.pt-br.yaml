@@ -1,5 +1,5 @@
 lang: pt-br
-sourceHash: '2490bf16'
+sourceHash: '70c564af'
 title: Camada 0 - Identidade e Escopo
 head: '**Que problema esta comunidade existe para resolver?**'
 sections:
@@ -43,6 +43,14 @@ sections:
         * O que está dentro da governança
         * O que está fora da governança
         * Interfaces com o mundo externo
+      * Registro de Invariantes
+        * Cada invariante, listado explicitamente
+        * Que os invariantes se aplicam a todas as camadas e prevalecem sobre qualquer outra regra
+        * Condições para mudar ou remover um invariante
+      * Registro de Restrições de Identidade
+        * Cada restrição que afeta a participação, o comportamento ou a governança
+        * Como cada restrição é verificada e aplicada
+        * Condições para mudar uma restrição
   layer-invariants:
     title: '**Invariantes da Camada**'
     md: |-

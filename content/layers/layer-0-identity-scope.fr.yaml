@@ -1,5 +1,5 @@
 lang: fr
-sourceHash: '2490bf16'
+sourceHash: '70c564af'
 title: Couche 0 – Identité & Périmètre
 head: '**Quel problème cette communauté existe-t-elle pour résoudre ?**'
 sections:
@@ -43,6 +43,14 @@ sections:
         * Ce qui relève de la gouvernance
         * Ce qui ne relève pas de la gouvernance
         * Interfaces avec le monde extérieur
+      * Registre des invariants
+        * Chaque invariant, listé explicitement
+        * Le fait que les invariants s'appliquent à toutes les couches et priment sur toute autre règle
+        * Conditions de modification ou de suppression d'un invariant
+      * Registre des contraintes d'identité
+        * Chaque contrainte qui touche la participation, le comportement ou la gouvernance
+        * Comment chaque contrainte est vérifiée et appliquée
+        * Conditions de modification d'une contrainte
   layer-invariants:
     title: '**Invariants de couche**'
     md: |-

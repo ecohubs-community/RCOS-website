@@ -37,6 +37,14 @@ sections:
         * What is inside governance
         * What is outside governance
         * Interfaces with the external world
+      * Invariants Register
+        * Every invariant, listed explicitly
+        * That invariants apply across all layers and override any other rule
+        * Conditions for changing or removing an invariant
+      * Identity Constraints Register
+        * Every constraint that affects participation, behavior, or governance
+        * How each constraint is tested and enforced
+        * Conditions for changing a constraint
   - id: layer-invariants
     title: '**Layer Invariants**'
     md: "* **Invariant 0.1: Single primary purpose**\n  A community must have exactly one primary purpose at any given time.\n* **Invariant 0.2: Explicit governed scope**\n  All assets, domains, and responsibilities under community governance must be explicitly declared.\n* **Invariant 0.3: Declared non-governed space**\n  Anything not listed as “in scope” is explicitly\_*out of scope*\_and not subject to community authority.\n* **Invariant 0.4: Protected invariants**\n  Declared invariants cannot be changed without following the highest constitutional threshold or dissolution.\n\n## Explicitness Rules"

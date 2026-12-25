@@ -1,5 +1,5 @@
 lang: de
-sourceHash: '2490bf16'
+sourceHash: '70c564af'
 title: Schicht 0 – Identität & Geltungsbereich
 head: '**Welches Problem existiert diese Gemeinschaft, um es zu lösen?**'
 sections:
@@ -43,6 +43,14 @@ sections:
         * Was innerhalb der Governance liegt
         * Was außerhalb der Governance liegt
         * Schnittstellen zur Außenwelt
+      * Invariantenregister
+        * Jede Invariante, ausdrücklich aufgeführt
+        * Dass Invarianten in allen Schichten gelten und Vorrang vor jeder anderen Regel haben
+        * Bedingungen für die Änderung oder Aufhebung einer Invariante
+      * Register der Identitätsbeschränkungen
+        * Jede Beschränkung, die Teilnahme, Verhalten oder Governance betrifft
+        * Wie jede Beschränkung überprüft und durchgesetzt wird
+        * Bedingungen für die Änderung einer Beschränkung
   layer-invariants:
     title: '**Ebenen-Invarianten**'
     md: |-
