@@ -96,7 +96,7 @@ Un límite no declarado no es ningún límite. Los elementos explícitamente fue
 <details data-kind="instructions">
 <summary>Cómo rellenar esto</summary>
 
-Lista los límites más importantes: cosas que la gente podría asumir que están dentro del alcance pero no lo están. Finanzas personales, relaciones privadas, infraestructura de terceros, proyectos externos, etc.
+Lista los límites más importantes: cosas que la gente podría asumir que están dentro del alcance pero no lo están. Finanzas personales, relaciones privadas, infraestructura de terceros, proyectos externos, etc. Si un elemento tiene una excepción, escríbela en el propio elemento. Las dos reglas debajo de la lista provienen del estándar; mantenlas. Cambiar el alcance más adelante es una decisión Constitucional (Capa 2).
 
 </details>
 
@@ -104,6 +104,9 @@ Lista los límites más importantes: cosas que la gente podría asumir que está
 2. _<Elemento fuera del alcance 2, p. ej. relaciones privadas y arreglos de vivienda personales (excepto donde apliquen condiciones críticas de seguridad de la Capa 4).>_
 3. _<Elemento fuera del alcance 3, p. ej. infraestructura de servidores subyacente y contratos con servicios de terceros.>_
 4. _<Elemento fuera del alcance 4.>_
+
+- Todo lo que no esté declarado explícitamente dentro del alcance queda fuera del alcance.
+- La comunidad no ejerce autoridad sobre personas, activos o dominios que están fuera del alcance.
 
 ---
 

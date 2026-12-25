@@ -24,8 +24,9 @@
 | _<p. ex. Responsable des finances>_ | _<périmètre>_ | _<limites — plafond de dépenses>_ | _<durée>_ | _<base>_ |
 | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
 
-> **Récusation pour conflit d'intérêts :** un titulaire de rôle NE DOIT PAS exercer son autorité déléguée dans toute décision où il a un intérêt personnel direct. Dans ce cas, la décision est escaladée via le processus de gouvernance.
+> **Récusation pour conflit d'intérêts :** _<p. ex. Un titulaire de rôle ne peut pas exercer son autorité déléguée dans une décision où il a un intérêt personnel direct. Dans ce cas, la décision est escaladée via le processus de gouvernance.>_
 
+> Toute autorité est attribuée à un rôle, un cercle ou un organe dans ce registre. Aucune personne ni aucun organe ne peut exercer une autorité en dehors du périmètre qui lui est attribué.
 > L'autorité NE DOIT PAS découler du charisme, de l'ancienneté, de la propriété ou de l'influence informelle.
 > Toute autorité temporaire ou d'urgence DOIT être explicitement définie, limitée dans le temps et soumise à un examen.
 

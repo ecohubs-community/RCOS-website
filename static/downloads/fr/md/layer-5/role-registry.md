@@ -17,7 +17,7 @@
 
 *Clauses RCOS : [7.1.1](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-5-operations-coordination#7.1.1), [7.1.2](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-5-operations-coordination#7.1.2), [7.1.4](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-5-operations-coordination#7.1.4), [7.7.1](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-5-operations-coordination#7.7.1)*
 
-Ce registre définit tous les rôles reconnus au sein de la communauté. Les rôles sont soit **opérationnels** (détenant une autorité déléguée selon la Matrice de décision), soit **fonctionnels** (limités à un périmètre de contribution, sans autorité de gouvernance particulière au-delà des droits de Membre à part entière).
+Ce registre définit tous les rôles reconnus au sein de la communauté. Les rôles sont soit **opérationnels** (détenant une autorité déléguée selon la Matrice de décision), soit **fonctionnels** (limités à un périmètre de contribution, sans autorité de gouvernance particulière au-delà des droits de Membre à part entière). Toute responsabilité continue relève d'un rôle nommé dans ce registre. Personne n'est tenu responsable d'une responsabilité qui n'est pas formellement attribuée à un rôle.
 
 > **« En règle »** signifie un Membre à part entière qui a rempli ses attentes de participation au cours de la dernière _<période>_ et qui ne fait pas actuellement l'objet d'un processus de redevabilité ou d'un examen de conflit en cours au titre de la Couche 4.
 
@@ -36,7 +36,7 @@ Ce registre définit tous les rôles reconnus au sein de la communauté. Les rô
 
 *Clauses RCOS : [7.1.2](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-5-operations-coordination#7.1.2), [7.1.3](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-5-operations-coordination#7.1.3)*
 
-Les rôles opérationnels détiennent une autorité déléguée pour agir dans des limites explicitement définies sans vote des Membres à part entière, tel que défini dans la Matrice de décision (Couche 2). Tous les titulaires de rôles opérationnels sont redevables envers l'ensemble des Membres à part entière. Tout Membre à part entière peut soulever une préoccupation concernant l'exercice d'un rôle ; la réattribution nécessite un vote Stratégique.
+Les rôles opérationnels détiennent une autorité déléguée pour agir dans des limites explicitement définies sans vote des Membres à part entière, tel que défini dans la Matrice de décision (Couche 2). _<Envers qui les titulaires sont redevables, qui peut soulever une préoccupation et quelle décision réattribue un rôle, p. ex. redevables envers l'ensemble des Membres à part entière ; réattribution par l'organe qui a nommé le ou la titulaire.>_
 
 ---
 
@@ -49,7 +49,8 @@ Les rôles opérationnels détiennent une autorité déléguée pour agir dans d
 - **Critères d'éligibilité :** _<Membre à part entière en règle ; tout critère supplémentaire.>_
 - **Durée / rotation :** _<continu / rotatif / durée fixe.>_
 - **Procédure de nomination :** _<comment le rôle est attribué.>_
-- **Examen et révocation :** _<comment les préoccupations sont soulevées ; réattribution par vote Stratégique.>_
+- **Examen et révocation :** _<comment, à quelle fréquence et par qui l'exercice du rôle est examiné ; comment le ou la titulaire est révoqué·e.>_
+- **Sous-performance, surcharge ou défaillance du rôle :** _<ce qui se passe et qui prend le relais, p. ex. une conversation, un périmètre réduit, un remplacement ou une réattribution.>_
 - **Passation :** _<ce qui doit être transmis avant de quitter le rôle.>_
 
 ---
@@ -64,6 +65,7 @@ Les rôles opérationnels détiennent une autorité déléguée pour agir dans d
 - **Durée / rotation :** _<...>_
 - **Procédure de nomination :** _<...>_
 - **Examen et révocation :** _<...>_
+- **Sous-performance, surcharge ou défaillance du rôle :** _<...>_
 - **Passation :** _<...>_
 
 ---
@@ -76,7 +78,7 @@ Les rôles opérationnels détiennent une autorité déléguée pour agir dans d
 
 *Clauses RCOS : [7.1.1](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-5-operations-coordination#7.1.1), [7.1.2](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-5-operations-coordination#7.1.2), [7.1.3](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-5-operations-coordination#7.1.3)*
 
-Les rôles fonctionnels définissent le périmètre de contribution d'un membre. Ils ne détiennent aucune autorité de gouvernance déléguée au-delà des droits de Membre à part entière. Tout Membre à part entière peut assumer un rôle fonctionnel en le déclarant ; aucun vote n'est requis. Les rôles peuvent être libérés à tout moment par notification.
+Les rôles fonctionnels définissent le périmètre de contribution d'un membre. Ils ne détiennent aucune autorité de gouvernance déléguée au-delà des droits de Membre à part entière. _<Comment un membre assume ou quitte un rôle fonctionnel, p. ex. en le déclarant, sans vote.>_
 
 ---
 
@@ -89,7 +91,8 @@ Les rôles fonctionnels définissent le périmètre de contribution d'un membre.
 - **Critères d'éligibilité :** _<Membre à part entière ; toute préférence supplémentaire.>_
 - **Durée / rotation :** _<continu jusqu'à libération.>_
 - **Procédure de nomination :** _<auto-déclaration.>_
-- **Examen et révocation :** _<peut être libéré à tout moment ; substitution en cas de conflit d'intérêts selon la Couche 4 si pertinent.>_
+- **Examen et révocation :** _<comment, à quelle fréquence et par qui le rôle est examiné ; peut être libéré à tout moment ; substitution en cas de conflit d'intérêts selon la Couche 4 si pertinent.>_
+- **Sous-performance, surcharge ou défaillance du rôle :** _<...>_
 - **Passation :** _<engagements en cours à transmettre.>_
 
 ---

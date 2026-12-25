@@ -290,6 +290,7 @@ para que cuidado, autonomia e regeneração tenham algo sólido sobre o qual se 
 - [v0.1](https://rcos.ecohubs.community/pt-br/standard/core/0.1) — Versão inicial
   - 2026-12-04 (editorial, não normativo; nenhuma cláusula alterada): o Apêndice B adiciona exemplos para os dez artefatos obrigatórios restantes, de modo que agora todo artefato obrigatório tem um, e ordena todos os exemplos por camada (B.1–B.22 renumerados). A linha da Camada 0 no Apêndice C.3 agora inclui o Registro de Restrições de Identidade.
   - 2026-12-25 (editorial, não normativo; nenhuma cláusula alterada): o Apêndice B apresenta os exemplos da Camada 1 na ordem em que são usados (B.5–B.8 renumerados: Registro de Estados de Associação, Protocolo de Integração, Acordo de Membresia, Protocolo de Saída e Separação) e os completa com limitações por estado, critérios de admissão, regras do período de experiência, limites e direitos correspondentes para as obrigações, assinaturas e suspensão. No exemplo de saída, a saída voluntária não depende mais de um aviso prévio de 30 dias.
+  - 2026-12-25 (editorial, não normativo; nenhuma cláusula alterada): o Apêndice B completa os exemplos das Camadas 2–6 (B.9, B.10, B.12–B.14, B.16–B.22) com itens que o padrão exige e que faltavam nos exemplos, como recursos comuns e privados, reservas e limites de dívida, classes de conflito, passagem de papéis, e a rejeição e a transição de mudanças. Em B.21, uma mudança na Matriz de Decisão agora é uma decisão constitucional, como exige a cláusula 4.1.4; em B.9, os papéis são designados pelo círculo ao qual pertencem. O exemplo da Declaração de Escopo (B.2) agora também lista as atividades e responsabilidades, e a regra para tudo o que não está listado.
 
 
 ---
@@ -1554,10 +1555,16 @@ Os exemplos são apenas informativos e não devem ser tratados como formatos ou 
   - Regras e estados de membresia (Camada 1)
   - Tesouraria e alocação de recursos compartilhados (Camada 3)
   - Coordenação operacional do trabalho compartilhado (Camada 5)
+- Atividades e responsabilidades dentro do escopo:
+  - Manutenção dos edifícios compartilhados, do sistema de água, do painel solar e dos veículos
+  - Admissão e integração de membros
+  - O programa educacional e a cooperativa de alimentos
+  - Contabilidade e relatórios financeiros dos fundos compartilhados
 - Domínios fora do escopo:
   - Renda pessoal, dívidas privadas e contas bancárias privadas
   - Relacionamentos privados e espaços de vida privados (exceto em condições críticas de segurança)
   - Negócios externos que não utilizam ativos da comunidade
+- Tudo o que não estiver listado dentro do escopo está fora do escopo
 
 ## B.3 Exemplo de Registro de Invariantes (Trecho)
 
@@ -1679,7 +1686,7 @@ Os exemplos são apenas informativos e não devem ser tratados como formatos ou 
 | Gasto emergencial ≤ 500 | Operacional | Tesoureiro | Autoridade delegada | N/A | Círculo de Finanças |
 | Gasto entre 501–5.000 | Estratégica | Círculo de Finanças | Voto | Maioria | Círculo Geral |
 | Adicionar/remover um invariante central | Constitucional | Círculo Geral | Voto | Supermaioria (80%) | Revisão constitucional |
-| Designação de papel | Operacional | Líder do Círculo | Consentimento | Sem objeções | Círculo de Governança |
+| Designação de papel | Operacional | O círculo ao qual o papel pertence | Consentimento | Sem objeções | Círculo de Governança |
 
 ## B.10 Exemplo de Protocolo de Governança (Trecho)
 
@@ -1687,7 +1694,7 @@ Os exemplos são apenas informativos e não devem ser tratados como formatos ou 
 2. Análise: publicada a todos os membros antes da decisão, com pelo menos 3 dias de antecedência para decisões operacionais, 7 dias para estratégicas e 30 dias para constitucionais; perguntas e objeções recolhidas por escrito
 3. Decisão: tomada pelo órgão, mecanismo e limiar definidos na Matriz de Decisão
 4. Execução: o papel designado executa a decisão até a data de vigência e presta contas
-5. Documentação: o registro de decisão (tipo, autoridade, mecanismo e limiar, resultado, data de vigência) é publicado no log de decisões em até 3 dias
+5. Documentação: o registro de decisão (tipo, domínio, autoridade, mecanismo e limiar, resultado, data de vigência) é publicado no log de decisões em até 3 dias
 6. Recurso: qualquer membro pode pedir revisão em até 14 dias; a revisão é feita por um órgão diferente do que decidiu
 
 - Decisões conflitantes:
@@ -1714,8 +1721,15 @@ Os exemplos são apenas informativos e não devem ser tratados como formatos ou 
 - Mecanismo de registro:
   - Registro semanal de contribuição enviado pelos membros
   - Revisão mensal pelo Círculo de Operações para consistência e correções
+- Comuns e privado:
+  - Comuns: oficina, sistema de água, veículos compartilhados; abertos a todos os membros mediante inscrição; transferidos ou vendidos apenas por decisão do Círculo Geral
+  - Privado: pertences e renda pessoais; a comunidade não tem direito sobre eles
+- Renda externa:
+  - A renda de hospedagens e oficinas públicas vai para a tesouraria compartilhada; os empregos próprios dos membros são privados
 - Unidades internas (opcional):
   - "Créditos de tempo" rastreados em horas para certas alocações compartilhadas
+  - Emitidos apenas para horas anotadas no registro de contribuição; não transferíveis entre membros
+  - Cada membro vê o próprio saldo; os totais são publicados a todos os membros
 - Restrições de acumulação (se existirem unidades internas):
   - Limites no saldo
   - Expiração após 12 meses, salvo renovação por revisão
@@ -1725,6 +1739,8 @@ Os exemplos são apenas informativos e não devem ser tratados como formatos ou 
 
 ## B.13 Exemplo de Conjunto de Regras de Tesouraria (Trecho)
 
+- Fontes de receita:
+  - Contribuições mensais dos membros, hospedagens, oficinas públicas, subsídios
 - Transparência:
   - Balanço mensal e resumo de fluxo de caixa publicados a todos os membros
 - Limiares de gastos:
@@ -1736,8 +1752,14 @@ Os exemplos são apenas informativos e não devem ser tratados como formatos ou 
 | > 5.000 | Estratégica | Círculo Geral | Voto por maioria |
 | Dívida / obrigação de longo prazo | Constitucional | Círculo Geral | Supermaioria |
 
+- Escalonamento:
+  - Uma solicitação que um órgão não pode decidir passa ao órgão seguinte da tabela
+- Reservas e dívida:
+  - Reserva de 3 meses de custos correntes; usada apenas por decisão do Círculo Geral
+  - Dívida total de no máximo 10% da receita anual
 - Conflito de interesses:
   - Quem solicita um gasto não pode aprovar a própria solicitação
+  - Compras de um membro ou de seus parentes são decididas por pessoas sem interesse pessoal, com base em pelo menos dois orçamentos
 
 ## B.14 Exemplo de Escada de Resolução de Conflitos (Trecho)
 
@@ -1747,6 +1769,15 @@ Os exemplos são apenas informativos e não devem ser tratados como formatos ou 
 4. Revisão de responsabilização (constatações, plano de reparo e respostas proporcionais)  
 5. Decisão de governança (caso autoridade, acesso ou papéis precisem mudar)  
 6. Processo de separação (se necessário; coordenado com o protocolo de saída e separação da Camada 1)
+
+- Classificação:
+  - Quando um conflito é levantado, ele é classificado como interpessoal, baseado em papéis, estrutural ou violação ética ou de limites
+- Escalada:
+  - Sem acordo em até 14 dias, qualquer das partes pode levar o conflito à etapa seguinte
+- Casos críticos de segurança:
+  - Pulam as etapas 1 e 2; o Contato de Segurança toma medidas de proteção imediatamente (ver B.11)
+- Documentação e acesso:
+  - Os registros a partir da etapa 2 só podem ser lidos pelas partes, por quem facilita e pelas pessoas responsáveis pela responsabilização
 
 ## B.15 Exemplo de Protocolo de Responsabilização (Trecho)
 
@@ -1778,6 +1809,8 @@ Os exemplos são apenas informativos e não devem ser tratados como formatos ou 
   - Responsável: Zelador de Infraestrutura; reserva: rodízio do Círculo de Operações
   - Procedimento: checklist [placeholder]; resultados anotados no log de operações
   - Passagem: checklist e log guardados na pasta compartilhada, para que qualquer membro treinado possa assumir
+- Interfaces:
+  - A reunião de operações passa à reunião de governança os temas que exigem uma decisão estratégica
 - Limites de carga de trabalho:
   - Reuniões: no máximo 4 horas por membro por semana
   - Papéis: no máximo 2 papéis por membro ao mesmo tempo
@@ -1786,6 +1819,8 @@ Os exemplos são apenas informativos e não devem ser tratados como formatos ou 
   - Limitadas a 3 meses; depois registradas como papel no Registro de Papéis ou encerradas
 - Fluxo de informação:
   - Todos os registros operacionais podem ser lidos por qualquer membro na pasta compartilhada, exceto registros restritos de responsabilização
+- Documentação:
+  - O log de decisões, as notas de reunião e os procedimentos ficam na pasta compartilhada; o Círculo de Operações verifica a cada 3 meses se estão atualizados
 - Continuidade:
   - Todo processo essencial tem um reserva nomeado; revisão a cada 6 meses
 
@@ -1797,18 +1832,29 @@ Os exemplos são apenas informativos e não devem ser tratados como formatos ou 
   - Executar pagamentos ≤ 500 dentro das categorias aprovadas
 - Limites:
   - Sem autoridade para aprovar orçamentos ou alterar regras de transparência
+- Interfaces:
+  - Recebe solicitações aprovadas de todos os círculos; reporta-se ao Círculo de Finanças
+- Elegibilidade:
+  - Membro Pleno; sem envolvimento em disputa de tesouraria em aberto
 - Mandato:
   - 6 meses, renovável uma vez sem revisão
 - Responsabilização:
   - Relatório mensal de tesouraria publicado; verificação trimestral de auditoria
+- Baixo desempenho ou sobrecarga:
+  - Primeiro uma conversa com o Círculo de Finanças; se nada mudar em 30 dias, um substituto assume
+- Passagem:
+  - Duas semanas de sobreposição; registros, acessos às contas e pagamentos pendentes entregues com um checklist
 - Designação/remoção:
   - Designado pelo Círculo de Finanças; removível por revisão do Círculo de Governança
 
 ## B.18 Exemplo de Modelo de Reunião (Trecho)
 
 - Tipo de reunião: Operações
+- Propósito e escopo de decisão: manter o trabalho diário em andamento; apenas decisões operacionais
+- Participantes obrigatórios / opcionais: detentores de papéis operacionais / qualquer outro Membro Pleno
+- Cadência e duração: semanal, no máximo 60 minutos
 - Data/hora:
-- Facilitador:
+- Facilitador (rodízio mensal):
 - Participantes:
 - Pauta:
   1. Check-ins (com tempo delimitado)
@@ -1818,10 +1864,12 @@ Os exemplos são apenas informativos e não devem ser tratados como formatos ou 
   5. Próximas ações e responsáveis
 - Registro de decisão (se utilizado):
   - Tipo de decisão:
+  - Domínio de decisão:
   - Autoridade:
   - Mecanismo/limiar:
   - Resultado:
   - Data de vigência:
+- Publicação: notas na pasta compartilhada em até 3 dias
 
 ## B.19 Exemplo de Protocolo de Mudanças (Trecho)
 
@@ -1833,8 +1881,14 @@ Os exemplos são apenas informativos e não devem ser tratados como formatos ou 
   - Operacional: 3 dias; estratégica: 7 dias; constitucional: 30 dias com duas leituras
 - Adoção e publicação:
   - Decidida conforme a Matriz de Decisão; registrada no Histórico de Versões antes de entrar em vigor
+- Rejeição:
+  - Propostas rejeitadas são arquivadas com os motivos; podem ser enviadas de novo com novas informações
+- Transição:
+  - Papéis, acordos e registros existentes seguem a regra antiga até a data do plano de transição; a regra antiga é arquivada com suas datas
 - Experimentos:
   - Marcados como "Experimento" em cada artefato afetado; duram no máximo 6 meses; expiram salvo renovação por decisão
+- Revisão das mudanças adotadas:
+  - Cada mudança é avaliada na data de revisão da sua proposta e então mantida, ajustada ou revertida
 - Reversão:
   - O órgão que adotou uma mudança pode revertê-la; uma condição de reversão acionada inicia uma revisão em até 14 dias
 - Mudanças de emergência:
@@ -1844,11 +1898,12 @@ Os exemplos são apenas informativos e não devem ser tratados como formatos ou 
 
 - Título da mudança:
 - Resumo (1–3 frases):
-- Camadas e artefatos afetados (links):
+- Camadas, artefatos e seções afetados (links):
 - Tipo de mudança:
   - Mudança permanente / Experimento
 - Tipo de decisão e caminho de decisão autorizado (referência à Matriz de Decisão):
 - Justificativa:
+- Efeito pretendido e escopo:
 - Riscos e mitigações:
 - Plano de transição e migração:
 - Plano de reversão e gatilhos de reversão:
@@ -1859,9 +1914,9 @@ Os exemplos são apenas informativos e não devem ser tratados como formatos ou 
 - Versão: 0.8 — "Consentimento para decisões operacionais"
 - Adotada: 2026-03-10; vigente: 2026-04-01
 - Registro de decisão:
-  - Tipo de decisão: Estratégica
+  - Tipo de decisão: Constitucional
   - Autoridade: Círculo Geral
-  - Mecanismo/limiar: Voto, maioria
+  - Mecanismo/limiar: Voto, supermaioria (80%)
   - Link: [placeholder]
 - Resumo das mudanças:
   - Matriz de Decisão: decisões operacionais passam de voto por maioria para consentimento
@@ -1874,10 +1929,10 @@ Os exemplos são apenas informativos e não devem ser tratados como formatos ou 
 
 - Data:
 - Evento gatilho:
-- O que aconteceu (narrativa curta):
+- O que aconteceu e por que foi importante (narrativa curta):
 - Camadas/artefatos envolvidos:
-- Sinais que dispararam a ação:
-- O que mudou (ou o que foi tentado):
+- Sinais, evidências ou limiares que dispararam a ação:
+- O que foi mudado, tentado ou interrompido:
 - Resultado após revisão:
 - Responsável pela ação de acompanhamento e prazo:
 

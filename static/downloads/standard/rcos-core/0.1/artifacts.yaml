@@ -52,34 +52,28 @@
     en:
       title: Invariants Register
       summary: >-
-        Invariants are constraints that MUST NOT be violated while they are in force. No decision,
-        role, process, or emergency measure may override an invariant. If a conflict arises between
-        an invariant and any other rule, the invariant prevails.
+        Lists every invariant of your community: the hard constraints that must not be violated
+        while they are in force. Whatever conflicts with an invariant has to give way.
     de:
       title: Invariantenregister
       summary: >-
-        Invarianten sind Rahmenbedingungen, die DÜRFEN NICHT verletzt werden, solange sie in Kraft
-        sind. Keine Entscheidung, Rolle, Prozess oder Notfallmaßnahme darf eine Invariante außer
-        Kraft setzen. Entsteht ein Konflikt zwischen einer Invariante und einer anderen Regel, hat
-        die Invariante Vorrang.
+        Listet jede Invariante eurer Gemeinschaft auf: die harten Grenzen, die nicht verletzt werden
+        dürfen, solange sie in Kraft sind. Was einer Invariante widerspricht, muss weichen.
     es:
       title: Registro de Invariantes
       summary: >-
-        Las invariantes son restricciones que NO DEBEN ser violadas mientras estén en vigor. Ninguna
-        decisión, rol, proceso o medida de emergencia puede anular una invariante. Si surge un
-        conflicto entre una invariante y cualquier otra regla, la invariante prevalece.
+        Enumera cada invariante de tu comunidad: las restricciones firmes que no deben violarse
+        mientras estén en vigor. Lo que entre en conflicto con una invariante tiene que ceder.
     fr:
       title: Registre des invariants
       summary: >-
-        Les invariants sont des contraintes qui NE DOIVENT PAS être violées tant qu'ils sont en
-        vigueur. Aucune décision, aucun rôle, processus ou mesure d'urgence ne PEUT outrepasser un
-        invariant. En cas de conflit entre un invariant et toute autre règle, l'invariant prévaut.
+        Liste chaque invariant de ta communauté : les contraintes strictes qui ne doivent pas être
+        violées tant qu'elles sont en vigueur. Ce qui entre en conflit avec un invariant doit céder.
     pt-br:
       title: Registro de Invariantes
       summary: >-
-        Invariantes são restrições que NÃO DEVEM ser violadas enquanto estiverem em vigor. Nenhuma
-        decisão, papel, processo ou medida emergencial pode sobrepor um invariante. Se surgir um
-        conflito entre um invariante e qualquer outra regra, o invariante prevalece.
+        Lista cada invariante da sua comunidade: as restrições rígidas que não devem ser violadas
+        enquanto estiverem em vigor. O que entrar em conflito com um invariante tem de ceder.
   mandatory: true
   sectionKeys:
     - invariants-register.active-invariants
@@ -622,43 +616,48 @@
 - key: meeting-templates
   sourceId: c416f3ec
   layer: 5
-  order: 2
+  order: 1
   i18n:
     en:
       title: Meeting Templates
       summary: >-
         Meeting templates declare the purpose, decision scope, quorum, and structure of each meeting
         type. A meeting without a declared template will, given enough time, accumulate authority it
-        should not have. Adapt these templates and add or remove meeting types as your community
-        needs.
+        should not have. Adapt these templates to your community. The standard requires that
+        operations, governance, coordination, reflection, and conflict handling are all covered; you
+        can combine types or add more.
     de:
       title: Sitzungsvorlagen
       summary: >-
         Sitzungsvorlagen legen Zweck, Entscheidungsbereich, Beschlussfähigkeit und Struktur jedes
         Sitzungstyps fest. Eine Sitzung ohne festgelegte Vorlage wird mit der Zeit Befugnisse
-        ansammeln, die sie nicht haben sollte. Passt diese Vorlagen an und fügt Sitzungstypen hinzu
-        oder entfernt sie, wie es eure Gemeinschaft braucht.
+        ansammeln, die sie nicht haben sollte. Passt diese Vorlagen an eure Gemeinschaft an. Der
+        Standard verlangt, dass Betrieb, Governance, Koordination, Reflexion und Konfliktbearbeitung
+        alle abgedeckt sind; ihr könnt Typen zusammenlegen oder weitere hinzufügen.
     es:
       title: Plantillas de Reuniones
       summary: >-
         Las plantillas de reuniones declaran el propósito, el alcance de decisión, el quórum y la
         estructura de cada tipo de reunión. Una reunión sin una plantilla declarada, dado el tiempo
-        suficiente, acumulará autoridad que no debería tener. Adapta estas plantillas y añade o
-        elimina tipos de reunión según las necesidades de tu comunidad.
+        suficiente, acumulará autoridad que no debería tener. Adapta estas plantillas a tu
+        comunidad. El estándar exige que operaciones, gobernanza, coordinación, reflexión y gestión
+        de conflictos estén cubiertas; puedes combinar tipos o añadir más.
     fr:
       title: Modèles de réunion
       summary: >-
         Les modèles de réunion déclarent l'objectif, le périmètre de décision, le quorum et la
         structure de chaque type de réunion. Une réunion sans modèle déclaré finira, avec le temps,
-        par accumuler une autorité qu'elle ne devrait pas avoir. Adapte ces modèles et ajoute ou
-        supprime des types de réunion selon les besoins de ta communauté.
+        par accumuler une autorité qu'elle ne devrait pas avoir. Adapte ces modèles à ta communauté.
+        Le standard exige que les opérations, la gouvernance, la coordination, la réflexion et le
+        traitement des conflits soient tous couverts ; tu peux combiner des types ou en ajouter.
     pt-br:
       title: Modelos de Reunião
       summary: >-
         Os modelos de reunião declaram o propósito, o escopo de decisão, o quórum e a estrutura de
         cada tipo de reunião. Uma reunião sem um modelo declarado, com tempo suficiente, acumulará
-        autoridade que não deveria ter. Adapte estes modelos e adicione ou remova tipos de reunião
-        conforme sua comunidade precisar.
+        autoridade que não deveria ter. Adapte estes modelos à sua comunidade. O padrão exige que
+        operações, governança, coordenação, reflexão e tratamento de conflitos estejam todos
+        cobertos; você pode combinar tipos ou acrescentar outros.
   mandatory: true
   sectionKeys:
     - meeting-templates.meeting-type-operations
@@ -670,7 +669,7 @@
 - key: operations-manual
   sourceId: 7d1b3f2a
   layer: 5
-  order: 0
+  order: 2
   i18n:
     en:
       title: Operations Manual
@@ -715,7 +714,7 @@
 - key: role-registry
   sourceId: 6de5caef
   layer: 5
-  order: 1
+  order: 0
   i18n:
     en:
       title: Role Registry
@@ -893,34 +892,32 @@
       title: Version History
       summary: >-
         The authoritative human-readable record of all adopted changes to your community's RCOS
-        implementation. The currently active version is the most recent entry at the top of this
-        file. Superseded rules remain accessible via version control.
+        implementation. It shows which version is in force and keeps superseded rules accessible,
+        with the dates during which they applied.
     de:
       title: Versionshistorie
       summary: >-
         Das maßgebliche, menschenlesbare Protokoll aller übernommenen Änderungen an der
-        RCOS-Implementierung eurer Gemeinschaft. Die aktuell gültige Version ist der neueste Eintrag
-        am Anfang dieser Datei. Abgelöste Regeln bleiben über die Versionskontrolle zugänglich.
+        RCOS-Implementierung eurer Gemeinschaft. Es zeigt, welche Version in Kraft ist, und hält
+        abgelöste Regeln zugänglich, mit den Zeiträumen, in denen sie galten.
     es:
       title: Historial de Versiones
       summary: >-
         El registro legible por humanos y con carácter oficial de todos los cambios adoptados en la
-        implementación RCOS de tu comunidad. La versión actualmente vigente es la entrada más
-        reciente en la parte superior de este archivo. Las reglas sustituidas permanecen accesibles
-        a través del control de versiones.
+        implementación RCOS de tu comunidad. Muestra qué versión está en vigor y mantiene accesibles
+        las reglas sustituidas, con las fechas en que se aplicaron.
     fr:
       title: Historique des versions
       summary: >-
         Le registre officiel lisible par les humains de tous les changements adoptés dans
-        l'implémentation RCOS de ta communauté. La version actuellement active est l'entrée la plus
-        récente en haut de ce fichier. Les règles remplacées restent accessibles via le contrôle de
-        version.
+        l'implémentation RCOS de ta communauté. Il montre quelle version est en vigueur et garde
+        accessibles les règles remplacées, avec les dates pendant lesquelles elles s'appliquaient.
     pt-br:
       title: Histórico de Versões
       summary: >-
         O registro autoritativo legível por humanos de todas as mudanças adotadas na implementação
-        RCOS da sua comunidade. A versão atualmente ativa é a entrada mais recente no topo deste
-        arquivo. Regras substituídas permanecem acessíveis via controle de versão.
+        RCOS da sua comunidade. Ele mostra qual versão está em vigor e mantém acessíveis as regras
+        substituídas, com as datas em que valeram.
   mandatory: true
   sectionKeys:
     - version-history.entry-format

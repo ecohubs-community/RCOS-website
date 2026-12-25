@@ -27,14 +27,14 @@ A decision process that accepts proposals informally — a message, a verbal sug
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-State who may propose, where proposals are submitted, the mandatory content fields, and how decision type is determined and challenged.
+State who may propose, where proposals are submitted, the mandatory content fields, and how decision type is determined and challenged. The rule for unclear types comes from the standard; keep it.
 
 </details>
 
 - _<Operational decisions — handled by the relevant role holder per the Role Registry; no proposal required.>_
 - _<Strategic and Constitutional decisions — who may submit, and on what platform.>_
 - _<Mandatory proposal fields: summary, affected layers and artifacts, decision type, rationale, risks and mitigations, rollback plan, proposed effective date.>_
-- _<Decision type is declared by proposer; defaults to higher-impact type if unclear.>_
+- If the decision type is unclear, the higher-impact type applies. _<Who declares the type, e.g. the proposer, and how it can be challenged.>_
 - _<Withdrawal rules — when a proposal can be withdrawn and how.>_
 
 ## Review and Deliberation
@@ -96,13 +96,14 @@ Keeping a record of only the decisions that passed erases the reasoning history 
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-State retention rules for passed and rejected proposals, what counts as the decision record, and the version-history update obligation.
+The first two points come from the standard; keep them. Then state retention rules for passed and rejected proposals and what counts as the decision record.
 
 </details>
 
+- All governance actions are documented according to the documentation rules in the Operations Manual (Layer 5).
+- Every adopted change to a rule, role, or artifact gets an entry in the Version History (Layer 6).
 - _<All passed and rejected proposals are filed within X days of the vote closing.>_
-- _<The vote artifact (e.g. Snapshot link) serves as the decision record.>_
-- _<Version history (Layer 6) updated with every passed proposal.>_
+- _<What serves as the decision record, e.g. the closed vote page or the minutes, with everything the Operations Manual requires of a decision record.>_
 
 ## Appeal and Review
 
@@ -163,7 +164,7 @@ Every governance system fails somewhere — captured by a subgroup, frozen by in
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-For each named failure mode, state the safeguard. Include a trigger that forces a Constitutional review if failures accumulate.
+For each named failure mode, state the safeguard. The standard names the failure modes, protects challenge from retaliation, and requires a formal review or constitutional process when failures persist; keep those parts, and decide what counts as persistent.
 
 </details>
 
@@ -171,8 +172,8 @@ For each named failure mode, state the safeguard. Include a trigger that forces 
 - **Informal vetoes:** _<rule that only written, reasoned objections submitted via the defined process carry weight.>_
 - **Decision capture:** _<rule about quorum and openness of voting.>_
 - **Founder/role entrenchment:** _<rule that no role grants permanent authority; founders hold no special governance authority beyond membership state.>_
-- **Challenge without retaliation:** _<reference Layer 4 anti-retaliation provisions.>_
-- **Persistent failure trigger:** _<e.g. three or more governance failures within X months trigger a Constitutional review.>_
+- **Challenge without retaliation:** Any decision or governance mechanism can be challenged and reviewed without retaliation. The anti-retaliation protections of the Accountability Protocol (Layer 4) apply.
+- **Persistent failure trigger:** _<e.g. three or more governance failures within X months>_ start a formal review or a constitutional process. _<Who starts it.>_
 
 ---
 

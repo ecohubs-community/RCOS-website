@@ -9,7 +9,7 @@
 - **Statut :** Modèle — à adapter pour ta communauté
 - **Référence RCOS :** [§7.2](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-5-operations-coordination#7.2), [§7.6](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-5-operations-coordination#7.6)
 
-> Les modèles de réunion déclarent l'objectif, le périmètre de décision, le quorum et la structure de chaque type de réunion. Une réunion sans modèle déclaré finira, avec le temps, par accumuler une autorité qu'elle ne devrait pas avoir. Adapte ces modèles et ajoute ou supprime des types de réunion selon les besoins de ta communauté.
+> Les modèles de réunion déclarent l'objectif, le périmètre de décision, le quorum et la structure de chaque type de réunion. Une réunion sans modèle déclaré finira, avec le temps, par accumuler une autorité qu'elle ne devrait pas avoir. Adapte ces modèles à ta communauté. Le standard exige que les opérations, la gouvernance, la coordination, la réflexion et le traitement des conflits soient tous couverts ; tu peux combiner des types ou en ajouter.
 
 ---
 
@@ -27,7 +27,7 @@ La coordination au quotidien a besoin d'un rythme régulier, pas d'improvisation
 <details data-kind="instructions">
 <summary>Comment remplir ce modèle</summary>
 
-Définis l'objectif, le périmètre de décision, les participants requis et optionnels, la cadence, la durée et les règles de facilitation. Limite le périmètre de décision aux décisions Opérationnelles uniquement.
+Définis l'objectif, le périmètre de décision, les participants requis et optionnels, la cadence, la durée et les règles de facilitation. Limite le périmètre de décision aux décisions Opérationnelles uniquement. La note sous la liste s'applique à tous les types de réunion et vient du standard ; conserve-la.
 
 </details>
 
@@ -38,6 +38,8 @@ Définis l'objectif, le périmètre de décision, les participants requis et opt
 - **Cadence :** _<hebdomadaire / bimensuelle / mensuelle.>_
 - **Durée limite :** _<p. ex. 90 minutes maximum.>_
 - **Facilitation :** _<rôle de facilitateur·rice ; règle de remplacement.>_
+
+> **Pour tous les types de réunion :** Aucune réunion ne décide au-delà de son périmètre de décision déclaré ni ne contourne les limites d'autorité de la Couche 2. Le temps de réunion compte dans les limites de charge de travail du Manuel opérationnel.
 
 ### Structure de l'ordre du jour
 
@@ -55,12 +57,14 @@ Définis l'objectif, le périmètre de décision, les participants requis et opt
 - **Facilitateur·rice :**
 - **Participant·es :**
 - **Notes :**
+- **Publié dans / délai :** _<emplacement ; délai ; qui peut le lire>_
 
 ### Registre de décision (le cas échéant)
 
 - **Type de décision :** Opérationnelle
+- **Domaine de décision :** _<selon la Matrice de décision>_
 - **Autorité :** _<titulaire du rôle selon la Matrice de décision>_
-- **Mécanisme / seuil :** Autorité déléguée
+- **Mécanisme / seuil :** _<selon la Matrice de décision, p. ex. autorité déléguée>_
 - **Résultat :** _<ce qui a été décidé>_
 - **Date d'effet :**
 - **Classé dans :** _<emplacement>_
@@ -81,12 +85,12 @@ Si une réunion peut à la fois discuter et décider, ce sont les personnes pré
 <details data-kind="instructions">
 <summary>Comment remplir ce modèle</summary>
 
-Cette réunion délibère sur les propositions actives pendant leur période de délibération. La décision contraignante est prise via le processus de gouvernance conformément à la Matrice de décision.
+Précise si cette réunion délibère seulement sur les propositions actives ou prend aussi la décision contraignante ; dans les deux cas, cela doit correspondre à la Matrice de décision. Un vote séparé permet aux membres absents de participer.
 
 </details>
 
-- **Objectif :** Délibérer sur une proposition active pendant sa période de délibération.
-- **Périmètre de décision :** Délibération uniquement — la décision contraignante est prise via le processus de gouvernance conformément à la Matrice de décision.
+- **Objectif :** _<délibérer sur une proposition active pendant sa période de délibération.>_
+- **Périmètre de décision :** _<p. ex. délibération uniquement ; la décision contraignante est prise par un vote séparé conformément à la Matrice de décision.>_
 - **Participants requis :** _<tous les Membres titulaires sont invités ; le·la porteur·se de la proposition doit être présent·e.>_
 - **Participants optionnels :** _<qui peut observer.>_
 - **Cadence :** _<selon les besoins pendant les périodes de délibération.>_
@@ -107,12 +111,14 @@ Cette réunion délibère sur les propositions actives pendant leur période de 
 - **Facilitateur·rice :**
 - **Participant·es :**
 - **Notes :**
+- **Publié dans / délai :** _<emplacement ; délai ; qui peut le lire>_
 
 ### Registre de décision
 
 - **Référence de la proposition :** _<lien vers la proposition>_
 - **Type de décision :** _<Stratégique / Constitutionnelle>_
-- **Autorité :** Membres titulaires (collectif)
+- **Domaine de décision :** _<selon la Matrice de décision>_
+- **Autorité :** _<organe autorisé selon la Matrice de décision>_
 - **Mécanisme / seuil :** _<mécanisme de vote + seuil>_
 - **Résultat :** _<Adoptée / Rejetée / Reportée>_
 - **Date d'effet :**
@@ -159,6 +165,8 @@ Utilise ce modèle lorsqu'une coordination entre rôles est nécessaire. Limite 
 - **Facilitateur·rice :**
 - **Participant·es :**
 - **Notes :**
+- **Publié dans / délai :** _<emplacement ; délai ; qui peut le lire>_
+- **Décisions opérationnelles prises (le cas échéant) :** _<utilise le format de registre de décision de la réunion opérationnelle>_
 
 ---
 
@@ -183,6 +191,7 @@ Cette réunion passe en revue la période la plus récente et alimente le Journa
 - **Objectif :** Passer en revue l'expérience, repérer des schémas récurrents, capturer les apprentissages, réinjecter les enseignements dans le cadre.
 - **Périmètre de décision :** Peut produire des propositions de changement ; pas d'autorité de décision directe sauf si spécifié dans la Matrice de décision.
 - **Participants requis :** _<tous les Membres titulaires sont invités.>_
+- **Participants optionnels :** _<qui peut assister, p. ex. membres provisoires ou invités.>_
 - **Cadence :** _<trimestrielle.>_
 - **Durée limite :** _<p. ex. 90 minutes.>_
 - **Facilitation :** _<rôle de facilitateur·rice.>_
@@ -203,6 +212,7 @@ Cette réunion passe en revue la période la plus récente et alimente le Journa
 - **Facilitateur·rice :**
 - **Participant·es :**
 - **Notes :**
+- **Publié dans / délai :** _<emplacement ; délai ; qui peut le lire>_
 - **Entrées du Journal d'apprentissage déclenchées :** _<liste ou « aucune »>_
 - **Propositions futures ajoutées :** _<liste ou « aucune »>_
 
@@ -215,7 +225,7 @@ Cette réunion passe en revue la période la plus récente et alimente le Journa
 <details data-kind="rationale">
 <summary>Pourquoi un type de réunion distinct pour les conflits ?</summary>
 
-Le travail sur les conflits obéit à des règles que les autres réunions n'ont pas : confidentialité, sélection du·de la facilitateur·rice qui contourne les préférences des parties, protections contre les représailles et registres restreints. Utiliser le modèle Opérations pour une session de conflit violerait discrètement toutes ces règles. Un modèle dédié rend le cadre différent visible dès la première minute.
+Le travail sur les conflits obéit à des règles que les autres réunions n'ont pas : confidentialité, sélection du·de la facilitateur·rice selon les règles de la Couche 4, protections contre les représailles et registres restreints. Utiliser le modèle Opérations pour une session de conflit violerait discrètement toutes ces règles. Un modèle dédié rend le cadre différent visible dès la première minute.
 
 </details>
 
@@ -228,11 +238,11 @@ Utilise ce modèle uniquement pour les sessions facilitées relevant des étapes
 
 - **Objectif :** Faciliter la résolution à une étape définie de l'échelle (Échelle de résolution des conflits, étapes 2 à 4).
 - **Périmètre de décision :** Produit des plans de réparation, des accords ou des décisions d'escalade ; les résultats contraignants nécessitent l'autorité définie dans l'Échelle de résolution des conflits et la Matrice de décision.
-- **Participants requis :** Les parties au conflit ; facilitateur·rice désigné·e (selon les règles de sélection de l'Échelle de résolution des conflits).
-- **Participants optionnels :** Une personne de soutien, avec le consentement écrit mutuel de toutes les parties.
+- **Participants requis :** Les parties au conflit, séparément lorsque la sécurité l'exige ; facilitateur·rice désigné·e (selon les règles de sélection de l'Échelle de résolution des conflits).
+- **Participants optionnels :** _<p. ex. chaque partie peut venir avec une personne de soutien.>_
 - **Cadence :** Selon les besoins ; déclenchée par la prise en charge.
 - **Durée limite :** _<typiquement 60 à 90 minutes ; le·la facilitateur·rice peut prolonger.>_
-- **Facilitation :** Sélectionné·e selon l'Échelle de résolution des conflits (Couche 4) — non choisi·e par les parties elles-mêmes.
+- **Facilitation :** Sélectionné·e selon l'Échelle de résolution des conflits (Couche 4).
 
 > **Note de confidentialité :** Les registres de ce type de réunion sont soumis aux limites de confidentialité et d'accès à l'information définies dans l'Échelle de résolution des conflits (Couche 4). Ils ne sont pas publiés dans le registre général des membres par défaut.
 
@@ -258,7 +268,7 @@ Utilise ce modèle uniquement pour les sessions facilitées relevant des étapes
 - **Résultat :** _<Accord trouvé / Escaladé à l'étape suivante / Ajourné>_
 - **Actions convenues (le cas échéant) :**
 - **Destination de l'escalade (le cas échéant) :**
-- **Accès :** Parties et facilitateur·rice uniquement ; communiqué aux Membres titulaires uniquement en cas d'escalade à l'étape de gouvernance.
+- **Accès :** _<qui peut lire ce registre, comme défini dans l'Échelle de résolution des conflits>_
 
 ---
 

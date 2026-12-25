@@ -49,6 +49,9 @@
 3. _<Elemento fuera del alcance 3, p. ej. infraestructura de servidores subyacente y contratos con servicios de terceros.>_
 4. _<Elemento fuera del alcance 4.>_
 
+- Todo lo que no esté declarado explícitamente dentro del alcance queda fuera del alcance.
+- La comunidad no ejerce autoridad sobre personas, activos o dominios que están fuera del alcance.
+
 ---
 
 ## Registro de Ratificación

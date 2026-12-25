@@ -27,6 +27,8 @@
 - **Limite de dépense en autorité déléguée :** _<p. ex. 0 € ; ou définis un seuil en dessous duquel la dépense déléguée est autorisée.>_
 - _<Autres principes de vote que ta communauté souhaite déclarer.>_
 
+Les décisions collectives sont prises uniquement par les mécanismes définis dans cette matrice, jamais par des mécanismes informels ou improvisés.
+
 ---
 
 ## Matrice
@@ -38,8 +40,10 @@
 | _<p. ex. Admission de membres>_ | _<Opérationnel / Stratégique / Constitutionnel>_ | _<rôle ou organe>_ | _<qui participe>_ | _<vote / délégué>_ | _<seuil>_ | _<conditions de blocage>_ | _<chemin d'escalade>_ |
 | _<p. ex. Dépenses de trésorerie — petites>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
 | _<p. ex. Dépenses de trésorerie — grandes>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
-| _<p. ex. Modifications des règles de gouvernance>_ | _<Constitutionnel>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
-| _<p. ex. Modifications de la mission principale / des invariants>_ | _<Constitutionnel>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
+| Modifications du système de gouvernance | Constitutionnel | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
+| Modifications de la raison d'être, du périmètre, des invariants ou des contraintes d'identité (Couche 0) | Constitutionnel | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
+
+> **Validité :** Une décision prise en dehors de cette matrice n'est pas valide. Chaque membre peut consulter la matrice à tout moment.
 
 > **Titulaires de rôles opérationnels :** Chaque décision opérationnelle est exécutée par le titulaire de rôle responsable du domaine concerné, agissant dans le périmètre défini selon le Registre des rôles (Couche 5). Lorsqu'une décision couvre plusieurs domaines, chaque titulaire de rôle agit dans son propre périmètre.
 
@@ -47,11 +51,12 @@
 
 *Clauses RCOS : [4.1.1](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-2-governance-decision-logic#4.1.1), [4.1.2](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-2-governance-decision-logic#4.1.2), [4.1.3](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-2-governance-decision-logic#4.1.3), [4.1.4](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-2-governance-decision-logic#4.1.4), [4.1.5](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-2-governance-decision-logic#4.1.5)*
 
-- **Opérationnel** — _<fonctionnement quotidien dans le cadre des règles existantes ; exécuté par le titulaire du rôle concerné sans vote.>_
-- **Stratégique** — _<orientation à long terme, allocation significative de ressources, création/suppression de structures majeures ; requiert un vote des Membres titulaires avec une période de délibération définie.>_
-- **Constitutionnel** — _<modifications de la Couche 0 (mission, périmètre, invariants) ou du système de gouvernance lui-même ; requiert un vote des Membres titulaires, une supermajorité et une période de ratification.>_
+- **Opérationnel** — fonctionnement quotidien et exécution dans le cadre des règles existantes. _<Processus, p. ex. exécuté par le titulaire du rôle concerné sans vote.>_
+- **Stratégique** — orientation à long terme, allocation de ressources importantes, ou création/suppression de structures majeures. _<Ce qui compte ici comme important ou majeur, p. ex. les dépenses supérieures à X € ; processus, p. ex. un vote des Membres titulaires avec une période de délibération définie.>_
+- **Constitutionnel** — modifications de la Couche 0 (raison d'être, périmètre, invariants, contraintes d'identité) ou du système de gouvernance lui-même. _<Processus, p. ex. un vote des Membres titulaires, une supermajorité et une période de ratification.>_
+- _<Qui tranche un litige sur le type d'une décision.>_
 
-> Si une décision ne PEUT pas être clairement classifiée, elle est traitée par défaut selon le type à impact le plus élevé.
+> Chaque décision collective relève d'un seul de ces types. Si elle ne peut pas être clairement classifiée, elle est traitée par défaut selon le type à impact le plus élevé.
 
 ---
 

@@ -40,9 +40,9 @@ Cada modelo inclui um bloco de justificativa (por que a seção existe) e instru
 
 ### layer-5
 
-1. [Manual de Operações](layer-5/01_operations-manual.md)
-2. [Registro de Papéis](layer-5/02_role-registry.md)
-3. [Modelos de Reunião](layer-5/03_meeting-templates.md)
+1. [Registro de Papéis](layer-5/01_role-registry.md)
+2. [Modelos de Reunião](layer-5/02_meeting-templates.md)
+3. [Manual de Operações](layer-5/03_operations-manual.md)
 
 ### layer-6
 

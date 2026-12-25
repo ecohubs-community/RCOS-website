@@ -17,7 +17,7 @@
 
 *Cláusulas RCOS: [7.1.1](https://rcos.ecohubs.community/es/standard/core/0.1/layer-5-operations-coordination#7.1.1), [7.1.2](https://rcos.ecohubs.community/es/standard/core/0.1/layer-5-operations-coordination#7.1.2), [7.1.4](https://rcos.ecohubs.community/es/standard/core/0.1/layer-5-operations-coordination#7.1.4), [7.7.1](https://rcos.ecohubs.community/es/standard/core/0.1/layer-5-operations-coordination#7.7.1)*
 
-Este registro define todos los roles reconocidos dentro de la comunidad. Los roles son **operativos** (con autoridad delegada según la Matriz de Decisiones) o **funcionales** (limitados a contribuciones, sin autoridad de gobernanza especial más allá de los derechos de Miembro Pleno).
+Este registro define todos los roles reconocidos dentro de la comunidad. Los roles son **operativos** (con autoridad delegada según la Matriz de Decisiones) o **funcionales** (limitados a contribuciones, sin autoridad de gobernanza especial más allá de los derechos de Miembro Pleno). Toda responsabilidad continua pertenece a un rol con nombre en este registro. Nadie rinde cuentas por una responsabilidad que no esté asignada formalmente a un rol.
 
 > **"En buen estado"** significa un Miembro Pleno que ha cumplido sus expectativas de participación en el último _<período>_ y no está actualmente sujeto a un proceso de rendición de cuentas activo ni a una revisión de conflicto bajo la Capa 4.
 
@@ -36,7 +36,7 @@ Este registro define todos los roles reconocidos dentro de la comunidad. Los rol
 
 *Cláusulas RCOS: [7.1.2](https://rcos.ecohubs.community/es/standard/core/0.1/layer-5-operations-coordination#7.1.2), [7.1.3](https://rcos.ecohubs.community/es/standard/core/0.1/layer-5-operations-coordination#7.1.3)*
 
-Los roles operativos tienen autoridad delegada para actuar dentro de límites explícitamente definidos sin votación de Miembros Plenos, tal como se define en la Matriz de Decisiones (Capa 2). Todos los titulares de roles operativos rinden cuentas colectivamente ante los Miembros Plenos. Cualquier Miembro Pleno puede plantear una preocupación sobre cómo se está desempeñando un rol; la reasignación requiere una votación Estratégica.
+Los roles operativos tienen autoridad delegada para actuar dentro de límites explícitamente definidos sin votación de Miembros Plenos, tal como se define en la Matriz de Decisiones (Capa 2). _<Ante quién rinden cuentas los titulares, quién puede plantear una preocupación y qué decisión reasigna un rol, p. ej. rinden cuentas colectivamente ante los Miembros Plenos; reasigna el órgano que nombró al titular.>_
 
 ---
 
@@ -49,7 +49,8 @@ Los roles operativos tienen autoridad delegada para actuar dentro de límites ex
 - **Criterios de elegibilidad:** _<Miembro Pleno en buen estado; cualquier criterio adicional.>_
 - **Mandato / rotación:** _<continuo / rotativo / mandato fijo.>_
 - **Proceso de nombramiento:** _<cómo se asigna el rol.>_
-- **Revisión y remoción:** _<cómo se plantean preocupaciones; reasignación mediante votación Estratégica.>_
+- **Revisión y remoción:** _<cómo, con qué frecuencia y quién revisa el desempeño; cómo se remueve al titular.>_
+- **Bajo desempeño, sobrecarga o fallo del rol:** _<qué ocurre y quién interviene, p. ej. una conversación, menos ámbito, una sustitución o la reasignación.>_
 - **Traspaso:** _<qué debe transferirse antes de dejar el cargo.>_
 
 ---
@@ -64,6 +65,7 @@ Los roles operativos tienen autoridad delegada para actuar dentro de límites ex
 - **Mandato / rotación:** _<...>_
 - **Proceso de nombramiento:** _<...>_
 - **Revisión y remoción:** _<...>_
+- **Bajo desempeño, sobrecarga o fallo del rol:** _<...>_
 - **Traspaso:** _<...>_
 
 ---
@@ -76,7 +78,7 @@ Los roles operativos tienen autoridad delegada para actuar dentro de límites ex
 
 *Cláusulas RCOS: [7.1.1](https://rcos.ecohubs.community/es/standard/core/0.1/layer-5-operations-coordination#7.1.1), [7.1.2](https://rcos.ecohubs.community/es/standard/core/0.1/layer-5-operations-coordination#7.1.2), [7.1.3](https://rcos.ecohubs.community/es/standard/core/0.1/layer-5-operations-coordination#7.1.3)*
 
-Los roles funcionales definen el ámbito de contribución de un miembro. No tienen autoridad de gobernanza delegada más allá de los derechos de Miembro Pleno. Cualquier Miembro Pleno puede asumir un rol funcional declarándolo; no se requiere votación. Los roles pueden dejarse vacantes en cualquier momento mediante notificación.
+Los roles funcionales definen el ámbito de contribución de un miembro. No tienen autoridad de gobernanza delegada más allá de los derechos de Miembro Pleno. _<Cómo asume o deja un miembro un rol funcional, p. ej. declarándolo, sin votación.>_
 
 ---
 
@@ -89,7 +91,8 @@ Los roles funcionales definen el ámbito de contribución de un miembro. No tien
 - **Criterios de elegibilidad:** _<Miembro Pleno; cualquier preferencia adicional.>_
 - **Mandato / rotación:** _<continuo hasta dejar vacante.>_
 - **Proceso de nombramiento:** _<autodeclaración.>_
-- **Revisión y remoción:** _<puede dejarse vacante en cualquier momento; sustitución por conflicto de interés según la Capa 4 si corresponde.>_
+- **Revisión y remoción:** _<cómo, con qué frecuencia y quién revisa el rol; puede dejarse vacante en cualquier momento; sustitución por conflicto de interés según la Capa 4 si corresponde.>_
+- **Bajo desempeño, sobrecarga o fallo del rol:** _<...>_
 - **Traspaso:** _<compromisos activos a informar.>_
 
 ---

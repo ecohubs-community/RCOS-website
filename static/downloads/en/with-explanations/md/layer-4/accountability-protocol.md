@@ -76,13 +76,13 @@ Accountability without due process is just punishment with paperwork. A member f
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-State the right to written notice, a minimum response window, and an explicit appeal path to Full Members.
+State the right to written notice, a minimum response window, and an explicit appeal path. That every sanction can be reviewed and appealed comes from the standard; keep it.
 
 </details>
 
 - **Right to notice:** _<member is notified in writing of the concern before any review or sanction begins.>_
-- **Right to respond:** _<minimum response window — e.g. 30 days.>_
-- **Right to appeal:** _<any decision may be appealed via the governance process (Strategic vote).>_
+- **Right to respond:** _<how, e.g. in writing or in person, with a support person; minimum response window, e.g. 30 days.>_
+- **Right to appeal:** Every sanction can be reviewed and appealed. _<To whom, how, and until when, e.g. to Full Members via a Strategic vote within X days.>_
 
 ## Anti-Retaliation Protections
 
@@ -98,11 +98,11 @@ If raising a concern or giving information can cost a member standing, relations
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-State that retaliation against any member who raises, participates in, or gives information to an accountability process is itself an accountability trigger.
+The first sentence comes from the standard; keep it. Then state what happens when someone retaliates, and how long the protection lasts.
 
 </details>
 
-_<Retaliation against a member for participating in any part of this process is itself an accountability trigger.>_
+Nobody is retaliated against for raising a concern, requesting mediation, providing testimony or evidence, or taking part in a review or appeal. _<Consequence, e.g. retaliation is itself an accountability trigger; how long the protection lasts, e.g. X months after the case closes.>_
 
 ## Sanction and Repair Options
 
@@ -118,19 +118,21 @@ Ad-hoc sanctions invented mid-process reflect whoever is loudest in the room, no
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-For each sanction type, define preconditions, authorized body, and appeal path. Repair-oriented responses should be the default; punitive ones reserved for safety-critical or unresolved breaches.
+The rules above the table come from the standard; keep them. For each repair or sanction type, define preconditions and the evidence needed, authorized body, time limit, and the review and appeal path.
 
 </details>
 
-> Repair-oriented responses are preferred over punitive ones except in safety-critical cases.
-> Sanctions must be proportional, time-bounded where applicable, documented, and never applied through informal exclusion or social pressure.
+> Repair and restoration come before punishment, except where immediate safety is at risk.
+> Every repair action and sanction is proportional to the violation, documented, time-bounded where applicable, and open to review and appeal.
+> Sanctions are never applied through informal exclusion, social pressure, silence, or implicit withdrawal of rights.
 
-| Type | Preconditions | Authorized body | Appealable? |
-|---|---|---|---|
-| _<Private check-in / reminder>_ | _<inactivity or minor breach>_ | _<role>_ | _<yes>_ |
-| _<Written warning>_ | _<unresolved obligation breach after check-in>_ | _<role>_ | _<yes>_ |
-| _<Temporary access restriction>_ | _<safety-critical situation; review window>_ | _<role>_ | _<yes>_ |
-| _<Forced exit>_ | _<serious or unresolved breach, or Full Member decision>_ | _<Full Members>_ | _<yes — re-vote>_ |
+| Type | Preconditions and evidence | Authorized body | Time limit | Review and appeal |
+|---|---|---|---|---|
+| _<Private check-in / reminder>_ | _<inactivity or minor breach>_ | _<role>_ | _<...>_ | _<...>_ |
+| _<Repair agreement>_ | _<breach acknowledged; repair possible>_ | _<role, with both parties>_ | _<date by which repair is done>_ | _<...>_ |
+| _<Written warning>_ | _<unresolved obligation breach after check-in>_ | _<role>_ | _<expires after X months>_ | _<...>_ |
+| _<Temporary access restriction>_ | _<safety-critical situation>_ | _<role>_ | _<review within X days>_ | _<...>_ |
+| _<Forced exit>_ | _<serious or unresolved breach, after due process>_ | _<Full Members>_ | _<re-application block>_ | _<re-vote>_ |
 
 ## Conditions for Restoring Rights
 
@@ -146,13 +148,14 @@ If there is no defined path back, every sanction becomes effectively permanent a
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-For each sanction class, state the path to restoration of rights — re-application after voluntary exit, re-application block after forced exit, restoration after temporary restriction.
+For each sanction class, state the path to restoration of rights, roles, or participation — re-application after voluntary exit, re-application block after forced exit, restoration after temporary restriction or role suspension.
 
 </details>
 
 - **After voluntary exit:** _<re-application via Onboarding Protocol; no automatic restoration.>_
 - **After forced exit:** _<minimum re-application block; standard admission process applies.>_
 - **After temporary access restriction:** _<rights restored upon confirmation of resolution within review window.>_
+- **After role suspension:** _<when and by whose decision the role is restored or reassigned.>_
 
 ## Coordination with Layer 1
 
@@ -168,11 +171,11 @@ Exit rules live in Layer 1 for a reason — they govern who is and is not a memb
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-State that all forced exits and temporary access restrictions follow the Exit & Separation Protocol (Layer 1), and clarify that a temporary restriction does not constitute exit.
+The first sentence comes from the standard; keep it. Then clarify how a temporary restriction differs from an exit.
 
 </details>
 
-_<All forced exits and temporary access restrictions follow the Exit & Separation Protocol (Layer 1). A temporary access restriction does not constitute exit and does not trigger the re-application block unless a forced exit is subsequently voted by Full Members.>_
+Every separation, suspension, or removal follows due process and the Exit & Separation Protocol (Layer 1). _<How a temporary access restriction is treated, e.g. it does not constitute exit and does not trigger the re-application block unless Full Members subsequently vote a forced exit.>_
 
 ---
 

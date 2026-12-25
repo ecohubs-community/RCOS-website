@@ -17,7 +17,7 @@
 
 *RCOS clauses: [5.1.1](https://rcos.ecohubs.community/standard/core/0.1/layer-3-economic-resource-system#5.1.1), [5.1.2](https://rcos.ecohubs.community/standard/core/0.1/layer-3-economic-resource-system#5.1.2), [5.1.3](https://rcos.ecohubs.community/standard/core/0.1/layer-3-economic-resource-system#5.1.3), [5.1.4](https://rcos.ecohubs.community/standard/core/0.1/layer-3-economic-resource-system#5.1.4), [5.1.5](https://rcos.ecohubs.community/standard/core/0.1/layer-3-economic-resource-system#5.1.5), [5.5.3](https://rcos.ecohubs.community/standard/core/0.1/layer-3-economic-resource-system#5.5.3), [5.6.2](https://rcos.ecohubs.community/standard/core/0.1/layer-3-economic-resource-system#5.6.2)*
 
-| Resource | Classification | Steward | Access rules | Transfer constraints |
+| Resource | Classification | Steward or owner | Access rules | Transfer constraints |
 |---|---|---|---|---|
 | _<e.g. RCOS specification and artifacts>_ | _<Commons / Private>_ | _<steward role>_ | _<who reads / writes>_ | _<transfer constraints>_ |
 | _<e.g. Shared treasury>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
@@ -25,7 +25,14 @@
 | _<e.g. Brand and social accounts>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
 | _<e.g. Land or physical infrastructure>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
 
-> Any unclassified resource must not be allocated, encumbered, monetized, or transferred until classification is completed.
+| Commons resource | Stewardship responsibilities | Who decides | Maintenance | Funding or contributions (if any) |
+|---|---|---|---|---|
+| _<e.g. Community website / domains>_ | _<what the steward takes care of>_ | _<role or body>_ | _<what must be maintained, how often>_ | _<source, or "none">_ |
+| _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
+
+> An unclassified resource is not allocated, encumbered, monetized, or transferred until it has been classified through an authorized decision.
+> Commons are never privatized through informal, implicit, or unilateral action.
+> The community has no authority over private resources beyond what the scope, the membership agreements, or other governed artifacts declare.
 
 ## Recognized Contribution Categories
 
@@ -41,6 +48,8 @@
 | _<e.g. Stewardship>_ | _<examples>_ |
 | _<e.g. Informal Participation>_ | _<examples>_ |
 
+> The community does not depend on unpaid, invisible, or informal work to survive unless the obligations, recognition, or compensation for that work are defined.
+
 ## Contribution Recognition Mechanism
 
 *RCOS clauses: [5.2.2](https://rcos.ecohubs.community/standard/core/0.1/layer-3-economic-resource-system#5.2.2), [5.2.5](https://rcos.ecohubs.community/standard/core/0.1/layer-3-economic-resource-system#5.2.5), [5.5.3](https://rcos.ecohubs.community/standard/core/0.1/layer-3-economic-resource-system#5.5.3)*
@@ -48,8 +57,10 @@
 - **What qualifies:** _<which activities count, and at whose declaration.>_
 - **How contributions are recorded:** _<structured channel; informal/self-reported channel.>_
 - **Who validates:** _<automatic / role holder / nomination process.>_
-- **Effect on access/privileges:** _<recognition affects internal-unit balance only; does not grant additional governance rights beyond the membership state.>_
+- **Effect on access, privileges, and obligations:** _<e.g. recognition affects the internal-unit balance only.>_
 - **Dispute:** _<window and process for contesting a record.>_
+
+> Recognition gives no decision authority, veto power, or governance influence beyond what Layer 2 defines.
 
 ## Internal Units
 
@@ -62,8 +73,8 @@
 | **Transferability** | _<...>_ | _<...>_ |
 | **Expiration / decay** | _<...>_ | _<...>_ |
 | **Hard cap** | _<...>_ | _<...>_ |
-| **Fraud prevention** | _<...>_ | _<...>_ |
-| **Privacy** | _<...>_ | _<...>_ |
+| **Fraud prevention, disputes, and correction** | _<...>_ | _<...>_ |
+| **Privacy and transparency** | _<who can see balances and transactions>_ | _<...>_ |
 
 > Internal units do not grant governance rights beyond what the membership state defines.
 
@@ -71,9 +82,11 @@
 
 *RCOS clauses: [5.4.1](https://rcos.ecohubs.community/standard/core/0.1/layer-3-economic-resource-system#5.4.1), [5.4.2](https://rcos.ecohubs.community/standard/core/0.1/layer-3-economic-resource-system#5.4.2), [5.4.3](https://rcos.ecohubs.community/standard/core/0.1/layer-3-economic-resource-system#5.4.3), [5.4.4](https://rcos.ecohubs.community/standard/core/0.1/layer-3-economic-resource-system#5.4.4), [5.5.3](https://rcos.ecohubs.community/standard/core/0.1/layer-3-economic-resource-system#5.5.3), [5.6.4](https://rcos.ecohubs.community/standard/core/0.1/layer-3-economic-resource-system#5.6.4)*
 
-- _<Hard cap on internal units, if any.>_
-- _<Decay rule, if any.>_
-- _<Internal units cannot be converted into governance authority or used to bypass the Decision Matrix.>_
+- **Limits on internal units:** _<at least one if you use units, e.g. a hard cap of X or a decay of X% per month.>_
+- **Signs of concentration we watch:** _<e.g. one member holds more than X% of all units, or provides more than X% of income; how often it is checked and by whom.>_
+- **Adjusting the limits:** _<who reviews them when a sign appears, by when, and with which decision type.>_
+
+> Resources, credits, or debts never buy decision authority. They cannot be converted into governance authority, used to make members dependent, or used to bypass the Decision Matrix.
 
 ## External Income Interfaces
 

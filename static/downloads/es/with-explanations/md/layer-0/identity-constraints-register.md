@@ -27,18 +27,17 @@ Toda comunidad tiene reglas implícitas — "eso aquí no se hace." Las reglas i
 <details data-kind="instructions">
 <summary>Cómo rellenar esto</summary>
 
-Cada restricción debe ser verificable y aplicable mediante un proceso definido — no aspiraciones vagas. Categorías comunes de RCOS §2.4.2: límites éticos/conductuales, prerrequisitos de participación, restricciones culturales o ecológicas no negociables. Consultar la Capa 4 para la aplicación, la Capa 1 para las consecuencias de participación.
+Enumera cada restricción que afecte a la participación, el comportamiento o la gobernanza; añade o elimina filas según haga falta. Cada una debe ser verificable: otra persona podría observar una situación y saber si se cumplió. Escribe cómo. Evita las aspiraciones vagas. Categorías comunes de RCOS §2.4.2: límites éticos o conductuales, prerrequisitos de participación, restricciones culturales o ecológicas no negociables.
 
 </details>
 
-1. _<Restricción 1, p. ej. Los miembros no deben actuar de formas que concentren poder, extraigan valor o causen daño a personas, territorio o integridad de la gobernanza.>_
-2. _<Restricción 2, p. ej. La comunidad no puede ser utilizada como vehículo para la ganancia financiera especulativa — los mecanismos económicos internos existen para reconocer la contribución, no para generar beneficio.>_
-3. _<Restricción 3, p. ej. Ningún miembro o rol puede reclamar autoridad que no haya sido explícitamente otorgada a través del sistema de gobernanza.>_
-4. _<Restricción 4, p. ej. La comunidad no debe causar daño neto sostenido a los ecosistemas locales, el territorio o la biodiversidad.>_
-5. _<Restricción 5, p. ej. El impacto ecológico debe ser considerado en todas las decisiones significativas sobre recursos, territorio e infraestructura.>_
-6. _<Restricción 6, p. ej. La capa estructural de la comunidad debe permanecer no ideológica y no normativa — proporciona andamiaje, no una forma de vida prescrita.>_
-7. _<Restricción 7, p. ej. Ningún sistema de creencias, espiritualidad, cultura o ideología política específica puede ser requerido como condición de membresía o participación.>_
-8. _<Restricción 8, p. ej. La diversidad de enfoques hacia la vida regenerativa es una característica, no un problema.>_
+| ID | Categoría | Restricción | Cómo se verifica |
+|---|---|---|---|
+| IC-001 | _<p. ej. Límite de conducta>_ | _<p. ej. Ningún miembro usa violencia, amenazas o intimidación contra nadie en la comunidad.>_ | _<p. ej. Un incidente reportado se revisa conforme al Protocolo de Rendición de Cuentas (Capa 4).>_ |
+| IC-002 | _<p. ej. Límite ético>_ | _<p. ej. La membresía y los activos compartidos no se usan para obtener ganancias financieras especulativas.>_ | _<p. ej. La revisión anual de la tesorería comprueba las transferencias y las ventas.>_ |
+| IC-003 | _<p. ej. Requisito de participación>_ | _<p. ej. Cada miembro completa la formación inicial sobre seguridad y conflictos antes de que termine el periodo de prueba.>_ | _<p. ej. La finalización se anota en el Registro de Estados de Membresía (Capa 1).>_ |
+| IC-004 | _<p. ej. Restricción ecológica>_ | _<p. ej. El impacto ecológico se evalúa antes de cada decisión significativa sobre tierra, recursos o infraestructura.>_ | _<p. ej. El registro de la decisión contiene la evaluación.>_ |
+| IC-005 | _<p. ej. Restricción cultural>_ | _<p. ej. No se exige ningún sistema de creencias, espiritualidad, cultura o ideología política para la membresía o la participación.>_ | _<p. ej. Los criterios de admisión no contienen ningún criterio de ese tipo.>_ |
 
 ## Aplicación y Verificabilidad
 
@@ -54,9 +53,11 @@ Una restricción que no puede ser verificada es una restricción que será aplic
 <details data-kind="instructions">
 <summary>Cómo rellenar esto</summary>
 
-Para cada restricción anterior (o como política general), describe cómo se identifica y aborda una violación. Consultar la Escalera de Resolución de Conflictos (Capa 4) y cualquier rol responsable de la supervisión (Capa 5).
+Describe cómo se identifica y aborda una violación, para cada restricción o como política general. Haz referencia a la Escalera de Resolución de Conflictos y al Protocolo de Rendición de Cuentas (Capa 4) y a cualquier rol responsable de la supervisión (Capa 5). La primera frase proviene del estándar; mantenla.
 
 </details>
+
+Las restricciones de identidad se aplican solo mediante los procesos definidos aquí, nunca de forma implícita o informal.
 
 - _<Cómo se detectan y reportan las violaciones.>_
 - _<Qué proceso de la Capa 4 gestiona las violaciones de cada clase de restricción.>_
@@ -69,11 +70,11 @@ Para cada restricción anterior (o como política general), describe cómo se id
 <details data-kind="instructions">
 <summary>Cómo rellenar esto</summary>
 
-Las restricciones de identidad son constitucionales — describe el tipo de decisión, el umbral y el proceso de ratificación necesarios para añadir, eliminar o modificar una restricción.
+Completa el umbral y el periodo de ratificación. El resto proviene del estándar: un cambio en una restricción de identidad es una decisión Constitucional.
 
 </details>
 
-Las restricciones de identidad solo pueden añadirse, eliminarse o modificarse mediante una decisión Constitucional según lo definido en la Matriz de Decisiones (Capa 2), requiriendo _<umbral>_ y un período de ratificación no inferior a _<duración>_. Cualquier cambio debe registrarse en el Historial de Versiones (Capa 6).
+Las restricciones de identidad solo pueden añadirse, eliminarse o modificarse mediante una decisión Constitucional según lo definido en la Matriz de Decisiones (Capa 2), requiriendo _<umbral>_ y un periodo de ratificación no inferior a _<duración>_. El cambio se lleva a cabo mediante el Protocolo de Cambios (Capa 6) y se registra en el Historial de Versiones (Capa 6).
 
 ---
 

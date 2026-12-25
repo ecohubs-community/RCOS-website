@@ -76,13 +76,13 @@ La rendición de cuentas sin debido proceso es solo castigo con papeleo. Un miem
 <details data-kind="instructions">
 <summary>Cómo completar esta sección</summary>
 
-Establece el derecho a notificación por escrito, un plazo mínimo de respuesta y una vía de apelación explícita ante los Miembros Plenos.
+Establece el derecho a notificación por escrito, un plazo mínimo de respuesta y una vía de apelación explícita. Que toda sanción pueda revisarse y apelarse proviene del estándar; mantenlo.
 
 </details>
 
 - **Derecho a notificación:** _<el miembro es notificado por escrito sobre la preocupación antes de que comience cualquier revisión o sanción.>_
-- **Derecho a responder:** _<plazo mínimo de respuesta — p. ej. 30 días.>_
-- **Derecho a apelar:** _<cualquier decisión puede apelarse a través del proceso de gobernanza (voto Estratégico).>_
+- **Derecho a responder:** _<cómo, p. ej. por escrito o en persona, con una persona de apoyo; plazo mínimo de respuesta, p. ej. 30 días.>_
+- **Derecho a apelar:** Toda sanción puede revisarse y apelarse. _<Ante quién, cómo y hasta cuándo, p. ej. ante los Miembros Plenos mediante voto Estratégico en un plazo de X días.>_
 
 ## Protecciones contra Represalias
 
@@ -98,11 +98,11 @@ Si plantear una preocupación o dar información puede costarle a un miembro su 
 <details data-kind="instructions">
 <summary>Cómo completar esta sección</summary>
 
-Establece que las represalias contra cualquier miembro que plantee, participe en o proporcione información a un proceso de rendición de cuentas son en sí mismas un desencadenante de rendición de cuentas.
+La primera frase proviene del estándar; mantenla. Después indica qué ocurre cuando alguien toma represalias y cuánto dura la protección.
 
 </details>
 
-_<Las represalias contra un miembro por participar en cualquier parte de este proceso son en sí mismas un desencadenante de rendición de cuentas.>_
+Nadie sufre represalias por plantear una preocupación, solicitar mediación, aportar testimonio o pruebas, o participar en una revisión o apelación. _<Consecuencia, p. ej. las represalias son en sí mismas un desencadenante de rendición de cuentas; cuánto dura la protección, p. ej. X meses tras el cierre del caso.>_
 
 ## Opciones de Sanción y Reparación
 
@@ -118,19 +118,21 @@ Las sanciones ad hoc inventadas en medio del proceso reflejan a quien más fuert
 <details data-kind="instructions">
 <summary>Cómo completar esta sección</summary>
 
-Para cada tipo de sanción, define las precondiciones, el órgano autorizado y la vía de apelación. Las respuestas orientadas a la reparación deben ser la opción predeterminada; las punitivas se reservan para incumplimientos críticos para la seguridad o no resueltos.
+Las reglas encima de la tabla provienen del estándar; mantenlas. Para cada tipo de reparación o sanción, define las precondiciones y las pruebas necesarias, el órgano autorizado, el límite temporal y la vía de revisión y apelación.
 
 </details>
 
-> Se prefieren las respuestas orientadas a la reparación sobre las punitivas, excepto en casos críticos para la seguridad.
-> Las sanciones DEBEN ser proporcionales, con límite temporal cuando corresponda, documentadas y nunca aplicadas mediante exclusión informal o presión social.
+> La reparación y la restauración van antes que el castigo, salvo cuando la seguridad inmediata está en riesgo.
+> Toda medida de reparación y toda sanción es proporcional a la infracción, está documentada, tiene límite temporal cuando corresponda y puede revisarse y apelarse.
+> Las sanciones nunca se aplican mediante exclusión informal, presión social, silencio o retirada implícita de derechos.
 
-| Tipo | Precondiciones | Órgano autorizado | ¿Apelable? |
-|---|---|---|---|
-| _<Verificación privada / recordatorio>_ | _<inactividad o incumplimiento menor>_ | _<rol>_ | _<sí>_ |
-| _<Advertencia escrita>_ | _<incumplimiento de obligación no resuelto tras verificación>_ | _<rol>_ | _<sí>_ |
-| _<Restricción temporal de acceso>_ | _<situación crítica para la seguridad; plazo de revisión>_ | _<rol>_ | _<sí>_ |
-| _<Salida forzada>_ | _<incumplimiento grave o no resuelto, o decisión de los Miembros Plenos>_ | _<Miembros Plenos>_ | _<sí — nueva votación>_ |
+| Tipo | Precondiciones y pruebas | Órgano autorizado | Límite temporal | Revisión y apelación |
+|---|---|---|---|---|
+| _<Verificación privada / recordatorio>_ | _<inactividad o incumplimiento menor>_ | _<rol>_ | _<...>_ | _<...>_ |
+| _<Acuerdo de reparación>_ | _<incumplimiento reconocido; reparación posible>_ | _<rol, con ambas partes>_ | _<fecha límite para la reparación>_ | _<...>_ |
+| _<Advertencia escrita>_ | _<incumplimiento de obligación no resuelto tras verificación>_ | _<rol>_ | _<caduca tras X meses>_ | _<...>_ |
+| _<Restricción temporal de acceso>_ | _<situación crítica para la seguridad>_ | _<rol>_ | _<revisión en un plazo de X días>_ | _<...>_ |
+| _<Salida forzada>_ | _<incumplimiento grave o no resuelto, tras el debido proceso>_ | _<Miembros Plenos>_ | _<bloqueo de re-solicitud>_ | _<nueva votación>_ |
 
 ## Condiciones para la Restitución de Derechos
 
@@ -146,13 +148,14 @@ Si no hay un camino definido de regreso, toda sanción se vuelve efectivamente p
 <details data-kind="instructions">
 <summary>Cómo completar esta sección</summary>
 
-Para cada clase de sanción, establece el camino hacia la restitución de derechos — re-solicitud tras salida voluntaria, bloqueo de re-solicitud tras salida forzada, restitución tras restricción temporal.
+Para cada clase de sanción, establece el camino hacia la restitución de derechos, roles o participación — re-solicitud tras salida voluntaria, bloqueo de re-solicitud tras salida forzada, restitución tras restricción temporal o suspensión de rol.
 
 </details>
 
 - **Tras salida voluntaria:** _<re-solicitud a través del Protocolo de Incorporación; sin restitución automática.>_
 - **Tras salida forzada:** _<bloqueo mínimo de re-solicitud; se aplica el proceso estándar de admisión.>_
 - **Tras restricción temporal de acceso:** _<los derechos se restituyen tras la confirmación de resolución dentro del plazo de revisión.>_
+- **Tras suspensión de rol:** _<cuándo y por decisión de quién se restituye o reasigna el rol.>_
 
 ## Coordinación con la Capa 1
 
@@ -168,11 +171,11 @@ Las reglas de salida están en la Capa 1 por una razón — gobiernan quién es 
 <details data-kind="instructions">
 <summary>Cómo completar esta sección</summary>
 
-Establece que todas las salidas forzadas y restricciones temporales de acceso siguen el Protocolo de Salida y Separación (Capa 1), y aclara que una restricción temporal no constituye una salida.
+La primera frase proviene del estándar; mantenla. Después aclara en qué se diferencia una restricción temporal de una salida.
 
 </details>
 
-_<Todas las salidas forzadas y restricciones temporales de acceso siguen el Protocolo de Salida y Separación (Capa 1). Una restricción temporal de acceso no constituye una salida y no activa el bloqueo de re-solicitud a menos que los Miembros Plenos voten posteriormente una salida forzada.>_
+Toda separación, suspensión o remoción sigue el debido proceso y el Protocolo de Salida y Separación (Capa 1). _<Cómo se trata una restricción temporal de acceso, p. ej. no constituye una salida y no activa el bloqueo de re-solicitud a menos que los Miembros Plenos voten posteriormente una salida forzada.>_
 
 ---
 

@@ -27,22 +27,23 @@ Ohne Umfang, Dauer, Erfolgskriterien und Rollback ist ein „Experiment" nur ein
 <details data-kind="instructions">
 <summary>Wie du das ausfüllst</summary>
 
-Fülle jedes Feld aus. Die maximale Dauer wird durch dein Änderungsprotokoll festgelegt. Die Entscheidungsbefugnis muss aus der Entscheidungsmatrix stammen.
+Fülle jedes Feld aus. Die maximale Dauer wird durch dein Änderungsprotokoll festgelegt. Entscheidungstyp und Entscheidungsbefugnis müssen aus der Entscheidungsmatrix stammen. Die Sätze ohne Platzhalter stammen aus dem Standard; behalte sie bei.
 
 </details>
 
 - **Titel:** _<kurzer Experimentname.>_
 - **Vorschlagende Person:** _<Name des Mitglieds.>_
-- **Entscheidungstyp:** Strategisch
-- **Umfang:** _<was genau ausprobiert wird; welche Artefakte und Verhaltensweisen betroffen sind.>_
+- **Entscheidungstyp:** _<gemäß der Entscheidungsmatrix, z. B. Strategisch.>_
+- **Umfang:** _<was genau ausprobiert wird und was ausdrücklich unverändert bleibt; welche Artefakte und Verhaltensweisen betroffen sind.>_
 - **Dauer:** _<Startdatum — Enddatum; maximale Dauer gemäß Änderungsprotokoll.>_
 - **Überprüfungszeitpunkte:** _<mindestens ein Zwischencheck; gib Termine und Prüfgegenstände an.>_
 - **Erfolgskriterien:** _<beobachtbare Bedingungen, die eine dauerhafte Übernahme der Änderung rechtfertigen würden.>_
 - **Abbruchkriterien:** _<beobachtbare Bedingungen, die das Experiment vorzeitig beenden würden.>_
 - **Rollback-Bedingungen und -Prozess:** _<was ein Rollback auslöst und wie es durchgeführt wird.>_
 - **Autorisierter Entscheidungspfad:** _<wer das Experiment gemäß der Entscheidungsmatrix starten, verlängern, ändern oder beenden darf.>_
-- **Kennzeichnung:** _<alle vom Experiment betroffenen Artefakte müssen für die Dauer des Experiments ausdrücklich als experimentell gekennzeichnet werden.>_
-- **Sicherheitsaussetzung:** _<bestätige, dass eine Notaussetzung gemäß Änderungsprotokoll eingeleitet werden kann, wenn ein glaubhaftes Sicherheitsrisiko entsteht.>_
+- **Grenzen:** Dieses Experiment setzt keine Invariante der Schicht 0 außer Kraft und umgeht nicht die Governance-Regeln der Schicht 2.
+- **Kennzeichnung:** Alle vom Experiment betroffenen Artefakte sind für dessen Dauer ausdrücklich als experimentell gekennzeichnet.
+- **Sicherheitsaussetzung:** Verursacht das Experiment ein Sicherheitsrisiko, Zwang oder anhaltenden Schaden, wird es sofort ausgesetzt oder beendet und danach überprüft. _<Wer das darf, gemäß Änderungsprotokoll.>_
 
 ## Ablauf und Verlängerung
 
@@ -58,11 +59,11 @@ Die Gemeinschaft braucht die Möglichkeit, Änderungen rückgängig zu machen. A
 <details data-kind="instructions">
 <summary>Wie du das ausfüllst</summary>
 
-Halte die Regel zum automatischen Ablauf, den Verlängerungsmechanismus und die Pflicht zur Ergebniserfassung im Lernprotokoll fest.
+Der erste Satz stammt aus dem Standard; behalte ihn bei. Halte danach den Verlängerungsmechanismus und die Pflicht zur Ergebniserfassung im Lernprotokoll fest.
 
 </details>
 
-- _<Experimente laufen automatisch am Ende ihrer festgelegten Dauer ab, sofern sie nicht ausdrücklich durch einen neuen Vorschlag verlängert werden. Eine Verlängerung erfordert eine neue strategische Abstimmung.>_
+- Das Experiment endet an seinem Ablaufdatum, sofern es nicht durch eine autorisierte Entscheidung verlängert wird. _<Wie über eine Verlängerung entschieden wird, z. B. neuer Vorschlag und neue strategische Abstimmung.>_
 - _<Ergebnisse und Erkenntnisse werden im Lernprotokoll festgehalten.>_
 
 ---

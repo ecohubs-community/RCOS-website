@@ -27,11 +27,13 @@ Chaque décision, rôle et allocation de ressources en aval doit rester cohéren
 <details data-kind="instructions">
 <summary>Comment remplir cette section</summary>
 
-Énonce exactement une raison d'être principale. Elle DOIT décrire la raison pérenne pour laquelle ta communauté existe — pas un projet, une stratégie ou un objectif à court terme. Une ou deux phrases.
+Énonce exactement une raison d'être principale. Elle doit décrire la raison pérenne pour laquelle ta communauté existe — pas un projet, une stratégie ou un objectif à court terme. Une ou deux phrases. La phrase en dessous vient du standard ; conserve-la.
 
 </details>
 
 _<La raison d'être principale de ta communauté, en une ou deux phrases.>_
+
+Aucune action, décision ou allocation de ressources ne peut contredire de manière substantielle cette raison d'être.
 
 ## Raisons d'être secondaires
 
@@ -47,13 +49,15 @@ Une communauté fait rarement une seule chose. Les raisons d'être secondaires l
 <details data-kind="instructions">
 <summary>Comment remplir cette section</summary>
 
-Liste les résultats secondaires concrets que la communauté poursuit. Ils NE DOIVENT PAS entrer en conflit avec ou supplanter la raison d'être principale. Supprime entièrement cette section si tu n'en as aucun.
+Liste les résultats secondaires concrets que la communauté poursuit. Si tu n'en as aucun, écris « Aucune » à la place de la liste. La phrase sous la liste vient du standard ; conserve-la.
 
 </details>
 
 1. _<Raison d'être secondaire 1.>_
 2. _<Raison d'être secondaire 2.>_
 3. _<Raison d'être secondaire 3.>_
+
+Les raisons d'être secondaires ne doivent pas entrer en conflit avec la raison d'être principale ni la supplanter. Si c'est le cas, la raison d'être principale prévaut.
 
 ## Non-objectifs et exclusions
 
@@ -91,11 +95,11 @@ La raison d'être est la seule chose dont tout le reste dépend. Si elle était 
 <details data-kind="instructions">
 <summary>Comment remplir cette section</summary>
 
-Décris la procédure de modification. Au minimum : le type de décision requis pour la raison d'être principale (Constitutionnelle, selon la Couche 2), le seuil, le délai de ratification, et où la modification est enregistrée (historique des versions, Couche 6). Les raisons d'être secondaires nécessitent typiquement un seuil plus bas.
+Complète le seuil et la période de ratification. Le reste vient du standard : une modification de la raison d'être, principale ou secondaire, est une décision Constitutionnelle (Couche 2), mise en œuvre par le processus de changement de la Couche 6.
 
 </details>
 
-La raison d'être principale ne PEUT être modifiée que par une décision Constitutionnelle telle que définie dans la Matrice de décision (Couche 2), nécessitant _<seuil, par ex. supermajorité des Membres titulaires ≥⅔ des votes exprimés>_, suivie d'une période de ratification d'au moins _<durée, par ex. 30 jours>_. Les raisons d'être secondaires PEUVENT être modifiées par une décision Stratégique. Toute modification DOIT être enregistrée dans l'Historique des versions (Couche 6).
+La raison d'être, principale ou secondaire, ne peut être modifiée que par une décision Constitutionnelle telle que définie dans la Matrice de décision (Couche 2), nécessitant _<seuil, par ex. supermajorité des Membres titulaires ≥⅔ des votes exprimés>_, suivie d'une période de ratification d'au moins _<durée, par ex. 30 jours>_. La modification est mise en œuvre selon le Protocole de changement (Couche 6) et enregistrée dans l'Historique des versions (Couche 6).
 
 ---
 

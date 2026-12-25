@@ -17,7 +17,7 @@
 
 *Cláusulas RCOS: [7.3.4](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-5-operations-coordination#7.3.4), [7.7.2](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-5-operations-coordination#7.7.2), [7.6.3](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-5-operations-coordination#7.6.3)*
 
-| Processo | Quem | Detalhe |
+| Processo | Quem | Procedimento documentado |
 |---|---|---|
 | _<Acolhimento de membros>_ | _<papel>_ | _<ver Protocolo de Acolhimento (Camada 1)>_ |
 | _<Saída de membros>_ | _<papel>_ | _<ver Protocolo de Saída e Separação (Camada 1)>_ |
@@ -27,17 +27,19 @@
 | _<Gestão de tesouraria>_ | _<responsável financeiro>_ | _<ver Regulamento de Tesouraria (Camada 3)>_ |
 | _<Revisão de acesso a plataformas>_ | _<responsável por infraestrutura>_ | _<cadência de revisão; revogação de acesso de membros que saíram>_ |
 
+> Todo processo crítico é documentado de modo a continuar funcionando sem depender da memória, da boa vontade ou do conhecimento informal de pessoas específicas.
+
 ## Responsabilidades Temporárias e Ad-Hoc
 
 *Cláusulas RCOS: [7.1.5](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-5-operations-coordination#7.1.5), [7.1.4](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-5-operations-coordination#7.1.4), [7.7.1](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-5-operations-coordination#7.7.1)*
 
 Quando uma tarefa ou responsabilidade for atribuída temporariamente, ela DEVE ser:
 
-- _<Explicitamente limitada no tempo desde o início (data final específica ou condição de conclusão).>_
+- Explicitamente limitada no tempo desde o início, com uma data final ou condição de conclusão específica.
 - _<Documentada como temporária no momento da atribuição.>_
-- _<Revisada antes da data final; convertida em papel formal ou encerrada.>_
+- _<Revisada antes da data final, e por quem.>_
 
-_<Duração máxima de qualquer responsabilidade temporária antes que precise ser formalmente atribuída ou encerrada — por exemplo, 90 dias.>_ Se uma responsabilidade temporária não tiver responsável após sua data final, ela expira; não é transferida implicitamente.
+_<Duração máxima de qualquer responsabilidade temporária — por exemplo, 90 dias.>_ Na data final, uma responsabilidade temporária se torna um papel formal no Registro de Papéis ou termina. Ela nunca se torna contínua por si só.
 
 ---
 
@@ -48,37 +50,40 @@ _<Duração máxima de qualquer responsabilidade temporária antes que precise s
 | De | Para | Transição |
 |---|---|---|
 | _<papel>_ | _<papel>_ | _<o que é entregue>_ |
-| _<papel>_ | _<papel>_ | _<...>_ |
+| _<ex.: reunião de operações>_ | _<ex.: reunião de governança>_ | _<ex.: temas que exigem uma decisão Estratégica>_ |
 
 ## Limites de Carga de Trabalho
 
 *Cláusulas RCOS: [7.4.1](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-5-operations-coordination#7.4.1), [7.4.2](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-5-operations-coordination#7.4.2), [7.4.3](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-5-operations-coordination#7.4.3), [7.4.4](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-5-operations-coordination#7.4.4), [7.7.3](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-5-operations-coordination#7.7.3)*
 
 - **Carga de reuniões:** _<cadência das reuniões recorrentes e duração máxima; regras para reuniões extraordinárias.>_
-- **Carga de papéis:** _<limite, se houver; regra para sinalizar sobrecarga; janela de resolução.>_
+- **Carga de papéis:** _<limite do número de papéis, do escopo ou das horas esperadas por pessoa; regra para sinalizar sobrecarga.>_
 - **Expectativas de tempo de resposta:** _<assíncrono não urgente; operacional urgente; crítico para a segurança.>_
-- **Renegociação e alívio:** _<processo para redistribuir responsabilidades; janela de resolução.>_
-- **Sobrecarga persistente:** _<como a sobrecarga persistente, o risco de esgotamento, a não participação crônica ou a dependência de pessoas que assumem funções em excesso são detectados, e como são encaminhados ao processo de revisão ou reparação da Camada 4.>_
+- **Renegociação e alívio:** _<processo para redistribuir responsabilidades ou providenciar uma substituição; janela de resolução.>_
+- **Sobrecarga persistente:** A sobrecarga persistente, o risco de esgotamento, a não participação crônica ou a dependência de pessoas que assumem funções em excesso vão para o processo de revisão ou reparação da Camada 4. _<Como são detectados e quem os encaminha.>_
+- **Revisão destes limites:** _<com que frequência e por qual decisão são alterados.>_
 
 ## Continuidade Operacional
 
 *Cláusulas RCOS: [7.5.1](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-5-operations-coordination#7.5.1), [7.5.2](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-5-operations-coordination#7.5.2), [7.5.3](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-5-operations-coordination#7.5.3)*
 
-- **Estado atual:** _<lista honesta de pontos únicos de falha; plano de recrutamento para reduzir a concentração.>_
+- Nenhuma operação essencial depende de uma única pessoa.
+- **Estado atual:** _<lista honesta de pontos únicos de falha; plano e data para eliminar cada um.>_
 - **Mecanismos de transição:** _<consulte as exigências de transição por papel no Registro de Papéis; a transição DEVE ser concluída antes que um papel seja desocupado.>_
+- **Cobertura:** _<quem pode assumir cada papel essencial, ou por que uma cobertura ainda não é viável.>_
 - **Cadência de revisão da continuidade:** _<trimestral; ad hoc em caso de mudança de papel.>_
 
 ## Fluxo de Informação e Antibloqueio de Acesso
 
 *Cláusulas RCOS: [7.3.5](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-5-operations-coordination#7.3.5), [7.7.4](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-5-operations-coordination#7.7.4), [7.3.2](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-5-operations-coordination#7.3.2)*
 
+- Nenhum papel ou pessoa é o único ponto de acesso a informações de que outros precisam. A informação não depende de intermediários informais.
 - _<Decisões de governança acessíveis a todos os Membros Plenos.>_
 - _<Notas de reuniões publicadas em até X horas.>_
 - _<Estado de adesão e atribuições de papéis acessíveis.>_
 - _<Registros de contribuições acessíveis.>_
 - _<Janela de resposta para solicitações de informação.>_
 - _<Negar acesso a informações às quais os membros têm direito é um gatilho de responsabilização sob a Camada 4.>_
-- _<Nenhum papel ou indivíduo PODE ser o único ponto de acesso a informações requeridas por outros responsáveis por papéis.>_
 
 ---
 
@@ -86,13 +91,17 @@ _<Duração máxima de qualquer responsabilidade temporária antes que precise s
 
 *Cláusulas RCOS: [7.3.1](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-5-operations-coordination#7.3.1), [7.3.2](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-5-operations-coordination#7.3.2), [7.3.3](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-5-operations-coordination#7.3.3), [7.6.3](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-5-operations-coordination#7.6.3), [7.8.1](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-5-operations-coordination#7.8.1)*
 
-| Tipo de documento | Localização | Responsável | Cadência de revisão |
-|---|---|---|---|
-| _<Artefatos RCOS>_ | _<localização>_ | _<responsável>_ | _<cadência>_ |
-| _<Registro de membros>_ | _<localização>_ | _<responsável>_ | _<cadência>_ |
-| _<Notas de reuniões>_ | _<localização>_ | _<responsável>_ | _<cadência>_ |
-| _<Propostas de governança>_ | _<localização>_ | _<responsável>_ | _<cadência>_ |
-| _<Registros de contribuições>_ | _<localização>_ | _<responsável>_ | _<cadência>_ |
+| Tipo de documento | Localização | Acesso | Responsável | Cadência de revisão |
+|---|---|---|---|---|
+| _<Artefatos RCOS>_ | _<localização>_ | _<quem pode ler>_ | _<responsável>_ | _<cadência>_ |
+| _<Registro de membros>_ | _<localização>_ | _<quem pode ler>_ | _<responsável>_ | _<cadência>_ |
+| _<Notas de reuniões>_ | _<localização>_ | _<quem pode ler>_ | _<responsável>_ | _<cadência>_ |
+| _<Propostas de governança>_ | _<localização>_ | _<quem pode ler>_ | _<responsável>_ | _<cadência>_ |
+| _<Registros de contribuições>_ | _<localização>_ | _<quem pode ler>_ | _<responsável>_ | _<cadência>_ |
+
+- **Registros de decisão:** Todo registro de decisão mostra o tipo e o domínio da decisão, o papel ou órgão autorizado, o mecanismo e o limiar, o resultado e a data de vigência.
+- **Publicação:** _<quando os registros são publicados e quem é notificado.>_
+- **Registros restritos:** _<quais registros não são abertos a todos os membros, por quê e em que condições alguém obtém acesso.>_
 
 ---
 

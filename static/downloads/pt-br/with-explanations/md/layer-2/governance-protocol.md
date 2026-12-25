@@ -27,14 +27,14 @@ Um processo de decisão que aceita propostas informalmente — uma mensagem, uma
 <details data-kind="instructions">
 <summary>Como preencher</summary>
 
-Indique quem pode propor, onde as propostas são submetidas, os campos de conteúdo obrigatórios e como o tipo de decisão é determinado e contestado.
+Indique quem pode propor, onde as propostas são submetidas, os campos de conteúdo obrigatórios e como o tipo de decisão é determinado e contestado. A regra para tipos pouco claros vem do padrão; mantenha-a.
 
 </details>
 
 - _<Decisões operacionais — tratadas pela pessoa responsável pelo papel correspondente, conforme o Registro de Papéis; não exigem proposta.>_
 - _<Decisões estratégicas e constitucionais — quem pode submeter e em qual plataforma.>_
 - _<Campos obrigatórios da proposta: resumo, camadas e artefatos afetados, tipo de decisão, justificativa, riscos e mitigações, plano de reversão, data efetiva proposta.>_
-- _<O tipo de decisão é declarado pela pessoa proponente; em caso de dúvida, assume-se o tipo de maior impacto.>_
+- Se o tipo de decisão não estiver claro, aplica-se o tipo de maior impacto. _<Quem declara o tipo, por exemplo, a pessoa proponente, e como ele pode ser contestado.>_
 - _<Regras de retirada — quando uma proposta pode ser retirada e como.>_
 
 ## Análise e Deliberação
@@ -96,13 +96,14 @@ Manter registro apenas das decisões aprovadas apaga o histórico de raciocínio
 <details data-kind="instructions">
 <summary>Como preencher</summary>
 
-Indique as regras de retenção para propostas aprovadas e rejeitadas, o que conta como registro de decisão e a obrigação de atualização do histórico de versões.
+Os dois primeiros pontos vêm do padrão; mantenha-os. Depois indique as regras de retenção para propostas aprovadas e rejeitadas e o que conta como registro de decisão.
 
 </details>
 
+- Todas as ações de governança são documentadas conforme as regras de documentação do Manual de Operações (Camada 5).
+- Toda mudança adotada em uma regra, um papel ou um artefato recebe uma entrada no Histórico de Versões (Camada 6).
 - _<Todas as propostas aprovadas e rejeitadas são arquivadas em até X dias após o encerramento da votação.>_
-- _<O artefato da votação (por exemplo, link do Snapshot) serve como registro de decisão.>_
-- _<O histórico de versões (Camada 6) é atualizado a cada proposta aprovada.>_
+- _<O que serve como registro de decisão, por exemplo, a página da votação encerrada ou a ata, com tudo o que o Manual de Operações exige de um registro de decisão.>_
 
 ## Recurso e Revisão
 
@@ -163,7 +164,7 @@ Todo sistema de governança falha em algum ponto — capturado por um subgrupo, 
 <details data-kind="instructions">
 <summary>Como preencher</summary>
 
-Para cada modo de falha nomeado, indique a salvaguarda. Inclua um gatilho que force uma revisão constitucional caso as falhas se acumulem.
+Para cada modo de falha nomeado, indique a salvaguarda. O padrão nomeia os modos de falha, protege a contestação contra retaliação e exige uma revisão formal ou um processo constitucional quando as falhas persistem; mantenha essas partes e defina o que conta como persistente.
 
 </details>
 
@@ -171,8 +172,8 @@ Para cada modo de falha nomeado, indique a salvaguarda. Inclua um gatilho que fo
 - **Vetos informais:** _<regra de que apenas objeções escritas e fundamentadas, submetidas pelo processo definido, têm peso.>_
 - **Captura da decisão:** _<regra sobre quórum e abertura da votação.>_
 - **Perpetuação de fundadores/papéis:** _<regra de que nenhum papel concede autoridade permanente; pessoas fundadoras não detêm autoridade especial de governança além de seu estado de membresia.>_
-- **Contestação sem retaliação:** _<referência às disposições antirretaliação da Camada 4.>_
-- **Gatilho de falha persistente:** _<por exemplo, três ou mais falhas de governança em X meses acionam uma revisão constitucional.>_
+- **Contestação sem retaliação:** Qualquer decisão ou mecanismo de governança pode ser contestado e revisado sem retaliação. Aplicam-se as proteções antirretaliação do Protocolo de Responsabilização (Camada 4).
+- **Gatilho de falha persistente:** _<por exemplo, três ou mais falhas de governança em X meses>_ acionam uma revisão formal ou um processo constitucional. _<Quem inicia.>_
 
 ---
 

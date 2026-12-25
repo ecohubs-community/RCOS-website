@@ -9,7 +9,7 @@
 - **Status:** Template — adapt for your community
 - **RCOS reference:** [§2.3](https://rcos.ecohubs.community/standard/core/0.1/layer-0-identity-scope#2.3), [§2.5](https://rcos.ecohubs.community/standard/core/0.1/layer-0-identity-scope#2.5)
 
-> Invariants are constraints that MUST NOT be violated while they are in force. No decision, role, process, or emergency measure may override an invariant. If a conflict arises between an invariant and any other rule, the invariant prevails.
+> Lists every invariant of your community: the hard constraints that must not be violated while they are in force. Whatever conflicts with an invariant has to give way.
 
 ---
 
@@ -27,7 +27,7 @@ Invariants are the hard floor of the system — the things that must hold true e
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-Each invariant is a hard constraint. Keep them few, specific, and absolute — phrased so that any violation is unambiguously identifiable. Common categories: purpose protection, authority traceability, exit rights, ideological neutrality, non-extraction, safety primacy.
+Each invariant is a hard constraint. Keep them few, specific, and absolute — phrased so that any violation is unambiguously identifiable. Common categories: purpose protection, authority traceability, exit rights, ideological neutrality, non-extraction, safety primacy. The rules below the table come from the standard; keep them and fill in the threshold and the ratification period.
 
 </details>
 
@@ -39,6 +39,10 @@ Each invariant is a hard constraint. Keep them few, specific, and absolute — p
 | INV-004 | _<Invariant statement.>_ | <YYYY-MM-DD> | [link] |
 | INV-005 | _<Invariant statement.>_ | <YYYY-MM-DD> | [link] |
 | INV-006 | _<Invariant statement, e.g. Physical, psychological, and child safety always override participation rights, role continuity, and reputational concerns.>_ | <YYYY-MM-DD> | [link] |
+
+- Invariants apply across all layers of RCOS.
+- No decision, role, process, or emergency measure may override an invariant. If an invariant conflicts with any other rule, the invariant prevails.
+- Invariants may only be added, changed, or removed through a Constitutional decision as defined in the Decision Matrix (Layer 2), requiring _<threshold>_ and a ratification period of no less than _<duration>_. The change is carried out through the Change Protocol (Layer 6) and recorded in the Version History (Layer 6).
 
 ---
 

@@ -27,22 +27,23 @@ Without scope, duration, success criteria, and rollback, an "experiment" is just
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-Fill each field. Maximum duration is set by your Change Protocol. The decision authority must come from the Decision Matrix.
+Fill each field. Maximum duration is set by your Change Protocol. The decision type and authority must come from the Decision Matrix. The plain-text sentences come from the standard; keep them.
 
 </details>
 
 - **Title:** _<short experiment name.>_
 - **Proposer:** _<member name.>_
-- **Decision type:** Strategic
-- **Scope:** _<exactly what is being tried; which artifacts and behaviors are affected.>_
+- **Decision type:** _<per the Decision Matrix, e.g. Strategic.>_
+- **Scope:** _<exactly what is being tried, and what explicitly stays unchanged; which artifacts and behaviors are affected.>_
 - **Duration:** _<start date — end date; maximum duration as set by the Change Protocol.>_
 - **Review checkpoints:** _<at minimum one midpoint check-in; specify dates and what is reviewed.>_
 - **Success criteria:** _<observable conditions that would justify making the change permanent.>_
 - **Failure criteria:** _<observable conditions that would terminate the experiment early.>_
 - **Rollback conditions and process:** _<what triggers rollback and how it is executed.>_
 - **Authorized decision path:** _<who may start, extend, modify, or terminate the experiment, per the Decision Matrix.>_
-- **Labelling:** _<all artifacts affected by the experiment must be explicitly labelled as experimental for the duration.>_
-- **Safety suspension:** _<acknowledge that an emergency suspension may be invoked under the Change Protocol if a credible safety risk emerges.>_
+- **Limits:** This experiment does not override any Layer 0 invariant and does not bypass the governance rules of Layer 2.
+- **Labelling:** All artifacts affected by the experiment are explicitly labelled as experimental for its duration.
+- **Safety suspension:** If the experiment brings a safety risk, coercion, or sustained harm, it is suspended or ended immediately and reviewed afterwards. _<Who may do this, per the Change Protocol.>_
 
 ## Expiry and Renewal
 
@@ -58,11 +59,11 @@ The community needs the option to revert. Auto-expiry forces a deliberate decisi
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-State the auto-expiry rule, the renewal mechanism, and the obligation to record results in the Learning Log.
+The first sentence comes from the standard; keep it. Then state the renewal mechanism and the obligation to record results in the Learning Log.
 
 </details>
 
-- _<Experiments expire automatically at the end of their defined duration unless explicitly renewed via a new proposal. Renewal requires a new Strategic vote.>_
+- The experiment ends on its expiration date unless an authorized decision renews it. _<How a renewal is decided, e.g. a new proposal and a new Strategic vote.>_
 - _<Results and learnings are recorded in the Learning Log.>_
 
 ---

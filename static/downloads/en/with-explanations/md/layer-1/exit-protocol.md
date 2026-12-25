@@ -114,7 +114,7 @@ The following separation steps apply to both voluntary and forced exits:
 - _<All administrative access to platforms must be revoked.>_
 - _<Shared property (keys, tools, equipment) returned; private belongings removed, e.g. within 60 days after the exit date.>_
 - _<Money owed in either direction settled, e.g. within 90 days after the exit date.>_
-- _<Shared property (keys, tools, equipment) returned; private belongings removed, e.g. within 60 days after the exit date.>_
+- _<Outstanding obligations resolved or transferred before exit is finalised where possible.>_
 
 ---
 

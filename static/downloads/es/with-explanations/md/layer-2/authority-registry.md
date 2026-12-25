@@ -27,7 +27,7 @@ La autoridad que no se registra explícitamente se llena por defecto — por qui
 <details data-kind="instructions">
 <summary>Cómo rellenar esto</summary>
 
-Para cada rol, órgano o círculo que posea autoridad, enumera el alcance de autoridad, los límites estrictos, la duración del mandato y la base (estado de membresía, acto de delegación, etc.). El cuerpo colectivo de Miembros Plenos es en sí mismo una autoridad y pertenece a esta tabla.
+Para cada rol, órgano o círculo que posea autoridad, enumera el alcance de autoridad, los límites estrictos, la duración del mandato y la base (estado de membresía, acto de delegación, etc.). El cuerpo colectivo de Miembros Plenos es en sí mismo una autoridad y pertenece a esta tabla. Si permites autoridad temporal o de emergencia, añade una fila con su límite de tiempo y quién la revisa. Las reglas del final provienen del estándar; mantenlas.
 
 </details>
 
@@ -38,8 +38,9 @@ Para cada rol, órgano o círculo que posea autoridad, enumera el alcance de aut
 | _<p. ej. Responsable de Finanzas>_ | _<alcance>_ | _<límites — tope de gasto>_ | _<duración>_ | _<base>_ |
 | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
 
-> **Recusación por conflicto de intereses:** Un titular de rol no PUEDE ejercer su autoridad delegada en ninguna decisión en la que tenga un interés personal directo. En tales casos, la decisión se escala a través del proceso de gobernanza.
+> **Recusación por conflicto de intereses:** _<p. ej. Un titular de rol no puede ejercer su autoridad delegada en ninguna decisión en la que tenga un interés personal directo. En tales casos, la decisión se escala a través del proceso de gobernanza.>_
 
+> Toda autoridad está asignada a un rol, círculo u órgano en este registro. Ninguna persona ni órgano puede ejercer autoridad fuera de su alcance asignado.
 > La autoridad NO DEBE derivarse del carisma, la antigüedad, la propiedad o la influencia informal.
 > La autoridad temporal o de emergencia DEBE definirse explícitamente, estar acotada en el tiempo y estar sujeta a revisión.
 

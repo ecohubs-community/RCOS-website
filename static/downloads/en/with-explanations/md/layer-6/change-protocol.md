@@ -27,19 +27,20 @@ A change that arrives as a vague idea in chat cannot be evaluated, challenged, o
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-State who may propose, where proposals are submitted, and the mandatory content fields. Tie this to the Governance Protocol (Layer 2).
+State who may propose and where proposals are submitted. Tie this to the Governance Protocol (Layer 2). The plain-text items in the list come from the standard; keep them. The other items are useful additions.
 
 </details>
 
 _<Any Full Member may propose a change to any RCOS artifact. State the submission channel.>_ Every proposal must include:
 
-- _<Summary of the change.>_
-- _<Affected layers and artifacts (with links).>_
-- _<Decision type (Operational / Strategic / Constitutional).>_
-- _<Rationale.>_
-- _<Risks and mitigations.>_
-- _<Rollback plan.>_
-- _<Proposed effective date.>_
+- _<Summary of the change and why it is needed.>_
+- Affected artifacts, layers, and sections (with links).
+- Whether it is a permanent change or a time-bounded experiment.
+- Decision type and authorized decision path (per the Decision Matrix, Layer 2).
+- Intended effect, scope, and known risks.
+- Effective date and any transition period.
+- What has to be migrated in existing roles, agreements, or records.
+- _<Rollback plan and what would trigger it.>_
 
 ## How Proposals Are Classified
 
@@ -55,15 +56,16 @@ Not every change deserves the same friction. Typo fixes should not need a superm
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-Define what falls under each decision type. State the default-higher rule for ambiguous cases.
+Define what falls under Operational and Strategic, consistent with the Decision Matrix. What counts as Constitutional and the rules below the list come from the standard; keep them.
 
 </details>
 
 - **Operational:** _<wording corrections, formatting, minor content updates; no vote required; executed by the responsible role within delegated limits.>_
-- **Strategic:** _<changes to Layer 1–5 content that affect member rights, processes, or structures.>_
-- **Constitutional:** _<changes to Layer 0 (purpose, scope, invariants) or to the governance system itself (Layer 2).>_
+- **Strategic:** _<changes to Layer 1, 3, 4, or 5 content that affect member rights, processes, or structures.>_
+- **Constitutional:** changes to Layer 0 (purpose, scope, invariants, identity constraints) or to the governance system itself (Layer 2).
 
 > If classification is unclear, it defaults to the higher-impact type.
+> Every proposal is either a permanent change or a time-bounded experiment. Experiments follow the Experiments section below.
 
 ## Review and Deliberation
 
@@ -79,13 +81,15 @@ Without a floor on deliberation time, any change can be rushed through on a slow
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-Set minimum deliberation periods for each decision type, and a ratification period for Constitutional changes.
+Set minimum deliberation periods for each decision type, and a ratification period for Constitutional changes. Operational changes can skip deliberation, but members must be able to see and question them. The sentence below the list comes from the standard; keep it.
 
 </details>
 
-- **Operational:** _<no deliberation required.>_
+- **Operational:** _<no deliberation required; published X days before it takes effect.>_
 - **Strategic:** _<minimum X-day deliberation; deliberation venue.>_
 - **Constitutional:** _<minimum Y-day deliberation; Z-day ratification period after the vote passes.>_
+
+> No change takes effect instantly or implicitly, and every change can be reviewed.
 
 ## Adoption and Publication
 
@@ -101,7 +105,7 @@ A vote that passes but is never written down is the same as no vote at all — a
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-State the ordered steps that must run after a proposal passes. Include time bounds and the version-history obligation.
+State the ordered steps that must run after a proposal passes, with time bounds. The Version History entry and the sentence below the list come from the standard; keep them.
 
 </details>
 
@@ -109,8 +113,11 @@ When a proposal passes:
 
 1. _<Proposal file moved to the passed-proposals archive within X days.>_
 2. _<Affected artifacts updated within X days.>_
-3. _<Version history entry added.>_
+3. An entry is added to the Version History. _<By whom, within X days.>_
 4. _<Status fields updated on affected artifacts.>_
+5. _<All members are told what changes and from when.>_
+
+> Informal, undocumented, or "understood" rule changes are not valid.
 
 ## Rejection
 
@@ -150,7 +157,7 @@ If new rules could silently rewrite existing agreements, membership would be mea
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-State the rules protecting existing role holders, members, and records when a rule change takes effect.
+State the rules protecting existing role holders, members, and records when a rule change takes effect, and how old rules are phased out. The first sentence below the list comes from the standard; keep it and define what high-impact means for you.
 
 </details>
 
@@ -160,6 +167,9 @@ When a rule change affects existing roles, agreements, or records:
 - _<Existing members' rights may not be reduced without consent or a Constitutional vote.>_
 - _<Records that predate the change are not retroactively altered unless explicitly part of the proposal.>_
 - _<A transition period may be defined in the proposal itself.>_
+- _<How old rules are phased out: from when they no longer apply, and whether old and new rules apply side by side for a time.>_
+
+**Irreversible or high-impact changes** get a longer deliberation or review period, a higher decision threshold where appropriate, and an explicit statement of the risks. _<What counts as high-impact; how much longer; which threshold.>_
 
 ## Rollback
 
@@ -175,11 +185,15 @@ A change that cannot be undone through the same path that created it is a trap. 
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-State that rollback uses the same decision type and process as the original adoption.
+State how adopted changes are reviewed, and how they are revised or reverted. Using the same decision type and process as the original adoption is a good default. The last sentence comes from the standard; keep it.
 
 </details>
 
+**Review of adopted changes:** _<when and by whom an adopted change is evaluated, e.g. after X months; what leads to a revision or rollback, e.g. harm, instability, or an unintended concentration of power.>_
+
 _<Any passed decision can be reversed through the same process as the original. Any Full Member may trigger a re-vote by submitting a written reasoned objection that was not considered during the original deliberation. Rollback uses the same decision type as the original.>_
+
+> Where possible, a reversible change is preferred over an irreversible one.
 
 ## Emergency Changes
 
@@ -195,7 +209,7 @@ Some harms unfold faster than a vote can be convened. A narrow, well-guarded eme
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-Define the conditions under which an emergency change may be made, who can make it, and the mandatory report-review-ratify-or-rollback cycle.
+If you do not allow emergency changes, say so and delete the rest. Otherwise define who can make one and under which conditions. The plain-text items come from the standard; keep them and fill in the time limits and bodies.
 
 </details>
 
@@ -203,13 +217,14 @@ An emergency operational change may be made by _<role>_ only if all of the follo
 
 1. _<Immediate action required to prevent safety harm or platform failure.>_
 2. _<A Full Member vote cannot be convened in time.>_
-3. _<The change does not override a Layer 0 invariant.>_
+3. The change does not override a Layer 0 invariant.
 
 Emergency changes must be:
 
 - _<Reported to all Full Members within X hours.>_
-- _<Reviewed at the next community meeting.>_
-- _<Ratified via the appropriate decision type within Y days, or automatically rolled back.>_
+- Time-bounded from the start. _<Maximum duration, e.g. X days.>_
+- Reviewed afterwards. _<By whom and when, e.g. at the next community meeting.>_
+- Ratified or rolled back. _<Through which decision type and within how many days; e.g. automatic rollback after Y days.>_
 
 ## Experiments
 
@@ -225,15 +240,17 @@ The community needs a way to try new things without having to permanently adopt 
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-Define the rules every experiment must satisfy. Reference the Experiment Template for the full submission shape.
+State who may propose an experiment and its maximum duration, and reference the Experiment Template for the full submission shape. The plain-text rules come from the standard; keep them. If you do not allow experiments, say so.
 
 </details>
 
-_<Any Full Member may propose a time-bounded experiment via Strategic decision. See the Experiment Template for the required fields.>_
+_<Who may propose an experiment, and how it is decided, e.g. any Full Member via a Strategic decision; maximum duration, e.g. X months. See the Experiment Template for the required fields.>_
 
-- _<Experiments expire automatically at the end of their defined duration unless explicitly renewed via a new proposal.>_
-- _<All artifacts affected by an experiment must be explicitly labeled as experimental for the duration.>_
-- _<Safety suspension: if an experiment introduces a credible safety risk, coercion, or sustained harm, an emergency suspension may be invoked per Emergency Changes above.>_
+- Every experiment defines its scope (what changes and what does not), its duration and review checkpoints, success and failure criteria, rollback conditions and process, and who may start, extend, modify, or end it.
+- An experiment never overrides a Layer 0 invariant and never bypasses the governance rules of Layer 2.
+- All affected artifacts are explicitly labeled as experimental.
+- Every experiment has a fixed expiration date and ends on it unless an authorized decision renews it.
+- If an experiment brings a safety risk, coercion, or sustained harm, it is suspended or ended immediately through a protective action and reviewed afterwards. _<Who may take the protective action.>_
 - _<Results and learnings are recorded in the Learning Log.>_
 
 ---

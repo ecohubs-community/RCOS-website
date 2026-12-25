@@ -27,19 +27,21 @@ Without named classes, every dispute gets treated the same — or worse, treated
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-For each class, set entry criteria, the entry step in the ladder, the initial response window, and the documentation burden.
+The five classes and the rules below the table come from the standard; keep them. For each class, set entry criteria (how you recognize it), the response priority and window, the step at which it enters the ladder, and what is documented and who may see it. You can add classes.
 
 </details>
 
-| Class | Entry criteria | Entry point | Initial response window | Documentation |
+| Class | Entry criteria | Response priority and window | Resolution pathway (entry step) | Documentation and privacy |
 |---|---|---|---|---|
-| _<Interpersonal>_ | _<member-to-member friction>_ | _<Step 1>_ | _<window>_ | _<from which step>_ |
-| _<Role-based>_ | _<role-performance dispute>_ | _<...>_ | _<...>_ | _<...>_ |
-| _<Structural>_ | _<governance-process dispute>_ | _<...>_ | _<...>_ | _<...>_ |
-| _<Ethical / obligation breach>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
-| _<Safety-critical>_ | _<credible safety risk, coercion, abuse, or threats>_ | _<bypasses earlier steps>_ | _<short window>_ | _<from intake; immediate action permitted>_ |
+| **Interpersonal** — between individuals | _<e.g. member-to-member friction>_ | _<window>_ | _<Step 1>_ | _<from which step; who may see it>_ |
+| **Role-based** — authority, responsibility, or mandate disputes | _<e.g. role-performance dispute>_ | _<...>_ | _<...>_ | _<...>_ |
+| **Structural** — systemic incentives, rules, or resource allocation | _<e.g. governance-process dispute>_ | _<...>_ | _<...>_ | _<...>_ |
+| **Ethical or boundary violation** — violation of declared norms, scope, or safety boundaries | _<e.g. breach of a Membership Agreement obligation>_ | _<...>_ | _<...>_ | _<...>_ |
+| **Safety-critical** — credible safety risks, coercion, abuse, or threats | _<how a risk is judged credible>_ | _<short window>_ | _<bypasses earlier steps>_ | _<from intake; who may see it>_ |
 
-> Safety-critical conflicts override participation rights, role continuity, and operational convenience.
+> A conflict with credible safety risks, coercion, abuse, or threats is always classified as safety-critical and triggers the elevated safeguards below.
+> Physical, psychological, and child safety come before participation rights, role continuity, and reputational concerns.
+> Misclassifying a conflict, or avoiding classification, is a process failure and gets reviewed.
 
 ## Resolution Ladder Steps
 
@@ -55,16 +57,22 @@ Most conflict is low-stakes and best resolved between the people involved; forci
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-Define each ladder step: who is involved, what happens, the time window, and the escalation rule. Keep the early steps light and confidential; reserve formal review for later steps.
+First say how a conflict is raised. Then define each ladder step: who is involved, what happens, the time window, and the escalation rule. Keep the early steps light and confidential; reserve formal review for later steps. The number of steps is up to you. The rules below the list, and that separation follows the Exit & Separation Protocol, come from the standard; keep them.
 
 </details>
+
+**Raising a conflict:** _<how and with whom a member raises a conflict; where it is logged; who acknowledges it and by when; how the parties are notified and invited to take part.>_
 
 1. **Direct conversation** — _<parties attempt to resolve privately; window; outcome rules.>_
 2. **Facilitated dialogue** — _<facilitator hosts conversation; confidentiality; window; outcome rules.>_
 3. **Accountability intake** — _<formal written record opened; submissions; window; outcome rules.>_
 4. **Accountability review** — _<structured review; both parties present; written recommendation; window; outcome rules.>_
 5. **Governance decision** — _<minimum-necessary disclosure to Full Members; deliberation period; vote mechanism and threshold.>_
-6. **Separation process** — _<coordinated with the Exit & Separation Protocol; minimum re-application block.>_
+6. **Separation process** — follows the Exit & Separation Protocol (Layer 1). _<Minimum re-application block.>_
+
+> Every member can use this process, regardless of social status, seniority, charisma, or closeness to decision-makers.
+> An unresolved conflict moves on through these steps and never bypasses the Decision Matrix (Layer 2).
+> Ignoring, suppressing, or normalizing an unresolved conflict is a violation of this system.
 
 ## Non-Response, Withdrawal, and Deadlock
 
@@ -158,17 +166,19 @@ Process alone does not protect the party with less power. Retaliation, bad-faith
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-For each safeguard, state the rule and the consequence when it is violated. Power-differential cases need their own intake channel.
+For each safeguard, state the rule and the consequence when it is violated. The plain-text sentences come from the standard; keep them. You decide which elevated safeguards apply when one party has more power, for example a separate intake channel.
 
 </details>
 
-- **Anti-retaliation:** _<retaliation against a member raising a conflict in good faith is itself grounds for an accountability process.>_
+- **Anti-retaliation:** Nobody is retaliated against for raising a concern, requesting mediation, providing testimony or evidence, or taking part in a review or appeal. _<Consequence of retaliation, e.g. grounds for an accountability process.>_
 - **Bad-faith complaints:** _<deliberately false complaints may trigger an accountability process against the complainant.>_
 - **Facilitator conflict of interest:** _<see Facilitator Selection and Replacement.>_
-- **Process pause:** _<either party may pause once for up to X days by written notice.>_
-- **Safety-critical immediate action:** _<facilitator may recommend a temporary access restriction pending review; review window.>_
-- **Power differential — separate intake channel:** _<where a power differential exists, the affected member may submit intake directly to a body other than the standard Facilitator.>_
+- **Process pause:** _<either party may pause once for up to X days by written notice; not in safety-critical cases.>_
+- **Safety-critical immediate action:** _<which protective actions may be taken before the process is complete, e.g. temporary separation, restricted access, or role suspension; who decides; when they are reviewed.>_
+- **Power differential:** When one party has more power than the other, elevated safeguards always apply. _<Which ones, e.g. external facilitation, a separate intake channel, limits on role authority, or higher evidence standards before sanctions.>_
 - **Role suspension during review:** _<Full Members may temporarily suspend a role holder's delegated authority during review without constituting forced exit.>_
+
+> Safety safeguards come before participation rights, role continuity, and operational convenience.
 
 ---
 

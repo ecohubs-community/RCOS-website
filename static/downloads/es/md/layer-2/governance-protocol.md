@@ -20,7 +20,7 @@
 - _<Decisiones operativas — gestionadas por el titular del rol correspondiente según el Registro de Roles; no se requiere propuesta.>_
 - _<Decisiones estratégicas y constitucionales — quién puede presentarlas y en qué plataforma.>_
 - _<Campos obligatorios de la propuesta: resumen, capas y artefactos afectados, tipo de decisión, justificación, riesgos y mitigaciones, plan de reversión, fecha de entrada en vigor propuesta.>_
-- _<El tipo de decisión lo declara quien propone; por defecto se asigna el tipo de mayor impacto si no está claro.>_
+- Si el tipo de decisión no está claro, se aplica el tipo de mayor impacto. _<Quién declara el tipo, p. ej., quien propone, y cómo se puede impugnar.>_
 - _<Reglas de retirada — cuándo se puede retirar una propuesta y cómo.>_
 
 ## Revisión y Deliberación
@@ -44,9 +44,10 @@
 
 *Cláusulas RCOS: [4.5.2](https://rcos.ecohubs.community/es/standard/core/0.1/layer-2-governance-decision-logic#4.5.2), [4.5.4](https://rcos.ecohubs.community/es/standard/core/0.1/layer-2-governance-decision-logic#4.5.4)*
 
+- Todas las acciones de gobernanza se documentan según las reglas de documentación del Manual de Operaciones (Capa 5).
+- Cada cambio adoptado en una regla, un rol o un artefacto recibe una entrada en el Historial de Versiones (Capa 6).
 - _<Todas las propuestas aprobadas y rechazadas se archivan dentro de los X días posteriores al cierre de la votación.>_
-- _<El artefacto de votación (p. ej., enlace de Snapshot) sirve como registro de decisión.>_
-- _<El historial de versiones (Capa 6) se actualiza con cada propuesta aprobada.>_
+- _<Qué sirve como registro de decisión, p. ej., la página de votación cerrada o el acta, con todo lo que el Manual de Operaciones exige de un registro de decisión.>_
 
 ## Apelación y Revisión
 
@@ -73,8 +74,8 @@
 - **Vetos informales:** _<regla de que solo las objeciones escritas y razonadas presentadas a través del proceso definido tienen peso.>_
 - **Captura de decisiones:** _<regla sobre quórum y apertura de la votación.>_
 - **Atrincheramiento de fundadores/roles:** _<regla de que ningún rol otorga autoridad permanente; los fundadores no tienen autoridad de gobernanza especial más allá de su estado de membresía.>_
-- **Impugnación sin represalias:** _<referencia a las disposiciones anti-represalias de la Capa 4.>_
-- **Disparador por fallos persistentes:** _<p. ej., tres o más fallos de gobernanza en X meses activan una revisión Constitucional.>_
+- **Impugnación sin represalias:** Cualquier decisión o mecanismo de gobernanza puede impugnarse y revisarse sin represalias. Se aplican las protecciones contra represalias del Protocolo de Rendición de Cuentas (Capa 4).
+- **Disparador por fallos persistentes:** _<p. ej., tres o más fallos de gobernanza en X meses>_ activan una revisión formal o un proceso constitucional. _<Quién lo inicia.>_
 
 ---
 

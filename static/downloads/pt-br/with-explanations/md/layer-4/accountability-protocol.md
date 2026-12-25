@@ -76,13 +76,13 @@ Responsabilização sem devido processo é apenas punição com papelada. Um mem
 <details data-kind="instructions">
 <summary>Como preencher</summary>
 
-Indique o direito à notificação escrita, uma janela mínima de resposta e um caminho explícito de recurso aos Membros Plenos.
+Indique o direito à notificação escrita, uma janela mínima de resposta e um caminho explícito de recurso. Que toda sanção possa ser revisada e objeto de recurso vem do padrão; mantenha.
 
 </details>
 
 - **Direito à notificação:** _<o membro é notificado por escrito sobre a preocupação antes de qualquer revisão ou sanção ter início.>_
-- **Direito à resposta:** _<janela mínima de resposta — por exemplo, 30 dias.>_
-- **Direito a recurso:** _<qualquer decisão pode ser objeto de recurso por meio do processo de governança (voto Estratégico).>_
+- **Direito à resposta:** _<como, por exemplo, por escrito ou pessoalmente, com uma pessoa de apoio; janela mínima de resposta, por exemplo, 30 dias.>_
+- **Direito a recurso:** Toda sanção pode ser revisada e objeto de recurso. _<A quem, como e até quando, por exemplo, aos Membros Plenos por voto Estratégico em até X dias.>_
 
 ## Proteções Antirretaliação
 
@@ -98,11 +98,11 @@ Se levantar uma preocupação ou prestar informação pode custar a um membro po
 <details data-kind="instructions">
 <summary>Como preencher</summary>
 
-Indique que a retaliação contra qualquer membro que levante, participe ou preste informação a um processo de responsabilização é, ela própria, um gatilho de responsabilização.
+A primeira frase vem do padrão; mantenha-a. Depois indique o que acontece quando alguém retalia e quanto tempo dura a proteção.
 
 </details>
 
-_<A retaliação contra um membro por participar de qualquer parte deste processo é, ela própria, um gatilho de responsabilização.>_
+Ninguém sofre retaliação por levantar uma preocupação, pedir mediação, prestar testemunho ou apresentar provas, ou participar de uma revisão ou recurso. _<Consequência, por exemplo, a retaliação é, ela própria, um gatilho de responsabilização; quanto tempo dura a proteção, por exemplo, X meses após o encerramento do caso.>_
 
 ## Opções de Sanção e Reparação
 
@@ -118,19 +118,21 @@ Sanções inventadas no meio do processo refletem quem fala mais alto na sala, n
 <details data-kind="instructions">
 <summary>Como preencher</summary>
 
-Para cada tipo de sanção, defina as pré-condições, o órgão autorizado e o caminho de recurso. Respostas orientadas à reparação devem ser o padrão; as punitivas reservadas para descumprimentos críticos à segurança ou não resolvidos.
+As regras acima da tabela vêm do padrão; mantenha-as. Para cada tipo de reparação ou sanção, defina as pré-condições e as provas necessárias, o órgão autorizado, o limite de tempo e o caminho de revisão e recurso.
 
 </details>
 
-> Respostas orientadas à reparação são preferidas em relação às punitivas, exceto em casos críticos à segurança.
-> As sanções DEVEM ser proporcionais, com prazo definido quando aplicável, documentadas, e nunca aplicadas por meio de exclusão informal ou pressão social.
+> A reparação e a restauração vêm antes da punição, exceto quando a segurança imediata está em risco.
+> Toda medida de reparação e toda sanção é proporcional à violação, documentada, com prazo definido quando aplicável, e pode ser revisada e objeto de recurso.
+> As sanções nunca são aplicadas por meio de exclusão informal, pressão social, silêncio ou retirada implícita de direitos.
 
-| Tipo | Pré-condições | Órgão autorizado | Recorrível? |
-|---|---|---|---|
-| _<Verificação privada / lembrete>_ | _<inatividade ou descumprimento menor>_ | _<papel>_ | _<sim>_ |
-| _<Advertência escrita>_ | _<descumprimento de obrigação não resolvido após verificação>_ | _<papel>_ | _<sim>_ |
-| _<Restrição temporária de acesso>_ | _<situação crítica à segurança; janela de revisão>_ | _<papel>_ | _<sim>_ |
-| _<Saída forçada>_ | _<descumprimento sério ou não resolvido, ou decisão dos Membros Plenos>_ | _<Membros Plenos>_ | _<sim — nova votação>_ |
+| Tipo | Pré-condições e provas | Órgão autorizado | Limite de tempo | Revisão e recurso |
+|---|---|---|---|---|
+| _<Verificação privada / lembrete>_ | _<inatividade ou descumprimento menor>_ | _<papel>_ | _<...>_ | _<...>_ |
+| _<Acordo de reparação>_ | _<descumprimento reconhecido; reparação possível>_ | _<papel, com ambas as partes>_ | _<data-limite para a reparação>_ | _<...>_ |
+| _<Advertência escrita>_ | _<descumprimento de obrigação não resolvido após verificação>_ | _<papel>_ | _<expira após X meses>_ | _<...>_ |
+| _<Restrição temporária de acesso>_ | _<situação crítica à segurança>_ | _<papel>_ | _<revisão em até X dias>_ | _<...>_ |
+| _<Saída forçada>_ | _<descumprimento sério ou não resolvido, após o devido processo>_ | _<Membros Plenos>_ | _<bloqueio de nova candidatura>_ | _<nova votação>_ |
 
 ## Condições para Restauração de Direitos
 
@@ -146,13 +148,14 @@ Se não há um caminho de volta definido, toda sanção se torna efetivamente pe
 <details data-kind="instructions">
 <summary>Como preencher</summary>
 
-Para cada classe de sanção, indique o caminho para a restauração de direitos — nova candidatura após saída voluntária, bloqueio de nova candidatura após saída forçada, restauração após restrição temporária.
+Para cada classe de sanção, indique o caminho para a restauração de direitos, papéis ou participação — nova candidatura após saída voluntária, bloqueio de nova candidatura após saída forçada, restauração após restrição temporária ou suspensão de papel.
 
 </details>
 
 - **Após saída voluntária:** _<nova candidatura via Protocolo de Integração; sem restauração automática.>_
 - **Após saída forçada:** _<bloqueio mínimo de nova candidatura; aplica-se o processo padrão de admissão.>_
 - **Após restrição temporária de acesso:** _<direitos restaurados mediante confirmação de resolução dentro da janela de revisão.>_
+- **Após suspensão de papel:** _<quando e por decisão de quem o papel é restaurado ou reatribuído.>_
 
 ## Coordenação com a Camada 1
 
@@ -168,11 +171,11 @@ As regras de saída vivem na Camada 1 por um motivo — elas governam quem é e 
 <details data-kind="instructions">
 <summary>Como preencher</summary>
 
-Indique que todas as saídas forçadas e restrições temporárias de acesso seguem o Protocolo de Saída e Separação (Camada 1), e esclareça que uma restrição temporária não constitui saída.
+A primeira frase vem do padrão; mantenha-a. Depois esclareça como uma restrição temporária difere de uma saída.
 
 </details>
 
-_<Todas as saídas forçadas e restrições temporárias de acesso seguem o Protocolo de Saída e Separação (Camada 1). Uma restrição temporária de acesso não constitui saída e não aciona o bloqueio de nova candidatura, a menos que uma saída forçada seja subsequentemente votada pelos Membros Plenos.>_
+Toda separação, suspensão ou remoção segue o devido processo e o Protocolo de Saída e Separação (Camada 1). _<Como uma restrição temporária de acesso é tratada, por exemplo, ela não constitui saída e não aciona o bloqueio de nova candidatura, a menos que os Membros Plenos votem posteriormente uma saída forçada.>_
 
 ---
 

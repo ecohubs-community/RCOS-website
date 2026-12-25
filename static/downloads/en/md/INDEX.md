@@ -40,9 +40,9 @@ These templates contain only what you fill in. The version with explanations add
 
 ### layer-5
 
-1. [Operations Manual](layer-5/01_operations-manual.md)
-2. [Role Registry](layer-5/02_role-registry.md)
-3. [Meeting Templates](layer-5/03_meeting-templates.md)
+1. [Role Registry](layer-5/01_role-registry.md)
+2. [Meeting Templates](layer-5/02_meeting-templates.md)
+3. [Operations Manual](layer-5/03_operations-manual.md)
 
 ### layer-6
 

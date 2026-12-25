@@ -9,7 +9,7 @@
 - **Estado:** Plantilla — adapta para tu comunidad; actualizada con cada cambio adoptado
 - **Referencia RCOS:** [§8.2](https://rcos.ecohubs.community/es/standard/core/0.1/layer-6-evolution-adaptation#8.2), [§8.6](https://rcos.ecohubs.community/es/standard/core/0.1/layer-6-evolution-adaptation#8.6)
 
-> El registro legible por humanos y con carácter oficial de todos los cambios adoptados en la implementación RCOS de tu comunidad. La versión actualmente vigente es la entrada más reciente en la parte superior de este archivo. Las reglas sustituidas permanecen accesibles a través del control de versiones.
+> El registro legible por humanos y con carácter oficial de todos los cambios adoptados en la implementación RCOS de tu comunidad. Muestra qué versión está en vigor y mantiene accesibles las reglas sustituidas, con las fechas en que se aplicaron.
 
 ---
 
@@ -17,31 +17,42 @@
 
 *Cláusulas RCOS: [8.2.1](https://rcos.ecohubs.community/es/standard/core/0.1/layer-6-evolution-adaptation#8.2.1), [8.2.2](https://rcos.ecohubs.community/es/standard/core/0.1/layer-6-evolution-adaptation#8.2.2), [8.2.3](https://rcos.ecohubs.community/es/standard/core/0.1/layer-6-evolution-adaptation#8.2.3), [8.2.4](https://rcos.ecohubs.community/es/standard/core/0.1/layer-6-evolution-adaptation#8.2.4), [8.2.5](https://rcos.ecohubs.community/es/standard/core/0.1/layer-6-evolution-adaptation#8.2.5), [8.6.4](https://rcos.ecohubs.community/es/standard/core/0.1/layer-6-evolution-adaptation#8.6.4), [8.7.2](https://rcos.ecohubs.community/es/standard/core/0.1/layer-6-evolution-adaptation#8.7.2)*
 
+- **Identificadores de versión:** _<esquema de numeración, p. ej. v1.0, v1.1, v2.0, y cuándo aumenta cada número.>_
+- **Versión en vigor:** _<cómo se determina, p. ej. la entrada más reciente cuya fecha de entrada en vigor ya se ha alcanzado.>_
+- **Artefactos de referencia:** _<qué documentos cuentan para el cumplimiento y dónde están.>_
+- **Versiones sustituidas:** Las reglas sustituidas siguen accesibles, junto con las fechas en que estuvieron en vigor. _<Dónde se guardan.>_
+
 ```markdown
 ## <versión> — <Título breve>
 
+- **Adoptado:** <AAAA-MM-DD>
 - **Fecha de entrada en vigor:** <AAAA-MM-DD>
 - **Registro de decisión:** <enlace al registro de decisión>
 - **Tipo de decisión:** <Operativa / Estratégica / Constitucional>
-- **Mecanismo:** <mecanismo de votación / autoridad delegada>
+- **Autoridad:** <rol u órgano que decidió>
+- **Mecanismo y umbral:** <mecanismo de votación y umbral / autoridad delegada>
 - **Resumen:** <una a tres frases describiendo qué cambió.>
 - **Capas afectadas:** <p. ej. Capa 2, Capa 5>
 - **Artefactos modificados:** <lista de artefactos>
-- **Notas de migración:** <cualquier regla de transición; "ninguna" si no aplica>
+- **Migración y compatibilidad:** <reglas de transición o restricciones de compatibilidad; "ninguna" si no aplica>
+- **Sustituye a:** <versión anterior y las fechas en que estuvo en vigor>
 ```
 
 ---
 
 ## Versión Actual: v0.0 — Repositorio Inicializado
 
+- **Adoptado:** N/A
 - **Fecha de entrada en vigor:** <AAAA-MM-DD>
 - **Registro de decisión:** N/A — andamiaje inicial
 - **Tipo de decisión:** N/A
-- **Mecanismo:** N/A
+- **Autoridad:** N/A
+- **Mecanismo y umbral:** N/A
 - **Resumen:** Plantillas inicializadas. Todos los artefactos son plantillas — aún no se ha adoptado ninguna regla.
 - **Capas afectadas:** Todas (solo andamiaje)
 - **Artefactos modificados:** Todos los archivos creados como plantillas
-- **Notas de migración:** Ninguna — estado inicial
+- **Migración y compatibilidad:** Ninguna — estado inicial
+- **Sustituye a:** Ninguna
 
 ---
 

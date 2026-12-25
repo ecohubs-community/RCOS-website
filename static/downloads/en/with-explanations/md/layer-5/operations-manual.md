@@ -27,11 +27,11 @@ If a process only lives in one person's head, the community depends on that pers
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-For every recurring critical process (onboarding, exit, proposal publication, contribution recording, meeting cadence, treasury management, platform access review), name an owner and a brief description.
+For every recurring critical process (onboarding, exit, proposal publication, contribution recording, meeting cadence, treasury management, platform access review), name an owner and link the documented procedure. Where no other artifact describes the steps, write them here. The sentence below the table comes from the standard; keep it.
 
 </details>
 
-| Process | Who | Detail |
+| Process | Who | Documented procedure |
 |---|---|---|
 | _<Member onboarding>_ | _<role>_ | _<see Onboarding Protocol (Layer 1)>_ |
 | _<Member exit>_ | _<role>_ | _<see Exit & Separation Protocol (Layer 1)>_ |
@@ -40,6 +40,8 @@ For every recurring critical process (onboarding, exit, proposal publication, co
 | _<Recurring meeting>_ | _<facilitator>_ | _<agenda publication; notes; action tracking>_ |
 | _<Treasury management>_ | _<finance steward>_ | _<see Treasury Ruleset (Layer 3)>_ |
 | _<Platform access review>_ | _<infrastructure steward>_ | _<review cadence; access revocation for exited members>_ |
+
+> Every critical process is documented so that it keeps running without the memory, goodwill, or informal knowledge of specific people.
 
 ## Temporary and Ad-Hoc Responsibilities
 
@@ -55,17 +57,17 @@ Ad-hoc tasks quietly calcify into permanent unpaid jobs — usually on whoever s
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-State that any temporary responsibility must be time-bounded at assignment, documented, reviewed before expiry, and either formalised or terminated.
+The first point and the last sentence come from the standard; keep them. Then state how temporary responsibilities are documented and reviewed, and their maximum duration.
 
 </details>
 
 When a task or responsibility is assigned temporarily, it must be:
 
-- _<Explicitly time-bounded from the outset (specific end date or completion condition).>_
+- Explicitly time-bounded from the outset, with a specific end date or completion condition.
 - _<Documented as temporary at the time of assignment.>_
-- _<Reviewed before the end date; converted to a formal role or terminated.>_
+- _<Reviewed before the end date, and by whom.>_
 
-_<Maximum duration of any temporary responsibility before it must be formally assigned or terminated — e.g. 90 days.>_ If a temporary responsibility has no owner after its end date, it lapses; it does not transfer implicitly.
+_<Maximum duration of any temporary responsibility — e.g. 90 days.>_ At its end date a temporary responsibility either becomes a formal role in the Role Registry or ends. It never becomes ongoing by itself.
 
 ---
 
@@ -83,14 +85,14 @@ Most operational failures happen not inside a role but between roles — at the 
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-For each pair of roles that pass work to each other, name the handoff and the type of work transferred.
+For each pair of roles, domains, or meeting types that pass work to each other, name the handoff and the type of work transferred.
 
 </details>
 
 | From | To | Handoff |
 |---|---|---|
 | _<role>_ | _<role>_ | _<what is handed off>_ |
-| _<role>_ | _<role>_ | _<...>_ |
+| _<e.g. Operations meeting>_ | _<e.g. Governance meeting>_ | _<e.g. topics that need a Strategic decision>_ |
 
 ## Workload Boundaries
 
@@ -106,15 +108,16 @@ Unbounded coordination load is the default failure mode of volunteer communities
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-Set bounds on meeting load, role load, response-time expectations, and the path for renegotiating responsibilities.
+Set limits on meeting load and role load, response-time expectations, and the path for renegotiating responsibilities. The standard requires a limit for both meeting and role load, and that persistent overload goes to Layer 4 review or repair; keep that sentence.
 
 </details>
 
 - **Meeting load:** _<recurring meeting cadence and maximum duration; rules for extraordinary meetings.>_
-- **Role load:** _<cap if any; rule for flagging overload; resolution window.>_
+- **Role load:** _<limit on the number of roles, scope, or expected hours per person; rule for flagging overload.>_
 - **Response time expectations:** _<non-urgent async; urgent operational; safety-critical.>_
-- **Renegotiation and relief:** _<process for redistributing responsibilities; resolution window.>_
-- **Persistent overload:** _<how persistent overload, burnout risk, chronic non-participation, or dependency on over-functioning individuals is detected, and how it is routed into the Layer 4 review or repair process.>_
+- **Renegotiation and relief:** _<process for redistributing responsibilities or arranging a substitute; resolution window.>_
+- **Persistent overload:** Persistent overload, burnout risk, chronic non-participation, or dependency on over-functioning individuals goes to the Layer 4 review or repair process. _<How it is detected and who refers it.>_
+- **Reviewing these limits:** _<how often, and through which decision they are changed.>_
 
 ## Operational Continuity
 
@@ -130,12 +133,14 @@ A community that depends on one irreplaceable person is one illness, one conflic
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-Name current single points of failure honestly. State the handover requirement for each role and the cadence of continuity review.
+Name current single points of failure honestly. State the handover requirement and backup for each role and the cadence of continuity review. The first sentence comes from the standard; keep it.
 
 </details>
 
-- **Current state:** _<honest list of single points of failure; recruitment plan to reduce concentration.>_
+- No core operation depends on a single person.
+- **Current state:** _<honest list of single points of failure; plan and date to remove each one.>_
 - **Handover mechanisms:** _<reference handover requirements per role in the Role Registry; handover must be completed before a role is vacated.>_
+- **Backups:** _<who can step in for each core role, or why a backup is not feasible yet.>_
 - **Continuity review cadence:** _<quarterly; ad hoc on role change.>_
 
 ## Information Flow and Anti-Gatekeeping
@@ -152,17 +157,17 @@ Whoever controls access to information controls the community, whether they mean
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-State which records are open to all Full Members, the response window for information requests, and the rule against sole points of access for governance-relevant information.
+State which records are open to which members, the response window for information requests, and what happens when access is withheld. The first point comes from the standard; keep it.
 
 </details>
 
+- No role or person is the sole point of access to information that others need. Information does not depend on informal intermediaries.
 - _<Governance decisions accessible to all Full Members.>_
 - _<Meeting notes published within X hours.>_
 - _<Membership state and role assignments accessible.>_
 - _<Contribution records accessible.>_
 - _<Information request response window.>_
 - _<Withholding access to information members are entitled to is an accountability trigger under Layer 4.>_
-- _<No role or individual may be the sole point of access for information required by other role holders.>_
 
 ---
 
@@ -180,17 +185,21 @@ If no one can say where the canonical version of something lives, there is no ca
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-For each document type, name the canonical location, the owner, and the review cadence.
+For each document type, name the canonical location, who has access, the owner, and the review cadence. Then state which records are restricted. What a decision record contains comes from the standard; keep it.
 
 </details>
 
-| Document type | Location | Owner | Review cadence |
-|---|---|---|---|
-| _<RCOS artifacts>_ | _<location>_ | _<owner>_ | _<cadence>_ |
-| _<Member registry>_ | _<location>_ | _<owner>_ | _<cadence>_ |
-| _<Meeting notes>_ | _<location>_ | _<owner>_ | _<cadence>_ |
-| _<Governance proposals>_ | _<location>_ | _<owner>_ | _<cadence>_ |
-| _<Contribution records>_ | _<location>_ | _<owner>_ | _<cadence>_ |
+| Document type | Location | Access | Owner | Review cadence |
+|---|---|---|---|---|
+| _<RCOS artifacts>_ | _<location>_ | _<who can read it>_ | _<owner>_ | _<cadence>_ |
+| _<Member registry>_ | _<location>_ | _<who can read it>_ | _<owner>_ | _<cadence>_ |
+| _<Meeting notes>_ | _<location>_ | _<who can read it>_ | _<owner>_ | _<cadence>_ |
+| _<Governance proposals>_ | _<location>_ | _<who can read it>_ | _<owner>_ | _<cadence>_ |
+| _<Contribution records>_ | _<location>_ | _<who can read it>_ | _<owner>_ | _<cadence>_ |
+
+- **Decision records:** Every decision record shows the decision type and domain, the authorized role or body, the mechanism and threshold, the outcome, and the effective date.
+- **Publication:** _<when records are published and who is notified.>_
+- **Restricted records:** _<which records are not open to all members, why, and under what conditions someone gets access.>_
 
 ---
 

@@ -9,7 +9,7 @@
 - **Status:** Vorlage — an eure Gemeinschaft anpassen
 - **RCOS-Referenz:** [§7.2](https://rcos.ecohubs.community/de/standard/core/0.1/layer-5-operations-coordination#7.2), [§7.6](https://rcos.ecohubs.community/de/standard/core/0.1/layer-5-operations-coordination#7.6)
 
-> Sitzungsvorlagen legen Zweck, Entscheidungsbereich, Beschlussfähigkeit und Struktur jedes Sitzungstyps fest. Eine Sitzung ohne festgelegte Vorlage wird mit der Zeit Befugnisse ansammeln, die sie nicht haben sollte. Passt diese Vorlagen an und fügt Sitzungstypen hinzu oder entfernt sie, wie es eure Gemeinschaft braucht.
+> Sitzungsvorlagen legen Zweck, Entscheidungsbereich, Beschlussfähigkeit und Struktur jedes Sitzungstyps fest. Eine Sitzung ohne festgelegte Vorlage wird mit der Zeit Befugnisse ansammeln, die sie nicht haben sollte. Passt diese Vorlagen an eure Gemeinschaft an. Der Standard verlangt, dass Betrieb, Governance, Koordination, Reflexion und Konfliktbearbeitung alle abgedeckt sind; ihr könnt Typen zusammenlegen oder weitere hinzufügen.
 
 ---
 
@@ -24,6 +24,8 @@
 - **Rhythmus:** _<wöchentlich / zweiwöchentlich / monatlich.>_
 - **Zeitlimit:** _<z. B. maximal 90 Minuten.>_
 - **Moderation:** _<Moderationsrolle; Vertretungsregel.>_
+
+> **Für alle Sitzungstypen:** Keine Sitzung entscheidet über ihren festgelegten Entscheidungsbereich hinaus oder umgeht die Autoritätsgrenzen aus Schicht 2. Sitzungszeit zählt zu den Belastungsgrenzen im Betriebshandbuch.
 
 ### Agenda-Struktur
 
@@ -41,12 +43,14 @@
 - **Moderation:**
 - **Anwesende:**
 - **Notizen:**
+- **Veröffentlicht unter / bis wann:** _<Ablageort; Frist; wer es lesen darf>_
 
 ### Entscheidungsprotokoll (falls zutreffend)
 
 - **Entscheidungstyp:** Operativ
+- **Entscheidungsbereich:** _<laut Entscheidungsmatrix>_
 - **Befugnis:** _<Rolleninhaber:in laut Entscheidungsmatrix>_
-- **Mechanismus / Schwelle:** Delegierte Befugnis
+- **Mechanismus / Schwelle:** _<laut Entscheidungsmatrix, z. B. delegierte Befugnis>_
 - **Ergebnis:** _<was entschieden wurde>_
 - **Gültig ab:**
 - **Abgelegt unter:** _<Ablageort>_
@@ -57,8 +61,8 @@
 
 *RCOS-Klauseln: [7.2.1](https://rcos.ecohubs.community/de/standard/core/0.1/layer-5-operations-coordination#7.2.1), [7.2.2](https://rcos.ecohubs.community/de/standard/core/0.1/layer-5-operations-coordination#7.2.2), [7.2.3](https://rcos.ecohubs.community/de/standard/core/0.1/layer-5-operations-coordination#7.2.3), [7.6.4](https://rcos.ecohubs.community/de/standard/core/0.1/layer-5-operations-coordination#7.6.4)*
 
-- **Zweck:** Beratung über einen aktiven Vorschlag während seiner Beratungsphase.
-- **Entscheidungsbereich:** Nur Beratung — die verbindliche Entscheidung erfolgt über den Governance-Prozess gemäß der Entscheidungsmatrix.
+- **Zweck:** _<Beratung über einen aktiven Vorschlag während seiner Beratungsphase.>_
+- **Entscheidungsbereich:** _<z. B. nur Beratung; die verbindliche Entscheidung fällt in einer getrennten Abstimmung gemäß der Entscheidungsmatrix.>_
 - **Erforderliche Teilnehmende:** _<alle Vollmitglieder eingeladen; Antragsteller:in muss anwesend sein.>_
 - **Optionale Teilnehmende:** _<wer beobachten darf.>_
 - **Rhythmus:** _<nach Bedarf während der Beratungsphasen.>_
@@ -79,12 +83,14 @@
 - **Moderation:**
 - **Anwesende:**
 - **Notizen:**
+- **Veröffentlicht unter / bis wann:** _<Ablageort; Frist; wer es lesen darf>_
 
 ### Entscheidungsprotokoll
 
 - **Vorschlags-Referenz:** _<Link zum Vorschlag>_
 - **Entscheidungstyp:** _<Strategisch / Konstitutionell>_
-- **Befugnis:** Vollmitglieder (kollektiv)
+- **Entscheidungsbereich:** _<laut Entscheidungsmatrix>_
+- **Befugnis:** _<autorisiertes Gremium laut Entscheidungsmatrix>_
 - **Mechanismus / Schwelle:** _<Abstimmungsmechanismus + Schwelle>_
 - **Ergebnis:** _<Angenommen / Abgelehnt / Vertagt>_
 - **Gültig ab:**
@@ -117,6 +123,8 @@
 - **Moderation:**
 - **Anwesende:**
 - **Notizen:**
+- **Veröffentlicht unter / bis wann:** _<Ablageort; Frist; wer es lesen darf>_
+- **Getroffene operative Entscheidungen (falls vorhanden):** _<Format des Entscheidungsprotokolls der operativen Sitzung verwenden>_
 
 ---
 
@@ -127,6 +135,7 @@
 - **Zweck:** Erfahrungen auswerten, Muster erkennen, Erkenntnisse festhalten, Einsichten ins Framework zurückspielen.
 - **Entscheidungsbereich:** Kann Änderungsvorschläge hervorbringen; keine direkte Entscheidungsbefugnis, sofern nicht in der Entscheidungsmatrix festgelegt.
 - **Erforderliche Teilnehmende:** _<alle Vollmitglieder eingeladen.>_
+- **Optionale Teilnehmende:** _<wer teilnehmen darf, z. B. Mitglieder auf Probe oder Gäste.>_
 - **Rhythmus:** _<vierteljährlich.>_
 - **Zeitlimit:** _<z. B. maximal 90 Minuten.>_
 - **Moderation:** _<Moderationsrolle.>_
@@ -147,6 +156,7 @@
 - **Moderation:**
 - **Anwesende:**
 - **Notizen:**
+- **Veröffentlicht unter / bis wann:** _<Ablageort; Frist; wer es lesen darf>_
 - **Ausgelöste Lernprotokoll-Einträge:** _<Liste oder „keine">_
 - **Hinzugefügte zukünftige Vorschläge:** _<Liste oder „keine">_
 
@@ -158,11 +168,11 @@
 
 - **Zweck:** Lösung auf einer definierten Stufe der Konfliktlösungsleiter moderieren (Stufen 2–4).
 - **Entscheidungsbereich:** Erarbeitet Reparaturpläne, Vereinbarungen oder Eskalationsentscheidungen; verbindliche Ergebnisse erfordern die in der Konfliktlösungsleiter und der Entscheidungsmatrix festgelegte Befugnis.
-- **Erforderliche Teilnehmende:** Konfliktparteien; zugewiesene:r Moderator:in (gemäß den Auswahlregeln der Konfliktlösungsleiter).
-- **Optionale Teilnehmende:** Eine Vertrauensperson, mit schriftlicher gegenseitiger Zustimmung aller Parteien.
+- **Erforderliche Teilnehmende:** Konfliktparteien, getrennt, wo die Sicherheit es verlangt; zugewiesene:r Moderator:in (gemäß den Auswahlregeln der Konfliktlösungsleiter).
+- **Optionale Teilnehmende:** _<z. B. jede Partei darf eine Vertrauensperson mitbringen.>_
 - **Rhythmus:** Nach Bedarf; ausgelöst durch Eingangsverfahren.
 - **Zeitlimit:** _<typischerweise 60–90 Minuten; Moderator:in kann verlängern.>_
-- **Moderation:** Auswahl gemäß Konfliktlösungsleiter (Schicht 4) — nicht von den Parteien selbst gewählt.
+- **Moderation:** Auswahl gemäß Konfliktlösungsleiter (Schicht 4).
 
 > **Datenschutzhinweis:** Aufzeichnungen aus diesem Sitzungstyp unterliegen den Datenschutz- und Informationszugangsregelungen der Konfliktlösungsleiter (Schicht 4). Sie werden standardmäßig nicht im allgemeinen Mitgliederprotokoll veröffentlicht.
 
@@ -188,7 +198,7 @@
 - **Ergebnis:** _<Einigung erzielt / Eskalation auf nächste Stufe / Vertagt>_
 - **Vereinbarte Maßnahmen (falls vorhanden):**
 - **Eskalationsziel (falls zutreffend):**
-- **Zugang:** Nur Parteien und Moderator:in; Offenlegung gegenüber Vollmitgliedern nur bei Eskalation auf die Governance-Stufe.
+- **Zugang:** _<wer dieses Protokoll lesen darf, wie in der Konfliktlösungsleiter festgelegt>_
 
 ---
 

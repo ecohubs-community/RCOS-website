@@ -49,6 +49,9 @@
 3. _<Nicht erfasster Punkt 3, z. B. zugrundeliegende Serverinfrastruktur und Verträge mit Drittanbietern.>_
 4. _<Nicht erfasster Punkt 4.>_
 
+- Alles, was nicht ausdrücklich als erfasst deklariert ist, ist nicht erfasst.
+- Die Gemeinschaft übt keine Autorität über Personen, Vermögenswerte oder Bereiche aus, die nicht erfasst sind.
+
 ---
 
 ## Ratifizierungsprotokoll

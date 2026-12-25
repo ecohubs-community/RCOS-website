@@ -96,7 +96,7 @@ Um limite não declarado não é limite nenhum. Itens explicitamente fora do esc
 <details data-kind="instructions">
 <summary>Como preencher</summary>
 
-Liste os limites mais importantes: coisas que as pessoas podem supor estar dentro do escopo mas não estão. Finanças pessoais, relacionamentos privados, infraestrutura de terceiros, projetos externos, etc.
+Liste os limites mais importantes: coisas que as pessoas podem supor estar dentro do escopo mas não estão. Finanças pessoais, relacionamentos privados, infraestrutura de terceiros, projetos externos, etc. Se um item tiver uma exceção, escreva-a no próprio item. As duas regras abaixo da lista vêm do padrão; mantenha-as. Mudar o escopo mais tarde é uma decisão Constitucional (Camada 2).
 
 </details>
 
@@ -104,6 +104,9 @@ Liste os limites mais importantes: coisas que as pessoas podem supor estar dentr
 2. _<Item fora do escopo 2, ex.: relacionamentos privados e arranjos pessoais de moradia (exceto quando se aplicam condições críticas de segurança da Camada 4).>_
 3. _<Item fora do escopo 3, ex.: infraestrutura de servidor subjacente e contratos de serviços de terceiros.>_
 4. _<Item fora do escopo 4.>_
+
+- Tudo o que não for explicitamente declarado dentro do escopo está fora do escopo.
+- A comunidade não exerce autoridade sobre pessoas, ativos ou domínios que estejam fora do escopo.
 
 ---
 

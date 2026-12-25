@@ -27,19 +27,22 @@ If "we should learn from this" is left to individual judgement, the hardest less
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-List the specific events that obligate a Learning Log entry. State who owns the log and the synthesis cadence.
+The first four events and the sentence below the list come from the standard; keep them and say what "major" means for you. Add further events, state who owns the log, and set the synthesis cadence.
 
 </details>
 
 An entry MUST be added when any of the following occur:
 
-- _<A governance decision is reversed, rolled back, or found to contradict another adopted rule.>_
+- A major failure. _<What counts, e.g. a breakdown that caused harm, confusion, or repeated process failure.>_
+- A major adaptation. _<What counts, e.g. a change that significantly alters how a layer functions.>_
+- A reversal. _<What counts, e.g. a decision that is reversed, rolled back, or found to contradict another adopted rule.>_
+- A systemic learning. _<What counts, e.g. the same problem appears a second time in a different place.>_
 - _<An experiment concludes (success, failure, or early termination).>_
 - _<A conflict escalates to the governance step of the Conflict Resolution Ladder.>_
-- _<A structural or systemic failure is identified that caused harm, confusion, or repeated process breakdown.>_
-- _<A major adaptation to community operations is adopted that significantly changes how a layer functions.>_
 - _<A near-miss: a situation that could have caused significant harm but was caught before it did.>_
 - _<Any event the community collectively identifies as worth learning from.>_
+
+> Major failures and adaptations are never erased or hidden. Repeated failure patterns lead to a structural review, not to individual blame.
 
 _<Minor operational adjustments, routine decisions, and individual issues fully resolved at the early steps of the Conflict Resolution Ladder do not require a Learning Log entry.>_
 
@@ -67,7 +70,7 @@ Free-form reflection is valuable, but it does not aggregate. A consistent schema
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-Use the template below for every entry. Each field forces a different lens on the event; do not skip the follow-up owner.
+Use the template below for every entry. Each field forces a different lens on the event; do not skip the follow-up owner. The sentence below the template comes from the standard; keep it.
 
 </details>
 
@@ -76,9 +79,11 @@ Use the template below for every entry. Each field forces a different lens on th
 
 - **Trigger:** <What happened that prompted this entry>
 - **Layers/artifacts implicated:** <e.g. Layer 2 — Governance Protocol>
-- **What occurred:** <Short narrative>
-- **Signals that triggered action:** <What made this visible as a problem>
-- **What changed or was tried:** <Decision, experiment, or rule change>
+- **What occurred and why it mattered:** <Short narrative>
+- **Signals, evidence, or thresholds that triggered action:** <What made this visible as a problem>
+- **What was changed, attempted, or stopped:** <Decision, experiment, or rule change>
 - **Outcome:** <Result after review, if known>
 - **Follow-up owner and due date:** <Name / role and date, or "none">
 ```
+
+> Members can read entries according to the information access rules in the Operations Manual (Layer 5).

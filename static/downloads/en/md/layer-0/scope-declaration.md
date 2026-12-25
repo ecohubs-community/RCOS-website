@@ -49,6 +49,9 @@
 3. _<Out-of-scope item 3, e.g. underlying server infrastructure and third-party service contracts.>_
 4. _<Out-of-scope item 4.>_
 
+- Anything not explicitly declared as in scope is out of scope.
+- The community does not exercise authority over persons, assets, or domains that are out of scope.
+
 ---
 
 ## Ratification Record

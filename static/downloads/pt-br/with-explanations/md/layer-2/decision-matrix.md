@@ -27,7 +27,7 @@ Uma votação sem mecanismo, limiar e janela de deliberação predefinidos é um
 <details data-kind="instructions">
 <summary>Como preencher</summary>
 
-Indique a plataforma de votação, o limiar para cada tipo de decisão, o período de deliberação, a regra de empate, a regra de nova votação e qualquer limite de gastos ou escopo da autoridade delegada.
+Indique a plataforma de votação, o limiar para cada tipo de decisão, o período de deliberação, a regra de empate, a regra de nova votação e qualquer limite de gastos ou escopo da autoridade delegada. A frase abaixo da lista vem do padrão; mantenha-a.
 
 </details>
 
@@ -40,6 +40,8 @@ Indique a plataforma de votação, o limiar para cada tipo de decisão, o perío
 - **Objeção fundamentada:** _<defina o que qualifica como objeção fundamentada — citar uma consideração específica não levantada durante a deliberação; discordância geral não qualifica.>_
 - **Limite de gastos da autoridade delegada:** _<ex.: R$ 0; ou defina um limiar abaixo do qual gastos delegados são permitidos.>_
 - _<Outros princípios de votação que sua comunidade queira declarar.>_
+
+As decisões coletivas são tomadas somente pelos mecanismos definidos nesta matriz, nunca por mecanismos informais ou improvisados.
 
 ---
 
@@ -57,7 +59,7 @@ Se as regras sobre quem decide o quê vivem na cabeça das pessoas, a autoridade
 <details data-kind="instructions">
 <summary>Como preencher</summary>
 
-Para cada domínio de decisão (admissão de membros, tesouraria, plataforma, parcerias, governança etc.), defina o tipo de decisão, o órgão autorizado, quem é elegível para participar, o mecanismo, o limiar, as condições de bloqueio e o caminho de escalonamento.
+Para cada domínio de decisão (admissão de membros, tesouraria, plataforma, parcerias, governança etc.), defina o tipo de decisão, o órgão autorizado, quem é elegível para participar, o mecanismo, o limiar, as condições de bloqueio e o caminho de escalonamento. As duas últimas linhas e a nota sobre validade vêm do padrão; mantenha-as. Nessas duas linhas, você define apenas como a decisão constitucional é tomada.
 
 </details>
 
@@ -66,8 +68,10 @@ Para cada domínio de decisão (admissão de membros, tesouraria, plataforma, pa
 | _<ex.: Admissão de membros>_ | _<Operacional / Estratégica / Constitucional>_ | _<papel ou órgão>_ | _<quem participa>_ | _<votação / delegada>_ | _<limiar>_ | _<condições de bloqueio>_ | _<caminho de escalonamento>_ |
 | _<ex.: Gastos da tesouraria — pequenos>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
 | _<ex.: Gastos da tesouraria — grandes>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
-| _<ex.: Mudanças nas regras de governança>_ | _<Constitucional>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
-| _<ex.: Mudanças de propósito primário / invariantes>_ | _<Constitucional>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
+| Mudanças no sistema de governança | Constitucional | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
+| Mudanças no propósito, no escopo, nos invariantes ou nas restrições de identidade (Camada 0) | Constitucional | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
+
+> **Validade:** Uma decisão tomada fora desta matriz é inválida. Todos os membros podem consultar a matriz a qualquer momento.
 
 > **Detentores de papéis operacionais:** Cada decisão operacional é executada pelo detentor do papel nomeado responsável por aquele domínio, agindo dentro de seu escopo definido conforme o Registro de Papéis (Camada 5). Quando uma decisão abrange múltiplos domínios, cada detentor de papel age dentro de seu próprio escopo.
 
@@ -85,15 +89,16 @@ Sem um tipo, cada decisão é tratada na velocidade e com o rigor que calhar no 
 <details data-kind="instructions">
 <summary>Como preencher</summary>
 
-Defina cada tipo de decisão pelo que ele abrange, quem o executa, qual processo exige e como disputas sobre classificação são resolvidas.
+O que cada tipo abrange vem do padrão; mantenha. Acrescente quem executa cada tipo, qual processo ele exige e onde começa o Estratégico na sua comunidade (ex.: um valor em dinheiro). Indique quem resolve disputas sobre a classificação.
 
 </details>
 
-- **Operacional** — _<funcionamento cotidiano dentro das regras existentes; executado pelo detentor do papel relevante sem votação.>_
-- **Estratégica** — _<direção de longo prazo, alocação significativa de recursos, criação/remoção de estruturas importantes; requer votação dos Membros Plenos com um período de deliberação definido.>_
-- **Constitucional** — _<mudanças na Camada 0 (propósito, escopo, invariantes) ou no próprio sistema de governança; requer votação dos Membros Plenos, supermaioria e um período de ratificação.>_
+- **Operacional** — funcionamento cotidiano e execução dentro das regras existentes. _<Processo, ex.: executado pelo detentor do papel relevante sem votação.>_
+- **Estratégica** — direção de longo prazo, alocação de recursos significativos ou criação/remoção de estruturas importantes. _<O que conta como significativo ou importante aqui, ex.: gastos acima de R$ X; processo, ex.: votação dos Membros Plenos com um período de deliberação definido.>_
+- **Constitucional** — mudanças na Camada 0 (propósito, escopo, invariantes, restrições de identidade) ou no próprio sistema de governança. _<Processo, ex.: votação dos Membros Plenos, supermaioria e um período de ratificação.>_
+- _<Quem resolve uma disputa sobre o tipo de uma decisão.>_
 
-> Se uma decisão não puder ser claramente classificada, ela é tratada por padrão como o tipo de maior impacto.
+> Cada decisão coletiva tem exatamente um destes tipos. Se não puder ser claramente classificada, ela é tratada por padrão como o tipo de maior impacto.
 
 ---
 

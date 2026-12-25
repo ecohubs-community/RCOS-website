@@ -29,35 +29,39 @@ _<Listet die aktuellen Einnahmequellen auf oder stellt fest, dass es keine gibt.
 
 *RCOS-Klauseln: [5.3.3](https://rcos.ecohubs.community/de/standard/core/0.1/layer-3-economic-resource-system#5.3.3), [5.5.4](https://rcos.ecohubs.community/de/standard/core/0.1/layer-3-economic-resource-system#5.5.4), [5.7.1](https://rcos.ecohubs.community/de/standard/core/0.1/layer-3-economic-resource-system#5.7.1)*
 
-| Betrag | Entscheidungstyp | Befugtes Gremium | Mechanismus |
-|---:|---|---|---|
-| _<Bis zur delegierten Grenze (z. B. €X)>_ | _<Operativ>_ | _<Finanz-Steward>_ | _<Delegiert>_ |
-| _<Jeder Betrag über der delegierten Grenze>_ | _<Strategisch>_ | _<Vollmitglieder>_ | _<Abstimmung>_ |
-| _<Mehrjährige Verträge, Schulden oder strukturelle finanzielle Verpflichtungen>_ | _<Konstitutionell>_ | _<Vollmitglieder>_ | _<Supermehrheit + Ratifizierung>_ |
+| Betrag | Entscheidungstyp | Befugtes Gremium | Mechanismus | Eskalation |
+|---:|---|---|---|---|
+| _<Bis zur delegierten Grenze (z. B. €X)>_ | _<Operativ>_ | _<Finanz-Steward>_ | _<Delegiert>_ | _<z. B. Vollmitglieder bei Einspruch>_ |
+| _<Jeder Betrag über der delegierten Grenze>_ | _<Strategisch>_ | _<Vollmitglieder>_ | _<Abstimmung>_ | _<...>_ |
+| _<Mehrjährige Verträge, Schulden oder strukturelle finanzielle Verpflichtungen>_ | _<Konstitutionell>_ | _<Vollmitglieder>_ | _<Supermehrheit + Ratifizierung>_ | _<...>_ |
+
+- **Aufzeichnung:** _<was zu jeder Zahlung festgehalten wird (Betrag, Zweck, Genehmigung, Beleg), von wem und bis wann.>_
 
 ## Transparenz und Berichtswesen
 
 *RCOS-Klauseln: [5.3.4](https://rcos.ecohubs.community/de/standard/core/0.1/layer-3-economic-resource-system#5.3.4), [5.3.5](https://rcos.ecohubs.community/de/standard/core/0.1/layer-3-economic-resource-system#5.3.5), [5.5.4](https://rcos.ecohubs.community/de/standard/core/0.1/layer-3-economic-resource-system#5.5.4), [5.6.1](https://rcos.ecohubs.community/de/standard/core/0.1/layer-3-economic-resource-system#5.6.1)*
 
-- _<Primäre Kasse (z. B. Safe Multi-Sig): Alle Vollmitglieder haben mindestens Lesezugriff; Echtzeit-Sichtbarkeit.>_
+- Kontostände, Einnahmen, Ausgaben, Verpflichtungen und Zusagen sind standardmäßig für alle Mitglieder sichtbar.
+- _<Primäre Kasse (z. B. Safe Multi-Sig): Alle Mitglieder haben mindestens Lesezugriff; Echtzeit-Sichtbarkeit.>_
 - _<Andere deklarierte Konten: direkter Mehrbenutzerzugriff zum Lesen, falls unterstützt; andernfalls periodische Saldo- und Transaktionsübersicht.>_
 - _<Alle Ausgabenentscheidungen verweisen auf den verknüpften Governance-Eintrag (Abstimmungs-ID oder delegiertes Entscheidungsprotokoll).>_
+- **Ausnahmen:** _<was nicht sichtbar ist, warum und bis wann; oder „keine“.>_ Jede Ausnahme hat einen Grund und ein Enddatum und hindert Mitglieder nie daran, die Einhaltung dieser Regeln zu prüfen.
 
 ## Rücklagen-, Risiko- und Schuldenbeschränkungen
 
 *RCOS-Klauseln: [5.3.6](https://rcos.ecohubs.community/de/standard/core/0.1/layer-3-economic-resource-system#5.3.6), [5.5.4](https://rcos.ecohubs.community/de/standard/core/0.1/layer-3-economic-resource-system#5.5.4)*
 
-- **Schulden:** _<nur per Strategischer Abstimmung zulässig.>_
-- **Langfristige Verpflichtungen:** _<wiederkehrende Kosten / Verträge nur per Strategischer Abstimmung zulässig.>_
+- **Schulden:** _<nur per Konstitutioneller Entscheidung zulässig; Obergrenze.>_
+- **Langfristige Verpflichtungen:** _<mehrjährige Verträge und wiederkehrende Kosten nur per Konstitutioneller Entscheidung zulässig.>_
 - **Rücklage:** _<Rücklagenziel, oder feststellen, dass noch keines definiert ist.>_
-- **Außerhalb der Kasse geführte Instrumente:** _<Darlehen, Investitionen, Bürgschaften nur per Strategischer Abstimmung.>_
+- **Außerhalb der Kasse geführte Instrumente:** _<Darlehen, Investitionen, Bürgschaften nur per Konstitutioneller Entscheidung.>_
 
 ## Interessenkonfliktregeln
 
 *RCOS-Klauseln: [5.4.3](https://rcos.ecohubs.community/de/standard/core/0.1/layer-3-economic-resource-system#5.4.3), [5.5.4](https://rcos.ecohubs.community/de/standard/core/0.1/layer-3-economic-resource-system#5.5.4)*
 
 - _<Antragstellende dürfen ihre eigenen Ausgabenanträge nicht genehmigen.>_
-- _<Mitglieder mit einem direkten finanziellen Interesse an einer Ausgabenentscheidung müssen dieses offenlegen und sich enthalten.>_
+- _<Mitglieder mit einem direkten finanziellen Interesse an einer Ausgaben- oder Beschaffungsentscheidung müssen dieses offenlegen und sich enthalten.>_
 - _<Kassenverantwortliche dürfen keine einseitigen Ausgaben über die delegierte Grenze hinaus autorisieren.>_
 
 ---

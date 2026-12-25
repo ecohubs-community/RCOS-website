@@ -24,8 +24,9 @@
 | _<p. ej. Responsable de Finanzas>_ | _<alcance>_ | _<límites — tope de gasto>_ | _<duración>_ | _<base>_ |
 | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
 
-> **Recusación por conflicto de intereses:** Un titular de rol no PUEDE ejercer su autoridad delegada en ninguna decisión en la que tenga un interés personal directo. En tales casos, la decisión se escala a través del proceso de gobernanza.
+> **Recusación por conflicto de intereses:** _<p. ej. Un titular de rol no puede ejercer su autoridad delegada en ninguna decisión en la que tenga un interés personal directo. En tales casos, la decisión se escala a través del proceso de gobernanza.>_
 
+> Toda autoridad está asignada a un rol, círculo u órgano en este registro. Ninguna persona ni órgano puede ejercer autoridad fuera de su alcance asignado.
 > La autoridad NO DEBE derivarse del carisma, la antigüedad, la propiedad o la influencia informal.
 > La autoridad temporal o de emergencia DEBE definirse explícitamente, estar acotada en el tiempo y estar sujeta a revisión.
 

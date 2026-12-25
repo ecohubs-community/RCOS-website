@@ -40,9 +40,9 @@ Jede Vorlage enthält einen Begründungsblock (warum der Abschnitt existiert) un
 
 ### layer-5
 
-1. [Betriebshandbuch](layer-5/01_operations-manual.md)
-2. [Rollenverzeichnis](layer-5/02_role-registry.md)
-3. [Sitzungsvorlagen](layer-5/03_meeting-templates.md)
+1. [Rollenverzeichnis](layer-5/01_role-registry.md)
+2. [Sitzungsvorlagen](layer-5/02_meeting-templates.md)
+3. [Betriebshandbuch](layer-5/03_operations-manual.md)
 
 ### layer-6
 

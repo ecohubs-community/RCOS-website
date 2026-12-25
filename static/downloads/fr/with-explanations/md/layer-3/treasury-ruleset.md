@@ -67,15 +67,17 @@ Quand l'autorité de dépense est floue, deux modes de défaillance apparaissent
 <details data-kind="instructions">
 <summary>Comment remplir cette section</summary>
 
-Définis des paliers de dépense par montant avec le type de décision, l'organe autorisé et le mécanisme pour chacun. Les contrats pluriannuels et la dette DEVRAIENT avoir leur propre palier (Constitutionnel).
+Définis des paliers de dépense par montant avec le type de décision, l'organe autorisé, le mécanisme et le chemin d'escalade pour chacun. Utilise les mêmes limites et types de décision que dans la Matrice de décision (Couche 2). Il est préférable que les contrats pluriannuels et la dette aient leur propre palier (Constitutionnel).
 
 </details>
 
-| Montant | Type de décision | Organe autorisé | Mécanisme |
-|---:|---|---|---|
-| _<Jusqu'à la limite déléguée (p. ex. X €)>_ | _<Opérationnel>_ | _<Intendant·e des finances>_ | _<Délégué>_ |
-| _<Tout montant au-delà de la limite déléguée>_ | _<Stratégique>_ | _<Membres à part entière>_ | _<Vote>_ |
-| _<Contrats pluriannuels, dette ou obligations financières structurelles>_ | _<Constitutionnel>_ | _<Membres à part entière>_ | _<Supermajorité + ratification>_ |
+| Montant | Type de décision | Organe autorisé | Mécanisme | Escalade |
+|---:|---|---|---|---|
+| _<Jusqu'à la limite déléguée (p. ex. X €)>_ | _<Opérationnel>_ | _<Intendant·e des finances>_ | _<Délégué>_ | _<p. ex. Membres à part entière en cas de contestation>_ |
+| _<Tout montant au-delà de la limite déléguée>_ | _<Stratégique>_ | _<Membres à part entière>_ | _<Vote>_ | _<...>_ |
+| _<Contrats pluriannuels, dette ou obligations financières structurelles>_ | _<Constitutionnel>_ | _<Membres à part entière>_ | _<Supermajorité + ratification>_ | _<...>_ |
+
+- **Tenue des registres :** _<ce qui est consigné pour chaque paiement (montant, objet, approbation, justificatif), par qui et dans quel délai.>_
 
 ## Transparence et rapports
 
@@ -91,13 +93,15 @@ L'opacité dans une trésorerie s'accumule : une divulgation manquante en invite
 <details data-kind="instructions">
 <summary>Comment remplir cette section</summary>
 
-Indique le niveau de visibilité par défaut pour chaque compte de trésorerie. Lorsque la visibilité directe n'est pas possible (p. ex. certains comptes bancaires), définis une cadence de reporting périodique avec un·e responsable nommé·e.
+Le premier point et les limites des exceptions viennent du standard ; conserve-les. Indique ensuite comment les membres peuvent voir chaque compte de trésorerie. Lorsque la visibilité directe n'est pas possible (p. ex. certains comptes bancaires), définis une cadence de reporting périodique avec un·e responsable nommé·e.
 
 </details>
 
-- _<Trésorerie principale (p. ex. multi-sig Safe) : tous les Membres à part entière disposent au minimum d'un accès en lecture ; visibilité en temps réel.>_
+- Les soldes, les revenus, les dépenses, les obligations et les engagements sont visibles par défaut pour tous les membres.
+- _<Trésorerie principale (p. ex. multi-sig Safe) : tous les membres disposent au minimum d'un accès en lecture ; visibilité en temps réel.>_
 - _<Autres comptes déclarés : accès en lecture multi-utilisateur direct si possible ; sinon, résumé périodique des soldes et transactions.>_
 - _<Toutes les décisions de dépense font référence à l'enregistrement de gouvernance associé (identifiant de vote ou journal des décisions déléguées).>_
+- **Exceptions :** _<ce qui n'est pas visible, pourquoi et jusqu'à quand ; ou « aucune ».>_ Chaque exception a un motif et une date de fin, et n'empêche jamais les membres de vérifier que ces règles sont respectées.
 
 ## Réserve, risque et contraintes d'endettement
 
@@ -106,21 +110,21 @@ Indique le niveau de visibilité par défaut pour chaque compte de trésorerie. 
 <details data-kind="rationale">
 <summary>Pourquoi bloquer la dette et les engagements à long terme par défaut ?</summary>
 
-La dette et les engagements récurrents lient la communauté au-delà des personnes qui en font actuellement partie — les futurs membres héritent des obligations. Les interdire sauf autorisation explicite par vote Stratégique empêche que des contraintes à long terme soient contractées à la légère, et préserve la possibilité de rester léger.
+La dette et les engagements récurrents lient la communauté au-delà des personnes qui en font actuellement partie — les futurs membres héritent des obligations. Les interdire sauf autorisation explicite par un vote des membres empêche que des contraintes à long terme soient contractées à la légère, et préserve la possibilité de rester léger.
 
 </details>
 
 <details data-kind="instructions">
 <summary>Comment remplir cette section</summary>
 
-Indique les règles concernant la dette, les engagements récurrents, les réserves de contingence et les instruments financiers hors trésorerie. Par défaut, « non autorisé sans vote Stratégique » pour tout ce qui engage l'avenir.
+Indique les règles concernant la dette, les engagements récurrents, les réserves de contingence et les instruments financiers hors trésorerie. Utilise le type de décision que tu as fixé pour ces engagements dans le tableau « Autorité de dépense ». Par défaut, « non autorisé sans cette décision » pour tout ce qui engage l'avenir.
 
 </details>
 
-- **Dette :** _<autorisée uniquement par vote Stratégique.>_
-- **Engagements à long terme :** _<coûts récurrents / contrats autorisés uniquement par vote Stratégique.>_
+- **Dette :** _<autorisée uniquement par une décision Constitutionnelle ; plafond.>_
+- **Engagements à long terme :** _<contrats pluriannuels et coûts récurrents autorisés uniquement par une décision Constitutionnelle.>_
 - **Réserve de contingence :** _<objectif de réserve, ou indiquer qu'il n'est pas encore défini.>_
-- **Instruments hors trésorerie :** _<prêts, investissements, garanties uniquement par vote Stratégique.>_
+- **Instruments hors trésorerie :** _<prêts, investissements, garanties uniquement par une décision Constitutionnelle.>_
 
 ## Règles relatives aux conflits d'intérêts
 
@@ -136,12 +140,12 @@ Même des personnes bien intentionnées orientent inconsciemment les décisions 
 <details data-kind="instructions">
 <summary>Comment remplir cette section</summary>
 
-Énonce la règle de non-auto-approbation et la règle de divulgation-et-abstention pour tout membre ayant un intérêt financier direct dans une décision de dépense.
+Énonce la règle de non-auto-approbation et la règle de divulgation-et-abstention pour tout membre ayant un intérêt financier direct dans une décision de dépense ou d'achat.
 
 </details>
 
 - _<Les demandeur·euse·s NE DOIVENT PAS approuver leurs propres demandes de dépense.>_
-- _<Les membres ayant un intérêt financier direct dans une décision de dépense DOIVENT le déclarer et s'abstenir.>_
+- _<Les membres ayant un intérêt financier direct dans une décision de dépense ou d'achat doivent le déclarer et s'abstenir.>_
 - _<Les titulaires de rôles de trésorerie NE DOIVENT PAS autoriser de dépense unilatérale au-delà de la limite déléguée.>_
 
 ---

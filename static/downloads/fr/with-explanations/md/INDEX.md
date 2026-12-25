@@ -40,9 +40,9 @@ Chaque modèle inclut un bloc de justification (pourquoi la section existe) et d
 
 ### layer-5
 
-1. [Manuel opérationnel](layer-5/01_operations-manual.md)
-2. [Registre des rôles](layer-5/02_role-registry.md)
-3. [Modèles de réunion](layer-5/03_meeting-templates.md)
+1. [Registre des rôles](layer-5/01_role-registry.md)
+2. [Modèles de réunion](layer-5/02_meeting-templates.md)
+3. [Manuel opérationnel](layer-5/03_operations-manual.md)
 
 ### layer-6
 

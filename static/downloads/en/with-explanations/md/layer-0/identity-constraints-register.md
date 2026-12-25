@@ -27,18 +27,17 @@ Every community has implicit rules — "we don't do that here." Implicit rules b
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-Each constraint must be testable and enforceable through a defined process — not vague aspirations. Common categories from RCOS §2.4.2: ethical/behavioural boundaries, participation prerequisites, non-negotiable cultural or ecological constraints. Reference Layer 4 for enforcement, Layer 1 for participation consequences.
+List every constraint that affects participation, behavior, or governance; add or remove rows as needed. Each one must be testable: someone else could look at a situation and tell whether it was kept. Write down how. Avoid vague aspirations. Common categories from RCOS §2.4.2: ethical or behavioral boundaries, participation prerequisites, non-negotiable cultural or ecological constraints.
 
 </details>
 
-1. _<Constraint 1, e.g. Members must not act in ways that concentrate power, extract value, or cause harm to people, land, or governance integrity.>_
-2. _<Constraint 2, e.g. The community may not be used as a vehicle for speculative financial gain — internal economic mechanisms exist to recognize contribution, not generate profit.>_
-3. _<Constraint 3, e.g. No member or role may claim authority that is not explicitly granted through the governance system.>_
-4. _<Constraint 4, e.g. The community must not cause sustained net harm to local ecosystems, land, or biodiversity.>_
-5. _<Constraint 5, e.g. Ecological impact must be considered in all significant resource, land, and infrastructure decisions.>_
-6. _<Constraint 6, e.g. The structural layer of the community must remain non-ideological and non-normative — it provides scaffolding, not a prescribed way of living.>_
-7. _<Constraint 7, e.g. No specific belief system, spirituality, culture, or political ideology may be required as a condition of membership or participation.>_
-8. _<Constraint 8, e.g. Diversity of approaches to regenerative living is a feature, not a problem.>_
+| ID | Category | Constraint | How it is tested |
+|---|---|---|---|
+| IC-001 | _<e.g. Behavioral boundary>_ | _<e.g. No member uses violence, threats, or intimidation against anyone in the community.>_ | _<e.g. A reported incident is reviewed under the Accountability Protocol (Layer 4).>_ |
+| IC-002 | _<e.g. Ethical boundary>_ | _<e.g. Membership and shared assets are not used for speculative financial gain.>_ | _<e.g. The yearly treasury review checks transfers and sales.>_ |
+| IC-003 | _<e.g. Participation prerequisite>_ | _<e.g. Every member completes the onboarding on safety and conflict before the trial period ends.>_ | _<e.g. Completion is recorded in the Membership State Registry (Layer 1).>_ |
+| IC-004 | _<e.g. Ecological constraint>_ | _<e.g. The ecological impact is assessed before every significant decision on land, resources, or infrastructure.>_ | _<e.g. The decision record contains the assessment.>_ |
+| IC-005 | _<e.g. Cultural constraint>_ | _<e.g. No belief system, spirituality, culture, or political ideology is required for membership or participation.>_ | _<e.g. The admission criteria contain no such criterion.>_ |
 
 ## Enforcement and Testability
 
@@ -54,9 +53,11 @@ A constraint that cannot be tested is a constraint that gets enforced by whoever
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-For each constraint above (or as a general policy), describe how a violation is identified and addressed. Reference the Conflict Resolution Ladder (Layer 4) and any role responsible for monitoring (Layer 5).
+Describe how a violation is identified and addressed, for each constraint or as a general policy. Reference the Conflict Resolution Ladder and the Accountability Protocol (Layer 4) and any role responsible for monitoring (Layer 5). The first sentence comes from the standard; keep it.
 
 </details>
+
+Identity constraints are enforced only through the processes defined here, never implicitly or informally.
 
 - _<How violations are detected and reported.>_
 - _<Which Layer 4 process handles violations of which class of constraint.>_
@@ -69,11 +70,11 @@ For each constraint above (or as a general policy), describe how a violation is 
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-Identity constraints are constitutional — describe the decision type, threshold, and ratification process required to add, remove, or amend a constraint.
+Fill in the threshold and the ratification period. The rest comes from the standard: a change to an identity constraint is a Constitutional decision.
 
 </details>
 
-Identity constraints may only be added, removed, or amended through a Constitutional decision as defined in the Decision Matrix (Layer 2), requiring _<threshold>_ and a ratification period of no less than _<duration>_. Any change must be recorded in the Version History (Layer 6).
+Identity constraints may only be added, removed, or amended through a Constitutional decision as defined in the Decision Matrix (Layer 2), requiring _<threshold>_ and a ratification period of no less than _<duration>_. The change is carried out through the Change Protocol (Layer 6) and recorded in the Version History (Layer 6).
 
 ---
 

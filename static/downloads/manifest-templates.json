@@ -1164,79 +1164,6 @@
       ]
     },
     {
-      "id": "7d1b3f2a",
-      "relPath": "layer-5/operations-manual.md",
-      "layer": "layer-5",
-      "titles": {
-        "en": "Operations Manual",
-        "de": "Betriebshandbuch",
-        "es": "Manual de Operaciones",
-        "fr": "Manuel opérationnel",
-        "pt-br": "Manual de Operações"
-      },
-      "files": {
-        "en": {
-          "md": "/downloads/en/md/layer-5/operations-manual.md",
-          "docx": "/downloads/en/docx/layer-5/operations-manual.docx",
-          "odt": "/downloads/en/odt/layer-5/operations-manual.odt"
-        },
-        "de": {
-          "md": "/downloads/de/md/layer-5/operations-manual.md",
-          "docx": "/downloads/de/docx/layer-5/operations-manual.docx",
-          "odt": "/downloads/de/odt/layer-5/operations-manual.odt"
-        },
-        "es": {
-          "md": "/downloads/es/md/layer-5/operations-manual.md",
-          "docx": "/downloads/es/docx/layer-5/operations-manual.docx",
-          "odt": "/downloads/es/odt/layer-5/operations-manual.odt"
-        },
-        "fr": {
-          "md": "/downloads/fr/md/layer-5/operations-manual.md",
-          "docx": "/downloads/fr/docx/layer-5/operations-manual.docx",
-          "odt": "/downloads/fr/odt/layer-5/operations-manual.odt"
-        },
-        "pt-br": {
-          "md": "/downloads/pt-br/md/layer-5/operations-manual.md",
-          "docx": "/downloads/pt-br/docx/layer-5/operations-manual.docx",
-          "odt": "/downloads/pt-br/odt/layer-5/operations-manual.odt"
-        }
-      },
-      "filesExplained": {
-        "en": {
-          "md": "/downloads/en/with-explanations/md/layer-5/operations-manual.md",
-          "docx": "/downloads/en/with-explanations/docx/layer-5/operations-manual.docx",
-          "odt": "/downloads/en/with-explanations/odt/layer-5/operations-manual.odt"
-        },
-        "de": {
-          "md": "/downloads/de/with-explanations/md/layer-5/operations-manual.md",
-          "docx": "/downloads/de/with-explanations/docx/layer-5/operations-manual.docx",
-          "odt": "/downloads/de/with-explanations/odt/layer-5/operations-manual.odt"
-        },
-        "es": {
-          "md": "/downloads/es/with-explanations/md/layer-5/operations-manual.md",
-          "docx": "/downloads/es/with-explanations/docx/layer-5/operations-manual.docx",
-          "odt": "/downloads/es/with-explanations/odt/layer-5/operations-manual.odt"
-        },
-        "fr": {
-          "md": "/downloads/fr/with-explanations/md/layer-5/operations-manual.md",
-          "docx": "/downloads/fr/with-explanations/docx/layer-5/operations-manual.docx",
-          "odt": "/downloads/fr/with-explanations/odt/layer-5/operations-manual.odt"
-        },
-        "pt-br": {
-          "md": "/downloads/pt-br/with-explanations/md/layer-5/operations-manual.md",
-          "docx": "/downloads/pt-br/with-explanations/docx/layer-5/operations-manual.docx",
-          "odt": "/downloads/pt-br/with-explanations/odt/layer-5/operations-manual.odt"
-        }
-      },
-      "availableLocales": [
-        "de",
-        "en",
-        "es",
-        "fr",
-        "pt-br"
-      ]
-    },
-    {
       "id": "6de5caef",
       "relPath": "layer-5/role-registry.md",
       "layer": "layer-5",
@@ -1372,6 +1299,79 @@
           "md": "/downloads/pt-br/with-explanations/md/layer-5/meeting-templates.md",
           "docx": "/downloads/pt-br/with-explanations/docx/layer-5/meeting-templates.docx",
           "odt": "/downloads/pt-br/with-explanations/odt/layer-5/meeting-templates.odt"
+        }
+      },
+      "availableLocales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "pt-br"
+      ]
+    },
+    {
+      "id": "7d1b3f2a",
+      "relPath": "layer-5/operations-manual.md",
+      "layer": "layer-5",
+      "titles": {
+        "en": "Operations Manual",
+        "de": "Betriebshandbuch",
+        "es": "Manual de Operaciones",
+        "fr": "Manuel opérationnel",
+        "pt-br": "Manual de Operações"
+      },
+      "files": {
+        "en": {
+          "md": "/downloads/en/md/layer-5/operations-manual.md",
+          "docx": "/downloads/en/docx/layer-5/operations-manual.docx",
+          "odt": "/downloads/en/odt/layer-5/operations-manual.odt"
+        },
+        "de": {
+          "md": "/downloads/de/md/layer-5/operations-manual.md",
+          "docx": "/downloads/de/docx/layer-5/operations-manual.docx",
+          "odt": "/downloads/de/odt/layer-5/operations-manual.odt"
+        },
+        "es": {
+          "md": "/downloads/es/md/layer-5/operations-manual.md",
+          "docx": "/downloads/es/docx/layer-5/operations-manual.docx",
+          "odt": "/downloads/es/odt/layer-5/operations-manual.odt"
+        },
+        "fr": {
+          "md": "/downloads/fr/md/layer-5/operations-manual.md",
+          "docx": "/downloads/fr/docx/layer-5/operations-manual.docx",
+          "odt": "/downloads/fr/odt/layer-5/operations-manual.odt"
+        },
+        "pt-br": {
+          "md": "/downloads/pt-br/md/layer-5/operations-manual.md",
+          "docx": "/downloads/pt-br/docx/layer-5/operations-manual.docx",
+          "odt": "/downloads/pt-br/odt/layer-5/operations-manual.odt"
+        }
+      },
+      "filesExplained": {
+        "en": {
+          "md": "/downloads/en/with-explanations/md/layer-5/operations-manual.md",
+          "docx": "/downloads/en/with-explanations/docx/layer-5/operations-manual.docx",
+          "odt": "/downloads/en/with-explanations/odt/layer-5/operations-manual.odt"
+        },
+        "de": {
+          "md": "/downloads/de/with-explanations/md/layer-5/operations-manual.md",
+          "docx": "/downloads/de/with-explanations/docx/layer-5/operations-manual.docx",
+          "odt": "/downloads/de/with-explanations/odt/layer-5/operations-manual.odt"
+        },
+        "es": {
+          "md": "/downloads/es/with-explanations/md/layer-5/operations-manual.md",
+          "docx": "/downloads/es/with-explanations/docx/layer-5/operations-manual.docx",
+          "odt": "/downloads/es/with-explanations/odt/layer-5/operations-manual.odt"
+        },
+        "fr": {
+          "md": "/downloads/fr/with-explanations/md/layer-5/operations-manual.md",
+          "docx": "/downloads/fr/with-explanations/docx/layer-5/operations-manual.docx",
+          "odt": "/downloads/fr/with-explanations/odt/layer-5/operations-manual.odt"
+        },
+        "pt-br": {
+          "md": "/downloads/pt-br/with-explanations/md/layer-5/operations-manual.md",
+          "docx": "/downloads/pt-br/with-explanations/docx/layer-5/operations-manual.docx",
+          "odt": "/downloads/pt-br/with-explanations/odt/layer-5/operations-manual.odt"
         }
       },
       "availableLocales": [

@@ -27,11 +27,11 @@ Ongoing responsibilities without explicit roles become invisible labor — done 
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-Distinguish operational roles (carrying delegated authority per the Decision Matrix) from functional roles (contribution-scoped, no special governance authority). State the "in good standing" definition you will use for eligibility.
+Distinguish operational roles (carrying delegated authority per the Decision Matrix) from functional roles (contribution-scoped, no special governance authority). State the "in good standing" definition you will use for eligibility. The last two sentences of the first paragraph come from the standard; keep them.
 
 </details>
 
-This registry defines all recognized roles within the community. Roles are either **operational** (carrying delegated authority per the Decision Matrix) or **functional** (contribution-scoped, no special governance authority beyond Full Member rights).
+This registry defines all recognized roles within the community. Roles are either **operational** (carrying delegated authority per the Decision Matrix) or **functional** (contribution-scoped, no special governance authority beyond Full Member rights). Every ongoing responsibility belongs to a named role in this registry. Nobody is held accountable for a responsibility that is not formally assigned to a role.
 
 > **"In good standing"** means a Full Member who has met their participation expectations in the last _<period>_ and is not currently subject to an active accountability process or conflict review under Layer 4.
 
@@ -60,11 +60,11 @@ Operational roles carry real power — they can act without a community vote wit
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-For each operational role, fill in the template below with concrete scope, decision authority, interfaces, eligibility, term, appointment, review/removal, and handover requirements.
+For each operational role, fill in the template below with concrete scope, decision authority, interfaces, eligibility, term, appointment, review/removal, how problems in the role are handled, and handover requirements. The standard requires every one of these fields; write "none" where eligibility criteria or a term do not apply.
 
 </details>
 
-Operational roles carry delegated authority to act within explicitly defined limits without a Full Member vote, as defined in the Decision Matrix (Layer 2). All operational role holders are accountable to Full Members collectively. Any Full Member may raise a concern about how a role is being performed; reassignment requires a Strategic vote.
+Operational roles carry delegated authority to act within explicitly defined limits without a Full Member vote, as defined in the Decision Matrix (Layer 2). _<To whom role holders are accountable, who may raise a concern, and which decision reassigns a role, e.g. accountable to Full Members collectively; reassignment by the body that appointed the role holder.>_
 
 ---
 
@@ -77,7 +77,8 @@ Operational roles carry delegated authority to act within explicitly defined lim
 - **Eligibility criteria:** _<Full Member in good standing; any additional criteria.>_
 - **Term / rotation:** _<ongoing / rotating / fixed term.>_
 - **Appointment process:** _<how the role is assigned.>_
-- **Review and removal:** _<how concerns are raised; reassignment via Strategic vote.>_
+- **Review and removal:** _<how performance is reviewed, how often, and by whom; how the role holder is removed.>_
+- **Underperformance, overload, or role failure:** _<what happens and who steps in, e.g. a conversation, less scope, a substitute, or reassignment.>_
 - **Handover:** _<what must be transferred before vacating.>_
 
 ---
@@ -92,6 +93,7 @@ Operational roles carry delegated authority to act within explicitly defined lim
 - **Term / rotation:** _<...>_
 - **Appointment process:** _<...>_
 - **Review and removal:** _<...>_
+- **Underperformance, overload, or role failure:** _<...>_
 - **Handover:** _<...>_
 
 ---
@@ -114,11 +116,11 @@ Not every contribution needs delegated authority — most work is about doing, n
 <details data-kind="instructions">
 <summary>How to fill this in</summary>
 
-For each functional role, define purpose, scope, interfaces, eligibility, and handover. Functional roles do not require a vote to assume — declaration is sufficient.
+For each functional role, fill in the same fields as for operational roles. How members take on a functional role is up to you; declaring it can be enough.
 
 </details>
 
-Functional roles define a member's contribution scope. They carry no delegated governance authority beyond Full Member rights. Any Full Member may take on a functional role by declaring it; no vote is required. Roles may be vacated at any time by notification.
+Functional roles define a member's contribution scope. They carry no delegated governance authority beyond Full Member rights. _<How a member takes on or gives up a functional role, e.g. by declaring it, without a vote.>_
 
 ---
 
@@ -131,7 +133,8 @@ Functional roles define a member's contribution scope. They carry no delegated g
 - **Eligibility criteria:** _<Full Member; any additional preferences.>_
 - **Term / rotation:** _<ongoing until vacated.>_
 - **Appointment process:** _<self-declaration.>_
-- **Review and removal:** _<may be vacated at any time; conflict-of-interest substitution per Layer 4 if relevant.>_
+- **Review and removal:** _<how, how often, and by whom the role is reviewed; may be vacated at any time; conflict-of-interest substitution per Layer 4 if relevant.>_
+- **Underperformance, overload, or role failure:** _<...>_
 - **Handover:** _<active commitments to brief in.>_
 
 ---

@@ -27,7 +27,7 @@ Une autorité qui n'est pas explicitement enregistrée est comblée par défaut 
 <details data-kind="instructions">
 <summary>Comment remplir ce document</summary>
 
-Pour chaque rôle, organe ou cercle détenant une autorité, indique le périmètre d'autorité, les limites strictes, la durée du mandat et la base (statut de membre, acte de délégation, etc.). Le corps collectif des membres à part entière est lui-même une autorité et doit figurer dans ce tableau.
+Pour chaque rôle, organe ou cercle détenant une autorité, indique le périmètre d'autorité, les limites strictes, la durée du mandat et la base (statut de membre, acte de délégation, etc.). Le corps collectif des membres à part entière est lui-même une autorité et doit figurer dans ce tableau. Si vous autorisez une autorité temporaire ou d'urgence, ajoute une ligne avec sa limite de temps et l'instance qui l'examine. Les règles à la fin viennent du standard ; conserve-les.
 
 </details>
 
@@ -38,8 +38,9 @@ Pour chaque rôle, organe ou cercle détenant une autorité, indique le périmè
 | _<p. ex. Responsable des finances>_ | _<périmètre>_ | _<limites — plafond de dépenses>_ | _<durée>_ | _<base>_ |
 | _<...>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
 
-> **Récusation pour conflit d'intérêts :** un titulaire de rôle NE DOIT PAS exercer son autorité déléguée dans toute décision où il a un intérêt personnel direct. Dans ce cas, la décision est escaladée via le processus de gouvernance.
+> **Récusation pour conflit d'intérêts :** _<p. ex. Un titulaire de rôle ne peut pas exercer son autorité déléguée dans une décision où il a un intérêt personnel direct. Dans ce cas, la décision est escaladée via le processus de gouvernance.>_
 
+> Toute autorité est attribuée à un rôle, un cercle ou un organe dans ce registre. Aucune personne ni aucun organe ne peut exercer une autorité en dehors du périmètre qui lui est attribué.
 > L'autorité NE DOIT PAS découler du charisme, de l'ancienneté, de la propriété ou de l'influence informelle.
 > Toute autorité temporaire ou d'urgence DOIT être explicitement définie, limitée dans le temps et soumise à un examen.
 

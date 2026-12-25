@@ -19,6 +19,8 @@
 
 _<La raison d'être principale de ta communauté, en une ou deux phrases.>_
 
+Aucune action, décision ou allocation de ressources ne peut contredire de manière substantielle cette raison d'être.
+
 ## Raisons d'être secondaires
 
 *Clauses RCOS : [2.1.4](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-0-identity-scope#2.1.4)*
@@ -26,6 +28,8 @@ _<La raison d'être principale de ta communauté, en une ou deux phrases.>_
 1. _<Raison d'être secondaire 1.>_
 2. _<Raison d'être secondaire 2.>_
 3. _<Raison d'être secondaire 3.>_
+
+Les raisons d'être secondaires ne doivent pas entrer en conflit avec la raison d'être principale ni la supplanter. Si c'est le cas, la raison d'être principale prévaut.
 
 ## Non-objectifs et exclusions
 
@@ -39,7 +43,7 @@ _<La raison d'être principale de ta communauté, en une ou deux phrases.>_
 
 *Clauses RCOS : [2.1.3](https://rcos.ecohubs.community/fr/standard/core/0.1/layer-0-identity-scope#2.1.3)*
 
-La raison d'être principale ne PEUT être modifiée que par une décision Constitutionnelle telle que définie dans la Matrice de décision (Couche 2), nécessitant _<seuil, par ex. supermajorité des Membres titulaires ≥⅔ des votes exprimés>_, suivie d'une période de ratification d'au moins _<durée, par ex. 30 jours>_. Les raisons d'être secondaires PEUVENT être modifiées par une décision Stratégique. Toute modification DOIT être enregistrée dans l'Historique des versions (Couche 6).
+La raison d'être, principale ou secondaire, ne peut être modifiée que par une décision Constitutionnelle telle que définie dans la Matrice de décision (Couche 2), nécessitant _<seuil, par ex. supermajorité des Membres titulaires ≥⅔ des votes exprimés>_, suivie d'une période de ratification d'au moins _<durée, par ex. 30 jours>_. La modification est mise en œuvre selon le Protocole de changement (Couche 6) et enregistrée dans l'Historique des versions (Couche 6).
 
 ---
 

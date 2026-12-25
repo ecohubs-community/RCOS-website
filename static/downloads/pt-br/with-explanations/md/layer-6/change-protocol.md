@@ -27,19 +27,20 @@ Uma mudança que chega como uma ideia vaga no chat não pode ser avaliada, quest
 <details data-kind="instructions">
 <summary>Como preencher</summary>
 
-Declare quem pode propor, onde as propostas são submetidas e os campos de conteúdo obrigatórios. Conecte isso ao Protocolo de Governança (Camada 2).
+Declare quem pode propor e onde as propostas são submetidas. Conecte isso ao Protocolo de Governança (Camada 2). Os itens sem espaço para preencher vêm do padrão; mantenha-os. Os demais são acréscimos úteis.
 
 </details>
 
 _<Qualquer Membro Pleno pode propor uma mudança em qualquer artefato RCOS. Declare o canal de submissão.>_ Toda proposta deve incluir:
 
-- _<Resumo da mudança.>_
-- _<Camadas e artefatos afetados (com links).>_
-- _<Tipo de decisão (Operacional / Estratégica / Constitucional).>_
-- _<Justificativa.>_
-- _<Riscos e mitigações.>_
-- _<Plano de reversão.>_
-- _<Data de vigência proposta.>_
+- _<Resumo da mudança e por que ela é necessária.>_
+- Artefatos, camadas e seções afetados (com links).
+- Se é uma mudança permanente ou um experimento com prazo definido.
+- Tipo de decisão e caminho de decisão autorizado (conforme a Matriz de Decisão, Camada 2).
+- Efeito pretendido, escopo e riscos conhecidos.
+- Data de vigência e período de transição, se houver.
+- O que precisa ser migrado em papéis, acordos ou registros existentes.
+- _<Plano de reversão e o que o acionaria.>_
 
 ## Como as Propostas São Classificadas
 
@@ -55,15 +56,16 @@ Nem toda mudança merece a mesma fricção. Correções de erros de digitação 
 <details data-kind="instructions">
 <summary>Como preencher</summary>
 
-Defina o que se enquadra em cada tipo de decisão. Declare a regra de elevação padrão para casos ambíguos.
+Defina o que se enquadra em Operacional e Estratégica, de forma coerente com a Matriz de Decisão. O que conta como Constitucional e as regras abaixo da lista vêm do padrão; mantenha-os.
 
 </details>
 
 - **Operacional:** _<correções de redação, formatação, atualizações menores de conteúdo; não exige votação; executada pelo papel responsável dentro dos limites delegados.>_
-- **Estratégica:** _<mudanças no conteúdo das Camadas 1–5 que afetam direitos, processos ou estruturas dos membros.>_
-- **Constitucional:** _<mudanças na Camada 0 (propósito, escopo, invariantes) ou no próprio sistema de governança (Camada 2).>_
+- **Estratégica:** _<mudanças no conteúdo das Camadas 1, 3, 4 ou 5 que afetam direitos, processos ou estruturas dos membros.>_
+- **Constitucional:** mudanças na Camada 0 (propósito, escopo, invariantes, restrições de identidade) ou no próprio sistema de governança (Camada 2).
 
 > Se a classificação não for clara, ela é elevada por padrão ao tipo de maior impacto.
+> Toda proposta é uma mudança permanente ou um experimento com prazo definido. Os experimentos seguem a seção Experimentos, abaixo.
 
 ## Revisão e Deliberação
 
@@ -79,13 +81,15 @@ Sem um piso para o tempo de deliberação, qualquer mudança pode ser apressada 
 <details data-kind="instructions">
 <summary>Como preencher</summary>
 
-Defina períodos mínimos de deliberação para cada tipo de decisão e um período de ratificação para mudanças Constitucionais.
+Defina períodos mínimos de deliberação para cada tipo de decisão e um período de ratificação para mudanças Constitucionais. Mudanças Operacionais podem dispensar deliberação, mas os membros precisam poder vê-las e questioná-las. A frase abaixo da lista vem do padrão; mantenha-a.
 
 </details>
 
-- **Operacional:** _<não exige deliberação.>_
+- **Operacional:** _<não exige deliberação; publicada X dias antes de entrar em vigor.>_
 - **Estratégica:** _<deliberação mínima de X dias; espaço de deliberação.>_
 - **Constitucional:** _<deliberação mínima de Y dias; período de ratificação de Z dias após a aprovação da votação.>_
+
+> Nenhuma mudança entra em vigor de forma instantânea ou implícita, e toda mudança pode ser revisada.
 
 ## Adoção e Publicação
 
@@ -101,7 +105,7 @@ Uma votação que passa mas nunca é registrada é o mesmo que nenhuma votação
 <details data-kind="instructions">
 <summary>Como preencher</summary>
 
-Declare as etapas ordenadas que devem ocorrer após a aprovação de uma proposta. Inclua limites de tempo e a obrigação de histórico de versões.
+Declare as etapas ordenadas, com prazos, que devem ocorrer após a aprovação de uma proposta. A entrada no Histórico de Versões e a frase abaixo da lista vêm do padrão; mantenha-as.
 
 </details>
 
@@ -109,8 +113,11 @@ Quando uma proposta é aprovada:
 
 1. _<Arquivo da proposta movido para o arquivo de propostas aprovadas em até X dias.>_
 2. _<Artefatos afetados atualizados em até X dias.>_
-3. _<Entrada de histórico de versão adicionada.>_
+3. Uma entrada é adicionada ao Histórico de Versões. _<Por quem, em até X dias.>_
 4. _<Campos de status atualizados nos artefatos afetados.>_
+5. _<Todos os membros são informados do que muda e a partir de quando.>_
+
+> Mudanças de regras informais, não documentadas ou "subentendidas" não são válidas.
 
 ## Rejeição
 
@@ -150,7 +157,7 @@ Se novas regras pudessem silenciosamente reescrever acordos existentes, a partic
 <details data-kind="instructions">
 <summary>Como preencher</summary>
 
-Declare as regras que protegem os atuais ocupantes de papéis, membros e registros quando uma mudança de regra entra em vigor.
+Declare as regras que protegem os atuais ocupantes de papéis, membros e registros quando uma mudança de regra entra em vigor, e como as regras antigas são retiradas. A primeira frase abaixo da lista vem do padrão; mantenha-a e defina o que alto impacto significa para vocês.
 
 </details>
 
@@ -160,6 +167,9 @@ Quando uma mudança de regra afeta papéis, acordos ou registros existentes:
 - _<Os direitos dos membros existentes não podem ser reduzidos sem consentimento ou uma votação Constitucional.>_
 - _<Registros anteriores à mudança não são alterados retroativamente, a menos que isso faça parte explícita da proposta.>_
 - _<Um período de transição pode ser definido na própria proposta.>_
+- _<Como as regras antigas são retiradas: a partir de quando deixam de valer e se regras antigas e novas convivem por um tempo.>_
+
+**Mudanças irreversíveis ou de alto impacto** têm um período de deliberação ou revisão mais longo, um limiar de decisão mais alto quando apropriado e uma declaração explícita dos riscos. _<O que conta como alto impacto; quanto tempo a mais; qual limiar.>_
 
 ## Reversão
 
@@ -175,11 +185,15 @@ Uma mudança que não pode ser desfeita pelo mesmo caminho que a criou é uma ar
 <details data-kind="instructions">
 <summary>Como preencher</summary>
 
-Declare que a reversão usa o mesmo tipo de decisão e processo da adoção original.
+Declare como as mudanças adotadas são revisadas e como são ajustadas ou revertidas. Usar o mesmo tipo de decisão e processo da adoção original é um bom padrão. A última frase vem do padrão; mantenha-a.
 
 </details>
 
+**Revisão das mudanças adotadas:** _<quando e por quem uma mudança adotada é avaliada, ex.: após X meses; o que leva a um ajuste ou a uma reversão, ex.: dano, instabilidade ou uma concentração de poder não intencional.>_
+
 _<Qualquer decisão aprovada pode ser revertida pelo mesmo processo que a original. Qualquer Membro Pleno pode acionar uma nova votação ao submeter uma objeção fundamentada por escrito que não foi considerada durante a deliberação original. A reversão usa o mesmo tipo de decisão da original.>_
+
+> Quando possível, uma mudança reversível é preferida a uma irreversível.
 
 ## Mudanças de Emergência
 
@@ -195,7 +209,7 @@ Alguns danos se desenrolam mais rápido do que uma votação pode ser convocada.
 <details data-kind="instructions">
 <summary>Como preencher</summary>
 
-Defina as condições sob as quais uma mudança de emergência pode ser feita, quem pode fazê-la e o ciclo obrigatório de relatar-revisar-ratificar-ou-reverter.
+Se vocês não permitem mudanças de emergência, declare isso e apague o restante. Caso contrário, defina quem pode fazê-las e em quais condições. O texto fora dos espaços para preencher vem do padrão; mantenha-o e complete os prazos e os órgãos.
 
 </details>
 
@@ -203,13 +217,14 @@ Uma mudança operacional de emergência pode ser feita por _<papel>_ apenas se t
 
 1. _<Ação imediata necessária para prevenir dano à segurança ou falha de plataforma.>_
 2. _<Uma votação dos Membros Plenos não pode ser convocada a tempo.>_
-3. _<A mudança não anula um invariante da Camada 0.>_
+3. A mudança não anula um invariante da Camada 0.
 
 Mudanças de emergência devem ser:
 
 - _<Relatadas a todos os Membros Plenos em até X horas.>_
-- _<Revisadas na próxima reunião comunitária.>_
-- _<Ratificadas por meio do tipo de decisão apropriado em até Y dias, ou revertidas automaticamente.>_
+- Limitadas no tempo desde o início. _<Duração máxima, ex.: X dias.>_
+- Revisadas posteriormente. _<Por quem e quando, ex.: na próxima reunião comunitária.>_
+- Ratificadas ou revertidas. _<Por qual tipo de decisão e em quantos dias; ex.: reversão automática após Y dias.>_
 
 ## Experimentos
 
@@ -225,15 +240,17 @@ A comunidade precisa de uma forma de testar coisas novas sem ter que adotá-las 
 <details data-kind="instructions">
 <summary>Como preencher</summary>
 
-Defina as regras que todo experimento deve satisfazer. Faça referência ao Modelo de Experimento para o formato completo de submissão.
+Declare quem pode propor um experimento e sua duração máxima, e faça referência ao Modelo de Experimento para o formato completo de submissão. As regras sem espaço para preencher vêm do padrão; mantenha-as. Se vocês não permitem experimentos, declare isso.
 
 </details>
 
-_<Qualquer Membro Pleno pode propor um experimento com prazo definido por meio de decisão Estratégica. Veja o Modelo de Experimento para os campos obrigatórios.>_
+_<Quem pode propor um experimento e como ele é decidido, ex.: qualquer Membro Pleno por meio de decisão Estratégica; duração máxima, ex.: X meses. Veja o Modelo de Experimento para os campos obrigatórios.>_
 
-- _<Experimentos expiram automaticamente ao final de sua duração definida, a menos que sejam explicitamente renovados por uma nova proposta.>_
-- _<Todos os artefatos afetados por um experimento devem ser explicitamente rotulados como experimentais durante o período.>_
-- _<Suspensão por segurança: se um experimento introduzir um risco credível de segurança, coerção ou dano contínuo, uma suspensão de emergência pode ser invocada conforme Mudanças de Emergência acima.>_
+- Todo experimento define seu escopo (o que muda e o que não muda), sua duração e pontos de revisão, os critérios de sucesso e de falha, as condições e o processo de reversão, e quem pode iniciá-lo, estendê-lo, modificá-lo ou encerrá-lo.
+- Um experimento nunca anula um invariante da Camada 0 nem contorna as regras de governança da Camada 2.
+- Todos os artefatos afetados são explicitamente rotulados como experimentais.
+- Todo experimento tem uma data de expiração fixa e termina nela, a menos que uma decisão autorizada o renove.
+- Se um experimento trouxer risco de segurança, coerção ou dano contínuo, ele é suspenso ou encerrado imediatamente por uma ação de proteção e revisado depois. _<Quem pode tomar a ação de proteção.>_
 - _<Resultados e aprendizados são registrados no Registro de Aprendizado.>_
 
 ---

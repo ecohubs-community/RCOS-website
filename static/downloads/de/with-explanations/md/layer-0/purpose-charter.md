@@ -27,11 +27,13 @@ Jede Entscheidung, jede Rolle und jede Ressourcenzuteilung muss mit einer Sache 
 <details data-kind="instructions">
 <summary>Wie ihr das ausfüllt</summary>
 
-Formuliert genau einen primären Zweck. Er muss den dauerhaften Grund beschreiben, warum eure Gemeinschaft existiert — kein Projekt, keine Strategie und kein kurzfristiges Ziel. Ein bis zwei Sätze.
+Formuliert genau einen primären Zweck. Er muss den dauerhaften Grund beschreiben, warum eure Gemeinschaft existiert — kein Projekt, keine Strategie und kein kurzfristiges Ziel. Ein bis zwei Sätze. Der Satz darunter stammt aus dem Standard; behaltet ihn bei.
 
 </details>
 
 _<Der primäre Zweck eurer Gemeinschaft, in ein bis zwei Sätzen.>_
+
+Keine Handlung, Entscheidung oder Zuteilung von Ressourcen darf diesem Zweck wesentlich widersprechen.
 
 ## Sekundäre Zwecke
 
@@ -47,13 +49,15 @@ Eine Gemeinschaft tut selten nur eine Sache. Sekundäre Zwecke schaffen Raum fü
 <details data-kind="instructions">
 <summary>Wie ihr das ausfüllt</summary>
 
-Listet konkrete sekundäre Ergebnisse auf, die die Gemeinschaft verfolgt. Sie dürfen nicht im Widerspruch zum primären Zweck stehen oder diesen überlagern. Entfernt diesen Abschnitt vollständig, wenn ihr keine habt.
+Listet konkrete sekundäre Ergebnisse auf, die die Gemeinschaft verfolgt. Wenn ihr keine habt, schreibt „Keine“ statt der Liste. Der Satz unter der Liste stammt aus dem Standard; behaltet ihn bei.
 
 </details>
 
 1. _<Sekundärer Zweck 1.>_
 2. _<Sekundärer Zweck 2.>_
 3. _<Sekundärer Zweck 3.>_
+
+Sekundäre Zwecke dürfen dem primären Zweck nicht widersprechen und ihn nicht außer Kraft setzen. Wo sie es doch tun, hat der primäre Zweck Vorrang.
 
 ## Nicht-Ziele und Ausschlüsse
 
@@ -91,11 +95,11 @@ Der Zweck ist das eine Element, von dem alles andere abhängt. Wäre er leicht z
 <details data-kind="instructions">
 <summary>Wie ihr das ausfüllt</summary>
 
-Beschreibt das Änderungsverfahren. Mindestens: den erforderlichen Entscheidungstyp für den primären Zweck (Konstitutionell, gemäß Schicht 2), den Schwellenwert, die Ratifizierungsfrist und wo die Änderung festgehalten wird (Versionshistorie in Schicht 6). Sekundäre Zwecke erfordern typischerweise eine niedrigere Hürde.
+Tragt den Schwellenwert und die Ratifizierungsfrist ein. Der Rest stammt aus dem Standard: Eine Änderung des Zwecks, ob primär oder sekundär, ist eine konstitutionelle Entscheidung (Schicht 2) und wird über den Änderungsprozess aus Schicht 6 umgesetzt.
 
 </details>
 
-Der primäre Zweck darf nur durch eine konstitutionelle Entscheidung gemäß der Entscheidungsmatrix (Schicht 2) geändert werden, die _<Schwellenwert, z. B. qualifizierte Mehrheit der Vollmitglieder ≥⅔ der abgegebenen Stimmen>_ erfordert, gefolgt von einer Ratifizierungsfrist von mindestens _<Dauer, z. B. 30 Tagen>_. Sekundäre Zwecke können durch eine strategische Entscheidung geändert werden. Jede Änderung muss in der Versionshistorie (Schicht 6) festgehalten werden.
+Der Zweck, ob primär oder sekundär, darf nur durch eine konstitutionelle Entscheidung gemäß der Entscheidungsmatrix (Schicht 2) geändert werden, die _<Schwellenwert, z. B. qualifizierte Mehrheit der Vollmitglieder ≥⅔ der abgegebenen Stimmen>_ erfordert, gefolgt von einer Ratifizierungsfrist von mindestens _<Dauer, z. B. 30 Tagen>_. Die Änderung wird über das Änderungsprotokoll (Schicht 6) umgesetzt und in der Versionshistorie (Schicht 6) festgehalten.
 
 ---
 

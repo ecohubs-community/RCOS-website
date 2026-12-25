@@ -96,7 +96,7 @@ Une limite non énoncée n'est pas une limite. Les éléments explicitement hors
 <details data-kind="instructions">
 <summary>Comment remplir cette section</summary>
 
-Liste les limites les plus importantes : les choses que les gens pourraient supposer être dans le périmètre mais qui ne le sont pas. Finances personnelles, relations privées, infrastructure de tiers, projets externes, etc.
+Liste les limites les plus importantes : les choses que les gens pourraient supposer être dans le périmètre mais qui ne le sont pas. Finances personnelles, relations privées, infrastructure de tiers, projets externes, etc. Si un élément comporte une exception, écris-la dans l'élément. Les deux règles sous la liste viennent du standard ; conserve-les. Modifier le périmètre par la suite est une décision Constitutionnelle (Couche 2).
 
 </details>
 
@@ -104,6 +104,9 @@ Liste les limites les plus importantes : les choses que les gens pourraient supp
 2. _<Élément hors périmètre 2, p. ex. relations privées et arrangements de vie personnels (sauf lorsque les conditions critiques de sécurité de la Couche 4 s'appliquent).>_
 3. _<Élément hors périmètre 3, p. ex. infrastructure serveur sous-jacente et contrats de services tiers.>_
 4. _<Élément hors périmètre 4.>_
+
+- Tout ce qui n'est pas explicitement déclaré dans le périmètre est hors périmètre.
+- La communauté n'exerce pas d'autorité sur les personnes, les actifs ou les domaines hors périmètre.
 
 ---
 

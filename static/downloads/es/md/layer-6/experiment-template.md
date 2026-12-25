@@ -19,22 +19,23 @@
 
 - **Título:** _<nombre breve del experimento.>_
 - **Proponente:** _<nombre del miembro.>_
-- **Tipo de decisión:** Estratégica
-- **Alcance:** _<exactamente qué se está probando; qué artefactos y comportamientos se ven afectados.>_
+- **Tipo de decisión:** _<según la Matriz de Decisiones, p. ej. Estratégica.>_
+- **Alcance:** _<exactamente qué se está probando y qué permanece explícitamente sin cambios; qué artefactos y comportamientos se ven afectados.>_
 - **Duración:** _<fecha de inicio — fecha de fin; duración máxima según lo establecido por el Protocolo de Cambios.>_
 - **Puntos de revisión:** _<al menos una revisión intermedia; especifica fechas y qué se revisa.>_
 - **Criterios de éxito:** _<condiciones observables que justificarían hacer el cambio permanente.>_
 - **Criterios de fallo:** _<condiciones observables que terminarían el experimento anticipadamente.>_
 - **Condiciones y proceso de reversión:** _<qué activa la reversión y cómo se ejecuta.>_
 - **Ruta de decisión autorizada:** _<quién puede iniciar, extender, modificar o terminar el experimento, según la Matriz de Decisiones.>_
-- **Etiquetado:** _<todos los artefactos afectados por el experimento DEBEN estar explícitamente etiquetados como experimentales durante toda su duración.>_
-- **Suspensión de seguridad:** _<reconoce que se PUEDE invocar una suspensión de emergencia bajo el Protocolo de Cambios si surge un riesgo de seguridad creíble.>_
+- **Límites:** Este experimento no anula ningún invariante de la Capa 0 ni elude las reglas de gobernanza de la Capa 2.
+- **Etiquetado:** Todos los artefactos afectados por el experimento están explícitamente etiquetados como experimentales durante toda su duración.
+- **Suspensión de seguridad:** Si el experimento introduce un riesgo de seguridad, coerción o daño sostenido, se suspende o termina de inmediato y se revisa después. _<Quién puede hacerlo, según el Protocolo de Cambios.>_
 
 ## Expiración y Renovación
 
 *Cláusulas RCOS: [8.3.4](https://rcos.ecohubs.community/es/standard/core/0.1/layer-6-evolution-adaptation#8.3.4)*
 
-- _<Los experimentos expiran automáticamente al final de su duración definida, a menos que se renueven explícitamente mediante una nueva propuesta. La renovación requiere una nueva votación Estratégica.>_
+- El experimento termina en su fecha de expiración salvo que una decisión autorizada lo renueve. _<Cómo se decide una renovación, p. ej. una nueva propuesta y una nueva votación Estratégica.>_
 - _<Los resultados y aprendizajes se registran en el Registro de Aprendizajes.>_
 
 ---

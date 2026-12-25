@@ -19,6 +19,8 @@
 
 _<Der primäre Zweck eurer Gemeinschaft, in ein bis zwei Sätzen.>_
 
+Keine Handlung, Entscheidung oder Zuteilung von Ressourcen darf diesem Zweck wesentlich widersprechen.
+
 ## Sekundäre Zwecke
 
 *RCOS-Klauseln: [2.1.4](https://rcos.ecohubs.community/de/standard/core/0.1/layer-0-identity-scope#2.1.4)*
@@ -26,6 +28,8 @@ _<Der primäre Zweck eurer Gemeinschaft, in ein bis zwei Sätzen.>_
 1. _<Sekundärer Zweck 1.>_
 2. _<Sekundärer Zweck 2.>_
 3. _<Sekundärer Zweck 3.>_
+
+Sekundäre Zwecke dürfen dem primären Zweck nicht widersprechen und ihn nicht außer Kraft setzen. Wo sie es doch tun, hat der primäre Zweck Vorrang.
 
 ## Nicht-Ziele und Ausschlüsse
 
@@ -39,7 +43,7 @@ _<Der primäre Zweck eurer Gemeinschaft, in ein bis zwei Sätzen.>_
 
 *RCOS-Klauseln: [2.1.3](https://rcos.ecohubs.community/de/standard/core/0.1/layer-0-identity-scope#2.1.3)*
 
-Der primäre Zweck darf nur durch eine konstitutionelle Entscheidung gemäß der Entscheidungsmatrix (Schicht 2) geändert werden, die _<Schwellenwert, z. B. qualifizierte Mehrheit der Vollmitglieder ≥⅔ der abgegebenen Stimmen>_ erfordert, gefolgt von einer Ratifizierungsfrist von mindestens _<Dauer, z. B. 30 Tagen>_. Sekundäre Zwecke können durch eine strategische Entscheidung geändert werden. Jede Änderung muss in der Versionshistorie (Schicht 6) festgehalten werden.
+Der Zweck, ob primär oder sekundär, darf nur durch eine konstitutionelle Entscheidung gemäß der Entscheidungsmatrix (Schicht 2) geändert werden, die _<Schwellenwert, z. B. qualifizierte Mehrheit der Vollmitglieder ≥⅔ der abgegebenen Stimmen>_ erfordert, gefolgt von einer Ratifizierungsfrist von mindestens _<Dauer, z. B. 30 Tagen>_. Die Änderung wird über das Änderungsprotokoll (Schicht 6) umgesetzt und in der Versionshistorie (Schicht 6) festgehalten.
 
 ---
 

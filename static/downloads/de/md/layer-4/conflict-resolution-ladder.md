@@ -17,26 +17,34 @@
 
 *RCOS-Klauseln: [6.1.1](https://rcos.ecohubs.community/de/standard/core/0.1/layer-4-conflict-repair-accountability#6.1.1), [6.1.2](https://rcos.ecohubs.community/de/standard/core/0.1/layer-4-conflict-repair-accountability#6.1.2), [6.1.3](https://rcos.ecohubs.community/de/standard/core/0.1/layer-4-conflict-repair-accountability#6.1.3), [6.1.4](https://rcos.ecohubs.community/de/standard/core/0.1/layer-4-conflict-repair-accountability#6.1.4), [6.1.5](https://rcos.ecohubs.community/de/standard/core/0.1/layer-4-conflict-repair-accountability#6.1.5), [6.5.3](https://rcos.ecohubs.community/de/standard/core/0.1/layer-4-conflict-repair-accountability#6.5.3), [6.6.4](https://rcos.ecohubs.community/de/standard/core/0.1/layer-4-conflict-repair-accountability#6.6.4), [6.7.1](https://rcos.ecohubs.community/de/standard/core/0.1/layer-4-conflict-repair-accountability#6.7.1)*
 
-| Klasse | Eintrittskriterien | Einstiegspunkt | Anfängliches Reaktionsfenster | Dokumentation |
+| Klasse | Eintrittskriterien | Priorität und Reaktionsfenster | Lösungsweg (Einstiegsstufe) | Dokumentation und Vertraulichkeit |
 |---|---|---|---|---|
-| _<Zwischenmenschlich>_ | _<Reibung zwischen Mitgliedern>_ | _<Stufe 1>_ | _<Fenster>_ | _<ab welcher Stufe>_ |
-| _<Rollenbasiert>_ | _<Streit über Rollenausübung>_ | _<...>_ | _<...>_ | _<...>_ |
-| _<Strukturell>_ | _<Streit über Governance-Prozesse>_ | _<...>_ | _<...>_ | _<...>_ |
-| _<Ethischer / Pflichtverstoss>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
-| _<Sicherheitskritisch>_ | _<glaubhaftes Sicherheitsrisiko, Nötigung, Missbrauch oder Drohungen>_ | _<überspringt frühere Stufen>_ | _<kurzes Fenster>_ | _<ab Eingang; sofortiges Handeln erlaubt>_ |
+| **Zwischenmenschlich** — zwischen einzelnen Personen | _<z. B. Reibung zwischen Mitgliedern>_ | _<Fenster>_ | _<Stufe 1>_ | _<ab welcher Stufe; wer es sehen darf>_ |
+| **Rollenbasiert** — Streit über Autorität, Verantwortung oder Mandat | _<z. B. Streit über Rollenausübung>_ | _<...>_ | _<...>_ | _<...>_ |
+| **Strukturell** — systemische Anreize, Regeln oder Ressourcenverteilung | _<z. B. Streit über Governance-Prozesse>_ | _<...>_ | _<...>_ | _<...>_ |
+| **Ethischer Verstoß oder Grenzverletzung** — Verletzung erklärter Normen, des Geltungsbereichs oder von Sicherheitsgrenzen | _<z. B. Verstoß gegen eine Pflicht aus der Mitgliedschaftsvereinbarung>_ | _<...>_ | _<...>_ | _<...>_ |
+| **Sicherheitskritisch** — glaubhafte Sicherheitsrisiken, Nötigung, Missbrauch oder Drohungen | _<wann ein Risiko als glaubhaft gilt>_ | _<kurzes Fenster>_ | _<überspringt frühere Stufen>_ | _<ab Eingang; wer es sehen darf>_ |
 
-> Sicherheitskritische Konflikte setzen Teilnahmerechte, Rollenkontinuität und betriebliche Zweckmässigkeit ausser Kraft.
+> Ein Konflikt mit glaubhaften Sicherheitsrisiken, Nötigung, Missbrauch oder Drohungen wird immer als sicherheitskritisch eingestuft und löst die erhöhten Schutzmaßnahmen weiter unten aus.
+> Körperliche und psychische Sicherheit sowie der Schutz von Kindern gehen Teilnahmerechten, Rollenkontinuität und Rufschutz vor.
+> Einen Konflikt falsch einzustufen oder die Einstufung zu vermeiden, ist ein Prozessfehler und wird überprüft.
 
 ## Stufen der Lösungsleiter
 
 *RCOS-Klauseln: [6.2.1](https://rcos.ecohubs.community/de/standard/core/0.1/layer-4-conflict-repair-accountability#6.2.1), [6.2.2](https://rcos.ecohubs.community/de/standard/core/0.1/layer-4-conflict-repair-accountability#6.2.2), [6.2.3](https://rcos.ecohubs.community/de/standard/core/0.1/layer-4-conflict-repair-accountability#6.2.3), [6.2.4](https://rcos.ecohubs.community/de/standard/core/0.1/layer-4-conflict-repair-accountability#6.2.4), [6.2.5](https://rcos.ecohubs.community/de/standard/core/0.1/layer-4-conflict-repair-accountability#6.2.5), [6.5.3](https://rcos.ecohubs.community/de/standard/core/0.1/layer-4-conflict-repair-accountability#6.5.3), [6.6.1](https://rcos.ecohubs.community/de/standard/core/0.1/layer-4-conflict-repair-accountability#6.6.1)*
+
+**Einen Konflikt einbringen:** _<wie und bei wem ein Mitglied einen Konflikt einbringt; wo er erfasst wird; wer den Eingang bis wann bestätigt; wie die Parteien benachrichtigt und zur Teilnahme eingeladen werden.>_
 
 1. **Direktes Gespräch** — _<Parteien versuchen, die Sache privat zu klären; Zeitfenster; Ergebnisregeln.>_
 2. **Moderierter Dialog** — _<Moderator*in leitet das Gespräch; Vertraulichkeit; Zeitfenster; Ergebnisregeln.>_
 3. **Rechenschafts-Eingang** — _<formelle schriftliche Dokumentation wird eröffnet; Eingaben; Zeitfenster; Ergebnisregeln.>_
 4. **Rechenschafts-Überprüfung** — _<strukturierte Überprüfung; beide Parteien anwesend; schriftliche Empfehlung; Zeitfenster; Ergebnisregeln.>_
 5. **Governance-Entscheidung** — _<minimalnotwendige Offenlegung gegenüber Vollmitgliedern; Beratungsfrist; Abstimmungsverfahren und Schwellenwert.>_
-6. **Trennungsprozess** — _<koordiniert mit dem Austritts- & Trennungsprotokoll; Mindest-Sperrfrist für erneute Bewerbung.>_
+6. **Trennungsprozess** — folgt dem Austritts- & Trennungsprotokoll (Schicht 1). _<Mindest-Sperrfrist für erneute Bewerbung.>_
+
+> Jedes Mitglied kann diesen Prozess nutzen, unabhängig von sozialem Status, Dienstalter, Charisma oder Nähe zu Entscheidungstragenden.
+> Ein ungelöster Konflikt durchläuft diese Stufen weiter und umgeht nie die Entscheidungsmatrix (Schicht 2).
+> Einen ungelösten Konflikt zu ignorieren, zu unterdrücken oder zu normalisieren, ist ein Verstoß gegen dieses System.
 
 ## Nichtreaktion, Rückzug und Pattsituation
 
@@ -78,13 +86,15 @@
 
 *RCOS-Klauseln: [6.3.1](https://rcos.ecohubs.community/de/standard/core/0.1/layer-4-conflict-repair-accountability#6.3.1), [6.3.2](https://rcos.ecohubs.community/de/standard/core/0.1/layer-4-conflict-repair-accountability#6.3.2), [6.3.3](https://rcos.ecohubs.community/de/standard/core/0.1/layer-4-conflict-repair-accountability#6.3.3), [6.3.4](https://rcos.ecohubs.community/de/standard/core/0.1/layer-4-conflict-repair-accountability#6.3.4), [6.3.5](https://rcos.ecohubs.community/de/standard/core/0.1/layer-4-conflict-repair-accountability#6.3.5), [6.5.3](https://rcos.ecohubs.community/de/standard/core/0.1/layer-4-conflict-repair-accountability#6.5.3), [6.6.2](https://rcos.ecohubs.community/de/standard/core/0.1/layer-4-conflict-repair-accountability#6.6.2)*
 
-- **Vergeltungsschutz:** _<Vergeltung gegen ein Mitglied, das in gutem Glauben einen Konflikt meldet, ist selbst Grund für ein Rechenschaftsverfahren.>_
+- **Vergeltungsschutz:** Niemand erfährt Vergeltung dafür, ein Anliegen vorzubringen, Mediation zu verlangen, auszusagen oder Belege vorzulegen oder an einer Überprüfung oder einem Widerspruch teilzunehmen. _<Folge von Vergeltung, z. B. Grund für ein Rechenschaftsverfahren.>_
 - **Böswillige Beschwerden:** _<Vorsätzlich falsche Beschwerden können ein Rechenschaftsverfahren gegen die beschwerdeführende Person auslösen.>_
 - **Interessenkonflikt der Moderation:** _<siehe Auswahl und Ersetzung der Moderation.>_
-- **Prozesspause:** _<Jede Partei darf den Prozess einmal für bis zu X Tage per schriftlicher Mitteilung pausieren.>_
-- **Sicherheitskritische Sofortmassnahme:** _<Die Moderation darf eine vorübergehende Zugangsbeschränkung bis zur Überprüfung empfehlen; Überprüfungsfenster.>_
-- **Machtgefälle — separater Eingangskanal:** _<Wenn ein Machtgefälle besteht, darf das betroffene Mitglied die Eingabe direkt an ein anderes Gremium als die standardmässige Moderation richten.>_
+- **Prozesspause:** _<Jede Partei darf den Prozess einmal für bis zu X Tage per schriftlicher Mitteilung pausieren; nicht in sicherheitskritischen Fällen.>_
+- **Sicherheitskritische Sofortmaßnahme:** _<welche Schutzmaßnahmen vor Abschluss des Prozesses ergriffen werden dürfen, z. B. vorübergehende Trennung, eingeschränkter Zugang oder Aussetzung einer Rolle; wer entscheidet; wann sie überprüft werden.>_
+- **Machtgefälle:** Hat eine Partei mehr Macht als die andere, gelten immer erhöhte Schutzmaßnahmen. _<Welche, z. B. externe Moderation, ein separater Eingangskanal, Einschränkung der Rollenautorität oder höhere Beweisanforderungen vor Sanktionen.>_
 - **Rollensuspendierung während der Überprüfung:** _<Vollmitglieder dürfen die delegierte Autorität einer Rolleninhaberin oder eines Rolleninhabers während der Überprüfung vorübergehend aussetzen, ohne dass dies einen erzwungenen Austritt darstellt.>_
+
+> Schutzmaßnahmen für die Sicherheit gehen Teilnahmerechten, Rollenkontinuität und betrieblicher Zweckmäßigkeit vor.
 
 ---
 

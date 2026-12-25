@@ -40,9 +40,9 @@ Cada plantilla incluye un bloque de justificación (por qué existe la sección)
 
 ### layer-5
 
-1. [Manual de Operaciones](layer-5/01_operations-manual.md)
-2. [Registro de Roles](layer-5/02_role-registry.md)
-3. [Plantillas de Reuniones](layer-5/03_meeting-templates.md)
+1. [Registro de Roles](layer-5/01_role-registry.md)
+2. [Plantillas de Reuniones](layer-5/02_meeting-templates.md)
+3. [Manual de Operaciones](layer-5/03_operations-manual.md)
 
 ### layer-6
 

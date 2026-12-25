@@ -27,11 +27,13 @@ Toda decisão, papel e alocação de recursos a jusante precisa permanecer consi
 <details data-kind="instructions">
 <summary>Como preencher isto</summary>
 
-Declare exatamente um propósito primário. Ele deve descrever a razão duradoura pela qual sua comunidade existe — não um projeto, estratégia ou meta de curto prazo. Uma ou duas frases.
+Declare exatamente um propósito primário. Ele deve descrever a razão duradoura pela qual sua comunidade existe — não um projeto, estratégia ou meta de curto prazo. Uma ou duas frases. A frase abaixo dele vem do padrão; mantenha-a.
 
 </details>
 
 _<O propósito primário da sua comunidade, em uma ou duas frases.>_
+
+Nenhuma ação, decisão ou alocação de recursos pode contradizer de forma substancial este propósito.
 
 ## Propósitos Secundários
 
@@ -47,13 +49,15 @@ Uma comunidade raramente faz apenas uma coisa. Os propósitos secundários abrem
 <details data-kind="instructions">
 <summary>Como preencher isto</summary>
 
-Liste resultados secundários concretos que a comunidade persegue. Eles não devem conflitar com nem sobrepor-se ao propósito primário. Remova a seção inteira se você não tiver nenhum.
+Liste resultados secundários concretos que a comunidade persegue. Se você não tiver nenhum, escreva “Nenhum” no lugar da lista. A frase abaixo da lista vem do padrão; mantenha-a.
 
 </details>
 
 1. _<Propósito secundário 1.>_
 2. _<Propósito secundário 2.>_
 3. _<Propósito secundário 3.>_
+
+Os propósitos secundários não devem conflitar com o propósito primário nem se sobrepor a ele. Se isso acontecer, o propósito primário prevalece.
 
 ## Não-Objetivos e Exclusões
 
@@ -91,11 +95,11 @@ O propósito é a única coisa da qual todo o resto depende. Se fosse fácil de 
 <details data-kind="instructions">
 <summary>Como preencher isto</summary>
 
-Descreva o procedimento de mudança. No mínimo: o tipo de decisão exigido para o propósito primário (Constitucional, conforme a Camada 2), o limiar, o prazo de ratificação e onde a mudança é registrada (histórico de versões da Camada 6). Propósitos secundários normalmente precisam de um patamar mais baixo.
+Preencha o limiar e o período de ratificação. O restante vem do padrão: uma mudança do propósito, primário ou secundário, é uma decisão Constitucional (Camada 2), executada pelo processo de mudança da Camada 6.
 
 </details>
 
-O propósito primário só pode ser alterado por meio de uma decisão Constitucional conforme definida na Matriz de Decisão (Camada 2), exigindo _<limiar, ex.: supermaioria de Membros Plenos ≥⅔ dos votos emitidos>_, seguida de um período de ratificação não inferior a _<duração, ex.: 30 dias>_. Propósitos secundários podem ser alterados por meio de uma decisão Estratégica. Qualquer mudança deve ser registrada no Histórico de Versões (Camada 6).
+O propósito, primário ou secundário, só pode ser alterado por meio de uma decisão Constitucional conforme definida na Matriz de Decisão (Camada 2), exigindo _<limiar, ex.: supermaioria de Membros Plenos ≥⅔ dos votos emitidos>_, seguida de um período de ratificação não inferior a _<duração, ex.: 30 dias>_. A mudança é executada pelo Protocolo de Mudanças (Camada 6) e registrada no Histórico de Versões (Camada 6).
 
 ---
 

@@ -17,26 +17,34 @@
 
 *Cláusulas RCOS: [6.1.1](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-4-conflict-repair-accountability#6.1.1), [6.1.2](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-4-conflict-repair-accountability#6.1.2), [6.1.3](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-4-conflict-repair-accountability#6.1.3), [6.1.4](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-4-conflict-repair-accountability#6.1.4), [6.1.5](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-4-conflict-repair-accountability#6.1.5), [6.5.3](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-4-conflict-repair-accountability#6.5.3), [6.6.4](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-4-conflict-repair-accountability#6.6.4), [6.7.1](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-4-conflict-repair-accountability#6.7.1)*
 
-| Classe | Critérios de entrada | Ponto de entrada | Prazo de resposta inicial | Documentação |
+| Classe | Critérios de entrada | Prioridade e prazo de resposta | Caminho de resolução (passo de entrada) | Documentação e privacidade |
 |---|---|---|---|---|
-| _<Interpessoal>_ | _<atrito entre membros>_ | _<Passo 1>_ | _<prazo>_ | _<a partir de qual passo>_ |
-| _<Baseado em papéis>_ | _<disputa sobre desempenho de papel>_ | _<...>_ | _<...>_ | _<...>_ |
-| _<Estrutural>_ | _<disputa sobre processo de governança>_ | _<...>_ | _<...>_ | _<...>_ |
-| _<Ética / violação de obrigação>_ | _<...>_ | _<...>_ | _<...>_ | _<...>_ |
-| _<Crítico de segurança>_ | _<risco de segurança crível, coerção, abuso ou ameaças>_ | _<contorna passos anteriores>_ | _<prazo curto>_ | _<desde a abertura; ação imediata permitida>_ |
+| **Interpessoal** — entre pessoas | _<ex.: atrito entre membros>_ | _<prazo>_ | _<Passo 1>_ | _<a partir de qual passo; quem pode ver>_ |
+| **Baseado em papéis** — disputas de autoridade, responsabilidade ou mandato | _<ex.: disputa sobre desempenho de papel>_ | _<...>_ | _<...>_ | _<...>_ |
+| **Estrutural** — incentivos sistêmicos, regras ou alocação de recursos | _<ex.: disputa sobre processo de governança>_ | _<...>_ | _<...>_ | _<...>_ |
+| **Violação ética ou de limites** — violação de normas declaradas, do escopo ou de limites de segurança | _<ex.: descumprimento de uma obrigação do Acordo de Associação>_ | _<...>_ | _<...>_ | _<...>_ |
+| **Crítico de segurança** — riscos de segurança críveis, coerção, abuso ou ameaças | _<quando um risco é considerado crível>_ | _<prazo curto>_ | _<contorna passos anteriores>_ | _<desde a abertura; quem pode ver>_ |
 
-> Conflitos críticos de segurança prevalecem sobre direitos de participação, continuidade de papéis e conveniência operacional.
+> Um conflito com riscos de segurança críveis, coerção, abuso ou ameaças é sempre classificado como crítico de segurança e aciona as salvaguardas reforçadas abaixo.
+> A segurança física, psicológica e das crianças prevalece sobre direitos de participação, continuidade de papéis e preocupações com reputação.
+> Classificar mal um conflito, ou evitar classificá-lo, é uma falha do processo e é revisado.
 
 ## Passos da Escada de Resolução
 
 *Cláusulas RCOS: [6.2.1](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-4-conflict-repair-accountability#6.2.1), [6.2.2](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-4-conflict-repair-accountability#6.2.2), [6.2.3](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-4-conflict-repair-accountability#6.2.3), [6.2.4](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-4-conflict-repair-accountability#6.2.4), [6.2.5](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-4-conflict-repair-accountability#6.2.5), [6.5.3](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-4-conflict-repair-accountability#6.5.3), [6.6.1](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-4-conflict-repair-accountability#6.6.1)*
+
+**Levantar um conflito:** _<como e com quem um membro levanta um conflito; onde ele é registrado; quem confirma o recebimento e em que prazo; como as partes são notificadas e convidadas a participar.>_
 
 1. **Conversa direta** — _<as partes tentam resolver em privado; prazo; regras de resultado.>_
 2. **Diálogo facilitado** — _<facilitador conduz a conversa; confidencialidade; prazo; regras de resultado.>_
 3. **Abertura de responsabilização** — _<registro formal escrito aberto; submissões; prazo; regras de resultado.>_
 4. **Revisão de responsabilização** — _<revisão estruturada; ambas as partes presentes; recomendação escrita; prazo; regras de resultado.>_
 5. **Decisão de governança** — _<divulgação mínima necessária aos Membros Plenos; período de deliberação; mecanismo de votação e limiar.>_
-6. **Processo de separação** — _<coordenado com o Protocolo de Saída e Separação; bloqueio mínimo para reaplicação.>_
+6. **Processo de separação** — segue o Protocolo de Saída e Separação (Camada 1). _<Bloqueio mínimo para reaplicação.>_
+
+> Todos os membros podem usar este processo, independentemente de status social, antiguidade, carisma ou proximidade com quem decide.
+> Um conflito não resolvido avança por estes passos e nunca contorna a Matriz de Decisão (Camada 2).
+> Ignorar, suprimir ou normalizar um conflito não resolvido é uma violação deste sistema.
 
 ## Não-Resposta, Retirada e Impasse
 
@@ -78,13 +86,15 @@
 
 *Cláusulas RCOS: [6.3.1](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-4-conflict-repair-accountability#6.3.1), [6.3.2](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-4-conflict-repair-accountability#6.3.2), [6.3.3](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-4-conflict-repair-accountability#6.3.3), [6.3.4](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-4-conflict-repair-accountability#6.3.4), [6.3.5](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-4-conflict-repair-accountability#6.3.5), [6.5.3](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-4-conflict-repair-accountability#6.5.3), [6.6.2](https://rcos.ecohubs.community/pt-br/standard/core/0.1/layer-4-conflict-repair-accountability#6.6.2)*
 
-- **Antirretaliação:** _<retaliação contra um membro que levanta um conflito de boa-fé é, em si, motivo para um processo de responsabilização.>_
+- **Antirretaliação:** Ninguém sofre retaliação por levantar uma preocupação, pedir mediação, prestar testemunho ou apresentar provas, ou participar de uma revisão ou recurso. _<Consequência da retaliação, ex.: motivo para um processo de responsabilização.>_
 - **Denúncias de má-fé:** _<denúncias deliberadamente falsas podem desencadear um processo de responsabilização contra o denunciante.>_
 - **Conflito de interesse do facilitador:** _<ver Seleção e Substituição de Facilitador.>_
-- **Pausa do processo:** _<qualquer das partes pode pausar uma vez por até X dias mediante aviso escrito.>_
-- **Ação imediata em caso crítico de segurança:** _<o facilitador pode recomendar uma restrição temporária de acesso aguardando revisão; prazo de revisão.>_
-- **Diferencial de poder — canal de abertura separado:** _<quando há um diferencial de poder, o membro afetado pode submeter a abertura diretamente a um órgão diferente do Facilitador padrão.>_
+- **Pausa do processo:** _<qualquer das partes pode pausar uma vez por até X dias mediante aviso escrito; não em casos críticos de segurança.>_
+- **Ação imediata em caso crítico de segurança:** _<quais medidas de proteção podem ser tomadas antes da conclusão do processo, ex.: separação temporária, acesso restrito ou suspensão de papel; quem decide; quando são revisadas.>_
+- **Diferencial de poder:** Quando uma parte tem mais poder do que a outra, aplicam-se sempre salvaguardas reforçadas. _<Quais, ex.: facilitação externa, um canal de abertura separado, limites à autoridade do papel ou padrões de prova mais altos antes de sanções.>_
 - **Suspensão de papel durante a revisão:** _<os Membros Plenos podem suspender temporariamente a autoridade delegada de um detentor de papel durante a revisão, sem que isso constitua saída forçada.>_
+
+> As salvaguardas de segurança prevalecem sobre direitos de participação, continuidade de papéis e conveniência operacional.
 
 ---
 
